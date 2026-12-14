@@ -1,0 +1,273 @@
+id: s01
+level: A2
+area: business
+format: dialogue
+title: First day at work
+ru: Первый рабочий день
+setting: A manager welcomes a new employee.
+--
+Manager [f-uk]: Hi, you must be Tom. Welcome to the team!
+Tom [m-us]: Thank you. I'm a bit nervous.
+Manager [f-uk]: Don't worry. Let me show you around. This is your desk, next to Maria.
+Tom [m-us]: Great. Where's the kitchen?
+Manager [f-uk]: It's at the end of the corridor. Lunch is usually at one o'clock.
+Tom [m-us]: And who do I ask if I have a computer problem?
+Manager [f-uk]: Call IT on extension 245. They're very helpful.
+--
+vocab: show you around = провести экскурсию | corridor = коридор | extension = добавочный номер
+gist: What is happening? | *A new employee's first day | A job interview | A team party
+mcq: Who sits next to Tom? | *Maria | The manager | Someone from IT  #3
+mcq: Where is the kitchen? | *At the end of the corridor | Next to his desk | On another floor  #5
+gap: Lunch is usually at [[one|1|1:00|one o'clock|1 pm]].  #5
+gap: The IT extension is [[245]].  #7
+dict: 3, 5
+===
+id: s02
+level: A2
+area: general
+format: dialogue
+title: At the hotel
+ru: В отеле
+setting: A guest checks in at a hotel.
+--
+Receptionist [m-uk]: Good afternoon. Do you have a booking?
+Guest [f-au]: Yes, it's under the name Garcia. Two nights.
+Receptionist [m-uk]: Ah yes, Ms Garcia. Room 312, on the third floor. Here's your key card.
+Guest [f-au]: Thanks. What time is breakfast?
+Receptionist [m-uk]: From seven to ten in the restaurant on the ground floor.
+Guest [f-au]: And is there Wi-Fi?
+Receptionist [m-uk]: Yes, it's free. The password is on the back of your card.
+--
+vocab: booking = бронирование | key card = ключ-карта | ground floor = первый этаж (брит.)
+gist: Where are they? | *At a hotel | At an airport | At a restaurant
+gap: Her room number is [[312]].  #3
+mcq: When is breakfast? | *From 7 to 10 | From 6 to 9 | From 8 to 11  #5
+tf: Guests have to pay for Wi-Fi. | F  #7
+mcq: Where is the Wi-Fi password? | *On the back of the key card | At reception | In the room  #7
+dict: 3, 5
+===
+id: s03
+level: A2
+area: business
+format: dialogue
+title: Ordering office supplies
+ru: Заказ канцтоваров
+setting: An office assistant orders supplies on the phone.
+--
+Supplier [m-in]: Good morning, Office World. How can I help?
+Assistant [f-uk]: Hello, I'd like to order some paper and pens, please.
+Supplier [m-in]: Of course. How much paper do you need?
+Assistant [f-uk]: Ten boxes of A4, and fifty black pens.
+Supplier [m-in]: OK. That's a hundred and twenty pounds in total. We can deliver on Thursday.
+Assistant [f-uk]: Thursday is fine. Our address is 18 Park Road.
+Supplier [m-in]: Perfect. Thank you for your order.
+--
+vocab: supplies = расходные материалы | deliver = доставить | in total = всего
+gist: Why is the assistant calling? | *To order things for the office | To complain about a delivery | To ask for a job
+gap: She orders [[ten|10]] boxes of paper.  #4
+gap: She wants [[fifty|50]] black pens.  #4
+mcq: How much is the order? | *£120 | £112 | £220  #5
+gap: The office address is [[18]] Park Road.  #6
+dict: 4, 6
+===
+id: s04
+level: A2
+area: general
+format: dialogue
+title: In a clothes shop
+ru: В магазине одежды
+setting: A customer wants to try on a jacket.
+--
+Assistant [f-us]: Hi there. Can I help you?
+Customer [m-uk]: Yes, do you have this jacket in a medium?
+Assistant [f-us]: Let me check. Yes, here you are. The changing rooms are over there.
+Customer [m-uk]: Thanks. Hmm, it's a bit small. Do you have a large?
+Assistant [f-us]: Sorry, we only have it in blue in a large.
+Customer [m-uk]: Blue is fine. How much is it?
+Assistant [f-us]: It's forty-five dollars, but it's twenty percent off today.
+--
+vocab: try on = примерить | changing room = примерочная | percent off = скидка
+gist: What does the man want to buy? | *A jacket | A shirt | Shoes
+tf: The medium size fits him well. | F  #4
+mcq: What colour is the large jacket? | *Blue | Black | Grey  #5
+gap: The jacket costs $[[45|forty-five]] before the discount.  #7
+gap: The discount today is [[20|twenty]] percent.  #7
+dict: 3, 4
+===
+id: s05
+level: A2
+area: business
+format: dialogue
+title: Booking a meeting room
+ru: Бронь переговорной
+setting: Two colleagues plan a client meeting.
+--
+Lisa [f-ca]: Hi Omar, I need a room for a client meeting tomorrow.
+Omar [m-uk]: How many people?
+Lisa [f-ca]: Six, including me.
+Omar [m-uk]: The big room is free from two to four. Is that OK?
+Lisa [f-ca]: Perfect. Can we have a projector and some water?
+Omar [m-uk]: Sure. I'll book it now and send you a confirmation.
+--
+vocab: client = клиент | projector = проектор | confirmation = подтверждение
+gist: What does Lisa need? | *A room for a meeting | A new client | A projector repair
+gap: [[6|six]] people will come to the meeting.  #3
+mcq: When is the room free? | *From 2 to 4 | From 10 to 12 | All day  #4
+tf: Lisa asks for coffee. | F  #5
+dict: 4, 6
+===
+id: s06
+level: A2
+area: general
+format: dialogue
+title: Making plans
+ru: Договариваемся о встрече
+setting: Two friends on the phone.
+--
+Jess [f-uk]: Hi Mark, are you free on Saturday?
+Mark [m-au]: Saturday morning I play football. Why?
+Jess [f-uk]: There's a new Italian restaurant in town. Do you want to go for lunch?
+Mark [m-au]: Sounds great. What time?
+Jess [f-uk]: How about half past one? I can book a table.
+Mark [m-au]: Perfect. Let's meet outside the cinema at quarter past.
+--
+vocab: free = свободен | book a table = забронировать столик
+gist: What are they planning? | *Lunch together | A football match | A cinema trip
+mcq: What does Mark do on Saturday morning? | *He plays football | He works | He goes shopping  #2
+gap: They will have lunch at [[1:30|half past one|one thirty|1.30]].  #5
+mcq: Where will they meet? | *Outside the cinema | At the restaurant | At the football club  #6
+dict: 3, 5
+===
+id: s07
+level: A2
+area: business
+format: dialogue
+title: Calling in sick
+ru: Звонок: заболел
+setting: An employee calls his manager in the morning.
+--
+Manager [f-us]: Hello, Sophie speaking.
+Ben [m-uk]: Hi Sophie, it's Ben. I'm sorry, I'm not well today. I've got a high temperature.
+Manager [f-us]: Oh no. Stay at home and rest.
+Ben [m-uk]: Thanks. I had a meeting with the Jones company at eleven.
+Manager [f-us]: Don't worry, I'll ask Paul to go instead.
+Ben [m-uk]: Thank you. I'll send him my notes.
+--
+vocab: not well = нездоровится | temperature = температура | instead = вместо
+gist: Why is Ben calling? | *He is ill | He is late | He wants a day off for a holiday
+mcq: What is wrong with Ben? | *He has a high temperature | He has a broken leg | He has a toothache  #2
+gap: The meeting was at [[eleven|11|11:00|11 am]].  #4
+mcq: Who will go to the meeting? | *Paul | Sophie | Ben  #5
+dict: 2, 6
+===
+id: s08
+level: A2
+area: general
+format: dialogue
+title: At the airport
+ru: В аэропорту
+setting: A passenger at the check-in desk.
+--
+Agent [f-sg]: Good morning. Your passport, please.
+Passenger [m-us]: Here you are.
+Agent [f-sg]: Thank you. Do you have any bags to check in?
+Passenger [m-us]: Just one suitcase.
+Agent [f-sg]: OK, it's twenty-one kilos. That's fine. Here's your boarding pass. Your gate is B14 and boarding starts at 9:20.
+Passenger [m-us]: Thank you. Is the gate far?
+Agent [f-sg]: About ten minutes on foot.
+--
+vocab: check in = сдать в багаж / зарегистрироваться | boarding pass = посадочный талон | gate = выход на посадку
+gist: Where are they? | *At an airport | At a train station | At a hotel
+mcq: How many bags does he check in? | *One | Two | None  #4
+gap: The suitcase weighs [[21|twenty-one]] kilos.  #5
+gap: Boarding starts at [[9:20|nine twenty|9.20]].  #5
+tf: The gate is very close. | F  #7
+dict: 3, 5
+===
+id: s09
+level: A2
+area: business
+format: dialogue
+title: Lunch order for the team
+ru: Обед для команды
+setting: A colleague collects lunch orders.
+--
+Nina [f-au]: I'm ordering lunch for the team. What would you like?
+Raj [m-in]: A chicken sandwich, please. Without mayo.
+Nina [f-au]: Anything to drink?
+Raj [m-in]: An orange juice. How much do I owe you?
+Nina [f-au]: It's seven pounds eighty. You can pay me later.
+Raj [m-in]: Thanks, Nina.
+--
+vocab: owe = быть должным | pay later = заплатить позже
+gist: What is Nina doing? | *Collecting lunch orders | Cooking lunch | Paying for a meal
+mcq: What does Raj want? | *A chicken sandwich without mayo | A cheese sandwich | A salad  #2
+mcq: What does he want to drink? | *Orange juice | Water | Coffee  #4
+gap: His lunch costs £[[7.80|7,80]].  #5
+dict: 2, 5
+===
+id: s10
+level: A2
+area: general
+format: dialogue
+title: Renting a bike
+ru: Прокат велосипеда
+setting: A tourist at a bike rental shop.
+--
+Tourist [f-us]: Hi, I'd like to rent a bike for the day.
+Owner [m-ie]: Sure. It's fifteen euros for the day, or five euros an hour.
+Tourist [f-us]: The day, please. What time do I need to bring it back?
+Owner [m-ie]: By six o'clock. And you'll need a helmet — that's included.
+Tourist [f-us]: Great. Can I pay by card?
+Owner [m-ie]: Yes, of course.
+--
+vocab: rent = брать напрокат | helmet = шлем | included = входит в цену
+gist: What does the tourist want? | *To rent a bike | To buy a helmet | To book a tour
+gap: A bike for the day costs [[15|fifteen]] euros.  #2
+gap: She must return it by [[six|6|6:00|six o'clock|6 pm]].  #4
+tf: She must pay extra for the helmet. | F  #4
+dict: 2, 4
+===
+id: s11
+level: A2
+area: business
+format: dialogue
+title: Wrong delivery
+ru: Неправильная доставка
+setting: A shop owner calls a supplier.
+--
+Supplier [m-us]: Fresh Foods, this is Jake.
+Owner [f-uk]: Hi Jake, it's Helen from the Corner Café. Your driver brought the wrong order this morning.
+Supplier [m-us]: Oh, I'm sorry. What did you get?
+Owner [f-uk]: Twenty litres of milk. I ordered twenty kilos of potatoes!
+Supplier [m-us]: I'm really sorry. We can bring the potatoes this afternoon, before three.
+Owner [f-uk]: OK, thanks. And please take the milk back.
+--
+vocab: wrong = неправильный | litre = литр | take back = забрать обратно
+gist: What is the problem? | *The café got the wrong order | The delivery is late | The milk is bad
+mcq: What did Helen order? | *Potatoes | Milk | Bread  #4
+gap: The supplier will bring the right order before [[three|3|3:00|3 pm]].  #5
+tf: Helen wants to keep the milk. | F  #6
+dict: 2, 5
+===
+id: s12
+level: A2
+area: general
+format: dialogue
+title: Joining a gym
+ru: Запись в спортзал
+setting: A man asks about gym membership.
+--
+Man [m-za]: Hello, how much is membership here?
+Receptionist [f-uk]: It's thirty pounds a month, or three hundred for the year.
+Man [m-za]: What are the opening hours?
+Receptionist [f-uk]: Six in the morning to ten at night, every day. Classes are free for members.
+Man [m-za]: Is there a swimming pool?
+Receptionist [f-uk]: No, sorry, but there's a sauna.
+--
+vocab: membership = членство, абонемент | opening hours = часы работы
+gist: What is the man asking about? | *Joining a gym | A swimming lesson | A job at the gym
+gap: A monthly membership costs £[[30|thirty]].  #2
+mcq: When does the gym close? | *At 10 pm | At 6 pm | At midnight  #4
+tf: The gym has a swimming pool. | F  #6
+dict: 2, 4

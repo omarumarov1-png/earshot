@@ -1,0 +1,182 @@
+id: lc01
+level: B2
+area: business
+format: lecture
+title: Lecture: What makes a brand?
+ru: Лекция: что такое бренд
+setting: A university marketing lecture.
+--
+Lecturer [f-uk]: Good morning, everyone. Today we're going to look at a question that sounds simple but isn't: what exactly is a brand?
+Lecturer [f-uk]: Most people, if you ask them, will say a brand is a logo or a name. And those things are part of it, of course. But a logo on its own is just a picture.
+Lecturer [f-uk]: A more useful definition is this: a brand is the set of expectations that people have about a product or a company. It's what they think will happen when they buy from you.
+Lecturer [f-uk]: Let me give you an example. If you walk into a coffee chain in a city you've never visited, you already know roughly what the coffee will taste like, how much it will cost and how long you'll wait. That knowledge is the brand.
+Lecturer [f-uk]: So where do these expectations come from? I'd suggest there are three main sources.
+Lecturer [f-uk]: The first is direct experience — every time a customer uses the product, talks to your staff or calls your helpline. This is by far the most powerful source, because people trust what they've seen themselves.
+Lecturer [f-uk]: The second is what other people say: friends, family, online reviews. Research consistently shows that people trust recommendations from people they know far more than they trust advertising.
+Lecturer [f-uk]: And the third, which is the one companies can control most easily, is communication — advertising, packaging, the website, social media.
+Lecturer [f-uk]: Now, here's the important point. If these three sources don't match — if your advertising promises friendly service but the customer meets rude staff — the brand gets weaker. In fact, the gap between promise and reality can do more damage than having no advertising at all.
+Lecturer [f-uk]: This is why strong brands spend so much time on things that seem small: training staff, designing the returns process, answering complaints quickly.
+Lecturer [f-uk]: One final point before we look at some case studies. Brands are valuable in a very real, financial sense. When one company buys another, a large part of the price is often paid for the brand rather than for buildings or machines.
+Lecturer [f-uk]: For your seminar next week, I'd like you to choose one brand you use regularly and list your expectations of it. Then think about where each expectation came from. Right, let's turn to the first case study.
+--
+vocab: expectations = ожидания | roughly = примерно | by far = намного, безусловно | consistently = неизменно | gap = разрыв | case study = разбор конкретного случая | seminar = семинар
+gist: What is the main idea of the lecture? | *A brand is the set of expectations people have about a company | A brand is mainly a logo and a name | Advertising is the most important part of a brand
+mcq: Why does the lecturer mention a coffee chain? | *To show that people know what to expect before buying | To compare prices in different cities | To criticise big companies  #4
+mcq: Which source of expectations is the most powerful? | *Direct experience | Advertising | Online reviews  #6
+mcq: What does research show about recommendations? | *People trust people they know more than advertising | Online reviews are often false | Advertising is more trusted  #7
+mcq: Which source can companies control most easily? | *Communication | Direct experience | What friends say  #8
+tf: According to the lecturer, a gap between promise and reality can be worse than no advertising. | T  #9
+mcq: What is often a large part of the price when one company buys another? | *The brand | The buildings | The machines  #11
+mcq: What is the seminar task? | *Analyse expectations of a brand you use | Design a new logo | Write an advertisement  #12
+dict: 5, 7, 10
+===
+id: lc02
+level: B2
+area: business
+format: lecture
+title: Presentation: Quarterly results
+ru: Презентация квартальных результатов
+setting: A sales director presents results to the whole company.
+--
+Director [m-us]: Hi everyone, and thanks for joining, both here in the room and online. I'm going to take about fifteen minutes to walk you through our results for the third quarter, and then we'll have time for questions.
+Director [m-us]: Let me start with the headline: total revenue for the quarter was 4.2 million dollars. That's up twelve percent on the same quarter last year, and slightly above our target of four million.
+Director [m-us]: If we look at this chart, you can see where that growth came from. Our subscription business grew by twenty-five percent, while one-off product sales were more or less flat.
+Director [m-us]: That's a very important trend for us. Subscriptions give us predictable income, which makes planning much easier. Two years ago they were a third of our revenue; today they're just over half.
+Director [m-us]: Regionally, Europe had a very strong quarter, up eighteen percent, thanks mainly to the new partnership in Germany. Asia was disappointing — sales there fell by six percent.
+Director [m-us]: The main reason for the fall in Asia was the delay to our product launch in Japan, which moved from July to October. So we expect Asia to recover in the fourth quarter.
+Director [m-us]: Now, costs. Overall costs rose by nine percent, which is lower than the growth in revenue, so our profit margin improved — from fourteen to sixteen percent.
+Director [m-us]: The biggest increase in costs was in customer support, where we hired twelve new people. That was a deliberate decision, because as subscriptions grow, keeping customers happy becomes even more important.
+Director [m-us]: And it's working: the number of customers cancelling their subscription each month fell from three percent to just under two.
+Director [m-us]: Looking ahead to the fourth quarter, our priorities are clear: the Japan launch, continuing to grow subscriptions, and keeping costs under control.
+Director [m-us]: I want to finish by thanking every team. These results are the work of all of you. OK — I'll stop there and take some questions. Yes, at the back?
+--
+vocab: walk you through = подробно рассказать | revenue = выручка | one-off = разовый | flat = без изменений | predictable = предсказуемый | profit margin = маржа, рентабельность | deliberate = осознанный | cancel = отменить (подписку)
+gist: What is the presentation about? | *The company's results for the third quarter | A new product launch in Japan | Hiring plans for next year
+gap: Total revenue was $[[4.2|4,2]] million.  #2
+mcq: How did revenue compare with the target? | *Slightly above it | Exactly on target | Below it  #2
+mcq: What grew by 25%? | *The subscription business | One-off product sales | Sales in Europe  #3
+mcq: Why did sales in Asia fall? | *A product launch in Japan was delayed | A partnership ended | Prices went up  #6
+gap: The profit margin improved from 14 to [[16|sixteen]] percent.  #7
+mcq: Why did they hire more customer support staff? | *To keep subscription customers happy | Because staff left | To open a new office  #8
+tf: More customers cancelled their subscriptions than before. | F  #9
+dict: 5, 9, 10
+===
+id: lc03
+level: B2
+area: general
+format: lecture
+title: Talk: How sleep affects memory
+ru: Лекция: как сон влияет на память
+setting: A science talk for the general public.
+--
+Speaker [m-uk]: Thank you all for coming. I'd like to start with a question. How many of you have stayed up late the night before an exam, trying to learn as much as possible? Quite a few hands, I see.
+Speaker [m-uk]: Tonight I want to convince you that this is probably one of the worst things you can do — and the reason has to do with what your brain does while you sleep.
+Speaker [m-uk]: For a long time, scientists thought sleep was mainly about rest. The body is tired, so it switches off. But we now know that the brain is extremely active during sleep, especially in the deeper stages.
+Speaker [m-uk]: One of the most important things it does is what we call consolidation. During the day, new information is stored in a temporary way, a bit like notes on a whiteboard. During sleep, the brain decides what to keep and moves it into long-term memory.
+Speaker [m-uk]: In one well-known type of experiment, people learn a list of words in the evening. Half of them then sleep normally; the other half stay awake all night. Two days later, everyone is tested.
+Speaker [m-uk]: The people who slept remember significantly more — often twenty to forty percent more — even though both groups had the same chance to catch up on sleep afterwards.
+Speaker [m-uk]: In other words, the sleep you get on the first night after learning seems to be especially important. You can't fully make up for it later.
+Speaker [m-uk]: There's another interesting finding. Sleep doesn't just protect memories — it can help us see connections. People who sleep after working on a problem are more likely to find a creative solution the next day.
+Speaker [m-uk]: So what does this mean in practice? First, if you're learning something new, spread it over several days with sleep in between, rather than doing it all at once.
+Speaker [m-uk]: Second, a short nap after learning — even twenty minutes — can help a little, although it's not as effective as a full night.
+Speaker [m-uk]: And third, if you have an exam tomorrow, by all means review your notes in the evening — but then go to bed at a reasonable time. You'll remember more, not less.
+Speaker [m-uk]: I'm happy to take questions now, as long as nobody asks me how much I slept last night.
+--
+vocab: convince = убедить | consolidation = закрепление (памяти) | temporary = временный | long-term memory = долговременная память | catch up on sleep = отоспаться | make up for = компенсировать | nap = короткий сон
+gist: What is the speaker's main message? | *Sleep helps the brain store what we have learned | Students should study all night before exams | Naps are better than a full night's sleep
+mcq: What did scientists believe about sleep for a long time? | *It was mainly about rest | It was dangerous for memory | It was only important for children  #3
+mcq: What does the speaker compare daytime memory to? | *Notes on a whiteboard | A library | A computer hard drive  #4
+mcq: In the experiment, what did half the people do? | *Stayed awake all night | Slept for twelve hours | Learnt twice as many words  #5
+mcq: How much more did the sleepers remember? | *20–40% more | Twice as much | About 5% more  #6
+tf: Sleep only protects memories; it doesn't help with problem solving. | F  #8
+mcq: What does he say about a short nap? | *It helps a little, but less than a full night | It is useless | It is better than a full night  #10
+dict: 7, 9, 11
+===
+id: lc04
+level: B2
+area: business
+format: lecture
+title: Workshop: Running effective meetings
+ru: Тренинг: как проводить эффективные встречи
+setting: A trainer gives a workshop to managers.
+--
+Trainer [f-us]: Let's be honest: most of us spend too much time in meetings, and a lot of that time is wasted. Today I want to share five simple habits that can change that.
+Trainer [f-us]: Habit number one: every meeting needs a clear purpose. Before you send an invitation, ask yourself, "What decision do we need to make, or what problem do we need to solve?" If you can't answer that in one sentence, you probably don't need a meeting. An email might be enough.
+Trainer [f-us]: Habit two: invite fewer people. There's a simple rule — if someone doesn't need to speak or make a decision, they can read the summary afterwards. Every extra person makes the discussion slower.
+Trainer [f-us]: Habit three: send the agenda in advance, at least a day before, with any documents people need to read. That way, you don't spend the first twenty minutes explaining the background.
+Trainer [f-us]: Habit four is about time. Many meetings last an hour simply because that's the default in our calendars. Try booking twenty-five or fifty minutes instead. You'll be surprised how often the work fits the time available.
+Trainer [f-us]: And habit five, which I think is the most important: always finish with clear actions. Who is going to do what, and by when? Write it down and send it out within an hour.
+Trainer [f-us]: I worked with one company that introduced these five habits across all its teams. Six months later, the average manager was spending about four hours less in meetings every week — and staff said the meetings they did have were more useful.
+Trainer [f-us]: Now, I don't want to suggest that meetings are always bad. Some things really do need people in a room together, especially when there's disagreement, or when you need to build trust in a new team.
+Trainer [f-us]: The goal isn't zero meetings. It's fewer, shorter, better meetings.
+Trainer [f-us]: In a moment I'm going to ask you to work in pairs. Take one regular meeting from your own calendar and redesign it using these five habits. You'll have fifteen minutes.
+--
+vocab: purpose = цель | agenda = повестка дня | in advance = заранее | default = по умолчанию | actions = задачи (по итогам встречи) | disagreement = разногласие
+gist: What is the workshop about? | *Habits that make meetings more effective | Why meetings should be cancelled | How to write better emails
+mcq: According to habit one, when might you not need a meeting? | *When you can't state its purpose in one sentence | When the team is small | When the manager is away  #2
+mcq: Who should NOT be invited? | *People who don't need to speak or decide | New employees | People from other departments  #3
+gap: The agenda should be sent at least a [[day|1 day|one day]] before.  #4
+mcq: What does she suggest instead of one-hour meetings? | *25 or 50 minutes | 30 minutes | Two hours  #5
+mcq: Which habit does she think is most important? | *Finishing with clear actions | Inviting fewer people | Sending the agenda  #6
+gap: Managers saved about [[four|4]] hours a week in meetings.  #7
+tf: The trainer thinks meetings are always a waste of time. | F  #8
+dict: 4, 9, 10
+===
+id: lc05
+level: B2
+area: business
+format: lecture
+title: Lecture: Supply and demand
+ru: Лекция: спрос и предложение
+setting: An introductory economics lecture.
+--
+Lecturer [m-in]: Good afternoon. Today we're starting with what is probably the most important idea in economics: supply and demand.
+Lecturer [m-in]: Let's begin with demand. Demand simply means how much of something people want to buy at a particular price. And in most cases, when the price goes up, people buy less. When the price goes down, they buy more.
+Lecturer [m-in]: Think about strawberries. In the middle of summer, when they're cheap, people buy them every week. In winter, when they're expensive, most people don't bother.
+Lecturer [m-in]: Supply works the other way round. Supply is how much producers are willing to sell at a particular price. If prices are high, more farmers want to grow strawberries, because they can make a profit.
+Lecturer [m-in]: Now, the interesting part is where these two forces meet. Economists call this the equilibrium price — the price at which the amount people want to buy is exactly equal to the amount producers want to sell.
+Lecturer [m-in]: If the price is above equilibrium, there's a surplus: shops have more strawberries than people want, so they have to lower the price. If it's below equilibrium, there's a shortage, and prices rise.
+Lecturer [m-in]: Let me give you a real example. A few years ago, there was a poor harvest of coffee in Brazil, which produces about a third of the world's coffee. Supply fell, and within months the global price of coffee had risen by around fifty percent.
+Lecturer [m-in]: Notice that nobody had to decide this. No government, no committee. The price changed because millions of buyers and sellers reacted to the new situation.
+Lecturer [m-in]: Of course, real markets are more complicated. Some products, like medicine or petrol, are things people need whatever the price. We call this inelastic demand, and we'll look at it in detail next week.
+Lecturer [m-in]: For now, I'd like you to think of one product whose price has changed recently, and try to explain it using supply and demand. We'll discuss your examples in the seminar.
+--
+vocab: demand = спрос | supply = предложение | producer = производитель | equilibrium = равновесие | surplus = избыток | shortage = дефицит | harvest = урожай | inelastic = неэластичный
+gist: What is the lecture mainly about? | *How supply and demand set prices | How to grow strawberries | Why coffee is expensive in Brazil
+mcq: What usually happens to demand when the price goes up? | *People buy less | People buy more | Nothing changes  #2
+mcq: Why do more farmers grow strawberries when prices are high? | *They can make a profit | The government asks them to | Strawberries grow better  #4
+mcq: What is the equilibrium price? | *The price where buying and selling amounts are equal | The highest possible price | The price set by the government  #5
+mcq: What happens when there is a surplus? | *Shops have to lower the price | Prices rise | Producers stop selling  #6
+gap: Brazil produces about a [[third|1/3|one third]] of the world's coffee.  #7
+gap: The coffee price rose by about [[50|fifty]] percent.  #7
+mcq: What will they study next week? | *Inelastic demand | Coffee production | Government prices  #9
+dict: 3, 8, 10
+===
+id: lc06
+level: B2
+area: general
+format: lecture
+title: Talk: Why we procrastinate
+ru: Лекция: почему мы откладываем дела
+setting: A psychologist gives a public talk.
+--
+Speaker [f-za]: Let me start with a confession: I wrote most of this talk last night. So I'm well qualified to talk about procrastination.
+Speaker [f-za]: Procrastination means delaying something we need to do, even though we know the delay will make things worse. And almost everyone does it. In surveys, around one in five adults say they're chronic procrastinators.
+Speaker [f-za]: For a long time, people thought procrastination was about laziness or poor time management. But research suggests it's actually about emotions.
+Speaker [f-za]: When a task makes us feel bad — because it's boring, difficult, or because we're afraid of doing it badly — our brain looks for a quick way to feel better. Checking our phone, tidying the desk, making another coffee. We feel better now, and pay for it later.
+Speaker [f-za]: So, if procrastination is an emotional problem, the solution isn't a better calendar. It's dealing with the feeling.
+Speaker [f-za]: Here are three strategies that are supported by research. The first is to make the task smaller. "Write the report" is frightening. "Write the first paragraph" is not.
+Speaker [f-za]: The second is to make starting easier and distractions harder. Put your phone in another room — studies show that even having it on the desk, switched off, reduces concentration.
+Speaker [f-za]: And the third may surprise you: forgive yourself. In one study, students who forgave themselves for procrastinating before their first exam procrastinated less before the next one. Feeling guilty, it seems, just makes the task feel worse.
+Speaker [f-za]: So the next time you find yourself cleaning the kitchen instead of working, don't call yourself lazy. Ask yourself: what feeling am I trying to avoid?
+Speaker [f-za]: Thank you. And now I'm going to go and answer the emails I've been avoiding all week.
+--
+vocab: confession = признание | procrastination = прокрастинация, откладывание | chronic = хронический | distraction = отвлечение | forgive = прощать | guilty = виноватый
+gist: What is the speaker's main argument? | *Procrastination is mainly about emotions, not laziness | Procrastination is caused by bad calendars | Only lazy people procrastinate
+mcq: Why does she say she is qualified to give the talk? | *She wrote the talk at the last minute | She has written books on it | She never procrastinates  #1
+gap: About one in [[five|5]] adults are chronic procrastinators.  #2
+mcq: What does the brain do when a task makes us feel bad? | *Looks for a quick way to feel better | Works harder | Forgets the task completely  #4
+mcq: What is the first strategy? | *Make the task smaller | Use a better calendar | Work at night  #6
+mcq: What do studies say about phones? | *Even a switched-off phone on the desk reduces concentration | Phones help us relax | Only social media is a problem  #7
+mcq: What happened to students who forgave themselves? | *They procrastinated less next time | They got lower marks | They felt more guilty  #8
+dict: 5, 9, 10

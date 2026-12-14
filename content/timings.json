@@ -1,0 +1,3980 @@
+{
+"m01": {
+"dur": 6.64,
+"starts": [
+0.6,
+3.98
+],
+"ends": [
+3.34,
+6.04
+],
+"rate": "-12%",
+"hash": "2275efe4aa",
+"voices": {
+"Woman": "en-GB-LibbyNeural",
+"Man": "en-GB-RyanNeural"
+}
+},
+"m06": {
+"dur": 12.79,
+"starts": [
+0.6,
+3.72,
+9.89
+],
+"ends": [
+3.02,
+9.28,
+12.19
+],
+"rate": "-12%",
+"hash": "a1b28022f9",
+"voices": {
+"Receptionist": "en-GB-SoniaNeural",
+"Visitor": "en-US-ChristopherNeural"
+}
+},
+"m16": {
+"dur": 12.45,
+"starts": [
+0.6,
+3.22,
+7.93
+],
+"ends": [
+2.55,
+7.55,
+11.85
+],
+"rate": "-12%",
+"hash": "e7d588d2b1",
+"voices": {
+"Agent": "en-US-EricNeural",
+"Customer": "en-GB-MaisieNeural"
+}
+},
+"m02": {
+"dur": 11.84,
+"starts": [
+0.6,
+3.88,
+7.77
+],
+"ends": [
+3.04,
+7.11,
+11.24
+],
+"rate": "-12%",
+"hash": "951f70b73e",
+"voices": {
+"Receptionist": "en-US-EmmaNeural",
+"Visitor": "en-GB-ThomasNeural"
+}
+},
+"m03": {
+"dur": 9.67,
+"starts": [
+0.6,
+3.43,
+6.2
+],
+"ends": [
+2.72,
+5.51,
+9.07
+],
+"rate": "-12%",
+"hash": "5d55072a9c",
+"voices": {
+"Customer": "en-US-GuyNeural",
+"Barista": "en-GB-LibbyNeural"
+}
+},
+"m04": {
+"dur": 13.61,
+"starts": [
+0.6,
+4.6,
+10.0
+],
+"ends": [
+3.84,
+9.17,
+13.01
+],
+"rate": "-12%",
+"hash": "ed80779631",
+"voices": {
+"Caller": "en-AU-NatashaNeural",
+"Assistant": "en-GB-RyanNeural"
+}
+},
+"m05": {
+"dur": 10.01,
+"starts": [
+0.6,
+4.0
+],
+"ends": [
+3.39,
+9.41
+],
+"rate": "-12%",
+"hash": "f5a61676e4",
+"voices": {
+"Tourist": "en-US-EmmaNeural",
+"Local": "en-GB-ThomasNeural"
+}
+},
+"m07": {
+"dur": 11.96,
+"starts": [
+0.6,
+4.95,
+8.94
+],
+"ends": [
+4.26,
+8.25,
+11.35
+],
+"rate": "-12%",
+"hash": "4720ed0558",
+"voices": {
+"Waiter": "en-GB-RyanNeural",
+"Woman": "en-US-EmmaNeural"
+}
+},
+"m08": {
+"dur": 8.34,
+"starts": [
+0.6,
+3.53
+],
+"ends": [
+2.75,
+7.74
+],
+"rate": "-12%",
+"hash": "2c72979a82",
+"voices": {
+"Anna": "en-GB-LibbyNeural",
+"Ben": "en-NZ-MitchellNeural"
+}
+},
+"m09": {
+"dur": 10.6,
+"starts": [
+0.6,
+3.67,
+7.31
+],
+"ends": [
+2.82,
+6.81,
+10.0
+],
+"rate": "-12%",
+"hash": "697715213b",
+"voices": {
+"Man": "en-US-GuyNeural",
+"Woman": "en-CA-ClaraNeural"
+}
+},
+"m10": {
+"dur": 8.06,
+"starts": [
+0.6,
+3.01
+],
+"ends": [
+2.29,
+7.45
+],
+"rate": "-12%",
+"hash": "2cce86ab87",
+"voices": {
+"Employee": "en-US-MichelleNeural",
+"Manager": "en-GB-ThomasNeural"
+}
+},
+"m11": {
+"dur": 10.38,
+"starts": [
+0.6,
+2.69,
+5.63,
+8.23
+],
+"ends": [
+2.12,
+5.1,
+7.57,
+9.78
+],
+"rate": "-12%",
+"hash": "7e397d6e5e",
+"voices": {
+"Doctor": "en-GB-MaisieNeural",
+"Patient": "en-US-GuyNeural"
+}
+},
+"m12": {
+"dur": 12.38,
+"starts": [
+0.6,
+3.58,
+8.59
+],
+"ends": [
+2.96,
+8.03,
+11.78
+],
+"rate": "-12%",
+"hash": "3fb674c15e",
+"voices": {
+"Kate": "en-NZ-MollyNeural",
+"Raj": "en-IN-PrabhatNeural"
+}
+},
+"m13": {
+"dur": 11.49,
+"starts": [
+0.6,
+4.28
+],
+"ends": [
+3.66,
+10.89
+],
+"rate": "-12%",
+"hash": "1536acadb2",
+"voices": {
+"Passenger": "en-US-AriaNeural",
+"Clerk": "en-GB-RyanNeural"
+}
+},
+"m14": {
+"dur": 11.44,
+"starts": [
+0.6,
+2.77,
+8.81
+],
+"ends": [
+2.02,
+8.1,
+10.84
+],
+"rate": "-12%",
+"hash": "5513eb8be3",
+"voices": {
+"Leo": "en-CA-LiamNeural",
+"Mia": "en-GB-SoniaNeural"
+}
+},
+"m15": {
+"dur": 7.98,
+"starts": [
+0.6,
+3.17
+],
+"ends": [
+2.56,
+7.38
+],
+"rate": "-12%",
+"hash": "a30656a96b",
+"voices": {
+"Man": "en-GB-RyanNeural",
+"Woman": "en-GB-SoniaNeural"
+}
+},
+"m17": {
+"dur": 9.69,
+"starts": [
+0.6,
+3.44
+],
+"ends": [
+2.79,
+9.09
+],
+"rate": "-12%",
+"hash": "62455721b0",
+"voices": {
+"Sam": "en-AU-WilliamMultilingualNeural",
+"Lucy": "en-US-MichelleNeural"
+}
+},
+"m18": {
+"dur": 9.8,
+"starts": [
+0.6,
+4.05
+],
+"ends": [
+3.34,
+9.2
+],
+"rate": "-12%",
+"hash": "5d670ff86c",
+"voices": {
+"New employee": "en-SG-LunaNeural",
+"Colleague": "en-GB-RyanNeural"
+}
+},
+"s01": {
+"dur": 36.24,
+"starts": [
+0.6,
+5.85,
+8.89,
+16.8,
+19.66,
+25.71,
+29.22
+],
+"ends": [
+5.27,
+8.26,
+16.09,
+19.05,
+24.97,
+28.57,
+35.64
+],
+"rate": "-12%",
+"hash": "2548ebd078",
+"voices": {
+"Manager": "en-GB-SoniaNeural",
+"Tom": "en-US-BrianNeural"
+}
+},
+"s02": {
+"dur": 35.61,
+"starts": [
+0.6,
+4.71,
+10.17,
+18.86,
+23.2,
+27.45,
+29.82
+],
+"ends": [
+4.09,
+9.51,
+18.29,
+22.56,
+26.72,
+29.12,
+35.01
+],
+"rate": "-12%",
+"hash": "fbdd4d9f0f",
+"voices": {
+"Receptionist": "en-GB-ThomasNeural",
+"Guest": "en-NZ-MollyNeural"
+}
+},
+"s03": {
+"dur": 38.97,
+"starts": [
+0.6,
+5.96,
+11.15,
+15.9,
+20.27,
+28.89,
+34.64
+],
+"ends": [
+5.28,
+10.44,
+15.14,
+19.66,
+28.36,
+34.03,
+38.37
+],
+"rate": "-12%",
+"hash": "a07263c864",
+"voices": {
+"Supplier": "en-IN-PrabhatNeural",
+"Assistant": "en-GB-LibbyNeural"
+}
+},
+"s04": {
+"dur": 35.02,
+"starts": [
+0.6,
+4.36,
+7.99,
+15.42,
+21.93,
+26.04,
+30.4
+],
+"ends": [
+3.55,
+7.3,
+14.78,
+21.23,
+25.35,
+29.63,
+34.42
+],
+"rate": "-12%",
+"hash": "1d0115c18b",
+"voices": {
+"Assistant": "en-US-MichelleNeural",
+"Customer": "en-GB-ThomasNeural"
+}
+},
+"s05": {
+"dur": 25.15,
+"starts": [
+0.6,
+5.1,
+7.13,
+9.44,
+15.22,
+20.19
+],
+"ends": [
+4.42,
+6.61,
+8.96,
+14.43,
+19.47,
+24.55
+],
+"rate": "-12%",
+"hash": "f6eb98888a",
+"voices": {
+"Lisa": "en-CA-ClaraNeural",
+"Omar": "en-GB-ThomasNeural"
+}
+},
+"s06": {
+"dur": 30.68,
+"starts": [
+0.6,
+4.26,
+9.1,
+15.56,
+19.77,
+25.01
+],
+"ends": [
+3.53,
+8.34,
+14.8,
+18.97,
+24.32,
+30.08
+],
+"rate": "-12%",
+"hash": "02a42625a7",
+"voices": {
+"Jess": "en-GB-LibbyNeural",
+"Mark": "en-NZ-MitchellNeural"
+}
+},
+"s07": {
+"dur": 28.27,
+"starts": [
+0.6,
+2.95,
+11.58,
+15.36,
+20.66,
+24.15
+],
+"ends": [
+2.57,
+10.92,
+14.77,
+20.08,
+23.53,
+27.67
+],
+"rate": "-12%",
+"hash": "5f25871de4",
+"voices": {
+"Manager": "en-US-EmmaNeural",
+"Ben": "en-GB-ThomasNeural"
+}
+},
+"s08": {
+"dur": 35.19,
+"starts": [
+0.6,
+5.99,
+7.57,
+13.03,
+15.16,
+29.01,
+32.11
+],
+"ends": [
+5.34,
+7.17,
+12.23,
+14.8,
+28.32,
+31.35,
+34.59
+],
+"rate": "-12%",
+"hash": "f9eddb2aa5",
+"voices": {
+"Agent": "en-SG-LunaNeural",
+"Passenger": "en-US-BrianNeural"
+}
+},
+"s10": {
+"dur": 26.0,
+"starts": [
+0.6,
+4.18,
+10.34,
+14.86,
+20.12,
+23.58
+],
+"ends": [
+3.45,
+9.6,
+14.13,
+19.5,
+22.82,
+25.4
+],
+"rate": "-12%",
+"hash": "78cbe4c644",
+"voices": {
+"Tourist": "en-US-EmmaNeural",
+"Owner": "en-IE-ConnorNeural"
+}
+},
+"s11": {
+"dur": 34.93,
+"starts": [
+0.6,
+3.99,
+11.73,
+16.19,
+22.59,
+29.54
+],
+"ends": [
+3.34,
+11.0,
+15.53,
+21.96,
+28.88,
+34.33
+],
+"rate": "-12%",
+"hash": "0461333974",
+"voices": {
+"Supplier": "en-US-EricNeural",
+"Owner": "en-GB-MaisieNeural"
+}
+},
+"s12": {
+"dur": 24.54,
+"starts": [
+0.6,
+3.93,
+8.77,
+11.4,
+18.53,
+20.83
+],
+"ends": [
+3.24,
+8.11,
+10.65,
+17.96,
+20.12,
+23.94
+],
+"rate": "-12%",
+"hash": "23f2faa17e",
+"voices": {
+"Man": "en-ZA-LukeNeural",
+"Receptionist": "en-GB-MaisieNeural"
+}
+},
+"d01": {
+"dur": 80.95,
+"starts": [
+0.6,
+4.83,
+14.89,
+21.84,
+29.43,
+38.15,
+44.8,
+53.58,
+59.48,
+65.72,
+72.25,
+76.54
+],
+"ends": [
+4.32,
+14.36,
+21.15,
+28.81,
+37.52,
+44.05,
+52.87,
+58.88,
+65.17,
+71.58,
+75.9,
+80.35
+],
+"rate": "-5%",
+"hash": "56ef8e5cfc",
+"voices": {
+"Supplier": "en-GB-LibbyNeural",
+"Buyer": "en-US-EricNeural"
+}
+},
+"d02": {
+"dur": 64.71,
+"starts": [
+0.6,
+4.1,
+12.48,
+14.91,
+21.98,
+29.87,
+34.77,
+41.4,
+47.56,
+57.89,
+59.59
+],
+"ends": [
+3.59,
+11.8,
+14.18,
+21.26,
+29.29,
+34.12,
+40.82,
+46.89,
+57.38,
+59.1,
+64.11
+],
+"rate": "-5%",
+"hash": "4dbfe8ad10",
+"voices": {
+"Receptionist": "en-NZ-MollyNeural",
+"Patient": "en-GB-RyanNeural"
+}
+},
+"d03": {
+"dur": 63.49,
+"starts": [
+0.6,
+5.77,
+14.96,
+17.16,
+22.8,
+26.43,
+33.12,
+39.04,
+45.07,
+48.8,
+55.63,
+59.7
+],
+"ends": [
+5.0,
+14.43,
+16.55,
+22.19,
+25.83,
+32.62,
+38.36,
+44.35,
+48.17,
+54.94,
+58.87,
+62.89
+],
+"rate": "-5%",
+"hash": "455e76f688",
+"voices": {
+"Interviewer": "en-US-AvaNeural",
+"Candidate": "en-GB-RyanNeural"
+}
+},
+"d05": {
+"dur": 69.19,
+"starts": [
+0.6,
+8.24,
+15.63,
+22.77,
+29.15,
+31.91,
+36.85,
+45.14,
+53.28,
+62.48
+],
+"ends": [
+7.48,
+14.98,
+22.12,
+28.55,
+31.21,
+36.18,
+44.35,
+52.68,
+61.75,
+68.6
+],
+"rate": "-5%",
+"hash": "d197abfdf0",
+"voices": {
+"Hannah": "en-GB-SoniaNeural",
+"Luca": "en-US-GuyNeural"
+}
+},
+"d06": {
+"dur": 54.24,
+"starts": [
+0.6,
+3.88,
+10.52,
+17.67,
+23.69,
+30.15,
+33.18,
+38.63,
+40.96,
+45.01,
+47.31,
+52.27
+],
+"ends": [
+3.24,
+9.72,
+16.99,
+23.03,
+29.43,
+32.35,
+37.97,
+40.22,
+44.34,
+46.58,
+51.52,
+53.64
+],
+"rate": "-5%",
+"hash": "21cea608cd",
+"voices": {
+"Agent": "en-GB-ThomasNeural",
+"Student": "en-CA-ClaraNeural"
+}
+},
+"d07": {
+"dur": 63.85,
+"starts": [
+0.6,
+8.24,
+15.7,
+17.91,
+27.64,
+30.08,
+42.21,
+46.45,
+55.32,
+59.36
+],
+"ends": [
+7.45,
+15.18,
+17.28,
+27.05,
+29.33,
+41.56,
+45.78,
+54.76,
+58.67,
+63.25
+],
+"rate": "-5%",
+"hash": "7333ba4850",
+"voices": {
+"Manager": "en-NZ-MitchellNeural",
+"Analyst": "en-IN-NeerjaNeural"
+}
+},
+"d08": {
+"dur": 47.06,
+"starts": [
+0.6,
+4.87,
+10.86,
+15.92,
+23.21,
+25.8,
+31.38,
+34.83,
+40.18,
+43.14
+],
+"ends": [
+4.16,
+10.21,
+15.21,
+22.65,
+25.04,
+30.74,
+34.06,
+39.64,
+42.38,
+46.46
+],
+"rate": "-5%",
+"hash": "4a7c2344d1",
+"voices": {
+"Woman": "en-US-EmmaNeural",
+"Officer": "en-CA-LiamNeural"
+}
+},
+"t01": {
+"dur": 44.44,
+"starts": [
+0.6,
+5.19,
+12.73,
+21.3,
+27.82,
+36.45
+],
+"ends": [
+4.5,
+12.25,
+20.65,
+27.31,
+35.9,
+43.84
+],
+"rate": "-5%",
+"hash": "43c68c9345",
+"voices": {
+"Client": "en-US-JennyNeural"
+}
+},
+"t02": {
+"dur": 45.59,
+"starts": [
+0.6,
+10.07,
+17.43,
+26.79,
+33.82,
+39.65
+],
+"ends": [
+9.57,
+16.87,
+26.16,
+33.22,
+38.98,
+44.98
+],
+"rate": "-5%",
+"hash": "8ee2f1b639",
+"voices": {
+"Announcer": "en-GB-LibbyNeural"
+}
+},
+"t03": {
+"dur": 58.87,
+"starts": [
+0.6,
+7.4,
+18.04,
+28.13,
+36.31,
+43.78,
+52.14
+],
+"ends": [
+6.83,
+17.49,
+27.56,
+35.8,
+43.22,
+51.61,
+58.26
+],
+"rate": "-5%",
+"hash": "8c2fd5fe33",
+"voices": {
+"Manager": "en-GB-ThomasNeural"
+}
+},
+"t04": {
+"dur": 44.62,
+"starts": [
+0.6,
+7.49,
+16.36,
+23.21,
+30.61,
+36.03
+],
+"ends": [
+6.91,
+15.67,
+22.63,
+30.1,
+35.36,
+44.03
+],
+"rate": "-5%",
+"hash": "879932e40b",
+"voices": {
+"Guide": "en-IE-ConnorNeural"
+}
+},
+"bm02": {
+"dur": 116.9,
+"starts": [
+0.6,
+9.32,
+15.83,
+24.74,
+36.51,
+39.42,
+44.55,
+48.83,
+59.14,
+61.42,
+68.58,
+72.58,
+80.18,
+87.44,
+94.74,
+99.23,
+105.03,
+113.26
+],
+"ends": [
+8.67,
+15.1,
+24.04,
+35.79,
+38.59,
+43.86,
+48.05,
+58.48,
+60.75,
+68.07,
+71.93,
+79.48,
+86.78,
+94.0,
+98.7,
+104.43,
+112.95,
+116.3
+],
+"rate": "+0%",
+"hash": "396d29e8fb",
+"voices": {
+"Director": "en-GB-RyanNeural",
+"Marketing head": "en-US-JennyNeural",
+"Operations head": "en-ZA-LukeNeural"
+}
+},
+"bm03": {
+"dur": 124.14,
+"starts": [
+0.6,
+10.75,
+14.59,
+25.88,
+32.6,
+41.08,
+49.39,
+56.63,
+66.24,
+75.62,
+83.98,
+90.19,
+98.29,
+102.57,
+109.06,
+113.41,
+121.72
+],
+"ends": [
+10.19,
+13.78,
+25.31,
+31.95,
+40.42,
+48.72,
+55.97,
+65.53,
+74.89,
+83.43,
+89.38,
+97.55,
+101.86,
+108.39,
+112.68,
+121.07,
+123.54
+],
+"rate": "+0%",
+"hash": "4d24f9a8cd",
+"voices": {
+"Buyer": "en-CA-ClaraNeural",
+"Supplier": "en-ZA-LukeNeural",
+"Colleague": "en-US-GuyNeural"
+}
+},
+"bm04": {
+"dur": 129.46,
+"starts": [
+0.6,
+8.19,
+18.69,
+23.53,
+34.39,
+36.23,
+43.84,
+49.46,
+59.63,
+68.13,
+73.4,
+83.01,
+91.59,
+101.06,
+108.67,
+117.82,
+120.37
+],
+"ends": [
+7.8,
+17.98,
+22.84,
+33.89,
+35.71,
+43.1,
+48.89,
+58.8,
+67.47,
+72.66,
+82.36,
+90.9,
+100.45,
+108.13,
+117.14,
+119.63,
+128.86
+],
+"rate": "+0%",
+"hash": "939a395e57",
+"voices": {
+"Team leader": "en-GB-MaisieNeural",
+"Agent": "en-IN-PrabhatNeural",
+"Logistics": "en-GB-ThomasNeural"
+}
+},
+"bm05": {
+"dur": 118.58,
+"starts": [
+0.6,
+8.51,
+18.33,
+27.94,
+38.43,
+42.39,
+50.53,
+56.25,
+69.39,
+79.76,
+84.09,
+88.11,
+97.41,
+103.46,
+112.66,
+117.07
+],
+"ends": [
+8.1,
+17.62,
+27.42,
+37.93,
+41.55,
+49.85,
+55.56,
+68.86,
+79.03,
+83.56,
+87.61,
+96.85,
+102.86,
+112.02,
+116.34,
+117.98
+],
+"rate": "+0%",
+"hash": "10cafeabe0",
+"voices": {
+"Chair": "en-US-GuyNeural",
+"Finance": "en-GB-MaisieNeural",
+"HR": "en-AU-NatashaNeural"
+}
+},
+"lc01": {
+"dur": 149.27,
+"starts": [
+0.6,
+9.18,
+20.84,
+31.75,
+46.2,
+52.77,
+66.76,
+80.06,
+90.36,
+108.99,
+119.17,
+134.98
+],
+"ends": [
+8.69,
+20.33,
+31.16,
+45.54,
+52.16,
+66.09,
+79.44,
+89.72,
+108.35,
+118.57,
+134.49,
+148.67
+],
+"rate": "+0%",
+"hash": "accbfa12f6",
+"voices": {
+"Lecturer": "en-GB-MaisieNeural"
+}
+},
+"lc02": {
+"dur": 126.11,
+"starts": [
+0.6,
+12.72,
+25.14,
+36.1,
+49.31,
+61.22,
+72.14,
+84.14,
+97.28,
+104.55,
+113.99
+],
+"ends": [
+12.25,
+24.55,
+35.53,
+48.63,
+60.73,
+71.62,
+83.46,
+96.81,
+104.03,
+113.51,
+125.51
+],
+"rate": "+0%",
+"hash": "fa4a924b8a",
+"voices": {
+"Director": "en-US-EricNeural"
+}
+},
+"lc03": {
+"dur": 128.81,
+"starts": [
+0.6,
+13.68,
+21.7,
+35.6,
+51.03,
+63.52,
+73.01,
+81.64,
+94.9,
+104.99,
+112.42,
+122.99
+],
+"ends": [
+13.15,
+21.22,
+34.98,
+50.35,
+63.06,
+72.42,
+80.97,
+94.23,
+104.43,
+111.9,
+122.3,
+128.21
+],
+"rate": "+0%",
+"hash": "9ebb93abf0",
+"voices": {
+"Speaker": "en-GB-RyanNeural"
+}
+},
+"lc04": {
+"dur": 124.97,
+"starts": [
+0.6,
+11.07,
+29.25,
+42.33,
+54.15,
+68.94,
+80.91,
+95.45,
+107.35,
+113.57
+],
+"ends": [
+10.42,
+28.77,
+41.84,
+53.56,
+68.35,
+80.32,
+94.91,
+106.79,
+112.89,
+124.37
+],
+"rate": "+0%",
+"hash": "10fd1b8311",
+"voices": {
+"Trainer": "en-US-JennyNeural"
+}
+},
+"price001": {
+"dur": 4.85,
+"starts": [
+0.6
+],
+"ends": [
+4.25
+],
+"rate": "-12%",
+"hash": "0472e7f093",
+"voices": {
+"x": "en-GB-RyanNeural"
+}
+},
+"price002": {
+"dur": 4.24,
+"starts": [
+0.6
+],
+"ends": [
+3.64
+],
+"rate": "-12%",
+"hash": "29ef52069d",
+"voices": {
+"x": "en-GB-MaisieNeural"
+}
+},
+"price003": {
+"dur": 4.8,
+"starts": [
+0.6
+],
+"ends": [
+4.2
+],
+"rate": "-12%",
+"hash": "30905f4f18",
+"voices": {
+"x": "en-US-AndrewNeural"
+}
+},
+"price004": {
+"dur": 5.86,
+"starts": [
+0.6
+],
+"ends": [
+5.25
+],
+"rate": "-12%",
+"hash": "dee05357b5",
+"voices": {
+"x": "en-US-BrianNeural"
+}
+},
+"price005": {
+"dur": 5.14,
+"starts": [
+0.6
+],
+"ends": [
+4.54
+],
+"rate": "-12%",
+"hash": "8e26010851",
+"voices": {
+"x": "en-GB-MaisieNeural"
+}
+},
+"price006": {
+"dur": 5.39,
+"starts": [
+0.6
+],
+"ends": [
+4.79
+],
+"rate": "-12%",
+"hash": "1e8a99292d",
+"voices": {
+"x": "en-GB-SoniaNeural"
+}
+},
+"price007": {
+"dur": 4.83,
+"starts": [
+0.6
+],
+"ends": [
+4.23
+],
+"rate": "-12%",
+"hash": "064fc7aad9",
+"voices": {
+"x": "en-US-EmmaNeural"
+}
+},
+"price008": {
+"dur": 5.9,
+"starts": [
+0.6
+],
+"ends": [
+5.3
+],
+"rate": "-12%",
+"hash": "131f512148",
+"voices": {
+"x": "en-GB-MaisieNeural"
+}
+},
+"price009": {
+"dur": 7.12,
+"starts": [
+0.6
+],
+"ends": [
+6.52
+],
+"rate": "-5%",
+"hash": "65f98f096f",
+"voices": {
+"x": "en-IN-NeerjaNeural"
+}
+},
+"price010": {
+"dur": 6.09,
+"starts": [
+0.6
+],
+"ends": [
+5.49
+],
+"rate": "-5%",
+"hash": "59e8f61b39",
+"voices": {
+"x": "en-NZ-MitchellNeural"
+}
+},
+"price011": {
+"dur": 6.09,
+"starts": [
+0.6
+],
+"ends": [
+5.49
+],
+"rate": "-5%",
+"hash": "4b2aaff104",
+"voices": {
+"x": "en-IE-ConnorNeural"
+}
+},
+"price012": {
+"dur": 6.28,
+"starts": [
+0.6
+],
+"ends": [
+5.68
+],
+"rate": "-5%",
+"hash": "4dd989c6a7",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"price013": {
+"dur": 5.83,
+"starts": [
+0.6
+],
+"ends": [
+5.23
+],
+"rate": "-5%",
+"hash": "677333ea35",
+"voices": {
+"x": "en-US-BrianNeural"
+}
+},
+"price014": {
+"dur": 6.68,
+"starts": [
+0.6
+],
+"ends": [
+6.08
+],
+"rate": "-5%",
+"hash": "0a8c857b61",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"price015": {
+"dur": 6.18,
+"starts": [
+0.6
+],
+"ends": [
+5.58
+],
+"rate": "-5%",
+"hash": "33e7b66e7f",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"price016": {
+"dur": 5.46,
+"starts": [
+0.6
+],
+"ends": [
+4.85
+],
+"rate": "-5%",
+"hash": "b96925f50b",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"price017": {
+"dur": 5.19,
+"starts": [
+0.6
+],
+"ends": [
+4.59
+],
+"rate": "-5%",
+"hash": "2e5b2d9533",
+"voices": {
+"x": "en-NZ-MitchellNeural"
+}
+},
+"price018": {
+"dur": 6.61,
+"starts": [
+0.6
+],
+"ends": [
+6.01
+],
+"rate": "-5%",
+"hash": "71dca9b000",
+"voices": {
+"x": "en-SG-LunaNeural"
+}
+},
+"big001": {
+"dur": 4.55,
+"starts": [
+0.6
+],
+"ends": [
+3.95
+],
+"rate": "+0%",
+"hash": "4b8b160d46",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"big002": {
+"dur": 5.46,
+"starts": [
+0.6
+],
+"ends": [
+4.86
+],
+"rate": "+0%",
+"hash": "8de535cb49",
+"voices": {
+"x": "en-IN-NeerjaNeural"
+}
+},
+"big003": {
+"dur": 4.65,
+"starts": [
+0.6
+],
+"ends": [
+4.05
+],
+"rate": "+0%",
+"hash": "1f17f8c3ab",
+"voices": {
+"x": "en-IE-ConnorNeural"
+}
+},
+"big004": {
+"dur": 4.38,
+"starts": [
+0.6
+],
+"ends": [
+3.77
+],
+"rate": "+0%",
+"hash": "89c0903fea",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"big005": {
+"dur": 5.56,
+"starts": [
+0.6
+],
+"ends": [
+4.96
+],
+"rate": "+0%",
+"hash": "c813a2e9ec",
+"voices": {
+"x": "en-IN-NeerjaNeural"
+}
+},
+"big006": {
+"dur": 4.33,
+"starts": [
+0.6
+],
+"ends": [
+3.73
+],
+"rate": "+0%",
+"hash": "dff09bc6f6",
+"voices": {
+"x": "en-IE-ConnorNeural"
+}
+},
+"big007": {
+"dur": 4.81,
+"starts": [
+0.6
+],
+"ends": [
+4.21
+],
+"rate": "+0%",
+"hash": "a20c8f468e",
+"voices": {
+"x": "en-SG-LunaNeural"
+}
+},
+"big008": {
+"dur": 4.74,
+"starts": [
+0.6
+],
+"ends": [
+4.14
+],
+"rate": "+0%",
+"hash": "e8d670e746",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"big010": {
+"dur": 4.64,
+"starts": [
+0.6
+],
+"ends": [
+4.04
+],
+"rate": "+0%",
+"hash": "f7ce95379d",
+"voices": {
+"x": "en-US-AndrewNeural"
+}
+},
+"big011": {
+"dur": 4.69,
+"starts": [
+0.6
+],
+"ends": [
+4.09
+],
+"rate": "+0%",
+"hash": "ca6f9982d7",
+"voices": {
+"x": "en-GB-RyanNeural"
+}
+},
+"big012": {
+"dur": 4.85,
+"starts": [
+0.6
+],
+"ends": [
+4.25
+],
+"rate": "+0%",
+"hash": "dec3338293",
+"voices": {
+"x": "en-US-AvaNeural"
+}
+},
+"pct001": {
+"dur": 3.85,
+"starts": [
+0.6
+],
+"ends": [
+3.25
+],
+"rate": "-5%",
+"hash": "d88e411fc8",
+"voices": {
+"x": "en-US-EmmaNeural"
+}
+},
+"pct002": {
+"dur": 4.07,
+"starts": [
+0.6
+],
+"ends": [
+3.47
+],
+"rate": "-5%",
+"hash": "e2cae6a663",
+"voices": {
+"x": "en-SG-LunaNeural"
+}
+},
+"pct003": {
+"dur": 4.36,
+"starts": [
+0.6
+],
+"ends": [
+3.76
+],
+"rate": "-5%",
+"hash": "5fc101447f",
+"voices": {
+"x": "en-US-GuyNeural"
+}
+},
+"pct004": {
+"dur": 3.93,
+"starts": [
+0.6
+],
+"ends": [
+3.33
+],
+"rate": "-5%",
+"hash": "cdcd84631c",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"pct005": {
+"dur": 3.55,
+"starts": [
+0.6
+],
+"ends": [
+2.95
+],
+"rate": "-5%",
+"hash": "47fd6d58c0",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"pct006": {
+"dur": 4.4,
+"starts": [
+0.6
+],
+"ends": [
+3.8
+],
+"rate": "-5%",
+"hash": "5200b6ab74",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"pct007": {
+"dur": 3.8,
+"starts": [
+0.6
+],
+"ends": [
+3.2
+],
+"rate": "-5%",
+"hash": "08944058c1",
+"voices": {
+"x": "en-GB-ThomasNeural"
+}
+},
+"pct008": {
+"dur": 3.96,
+"starts": [
+0.6
+],
+"ends": [
+3.35
+],
+"rate": "-5%",
+"hash": "d0bceb933f",
+"voices": {
+"x": "en-GB-RyanNeural"
+}
+},
+"pct009": {
+"dur": 3.94,
+"starts": [
+0.6
+],
+"ends": [
+3.34
+],
+"rate": "+0%",
+"hash": "a6aa4699e1",
+"voices": {
+"x": "en-ZA-LeahNeural"
+}
+},
+"pct010": {
+"dur": 3.81,
+"starts": [
+0.6
+],
+"ends": [
+3.21
+],
+"rate": "+0%",
+"hash": "90a04abc42",
+"voices": {
+"x": "en-ZA-LeahNeural"
+}
+},
+"pct011": {
+"dur": 3.68,
+"starts": [
+0.6
+],
+"ends": [
+3.08
+],
+"rate": "+0%",
+"hash": "d5e377d88d",
+"voices": {
+"x": "en-GB-RyanNeural"
+}
+},
+"pct012": {
+"dur": 3.8,
+"starts": [
+0.6
+],
+"ends": [
+3.2
+],
+"rate": "+0%",
+"hash": "f06bcbd190",
+"voices": {
+"x": "en-GB-RyanNeural"
+}
+},
+"time001": {
+"dur": 3.75,
+"starts": [
+0.6
+],
+"ends": [
+3.15
+],
+"rate": "-12%",
+"hash": "80cc4bd97d",
+"voices": {
+"x": "en-GB-ThomasNeural"
+}
+},
+"time002": {
+"dur": 4.27,
+"starts": [
+0.6
+],
+"ends": [
+3.67
+],
+"rate": "-12%",
+"hash": "fa5ce328ca",
+"voices": {
+"x": "en-GB-ThomasNeural"
+}
+},
+"time003": {
+"dur": 4.05,
+"starts": [
+0.6
+],
+"ends": [
+3.45
+],
+"rate": "-12%",
+"hash": "fb0e408ab5",
+"voices": {
+"x": "en-US-BrianNeural"
+}
+},
+"time004": {
+"dur": 4.04,
+"starts": [
+0.6
+],
+"ends": [
+3.44
+],
+"rate": "-12%",
+"hash": "b3caeb5f5d",
+"voices": {
+"x": "en-GB-MaisieNeural"
+}
+},
+"time005": {
+"dur": 3.13,
+"starts": [
+0.6
+],
+"ends": [
+2.53
+],
+"rate": "-12%",
+"hash": "f844967c65",
+"voices": {
+"x": "en-US-AndrewNeural"
+}
+},
+"time006": {
+"dur": 4.3,
+"starts": [
+0.6
+],
+"ends": [
+3.7
+],
+"rate": "-12%",
+"hash": "32043320cc",
+"voices": {
+"x": "en-GB-MaisieNeural"
+}
+},
+"time007": {
+"dur": 3.45,
+"starts": [
+0.6
+],
+"ends": [
+2.85
+],
+"rate": "-12%",
+"hash": "5e2fcf816d",
+"voices": {
+"x": "en-GB-SoniaNeural"
+}
+},
+"time008": {
+"dur": 3.93,
+"starts": [
+0.6
+],
+"ends": [
+3.33
+],
+"rate": "-12%",
+"hash": "5b0316f6e8",
+"voices": {
+"x": "en-US-ChristopherNeural"
+}
+},
+"time009": {
+"dur": 3.6,
+"starts": [
+0.6
+],
+"ends": [
+3.0
+],
+"rate": "-12%",
+"hash": "157ec0eb27",
+"voices": {
+"x": "en-US-MichelleNeural"
+}
+},
+"time010": {
+"dur": 4.05,
+"starts": [
+0.6
+],
+"ends": [
+3.45
+],
+"rate": "-5%",
+"hash": "942b690341",
+"voices": {
+"x": "en-IN-PrabhatNeural"
+}
+},
+"time011": {
+"dur": 3.23,
+"starts": [
+0.6
+],
+"ends": [
+2.63
+],
+"rate": "-5%",
+"hash": "2afdbbdff5",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"time012": {
+"dur": 3.8,
+"starts": [
+0.6
+],
+"ends": [
+3.2
+],
+"rate": "-5%",
+"hash": "3b29f24990",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"time013": {
+"dur": 3.77,
+"starts": [
+0.6
+],
+"ends": [
+3.17
+],
+"rate": "-5%",
+"hash": "c7646b51be",
+"voices": {
+"x": "en-IN-PrabhatNeural"
+}
+},
+"time014": {
+"dur": 4.06,
+"starts": [
+0.6
+],
+"ends": [
+3.46
+],
+"rate": "-5%",
+"hash": "8f4b4778d4",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"date001": {
+"dur": 4.37,
+"starts": [
+0.6
+],
+"ends": [
+3.77
+],
+"rate": "-12%",
+"hash": "0af5abf172",
+"voices": {
+"x": "en-GB-LibbyNeural"
+}
+},
+"date002": {
+"dur": 4.04,
+"starts": [
+0.6
+],
+"ends": [
+3.44
+],
+"rate": "-12%",
+"hash": "939c0f3d7b",
+"voices": {
+"x": "en-US-AriaNeural"
+}
+},
+"date003": {
+"dur": 4.33,
+"starts": [
+0.6
+],
+"ends": [
+3.73
+],
+"rate": "-12%",
+"hash": "8bfb84e60d",
+"voices": {
+"x": "en-GB-RyanNeural"
+}
+},
+"date004": {
+"dur": 3.87,
+"starts": [
+0.6
+],
+"ends": [
+3.27
+],
+"rate": "-12%",
+"hash": "50d67620ab",
+"voices": {
+"x": "en-GB-SoniaNeural"
+}
+},
+"date005": {
+"dur": 4.13,
+"starts": [
+0.6
+],
+"ends": [
+3.53
+],
+"rate": "-12%",
+"hash": "d1e2bdb287",
+"voices": {
+"x": "en-US-JennyNeural"
+}
+},
+"date006": {
+"dur": 4.09,
+"starts": [
+0.6
+],
+"ends": [
+3.49
+],
+"rate": "-12%",
+"hash": "42d733614e",
+"voices": {
+"x": "en-GB-ThomasNeural"
+}
+},
+"date007": {
+"dur": 4.38,
+"starts": [
+0.6
+],
+"ends": [
+3.78
+],
+"rate": "-5%",
+"hash": "b436792b77",
+"voices": {
+"x": "en-SG-LunaNeural"
+}
+},
+"date008": {
+"dur": 3.48,
+"starts": [
+0.6
+],
+"ends": [
+2.88
+],
+"rate": "-5%",
+"hash": "8c93592038",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"date009": {
+"dur": 4.06,
+"starts": [
+0.6
+],
+"ends": [
+3.46
+],
+"rate": "-5%",
+"hash": "3cdcc5d731",
+"voices": {
+"x": "en-GB-RyanNeural"
+}
+},
+"date010": {
+"dur": 4.14,
+"starts": [
+0.6
+],
+"ends": [
+3.54
+],
+"rate": "-5%",
+"hash": "225488e402",
+"voices": {
+"x": "en-ZA-LeahNeural"
+}
+},
+"date011": {
+"dur": 3.77,
+"starts": [
+0.6
+],
+"ends": [
+3.17
+],
+"rate": "-5%",
+"hash": "36c9cca7da",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"date012": {
+"dur": 3.6,
+"starts": [
+0.6
+],
+"ends": [
+3.0
+],
+"rate": "-5%",
+"hash": "02e8dac24a",
+"voices": {
+"x": "en-US-GuyNeural"
+}
+},
+"date013": {
+"dur": 3.0,
+"starts": [
+0.6
+],
+"ends": [
+2.4
+],
+"rate": "-5%",
+"hash": "7547b86ed5",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"date014": {
+"dur": 3.93,
+"starts": [
+0.6
+],
+"ends": [
+3.33
+],
+"rate": "-5%",
+"hash": "64c530f927",
+"voices": {
+"x": "en-NZ-MitchellNeural"
+}
+},
+"phone001": {
+"dur": 6.26,
+"starts": [
+0.6
+],
+"ends": [
+5.66
+],
+"rate": "-5%",
+"hash": "4b3b90ef9d",
+"voices": {
+"x": "en-AU-NatashaNeural"
+}
+},
+"phone002": {
+"dur": 6.74,
+"starts": [
+0.6
+],
+"ends": [
+6.14
+],
+"rate": "-5%",
+"hash": "3b06e60036",
+"voices": {
+"x": "en-NZ-MollyNeural"
+}
+},
+"phone003": {
+"dur": 6.05,
+"starts": [
+0.6
+],
+"ends": [
+5.45
+],
+"rate": "-5%",
+"hash": "afbbc91918",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"phone005": {
+"dur": 6.46,
+"starts": [
+0.6
+],
+"ends": [
+5.86
+],
+"rate": "-5%",
+"hash": "8ae72ff812",
+"voices": {
+"x": "en-NZ-MollyNeural"
+}
+},
+"phone006": {
+"dur": 6.44,
+"starts": [
+0.6
+],
+"ends": [
+5.84
+],
+"rate": "-5%",
+"hash": "6b1a54abf9",
+"voices": {
+"x": "en-GB-SoniaNeural"
+}
+},
+"phone007": {
+"dur": 6.89,
+"starts": [
+0.6
+],
+"ends": [
+6.29
+],
+"rate": "+0%",
+"hash": "636609ba4b",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"phone008": {
+"dur": 7.3,
+"starts": [
+0.6
+],
+"ends": [
+6.7
+],
+"rate": "+0%",
+"hash": "2e66f10dea",
+"voices": {
+"x": "en-SG-LunaNeural"
+}
+},
+"phone009": {
+"dur": 6.09,
+"starts": [
+0.6
+],
+"ends": [
+5.49
+],
+"rate": "+0%",
+"hash": "e565b7ad94",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"phone010": {
+"dur": 6.91,
+"starts": [
+0.6
+],
+"ends": [
+6.31
+],
+"rate": "+0%",
+"hash": "c223e38321",
+"voices": {
+"x": "en-US-AndrewNeural"
+}
+},
+"phone011": {
+"dur": 5.43,
+"starts": [
+0.6
+],
+"ends": [
+4.82
+],
+"rate": "+0%",
+"hash": "2e06b586ef",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"phone012": {
+"dur": 6.08,
+"starts": [
+0.6
+],
+"ends": [
+5.47
+],
+"rate": "+0%",
+"hash": "ecfc3aeb39",
+"voices": {
+"x": "en-ZA-LeahNeural"
+}
+},
+"spell001": {
+"dur": 9.2,
+"starts": [
+0.6
+],
+"ends": [
+8.6
+],
+"rate": "-12%",
+"hash": "d77f81e4cc",
+"voices": {
+"x": "en-US-MichelleNeural"
+}
+},
+"spell002": {
+"dur": 7.59,
+"starts": [
+0.6
+],
+"ends": [
+6.99
+],
+"rate": "-12%",
+"hash": "238fdbe71e",
+"voices": {
+"x": "en-US-AvaNeural"
+}
+},
+"spell003": {
+"dur": 9.58,
+"starts": [
+0.6
+],
+"ends": [
+8.98
+],
+"rate": "-12%",
+"hash": "1d713fc7ba",
+"voices": {
+"x": "en-GB-MaisieNeural"
+}
+},
+"spell004": {
+"dur": 6.09,
+"starts": [
+0.6
+],
+"ends": [
+5.49
+],
+"rate": "-12%",
+"hash": "1f57a39522",
+"voices": {
+"x": "en-GB-ThomasNeural"
+}
+},
+"spell005": {
+"dur": 7.17,
+"starts": [
+0.6
+],
+"ends": [
+6.57
+],
+"rate": "-12%",
+"hash": "96fd77b4c3",
+"voices": {
+"x": "en-GB-SoniaNeural"
+}
+},
+"spell006": {
+"dur": 7.77,
+"starts": [
+0.6
+],
+"ends": [
+7.17
+],
+"rate": "-12%",
+"hash": "cce7936e4b",
+"voices": {
+"x": "en-US-GuyNeural"
+}
+},
+"spell007": {
+"dur": 9.23,
+"starts": [
+0.6
+],
+"ends": [
+8.63
+],
+"rate": "-5%",
+"hash": "56b51866df",
+"voices": {
+"x": "en-IE-ConnorNeural"
+}
+},
+"spell008": {
+"dur": 6.41,
+"starts": [
+0.6
+],
+"ends": [
+5.8
+],
+"rate": "-5%",
+"hash": "4164623429",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"spell009": {
+"dur": 8.05,
+"starts": [
+0.6
+],
+"ends": [
+7.45
+],
+"rate": "-5%",
+"hash": "9951586eef",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"spell010": {
+"dur": 7.77,
+"starts": [
+0.6
+],
+"ends": [
+7.17
+],
+"rate": "-5%",
+"hash": "97c4252b83",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"spell011": {
+"dur": 9.51,
+"starts": [
+0.6
+],
+"ends": [
+8.91
+],
+"rate": "-5%",
+"hash": "7aa154917f",
+"voices": {
+"x": "en-AU-WilliamMultilingualNeural"
+}
+},
+"spell012": {
+"dur": 7.26,
+"starts": [
+0.6
+],
+"ends": [
+6.66
+],
+"rate": "-5%",
+"hash": "b3551eb161",
+"voices": {
+"x": "en-GB-ThomasNeural"
+}
+},
+"spell013": {
+"dur": 9.89,
+"starts": [
+0.6
+],
+"ends": [
+9.29
+],
+"rate": "-5%",
+"hash": "b2fce1a6e9",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"spell014": {
+"dur": 7.14,
+"starts": [
+0.6
+],
+"ends": [
+6.54
+],
+"rate": "-5%",
+"hash": "dc11c0abe4",
+"voices": {
+"x": "en-ZA-LeahNeural"
+}
+},
+"spell015": {
+"dur": 5.02,
+"starts": [
+0.6
+],
+"ends": [
+4.42
+],
+"rate": "-5%",
+"hash": "2d4896540c",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"spell016": {
+"dur": 8.52,
+"starts": [
+0.6
+],
+"ends": [
+7.92
+],
+"rate": "-5%",
+"hash": "799a02be8b",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"email001": {
+"dur": 4.89,
+"starts": [
+0.6
+],
+"ends": [
+4.29
+],
+"rate": "-5%",
+"hash": "7703a037f7",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"email002": {
+"dur": 5.56,
+"starts": [
+0.6
+],
+"ends": [
+4.96
+],
+"rate": "-5%",
+"hash": "25e9e5eb42",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"email003": {
+"dur": 5.71,
+"starts": [
+0.6
+],
+"ends": [
+5.1
+],
+"rate": "-5%",
+"hash": "9ee531d439",
+"voices": {
+"x": "en-US-ChristopherNeural"
+}
+},
+"email004": {
+"dur": 5.63,
+"starts": [
+0.6
+],
+"ends": [
+5.03
+],
+"rate": "-5%",
+"hash": "41d3f25992",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"email005": {
+"dur": 5.88,
+"starts": [
+0.6
+],
+"ends": [
+5.28
+],
+"rate": "-5%",
+"hash": "46f3387270",
+"voices": {
+"x": "en-AU-NatashaNeural"
+}
+},
+"email006": {
+"dur": 5.69,
+"starts": [
+0.6
+],
+"ends": [
+5.09
+],
+"rate": "-5%",
+"hash": "6006f4073d",
+"voices": {
+"x": "en-NZ-MollyNeural"
+}
+},
+"email007": {
+"dur": 5.4,
+"starts": [
+0.6
+],
+"ends": [
+4.8
+],
+"rate": "-5%",
+"hash": "660ac1e0f0",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"email009": {
+"dur": 5.76,
+"starts": [
+0.6
+],
+"ends": [
+5.16
+],
+"rate": "-5%",
+"hash": "2435ec9e83",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"email010": {
+"dur": 6.63,
+"starts": [
+0.6
+],
+"ends": [
+6.03
+],
+"rate": "-5%",
+"hash": "4929c0f2d3",
+"voices": {
+"x": "en-NZ-MollyNeural"
+}
+},
+"ref001": {
+"dur": 5.55,
+"starts": [
+0.6
+],
+"ends": [
+4.95
+],
+"rate": "-5%",
+"hash": "40f9e7d2c3",
+"voices": {
+"x": "en-ZA-LeahNeural"
+}
+},
+"ref002": {
+"dur": 4.84,
+"starts": [
+0.6
+],
+"ends": [
+4.24
+],
+"rate": "-5%",
+"hash": "9b73585a17",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"ref003": {
+"dur": 5.52,
+"starts": [
+0.6
+],
+"ends": [
+4.92
+],
+"rate": "-5%",
+"hash": "b16564fa7a",
+"voices": {
+"x": "en-US-AvaNeural"
+}
+},
+"ref005": {
+"dur": 5.6,
+"starts": [
+0.6
+],
+"ends": [
+5.0
+],
+"rate": "-5%",
+"hash": "6450d91106",
+"voices": {
+"x": "en-IN-NeerjaNeural"
+}
+},
+"ref006": {
+"dur": 5.52,
+"starts": [
+0.6
+],
+"ends": [
+4.92
+],
+"rate": "-5%",
+"hash": "655e7b4254",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"ref007": {
+"dur": 5.69,
+"starts": [
+0.6
+],
+"ends": [
+5.09
+],
+"rate": "-5%",
+"hash": "ae70724834",
+"voices": {
+"x": "en-IN-NeerjaNeural"
+}
+},
+"ref008": {
+"dur": 5.05,
+"starts": [
+0.6
+],
+"ends": [
+4.45
+],
+"rate": "-5%",
+"hash": "ab1dc897ac",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"ref009": {
+"dur": 5.14,
+"starts": [
+0.6
+],
+"ends": [
+4.54
+],
+"rate": "-5%",
+"hash": "df28d10566",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"ref010": {
+"dur": 5.18,
+"starts": [
+0.6
+],
+"ends": [
+4.58
+],
+"rate": "-5%",
+"hash": "5b7d3adc10",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"year001": {
+"dur": 4.17,
+"starts": [
+0.6
+],
+"ends": [
+3.57
+],
+"rate": "-12%",
+"hash": "1de9eaf709",
+"voices": {
+"x": "en-GB-SoniaNeural"
+}
+},
+"year002": {
+"dur": 4.9,
+"starts": [
+0.6
+],
+"ends": [
+4.29
+],
+"rate": "-12%",
+"hash": "d723398209",
+"voices": {
+"x": "en-GB-SoniaNeural"
+}
+},
+"year003": {
+"dur": 4.15,
+"starts": [
+0.6
+],
+"ends": [
+3.55
+],
+"rate": "-12%",
+"hash": "52b73abefb",
+"voices": {
+"x": "en-US-AndrewNeural"
+}
+},
+"year004": {
+"dur": 3.97,
+"starts": [
+0.6
+],
+"ends": [
+3.37
+],
+"rate": "-12%",
+"hash": "cf8923d4e8",
+"voices": {
+"x": "en-US-MichelleNeural"
+}
+},
+"year006": {
+"dur": 3.97,
+"starts": [
+0.6
+],
+"ends": [
+3.37
+],
+"rate": "-12%",
+"hash": "b73b07c158",
+"voices": {
+"x": "en-GB-ThomasNeural"
+}
+},
+"year007": {
+"dur": 3.73,
+"starts": [
+0.6
+],
+"ends": [
+3.13
+],
+"rate": "-12%",
+"hash": "c4de30baf7",
+"voices": {
+"x": "en-US-MichelleNeural"
+}
+},
+"year008": {
+"dur": 4.03,
+"starts": [
+0.6
+],
+"ends": [
+3.43
+],
+"rate": "-12%",
+"hash": "aba0a1db11",
+"voices": {
+"x": "en-US-AriaNeural"
+}
+},
+"fast001": {
+"dur": 3.25,
+"starts": [
+0.6
+],
+"ends": [
+2.65
+],
+"rate": "+0%",
+"hash": "3369734d22",
+"voices": {
+"x": "en-GB-LibbyNeural"
+}
+},
+"fast002": {
+"dur": 3.16,
+"starts": [
+0.6
+],
+"ends": [
+2.56
+],
+"rate": "+0%",
+"hash": "05fadb179f",
+"voices": {
+"x": "en-GB-ThomasNeural"
+}
+},
+"fast003": {
+"dur": 3.69,
+"starts": [
+0.6
+],
+"ends": [
+3.09
+],
+"rate": "+0%",
+"hash": "bbebd68297",
+"voices": {
+"x": "en-US-AriaNeural"
+}
+},
+"fast004": {
+"dur": 3.53,
+"starts": [
+0.6
+],
+"ends": [
+2.93
+],
+"rate": "+0%",
+"hash": "4ac210f498",
+"voices": {
+"x": "en-US-BrianNeural"
+}
+},
+"fast005": {
+"dur": 3.71,
+"starts": [
+0.6
+],
+"ends": [
+3.1
+],
+"rate": "+0%",
+"hash": "e3957cf414",
+"voices": {
+"x": "en-NZ-MollyNeural"
+}
+},
+"fast006": {
+"dur": 3.48,
+"starts": [
+0.6
+],
+"ends": [
+2.88
+],
+"rate": "+0%",
+"hash": "f5eb97129e",
+"voices": {
+"x": "en-AU-WilliamMultilingualNeural"
+}
+},
+"fast007": {
+"dur": 3.99,
+"starts": [
+0.6
+],
+"ends": [
+3.39
+],
+"rate": "+0%",
+"hash": "43b7ceafed",
+"voices": {
+"x": "en-IN-NeerjaNeural"
+}
+},
+"fast008": {
+"dur": 3.54,
+"starts": [
+0.6
+],
+"ends": [
+2.94
+],
+"rate": "+0%",
+"hash": "aa8d80f357",
+"voices": {
+"x": "en-IN-PrabhatNeural"
+}
+},
+"fast009": {
+"dur": 3.79,
+"starts": [
+0.6
+],
+"ends": [
+3.19
+],
+"rate": "+0%",
+"hash": "8290ac1999",
+"voices": {
+"x": "en-IE-ConnorNeural"
+}
+},
+"fast010": {
+"dur": 3.46,
+"starts": [
+0.6
+],
+"ends": [
+2.86
+],
+"rate": "+0%",
+"hash": "3e0082251a",
+"voices": {
+"x": "en-ZA-LeahNeural"
+}
+},
+"fast011": {
+"dur": 3.65,
+"starts": [
+0.6
+],
+"ends": [
+3.05
+],
+"rate": "+0%",
+"hash": "c0554eb0b4",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"fast012": {
+"dur": 3.5,
+"starts": [
+0.6
+],
+"ends": [
+2.9
+],
+"rate": "+0%",
+"hash": "64dd7d65c8",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"fast013": {
+"dur": 3.39,
+"starts": [
+0.6
+],
+"ends": [
+2.79
+],
+"rate": "+8%",
+"hash": "9fb39dd0c2",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"fast014": {
+"dur": 3.56,
+"starts": [
+0.6
+],
+"ends": [
+2.96
+],
+"rate": "+8%",
+"hash": "afa9cf3de5",
+"voices": {
+"x": "en-SG-LunaNeural"
+}
+},
+"fast015": {
+"dur": 3.94,
+"starts": [
+0.6
+],
+"ends": [
+3.34
+],
+"rate": "+8%",
+"hash": "0aece0cef6",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"fast016": {
+"dur": 3.43,
+"starts": [
+0.6
+],
+"ends": [
+2.83
+],
+"rate": "+8%",
+"hash": "5a7e9b4615",
+"voices": {
+"x": "en-GB-LibbyNeural"
+}
+},
+"fast017": {
+"dur": 3.74,
+"starts": [
+0.6
+],
+"ends": [
+3.14
+],
+"rate": "+8%",
+"hash": "15b560f3ae",
+"voices": {
+"x": "en-GB-RyanNeural"
+}
+},
+"fast018": {
+"dur": 4.08,
+"starts": [
+0.6
+],
+"ends": [
+3.48
+],
+"rate": "+8%",
+"hash": "17c1115690",
+"voices": {
+"x": "en-US-JennyNeural"
+}
+},
+"fast019": {
+"dur": 3.33,
+"starts": [
+0.6
+],
+"ends": [
+2.73
+],
+"rate": "+8%",
+"hash": "2c175b0ed0",
+"voices": {
+"x": "en-US-EricNeural"
+}
+},
+"fast020": {
+"dur": 2.98,
+"starts": [
+0.6
+],
+"ends": [
+2.38
+],
+"rate": "+8%",
+"hash": "1780639046",
+"voices": {
+"x": "en-AU-NatashaNeural"
+}
+},
+"fast021": {
+"dur": 3.84,
+"starts": [
+0.6
+],
+"ends": [
+3.24
+],
+"rate": "+8%",
+"hash": "ec671a35c2",
+"voices": {
+"x": "en-AU-WilliamMultilingualNeural"
+}
+},
+"fast022": {
+"dur": 3.99,
+"starts": [
+0.6
+],
+"ends": [
+3.39
+],
+"rate": "+8%",
+"hash": "545aaf5d06",
+"voices": {
+"x": "en-IN-NeerjaNeural"
+}
+},
+"fast023": {
+"dur": 4.01,
+"starts": [
+0.6
+],
+"ends": [
+3.41
+],
+"rate": "+8%",
+"hash": "de717aa717",
+"voices": {
+"x": "en-IN-PrabhatNeural"
+}
+},
+"fast024": {
+"dur": 3.16,
+"starts": [
+0.6
+],
+"ends": [
+2.56
+],
+"rate": "+8%",
+"hash": "6765fcc031",
+"voices": {
+"x": "en-IE-ConnorNeural"
+}
+},
+"fast025": {
+"dur": 3.02,
+"starts": [
+0.6
+],
+"ends": [
+2.42
+],
+"rate": "+8%",
+"hash": "2e82f603db",
+"voices": {
+"x": "en-ZA-LeahNeural"
+}
+},
+"fast026": {
+"dur": 3.86,
+"starts": [
+0.6
+],
+"ends": [
+3.26
+],
+"rate": "+8%",
+"hash": "00faacdf31",
+"voices": {
+"x": "en-ZA-LukeNeural"
+}
+},
+"fast027": {
+"dur": 3.37,
+"starts": [
+0.6
+],
+"ends": [
+2.77
+],
+"rate": "+8%",
+"hash": "78d921108a",
+"voices": {
+"x": "en-CA-ClaraNeural"
+}
+},
+"fast028": {
+"dur": 3.16,
+"starts": [
+0.6
+],
+"ends": [
+2.56
+],
+"rate": "+8%",
+"hash": "80c0932e9e",
+"voices": {
+"x": "en-CA-LiamNeural"
+}
+},
+"fast029": {
+"dur": 3.52,
+"starts": [
+0.6
+],
+"ends": [
+2.92
+],
+"rate": "+8%",
+"hash": "b3a9836c21",
+"voices": {
+"x": "en-SG-LunaNeural"
+}
+},
+"fast030": {
+"dur": 3.52,
+"starts": [
+0.6
+],
+"ends": [
+2.92
+],
+"rate": "+8%",
+"hash": "5e7aadbdd7",
+"voices": {
+"x": "en-SG-WayneNeural"
+}
+},
+"s09": {
+"dur": 24.94,
+"starts": [
+0.6,
+5.77,
+10.82,
+12.79,
+17.82,
+22.75
+],
+"ends": [
+5.01,
+10.21,
+12.28,
+17.16,
+22.19,
+24.34
+],
+"rate": "-12%",
+"hash": "d6e1896652",
+"voices": {
+"Nina": "en-AU-NatashaNeural",
+"Raj": "en-IN-PrabhatNeural"
+}
+},
+"d04": {
+"dur": 70.51,
+"starts": [
+0.6,
+7.89,
+15.92,
+22.41,
+26.76,
+35.62,
+41.27,
+49.99,
+53.67,
+59.57,
+63.95
+],
+"ends": [
+7.16,
+15.22,
+21.77,
+26.32,
+34.92,
+40.73,
+49.45,
+52.85,
+59.0,
+63.16,
+69.91
+],
+"rate": "-5%",
+"hash": "c9f87195a0",
+"voices": {
+"Agent": "en-IN-PrabhatNeural",
+"Customer": "en-GB-MaisieNeural"
+}
+},
+"d09": {
+"dur": 60.21,
+"starts": [
+0.6,
+3.88,
+7.69,
+16.81,
+24.56,
+26.24,
+32.06,
+40.89,
+46.08,
+51.0,
+57.15
+],
+"ends": [
+3.04,
+6.86,
+16.19,
+23.83,
+25.83,
+31.39,
+40.31,
+45.53,
+50.38,
+56.49,
+59.61
+],
+"rate": "-5%",
+"hash": "4ba0f299b1",
+"voices": {
+"Employee": "en-GB-LibbyNeural",
+"Manager": "en-ZA-LukeNeural"
+}
+},
+"d10": {
+"dur": 69.77,
+"starts": [
+0.6,
+5.2,
+10.67,
+16.66,
+21.9,
+30.33,
+32.93,
+41.97,
+47.08,
+56.7,
+61.22
+],
+"ends": [
+4.55,
+9.98,
+15.86,
+21.29,
+29.64,
+32.25,
+41.38,
+46.43,
+56.18,
+60.61,
+69.17
+],
+"rate": "-5%",
+"hash": "6c7ba747ba",
+"voices": {
+"Clerk": "en-SG-WayneNeural",
+"Customer": "en-US-EmmaNeural"
+}
+},
+"d12": {
+"dur": 52.81,
+"starts": [
+0.6,
+3.15,
+9.66,
+14.56,
+19.43,
+26.27,
+30.55,
+38.41,
+42.97,
+49.18
+],
+"ends": [
+2.4,
+9.14,
+13.72,
+18.69,
+25.55,
+29.98,
+37.9,
+42.18,
+48.49,
+52.21
+],
+"rate": "-5%",
+"hash": "8c559dd2bb",
+"voices": {
+"Assistant": "en-CA-ClaraNeural",
+"Customer": "en-IE-ConnorNeural"
+}
+},
+"t05": {
+"dur": 42.34,
+"starts": [
+0.6,
+7.45,
+16.29,
+23.19,
+31.82,
+36.49
+],
+"ends": [
+6.82,
+15.61,
+22.56,
+31.17,
+35.89,
+41.74
+],
+"rate": "-5%",
+"hash": "24ee0124c9",
+"voices": {
+"Colleague": "en-CA-LiamNeural"
+}
+},
+"t06": {
+"dur": 55.09,
+"starts": [
+0.6,
+4.73,
+20.32,
+33.06,
+40.94,
+49.33
+],
+"ends": [
+4.18,
+19.66,
+32.44,
+40.43,
+48.66,
+54.49
+],
+"rate": "-5%",
+"hash": "b06100d18d",
+"voices": {
+"Presenter": "en-GB-MaisieNeural"
+}
+},
+"t07": {
+"dur": 58.05,
+"starts": [
+0.6,
+6.42,
+18.83,
+27.81,
+40.93,
+54.05
+],
+"ends": [
+5.88,
+18.25,
+27.24,
+40.3,
+53.39,
+57.45
+],
+"rate": "-5%",
+"hash": "ab2fbee87f",
+"voices": {
+"Manager": "en-IN-NeerjaNeural"
+}
+},
+"t08": {
+"dur": 61.42,
+"starts": [
+0.6,
+8.8,
+20.59,
+29.91,
+38.08,
+46.01,
+54.95
+],
+"ends": [
+8.11,
+20.11,
+29.31,
+37.58,
+45.52,
+54.32,
+60.82
+],
+"rate": "-5%",
+"hash": "0e0786e8d5",
+"voices": {
+"Host": "en-US-ChristopherNeural"
+}
+},
+"bm01": {
+"dur": 140.84,
+"starts": [
+0.6,
+10.17,
+14.42,
+23.67,
+26.13,
+33.64,
+38.46,
+50.39,
+56.33,
+68.14,
+77.67,
+84.06,
+91.69,
+99.91,
+106.01,
+109.82,
+114.5,
+126.1,
+135.43
+],
+"ends": [
+9.85,
+13.63,
+22.97,
+25.37,
+33.13,
+37.62,
+49.71,
+55.81,
+67.61,
+76.89,
+83.49,
+91.09,
+99.2,
+105.28,
+109.22,
+113.97,
+125.78,
+134.99,
+140.24
+],
+"rate": "+0%",
+"hash": "179d15498d",
+"voices": {
+"Claire": "en-GB-SoniaNeural",
+"Tom": "en-US-AndrewNeural",
+"Aisha": "en-IN-NeerjaNeural",
+"Ben": "en-AU-WilliamMultilingualNeural"
+}
+},
+"bm06": {
+"dur": 120.31,
+"starts": [
+0.6,
+12.97,
+18.42,
+27.07,
+33.21,
+40.58,
+46.66,
+55.11,
+61.1,
+66.9,
+71.89,
+78.61,
+86.36,
+92.95,
+98.29,
+104.69,
+116.91
+],
+"ends": [
+12.46,
+17.73,
+26.39,
+32.52,
+39.87,
+46.09,
+54.57,
+60.35,
+66.26,
+71.07,
+77.94,
+85.68,
+92.12,
+97.58,
+104.06,
+116.57,
+119.71
+],
+"rate": "+0%",
+"hash": "35f2b3fbe2",
+"voices": {
+"Lead": "en-US-MichelleNeural",
+"Designer": "en-GB-ThomasNeural",
+"Copywriter": "en-AU-NatashaNeural"
+}
+},
+"bm07": {
+"dur": 126.46,
+"starts": [
+0.6,
+10.55,
+21.56,
+31.14,
+35.58,
+42.85,
+51.05,
+59.91,
+65.77,
+76.05,
+80.37,
+84.92,
+92.46,
+102.51,
+107.02,
+116.22,
+120.65
+],
+"ends": [
+10.03,
+20.93,
+30.61,
+35.05,
+42.14,
+50.41,
+59.28,
+64.92,
+75.41,
+79.7,
+84.24,
+91.82,
+101.81,
+106.48,
+115.6,
+120.06,
+125.86
+],
+"rate": "+0%",
+"hash": "bd6cb5a288",
+"voices": {
+"Manager": "en-GB-ThomasNeural",
+"Sofia": "en-CA-ClaraNeural"
+}
+},
+"lc05": {
+"dur": 149.26,
+"starts": [
+0.6,
+10.68,
+27.87,
+40.62,
+56.62,
+72.01,
+87.2,
+106.16,
+118.5,
+135.23
+],
+"ends": [
+10.04,
+27.24,
+40.11,
+55.97,
+71.47,
+86.5,
+105.64,
+118.05,
+134.69,
+148.66
+],
+"rate": "+0%",
+"hash": "b218f1c1ca",
+"voices": {
+"Lecturer": "en-IN-PrabhatNeural"
+}
+},
+"lc06": {
+"dur": 120.23,
+"starts": [
+0.6,
+9.61,
+24.36,
+34.53,
+52.84,
+61.54,
+74.55,
+86.63,
+103.49,
+113.79
+],
+"ends": [
+9.09,
+23.8,
+33.98,
+52.33,
+61.09,
+73.85,
+86.05,
+103.0,
+113.24,
+119.63
+],
+"rate": "+0%",
+"hash": "217718bf29",
+"voices": {
+"Speaker": "en-ZA-LeahNeural"
+}
+},
+"big009": {
+"dur": 5.18,
+"starts": [
+0.6
+],
+"ends": [
+4.58
+],
+"rate": "+0%",
+"hash": "9e4ed3a9cf",
+"voices": {
+"x": "en-IN-PrabhatNeural"
+}
+},
+"phone004": {
+"dur": 6.96,
+"starts": [
+0.6
+],
+"ends": [
+6.35
+],
+"rate": "-5%",
+"hash": "b9bdd7f6a6",
+"voices": {
+"x": "en-IN-PrabhatNeural"
+}
+},
+"email008": {
+"dur": 6.17,
+"starts": [
+0.6
+],
+"ends": [
+5.57
+],
+"rate": "-5%",
+"hash": "a449bab7e8",
+"voices": {
+"x": "en-IN-PrabhatNeural"
+}
+},
+"ref004": {
+"dur": 5.93,
+"starts": [
+0.6
+],
+"ends": [
+5.33
+],
+"rate": "-5%",
+"hash": "70ea53d243",
+"voices": {
+"x": "en-IN-PrabhatNeural"
+}
+},
+"d11": {
+"dur": 73.38,
+"starts": [
+0.6,
+5.93,
+14.51,
+19.53,
+24.12,
+34.14,
+37.86,
+46.64,
+52.63,
+62.21,
+66.74
+],
+"ends": [
+5.24,
+13.76,
+18.73,
+23.36,
+33.61,
+37.2,
+45.91,
+52.05,
+61.58,
+66.0,
+72.77
+],
+"rate": "-5%",
+"hash": "7f4716a384",
+"voices": {
+"Helpdesk": "en-IN-PrabhatNeural",
+"Employee": "en-NZ-MollyNeural"
+}
+},
+"year005": {
+"dur": 3.84,
+"starts": [
+0.6
+],
+"ends": [
+3.24
+],
+"rate": "-12%",
+"hash": "1c99a11020",
+"voices": {
+"x": "en-US-AndrewNeural"
+}
+}
+}

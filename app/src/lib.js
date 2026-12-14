@@ -1,0 +1,143 @@
+// Store, audio player, answer checking. No dependencies.
+import { useSyncExternalStore } from "react";
+
+/* ---------- store (localStorage) ---------- */
+const KEY = "earshot-v1";
+const blank = () => ({ eps: {}, drills: {}, days: {}, secs: 0, rate: 1, qtypes: {} });
+let state = (() => { try { return { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch { return blank(); } })();
+const subs = new Set();
+export const getState = () => state;
+export function update(fn) {
+  state = { ...state, ...fn(state) };
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* private mode */ }
+  subs.forEach((f) => f());
+}
+export const useStore = () => useSyncExternalStore((f) => { subs.add(f); return () => subs.delete(f); }, getState);
+export const today = () => { const d = new Date(Date.now() - 4 * 3600e3); return d.toISOString().slice(0, 10); };
+export function markDay() { update((s) => ({ days: { ...s.days, [today()]: true } })); }
+export function streak(days) {
+  let n = 0; const d = new Date(Date.now() - 4 * 3600e3);
+  if (!days[d.toISOString().slice(0, 10)]) d.setDate(d.getDate() - 1);
+  while (days[d.toISOString().slice(0, 10)]) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+export function addSecs(s) { if (s > 0) update((st) => ({ secs: st.secs + s })); }
+export function tallyQ(kind, ok) {
+  update((s) => { const t = s.qtypes[kind] || { c: 0, t: 0 }; return { qtypes: { ...s.qtypes, [kind]: { c: t.c + (ok ? 1 : 0), t: t.t + 1 } } }; });
+}
+
+/* ---------- audio ---------- */
+// One <audio> element for the whole app. playLine/playFrom stop exactly at a time using rAF.
+const el = typeof Audio !== "undefined" ? new Audio() : null;
+let stopAt = null, raf = 0, listeners = new Set(), cur = { src: "", playing: false, t: 0, dur: 0 };
+let lastTick = 0;
+const emit = () => listeners.forEach((f) => f({ ...cur }));
+function tick() {
+  if (!el) return;
+  cur.t = el.currentTime;
+  if (stopAt !== null && el.currentTime >= stopAt) { el.pause(); stopAt = null; }
+  const now = performance.now();
+  if (!el.paused && lastTick) addSecsBuffered((now - lastTick) / 1000);
+  lastTick = el.paused ? 0 : now;
+  emit();
+  if (!el.paused) raf = requestAnimationFrame(tick);
+}
+let buf = 0;
+function addSecsBuffered(s) { buf += s; if (buf > 10) { addSecs(Math.round(buf)); buf = 0; } }
+if (el) {
+  el.preload = "auto";
+  el.addEventListener("play", () => { cur.playing = true; lastTick = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); emit(); });
+  el.addEventListener("pause", () => { cur.playing = false; emit(); });
+  el.addEventListener("ended", () => { cur.playing = false; stopAt = null; emit(); });
+  el.addEventListener("loadedmetadata", () => { cur.dur = el.duration; emit(); });
+}
+export const audio = {
+  load(src) { if (cur.src !== src) { el.src = src; cur = { src, playing: false, t: 0, dur: 0 }; stopAt = null; emit(); } },
+  play() { stopAt = null; el.playbackRate = getState().rate || 1; return el.play().catch(() => {}); },
+  pause() { el.pause(); },
+  toggle() { return el.paused ? this.play() : this.pause(); },
+  seek(t) { el.currentTime = Math.max(0, t); cur.t = el.currentTime; emit(); },
+  skip(d) { this.seek(el.currentTime + d); },
+  range(a, b, rate) { el.currentTime = Math.max(0, a); stopAt = b; el.playbackRate = rate || getState().rate || 1; return el.play().catch(() => {}); },
+  stop() { el.pause(); stopAt = null; },
+  setRate(r) { el.playbackRate = r; update(() => ({ rate: r })); },
+  sub(f) { listeners.add(f); f({ ...cur }); return () => listeners.delete(f); },
+};
+export function useAudio() {
+  return useSyncExternalStore((f) => audio.sub(f), () => snap(), () => snap());
+}
+let snapCache = null;
+function snap() { if (!snapCache || snapCache.t !== cur.t || snapCache.playing !== cur.playing || snapCache.dur !== cur.dur || snapCache.src !== cur.src) snapCache = { ...cur }; return snapCache; }
+
+/* ---------- checking ---------- */
+const ORD = /\b(\d+)(st|nd|rd|th)\b/g;
+export function norm(s) {
+  return String(s).toLowerCase().replace(/[’`]/g, "'").replace(ORD, "$1")
+    .replace(/[£$€%]/g, "").replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/(\d),(\d{1,2})\b/g, "$1.$2")
+    .replace(/\b(the|of|o'clock)\b/g, " ").replace(/[^a-z0-9@.:'\- ]/g, " ").replace(/\s*-\s*/g, "-")
+    .replace(/\.(?=\s|$)/g, "").replace(/\s+/g, " ").trim();
+}
+const bag = (s) => norm(s).split(" ").sort().join(" ");
+const compact = (s) => norm(s).replace(/[\s-]/g, "");
+export function lev(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+// ok | typo | no
+export function checkAnswer(input, answers) {
+  if (!norm(input)) return "no";
+  for (const a of answers) {
+    if (norm(input) === norm(a) || compact(input) === compact(a) || bag(input) === bag(a)) return "ok";
+  }
+  for (const a of answers) {
+    const x = compact(input), y = compact(a);
+    if (/\d/.test(y)) continue;               // numbers must be exact
+    if (y.length >= 5 && lev(x, y) <= 1) return "typo";
+  }
+  return "no";
+}
+
+// word-level diff for dictation: returns [{w, s: ok|typo|wrong|missing}], plus score 0..1
+const wnorm = (w) => w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9@.'%£$€:-]/g, "").replace(/\.$/, "");
+export function diffWords(typed, target) {
+  const T = target.split(/\s+/).filter(Boolean), U = typed.split(/\s+/).filter(Boolean).map(wnorm).filter(Boolean);
+  const tn = T.map(wnorm);
+  // LCS alignment
+  const n = tn.length, m = U.length, L = Array.from({ length: n + 1 }, () => Array(m + 1).fill(0));
+  const eq = (a, b) => a === b || (a.length > 4 && lev(a, b) <= 1);
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+    L[i][j] = eq(tn[i], U[j]) ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const out = []; let i = 0, j = 0;
+  while (i < n) {
+    if (j < m && eq(tn[i], U[j])) { out.push({ w: T[i], s: tn[i] === U[j] ? "ok" : "typo" }); i++; j++; }
+    else if (j < m && L[i][j + 1] >= L[i + 1][j]) { j++; }
+    else { out.push({ w: T[i], s: "missing" }); i++; }
+  }
+  const good = out.filter((x) => x.s !== "missing").length;
+  const extra = Math.max(0, m - good);
+  return { words: out, score: n ? Math.max(0, (good - extra * 0.5) / n) : 0 };
+}
+
+// which words to blank in a long line (gap dictation): content words, spread out
+const STOP = new Set("a an the and or but if so to of in on at by for with from as is are was were be been it its this that these those i you he she we they my your our their me him her us them not do does did have has had will would can could should may might must there here what which who when where how than then just very also about into over up out".split(" "));
+export function gapIndexes(text, k = 5) {
+  const w = text.split(/\s+/);
+  const cand = w.map((x, i) => ({ i, x: wnorm(x) })).filter((o) => o.x.length > 3 && !STOP.has(o.x) || /\d/.test(o.x));
+  if (cand.length <= k) return cand.map((o) => o.i);
+  const step = cand.length / k;
+  return Array.from({ length: k }, (_, j) => cand[Math.floor(j * step + step / 2)].i);
+}
+
+export const shuffle = (a, seed = Math.random()) => {
+  const b = [...a]; let s = Math.floor(seed * 2 ** 31) || 1;
+  const r = () => ((s = (s * 48271) % 2147483647) / 2147483647);
+  for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
+  return b;
+};
+export const fmt = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
+export function say(text, lang = "en-GB") {   // device voice for single vocabulary words
+  try { const u = new SpeechSynthesisUtterance(text); u.lang = lang; u.rate = 0.9; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch { /* none */ }
+}

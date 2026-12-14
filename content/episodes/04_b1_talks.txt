@@ -1,0 +1,193 @@
+id: t01
+level: B1
+area: business
+format: talk
+title: A voicemail from a client
+ru: Голосовое сообщение от клиента
+setting: A client leaves a voicemail for an account manager.
+--
+Client [f-us]: Hi Mark, this is Rachel Kim from Northpoint Logistics.
+Client [f-us]: I'm calling about the proposal you sent on Monday. We've had a look, and overall we're very happy with it.
+Client [f-us]: There are just two things we'd like to discuss. First, the price for the warehouse software is a little higher than we expected.
+Client [f-us]: Second, we'd need the training to happen in May, not June, because that's when our new staff start.
+Client [f-us]: Could you call me back before Thursday? My direct number is 0207 946 0183.
+Client [f-us]: I'm in meetings all morning, so the afternoon is best. Thanks, Mark. Speak soon.
+--
+vocab: proposal = коммерческое предложение | warehouse = склад | direct number = прямой номер
+gist: Why is Rachel calling? | *To discuss two points in a proposal | To cancel a contract | To complain about training
+tf: Rachel is unhappy with most of the proposal. | F  #2
+mcq: What does she say about the software price? | *It's higher than expected | It's too low | It's not included  #3
+mcq: When does she want the training? | *In May | In June | In July  #4
+gap: Her direct number is [[0207 946 0183|02079460183]].  #5
+mcq: When is the best time to call? | *In the afternoon | In the morning | In the evening  #6
+dict: 2, 4, 6
+===
+id: t02
+level: B1
+area: general
+format: talk
+title: Airport announcement
+ru: Объявление в аэропорту
+setting: An announcement at an airport.
+--
+Announcer [f-uk]: Good afternoon, ladies and gentlemen. This is an announcement for passengers on flight BA 2716 to Madrid.
+Announcer [f-uk]: We regret to announce that this flight has been delayed by approximately ninety minutes due to a technical problem.
+Announcer [f-uk]: The new departure time is 16:45. Boarding will now take place from gate 22, not gate 14.
+Announcer [f-uk]: Passengers can collect a food voucher worth ten pounds from the information desk opposite gate 20.
+Announcer [f-uk]: Please keep your boarding pass with you, as you will need to show it to receive the voucher.
+Announcer [f-uk]: We apologise for any inconvenience. Thank you for your patience.
+--
+vocab: we regret to announce = с сожалением сообщаем | approximately = примерно | voucher = ваучер | inconvenience = неудобство
+gist: What is the announcement about? | *A flight delay | A cancelled flight | Lost luggage
+gap: The flight is delayed by about [[90|ninety]] minutes.  #2
+mcq: Why is it delayed? | *A technical problem | Bad weather | A staff strike  #2
+gap: The new departure time is [[16:45|4:45|quarter to five]].  #3
+mcq: Which gate is the flight leaving from now? | *22 | 14 | 20  #3
+tf: Passengers need their boarding pass to get a voucher. | T  #5
+dict: 3, 4, 6
+===
+id: t03
+level: B1
+area: business
+format: talk
+title: Welcome briefing for new staff
+ru: Приветственный инструктаж
+setting: An office manager speaks to new employees on their first morning.
+--
+Manager [m-uk]: Good morning, everyone, and welcome to Brightwave. I'm Simon, the office manager.
+Manager [m-uk]: Let me quickly go through a few practical things. Your ID badges are in the envelopes in front of you. Please wear them at all times in the building.
+Manager [m-uk]: The office is open from seven thirty in the morning until eight in the evening, but core hours are ten till four. That means you must be here during that time.
+Manager [m-uk]: Lunch is flexible. There's a staff canteen on the fourth floor, and the food is subsidised, so it's quite cheap.
+Manager [m-uk]: If there's a fire alarm, leave by the nearest stairs — never use the lifts — and meet in the car park at the back.
+Manager [m-uk]: This afternoon you'll have IT training at two, in Room 5B. After that, your managers will collect you.
+Manager [m-uk]: If you have any questions at all, my door is always open. Enjoy your first day.
+--
+vocab: badge = пропуск | core hours = обязательные часы присутствия | canteen = столовая | subsidised = дотируемый | lift = лифт
+gist: What is the purpose of the talk? | *To give new staff practical information | To explain the company history | To train staff on safety only
+mcq: What should staff do with their ID badges? | *Wear them all the time | Leave them at reception | Show them only at the entrance  #2
+mcq: What are the core hours? | *10 am to 4 pm | 7:30 am to 8 pm | 9 am to 5 pm  #3
+gap: The canteen is on the [[fourth|4th|4]] floor.  #4
+mcq: Where should people meet if there is a fire? | *In the car park at the back | In the canteen | At the front entrance  #5
+gap: IT training is in Room [[5B]].  #6
+dict: 2, 5, 6
+===
+id: t04
+level: B1
+area: general
+format: talk
+title: City walking tour
+ru: Пешеходная экскурсия
+setting: A tour guide starts a walking tour.
+--
+Guide [m-ie]: Hello everyone, and welcome! My name's Conor, and I'll be your guide for the next two hours.
+Guide [m-ie]: We'll start here in the old market square, which is over eight hundred years old. Then we'll walk down to the river and see the castle.
+Guide [m-ie]: About halfway, we'll stop for twenty minutes at a lovely café, so you can get a drink and use the toilets.
+Guide [m-ie]: Please stay together — the streets get very busy — and if you do get lost, my phone number is on the back of your ticket.
+Guide [m-ie]: The tour finishes at the cathedral, which is about ten minutes from the train station.
+Guide [m-ie]: Oh, and one more thing: photos are welcome everywhere, except inside the cathedral. Right, let's go!
+--
+vocab: halfway = на полпути | cathedral = собор | get lost = потеряться
+gist: What is the guide doing? | *Introducing a walking tour | Selling tickets | Describing the history of the castle
+gap: The tour lasts [[two|2]] hours.  #1
+gap: The market square is over [[800|eight hundred]] years old.  #2
+mcq: How long is the café stop? | *20 minutes | 10 minutes | 30 minutes  #3
+mcq: Where is the guide's phone number? | *On the back of the ticket | On a map | On a sign in the square  #4
+tf: You can take photos inside the cathedral. | F  #6
+dict: 2, 3, 4
+===
+id: t05
+level: B1
+area: business
+format: talk
+title: Voicemail: change of plan
+ru: Голосовое: планы изменились
+setting: A colleague leaves a voicemail about a client visit.
+--
+Colleague [m-ca]: Hi Jenny, it's Ryan. Sorry to call so late — I know you're probably finishing for the day.
+Colleague [m-ca]: Quick change of plan for tomorrow. The visitors from Takeda are now arriving at eleven, not nine, because their flight was delayed.
+Colleague [m-ca]: So we'll do the factory tour first, then lunch at one, and the presentation at half past two instead of in the morning.
+Colleague [m-ca]: Could you move the meeting room booking to the afternoon? Room 3 would be ideal, because the projector in Room 1 isn't working properly.
+Colleague [m-ca]: Oh, and they've asked for a vegetarian option at lunch for two people.
+Colleague [m-ca]: I'll be in the office from eight if you want to talk. Thanks a lot — see you tomorrow.
+--
+vocab: change of plan = изменение планов | factory tour = экскурсия по заводу | vegetarian = вегетарианский
+gist: Why is Ryan calling? | *To change tomorrow's plans for a client visit | To cancel a client visit | To book a flight
+gap: The visitors now arrive at [[eleven|11|11:00|11 am]].  #2
+mcq: Why are they arriving later? | *Their flight was delayed | They have another meeting | Traffic is bad  #2
+gap: The presentation is now at [[2:30|half past two|two thirty|2.30]].  #3
+mcq: Why does Ryan prefer Room 3? | *The projector in Room 1 isn't working well | Room 3 is bigger | Room 1 is booked  #4
+gap: [[Two|2]] people need a vegetarian lunch.  #5
+dict: 2, 4, 6
+===
+id: t06
+level: B1
+area: general
+format: talk
+title: Radio: weather and traffic
+ru: Радио: погода и пробки
+setting: A morning radio update.
+--
+Presenter [f-uk]: It's seven thirty, and here's your morning update.
+Presenter [f-uk]: First, the weather. It's a cold start, with temperatures around two degrees, but it'll be dry and sunny this morning. Rain will move in from the west after lunch, so take an umbrella if you're out this afternoon.
+Presenter [f-uk]: On the roads, the M4 is very busy near junction 12 after an accident earlier this morning. One lane is closed, and drivers should expect delays of around thirty minutes.
+Presenter [f-uk]: Trains are running normally, but there's a replacement bus service between Reading and Newbury because of engineering work.
+Presenter [f-uk]: And if you're heading into town this weekend, the Christmas market opens on Saturday at ten. Entry is free.
+Presenter [f-uk]: More news at eight. Now, here's some music to get you going.
+--
+vocab: dry = сухо, без осадков | junction = развязка | lane = полоса | replacement bus = автобус вместо поезда | engineering work = ремонтные работы
+gist: What is this? | *A radio update with weather and travel news | An advert for a market | A train timetable
+gap: The temperature is about [[two|2]] degrees.  #2
+mcq: When will it rain? | *After lunch | This morning | Tonight  #2
+gap: Drivers should expect delays of about [[30|thirty]] minutes.  #3
+mcq: Why is there a replacement bus? | *Engineering work | A train strike | Bad weather  #4
+tf: You have to pay to enter the Christmas market. | F  #5
+dict: 1, 5, 6
+===
+id: t07
+level: B1
+area: business
+format: talk
+title: Team update from the manager
+ru: Новости от руководителя
+setting: A manager gives the team a short Monday update.
+--
+Manager [f-in]: Morning, everyone. I'll keep this short, I promise.
+Manager [f-in]: First, some good news: we've won the contract with Greenfield Foods. It's our biggest new client this year, so well done to everyone who worked on the proposal.
+Manager [f-in]: That means we'll be busy from next month. We're hiring two new designers, and they should start in early March.
+Manager [f-in]: Second, a reminder that the office will be closed on Friday afternoon for the electrical inspection. Please save your work and switch off your computers before you leave at twelve.
+Manager [f-in]: And finally, the summer party. We're thinking of a boat trip instead of the usual dinner. There's a short survey in your inbox — please fill it in by Wednesday.
+Manager [f-in]: That's it. Have a great week.
+--
+vocab: win a contract = выиграть контракт | proposal = предложение | inspection = проверка | survey = опрос | inbox = входящие (почта)
+gist: What is the main purpose of the talk? | *To give the team a few short updates | To welcome new designers | To explain a new contract in detail
+mcq: Who is Greenfield Foods? | *A new client | A new supplier | A competitor  #2
+gap: They are hiring [[two|2]] new designers.  #3
+mcq: Why is the office closing on Friday afternoon? | *For an electrical inspection | For the summer party | For cleaning  #4
+gap: Staff should leave at [[twelve|12|12:00|noon|12 pm]] on Friday.  #4
+mcq: What should staff do by Wednesday? | *Complete a survey | Book a boat trip | Send a proposal  #5
+dict: 1, 3, 6
+===
+id: t08
+level: B1
+area: general
+format: talk
+title: Podcast: saving money on food
+ru: Подкаст: экономим на еде
+setting: A short segment from a podcast about personal finance.
+--
+Host [m-us]: Welcome back to Money Matters. Today's tip is about something we all spend money on every week: food.
+Host [m-us]: According to a recent survey, the average family throws away about a fifth of the food it buys. That's like putting one bag of shopping in the bin every time you go to the supermarket.
+Host [m-us]: So here are three simple ideas. One: plan your meals for the week before you go shopping, and only buy what's on your list.
+Host [m-us]: Two: check your fridge before you go. It sounds obvious, but many people buy things they already have.
+Host [m-us]: And three: learn to love leftovers. Cook a little extra on Sunday, and you've got lunch for Monday.
+Host [m-us]: Listeners who tried these tips told us they saved between twenty and forty dollars a week. That's over a thousand dollars a year.
+Host [m-us]: Next week, we'll look at how to save money on energy bills. See you then.
+--
+vocab: throw away = выбрасывать | a fifth = пятая часть | leftovers = остатки еды | energy bills = счета за электричество и газ
+gist: What is the podcast segment about? | *Ways to waste less food and save money | Healthy recipes | How supermarkets set prices
+mcq: How much food does the average family throw away? | *About a fifth | About half | About a tenth  #2
+mcq: What is the first tip? | *Plan meals and shop with a list | Shop every day | Buy in bulk  #3
+mcq: What should you do before you go shopping? | *Check your fridge | Eat a meal | Read reviews  #4
+gap: Listeners saved between $20 and $[[40|forty]] a week.  #6
+mcq: What is next week's topic? | *Saving on energy bills | Saving on food | Saving on holidays  #7
+dict: 3, 5, 7

@@ -1,0 +1,316 @@
+id: m01
+level: A2
+area: general
+format: micro
+title: What time is it?
+ru: Который час?
+setting: Two people at a bus stop.
+--
+Woman [f-uk]: Excuse me, what time is it?
+Man [m-uk]: It's a quarter past nine.
+--
+vocab: a quarter past = четверть (после часа)
+gist: What does the woman want to know? | *The time | The bus number | The date
+gap: It is [[9:15|nine fifteen|a quarter past nine|quarter past nine|9.15]].  #2
+tf: The man doesn't know the time. | F  #2
+dict: 2
+===
+id: m02
+level: A2
+area: business
+format: micro
+title: At reception
+ru: На ресепшене
+setting: A visitor arrives at an office.
+--
+Receptionist [f-us]: Good morning. Can I help you?
+Visitor [m-uk]: Yes, I have a meeting with Ms Clarke at ten.
+Receptionist [f-us]: Please take a seat. She'll be down in a minute.
+--
+vocab: take a seat = присаживайтесь | be down = спуститься
+gist: Why is the man at the office? | *He has a meeting | He works there | He is delivering a parcel
+gap: The meeting is at [[ten|10|10:00|ten o'clock]].  #2
+mcq: What does the receptionist ask him to do? | *Sit and wait | Go upstairs | Come back later  #3
+dict: 2, 3
+===
+id: m03
+level: A2
+area: general
+format: micro
+title: How much is it?
+ru: Сколько стоит?
+setting: A customer in a café.
+--
+Customer [m-us]: How much is a large coffee?
+Barista [f-uk]: It's three pounds fifty.
+Customer [m-us]: OK, one large coffee, please.
+--
+vocab: large = большой
+gist: What is the customer buying? | *A coffee | A sandwich | A cake
+gap: A large coffee costs £[[3.50|3,50|3.5]].  #2
+tf: The customer orders two coffees. | F  #3
+dict: 1, 2
+===
+id: m04
+level: A2
+area: business
+format: micro
+title: Can I speak to Tom?
+ru: Можно Тома к телефону?
+setting: A phone call to an office.
+--
+Caller [f-au]: Hello, can I speak to Tom Baker, please?
+Assistant [m-uk]: I'm sorry, he's in a meeting. Can I take a message?
+Caller [f-au]: Yes, please ask him to call Sarah.
+--
+vocab: take a message = передать сообщение | call back = перезвонить
+gist: Can the caller speak to Tom? | *No, he is busy | Yes, right away | No, he is on holiday
+mcq: Where is Tom? | *In a meeting | At lunch | At home  #2
+gap: Tom should call [[Sarah]].  #3
+dict: 1, 3
+===
+id: m05
+level: A2
+area: general
+format: micro
+title: Where is the station?
+ru: Где вокзал?
+setting: A tourist asks for directions.
+--
+Tourist [f-us]: Excuse me, where's the train station?
+Local [m-uk]: Go straight on and turn left at the bank. It's about five minutes.
+--
+vocab: go straight on = идти прямо | turn left = повернуть налево
+gist: What is the tourist looking for? | *The station | The bank | A hotel
+mcq: Where should she turn left? | *At the bank | At the station | At the café  #2
+gap: The walk takes about [[five|5]] minutes.  #2
+dict: 2
+===
+id: m06
+level: A2
+area: business
+format: micro
+title: Your name, please
+ru: Ваше имя, пожалуйста
+setting: A receptionist writes down a visitor's name.
+--
+Receptionist [f-uk]: Can I have your name, please?
+Visitor [m-us]: It's David Moss. That's M-O-S-S.
+Receptionist [f-uk]: Thank you, Mr Moss.
+--
+vocab: spell = произносить по буквам
+gist: What does the receptionist need? | *His name | His phone number | His company
+gap: His surname is [[Moss]].  #2
+tf: His first name is Daniel. | F  #2
+dict: 2
+===
+id: m07
+level: A2
+area: general
+format: micro
+title: Table for two
+ru: Столик на двоих
+setting: A couple arrives at a restaurant.
+--
+Waiter [m-uk]: Good evening. Do you have a reservation?
+Woman [f-us]: No, we don't. Do you have a table for two?
+Waiter [m-uk]: Yes, there's one by the window.
+--
+vocab: reservation = бронь | by the window = у окна
+gist: What do the customers want? | *A table | The bill | A menu
+tf: They booked a table. | F  #2
+mcq: Where is the free table? | *By the window | Near the door | Outside  #3
+dict: 2, 3
+===
+id: m08
+level: A2
+area: business
+format: micro
+title: The meeting room
+ru: Переговорная
+setting: Two colleagues in the corridor.
+--
+Anna [f-uk]: Is the meeting in Room 4?
+Ben [m-au]: No, it moved to Room 7, on the second floor.
+--
+vocab: move = переносить | floor = этаж
+gist: What are they talking about? | *Where the meeting is | When the meeting is | Who is in the meeting
+gap: The meeting is now in Room [[7|seven]].  #2
+mcq: Which floor is it on? | *The second | The first | The fourth  #2
+dict: 2
+===
+id: m09
+level: A2
+area: general
+format: micro
+title: The weather
+ru: Погода
+setting: Two neighbours meet in the morning.
+--
+Man [m-us]: It's cold today, isn't it?
+Woman [f-ca]: Yes, and it's going to rain this afternoon.
+Man [m-us]: Oh no, I don't have an umbrella.
+--
+vocab: umbrella = зонт | this afternoon = сегодня днём
+gist: What are they talking about? | *The weather | Their work | A holiday
+tf: It is warm today. | F  #1
+mcq: When will it rain? | *This afternoon | Tonight | Tomorrow  #2
+dict: 2, 3
+===
+id: m10
+level: A2
+area: business
+format: micro
+title: When is the deadline?
+ru: Какой срок?
+setting: A manager and an employee.
+--
+Employee [f-us]: When do you need the report?
+Manager [m-uk]: By Friday, please. Before five o'clock.
+--
+vocab: deadline = крайний срок | report = отчёт | by Friday = к пятнице
+gist: What are they discussing? | *A deadline | A holiday | A new job
+gap: The report is needed by [[Friday]].  #2
+gap: It must be ready before [[five|5|5:00|five o'clock|5 pm]].  #2
+dict: 2
+===
+id: m11
+level: A2
+area: general
+format: micro
+title: At the doctor's
+ru: У врача
+setting: A patient talks to a doctor.
+--
+Doctor [f-uk]: What's the problem?
+Patient [m-us]: I have a headache and a sore throat.
+Doctor [f-uk]: How long have you had them?
+Patient [m-us]: Since Tuesday.
+--
+vocab: headache = головная боль | sore throat = больное горло | since = с (какого-то времени)
+gist: Why is the man at the doctor's? | *He feels ill | He has a broken arm | He needs a check-up for work
+mcq: What hurts? | *His head and throat | His back | His stomach  #2
+gap: He has been ill since [[Tuesday]].  #4
+dict: 2
+===
+id: m12
+level: A2
+area: business
+format: micro
+title: Printer problem
+ru: Проблема с принтером
+setting: Two colleagues in an office.
+--
+Kate [f-au]: The printer isn't working again.
+Raj [m-in]: Have you checked the paper? I think it's empty.
+Kate [f-au]: Oh, you're right. Thanks!
+--
+vocab: printer = принтер | empty = пустой
+gist: What is the problem? | *The printer has no paper | The printer is broken | The computer is slow
+tf: Raj fixes the printer himself. | F  #2
+mcq: What does Raj think? | *The paper is empty | The printer is old | The cable is loose  #2
+dict: 1, 2
+===
+id: m13
+level: A2
+area: general
+format: micro
+title: Buying a ticket
+ru: Покупка билета
+setting: At a railway ticket office.
+--
+Passenger [f-us]: A return ticket to Oxford, please.
+Clerk [m-uk]: That's twenty-four pounds. The next train leaves at 10:40 from platform 3.
+--
+vocab: return ticket = билет туда и обратно | platform = платформа
+gist: Where is the woman going? | *Oxford | Bristol | London
+gap: The ticket costs £[[24|twenty-four]].  #2
+gap: The train leaves from platform [[3|three]].  #2
+dict: 1
+===
+id: m14
+level: A2
+area: business
+format: micro
+title: Coffee break
+ru: Перерыв на кофе
+setting: Colleagues during a break.
+--
+Leo [m-ca]: Do you want a coffee?
+Mia [f-uk]: No thanks, I'm fine. Could you get me a glass of water?
+Leo [m-ca]: Sure, no problem.
+--
+vocab: I'm fine = мне ничего не нужно (вежливый отказ) | sure = конечно
+gist: What does Mia want? | *Water | Coffee | Tea
+tf: Mia accepts the coffee. | F  #2
+mcq: What does Leo say? | *Sure, no problem | Sorry, I can't | Get it yourself  #3
+dict: 2
+===
+id: m15
+level: A2
+area: general
+format: micro
+title: Lost keys
+ru: Потерянные ключи
+setting: A couple at home.
+--
+Man [m-uk]: Have you seen my keys?
+Woman [f-uk]: Yes, they're on the kitchen table, next to your phone.
+--
+vocab: next to = рядом с
+gist: What is the man looking for? | *His keys | His phone | His wallet
+mcq: Where are the keys? | *On the kitchen table | In his bag | In the car  #2
+tf: His phone is next to the keys. | T  #2
+dict: 2
+===
+id: m16
+level: A2
+area: business
+format: micro
+title: Email address
+ru: Адрес почты
+setting: A customer gives her email on the phone.
+--
+Agent [m-us]: What's your email address?
+Customer [f-uk]: It's anna.white@mail.com.
+Agent [m-us]: Great. I'll send you the details now.
+--
+vocab: email address = адрес электронной почты | details = подробности
+gist: What does the agent need? | *Her email address | Her home address | Her phone number
+gap: Her email is [[anna.white@mail.com]].  #2
+mcq: What will the agent do? | *Send her the details | Call her back | Post a letter  #3
+dict: 3
+===
+id: m17
+level: A2
+area: general
+format: micro
+title: Weekend plans
+ru: Планы на выходные
+setting: Two friends talking on Friday.
+--
+Sam [m-au]: What are you doing this weekend?
+Lucy [f-us]: I'm visiting my parents on Saturday. On Sunday I'm just relaxing.
+--
+vocab: relax = отдыхать
+gist: What are they talking about? | *Weekend plans | A holiday | Work
+mcq: What is Lucy doing on Saturday? | *Visiting her parents | Relaxing | Working  #2
+tf: Lucy is busy on Sunday. | F  #2
+dict: 2
+===
+id: m18
+level: A2
+area: business
+format: micro
+title: Starting time
+ru: Начало рабочего дня
+setting: A new employee asks a colleague.
+--
+New employee [f-sg]: What time do we start in the morning?
+Colleague [m-uk]: Usually at half past eight, but on Mondays we start at eight for the team meeting.
+--
+vocab: half past eight = половина девятого | usually = обычно
+gist: What does the new employee ask about? | *The start time | Lunch | The salary
+gap: Usually work starts at [[8:30|half past eight|eight thirty|8.30]].  #2
+mcq: Why do they start early on Mondays? | *For the team meeting | For training | To finish early  #2
+dict: 1

@@ -1,0 +1,255 @@
+id: bm01
+level: B2
+area: business
+format: meeting
+title: Weekly project meeting
+ru: Еженедельная планёрка по проекту
+setting: A project manager runs a status meeting on a website launch.
+--
+Claire [f-uk]: OK, let's get started — we've got a lot to cover and only half an hour. The main item today is the launch date for the new website.
+Claire [f-uk]: Tom, can you give us a quick update on development?
+Tom [m-us]: Sure. The good news is that the product pages and checkout are finished and tested. The bad news is that the search function still has some bugs.
+Claire [f-uk]: How serious are they?
+Tom [m-us]: Nothing that would stop people buying, but the results aren't always accurate. I'd say we need another week to fix it properly.
+Claire [f-uk]: Right. Aisha, where are we with content?
+Aisha [f-in]: We're about eighty percent there. All the product descriptions are written, but we're still waiting for photos from the studio. They've promised them by Wednesday.
+Claire [f-uk]: And marketing? Ben, you were planning the email campaign around the launch.
+Ben [m-au]: That's right. The campaign is ready to go, but it's scheduled for the first of June. If the launch moves, I need to know by Friday at the latest, because we've already booked some paid advertising.
+Claire [f-uk]: OK. So the question is: do we launch on the first of June with a slightly imperfect search, or do we delay by a week?
+Tom [m-us]: Personally, I'd delay. First impressions matter, and search is one of the most used features.
+Ben [m-au]: I see your point, but moving the advertising will cost us money — probably around two thousand dollars in cancellation fees.
+Aisha [f-in]: Could we launch on time but hide the search bar for the first week? People could still browse by category.
+Claire [f-uk]: That's an interesting compromise. Tom, is that technically possible?
+Tom [m-us]: Yes, that's easy. It would take about an hour.
+Ben [m-au]: That works for me — the campaign focuses on categories anyway.
+Claire [f-uk]: Great. So, to sum up: we launch on the first of June as planned, with search switched off. Tom fixes the bugs and we turn search on the following week.
+Claire [f-uk]: Aisha, please chase the studio about the photos, and let me know if there's any delay. Ben, the campaign goes ahead as scheduled.
+Claire [f-uk]: I'll send round the minutes this afternoon. Thanks, everyone.
+--
+vocab: cover = обсудить, охватить | bugs = ошибки (в программе) | accurate = точный | at the latest = самое позднее | compromise = компромисс | chase = поторопить, напомнить | minutes = протокол встречи
+gist: What is the main decision in the meeting? | *To launch on time without the search function | To delay the launch by a week | To cancel the advertising campaign
+mcq: What is the problem with the website? | *The search results aren't always accurate | The checkout doesn't work | The product pages are missing  #3
+gap: Aisha says content is about [[80|eighty]] percent finished.  #7
+mcq: What is the content team waiting for? | *Photos from the studio | Product descriptions | Approval from Claire  #7
+mcq: Why does Ben need a decision by Friday? | *He has already booked paid advertising | He is going on holiday | The studio needs to know  #9
+gap: Moving the advertising would cost about $[[2,000|2000|two thousand]].  #12
+mcq: Whose idea is the compromise? | *Aisha's | Tom's | Ben's  #13
+tf: Hiding the search bar will take Tom several days. | F  #15
+dict: 5, 13, 17
+===
+id: bm02
+level: B2
+area: business
+format: meeting
+title: Budget cuts discussion
+ru: Обсуждение сокращения бюджета
+setting: A finance director meets two department heads about next year's budget.
+--
+Director [m-uk]: Thanks for coming. I'll get straight to the point: head office has asked us to reduce next year's spending by ten percent across the board.
+Marketing head [f-us]: Ten percent? That's a lot, considering we're launching two new products next year.
+Director [m-uk]: I know. That's why I wanted to talk to you both before anything is decided. Let's look at where the money actually goes.
+Operations head [m-za]: In operations, about sixty percent of our budget is staff costs, so there isn't much flexibility. But we could save on energy. The new lighting system would pay for itself in eighteen months.
+Director [m-uk]: How much would it cost upfront?
+Operations head [m-za]: Around forty thousand pounds, and it would save roughly thirty thousand a year after that.
+Director [m-uk]: That's worth looking at. What about marketing?
+Marketing head [f-us]: Honestly, a big part of our budget goes on trade fairs. We spend over a hundred thousand a year on them, and we're not sure how many sales they actually generate.
+Director [m-uk]: So you could cut back there?
+Marketing head [f-us]: We could drop the two smallest fairs and put part of that money into online advertising, which is easier to measure.
+Operations head [m-za]: I'd be careful — our biggest client found us at a trade fair.
+Marketing head [f-us]: That's true, which is why I'd keep the three biggest ones. The small ones bring very few serious leads.
+Director [m-uk]: OK. Another idea from head office is a hiring freeze — no new positions for six months.
+Operations head [m-za]: That would be difficult for us. Two people are retiring in spring, and we can't run the warehouse without replacing them.
+Director [m-uk]: Replacements wouldn't count as new positions, so that should be fine.
+Marketing head [f-us]: Could we also look at travel? A lot of internal meetings could be done online.
+Director [m-uk]: Good point. I'd like each of you to send me a written plan by the end of next week showing where you could save ten percent, and what the risks are.
+Director [m-uk]: Let's meet again on the twentieth to put it all together.
+--
+vocab: across the board = по всем направлениям | upfront = вначале, авансом | pay for itself = окупиться | leads = потенциальные клиенты | hiring freeze = заморозка найма | retire = уходить на пенсию
+gist: What is the meeting about? | *How to reduce spending by 10% | Hiring new staff | Planning a trade fair
+mcq: Why is the marketing head worried at first? | *They are launching two new products | Her team is too small | Head office ignores marketing  #2
+gap: The lighting system would pay for itself in [[18|eighteen]] months.  #4
+mcq: How much would the lighting system save each year? | *About £30,000 | About £40,000 | About £18,000  #6
+mcq: What does marketing suggest? | *Dropping the two smallest trade fairs | Stopping all trade fairs | Cutting online advertising  #9
+mcq: Why does the operations head mention the biggest client? | *That client was found at a trade fair | That client wants lower prices | That client is leaving  #10
+tf: Replacing the retiring staff would break the hiring freeze. | F  #14
+gap: The next meeting is on the [[20th|twentieth|20]].  #17
+dict: 6, 9, 14
+===
+id: bm03
+level: B2
+area: business
+format: meeting
+title: Negotiating with a supplier
+ru: Переговоры с поставщиком
+setting: A buyer and her colleague negotiate a contract with a packaging supplier.
+--
+Buyer [f-ca]: Thank you for coming in, Mr Okafor. We've been very happy with your packaging so far, but before we renew the contract, we need to talk about price.
+Supplier [m-za]: Of course. What did you have in mind?
+Buyer [f-ca]: We're planning to double our order volume next year — from fifty thousand boxes a month to around a hundred thousand. With that kind of volume, we'd expect a significant discount.
+Supplier [m-za]: That's great news. At a hundred thousand a month, I could offer you eight percent off the current price.
+Colleague [m-us]: To be honest, we were hoping for something closer to fifteen. We've had a quote from another supplier that's considerably lower.
+Supplier [m-za]: I understand, but I'd point out that our quality has been very consistent. Have you had a single delivery problem in the last two years?
+Buyer [f-ca]: No, that's true, and reliability matters to us. But the price difference is hard to ignore.
+Supplier [m-za]: What if we looked at the payment terms as well? At the moment you pay within thirty days. If you could pay within fifteen, I could go to ten percent.
+Colleague [m-us]: Fifteen days would be tight for our finance team. What about a longer contract? If we signed for three years instead of one?
+Supplier [m-za]: A three-year contract would give us security to invest. In that case, I could offer twelve percent, with the normal thirty-day payment terms.
+Buyer [f-ca]: Twelve percent over three years. Would the price be fixed for the whole period?
+Supplier [m-za]: Fixed for the first two years. In the third year we'd need the option to adjust it if the cost of paper rises by more than five percent.
+Colleague [m-us]: That seems reasonable, as long as any increase is limited.
+Buyer [f-ca]: Could we also include free storage? We sometimes don't have space for a full delivery.
+Supplier [m-za]: We could store up to two weeks' stock in our warehouse at no extra charge.
+Buyer [f-ca]: Then I think we're close to a deal. Could you send us the revised terms in writing, and we'll review them with our finance director?
+Supplier [m-za]: I'll have them to you by Monday.
+--
+vocab: renew = продлить | volume = объём | quote = коммерческое предложение (цена) | consistent = стабильный | payment terms = условия оплаты | tight = впритык, трудно | adjust = скорректировать
+gist: What is the result of the negotiation? | *They are close to a three-year deal with a 12% discount | They decide to change supplier | The supplier refuses to give any discount
+gap: They plan to order about [[100,000|100000|a hundred thousand|one hundred thousand]] boxes a month.  #3
+mcq: What is the supplier's first offer? | *8% off | 10% off | 15% off  #4
+mcq: Why does the colleague ask for 15%? | *Another supplier has offered a lower price | Their budget has been cut | The quality has been poor  #5
+mcq: What would the supplier want in exchange for 10%? | *Payment within 15 days | A larger order | Free delivery  #8
+gap: The price would be fixed for the first [[two|2]] years.  #12
+mcq: What else does the supplier agree to? | *Free storage for up to two weeks | Faster delivery | A free sample  #15
+dict: 4, 10, 15
+===
+id: bm04
+level: B2
+area: business
+format: meeting
+title: Handling a customer complaint
+ru: Разбор жалобы клиента
+setting: A customer service team discusses a serious complaint.
+--
+Team leader [f-uk]: I've called this short meeting because we've had a very unhappy email from Westbridge Hotels, one of our biggest clients.
+Team leader [f-uk]: Their order of two hundred mattresses arrived four days late, and about twenty were damaged. They had to cancel bookings for the weekend because rooms weren't ready.
+Agent [m-in]: That's really bad. Do we know what went wrong?
+Logistics [m-uk]: I've looked into it. The delay was caused by the transport company — their lorry broke down and they didn't tell us for two days. That's the part that worries me most.
+Team leader [f-uk]: And the damage?
+Logistics [m-uk]: It looks like the mattresses weren't wrapped properly at the warehouse. Some of them were stacked on top of heavier boxes.
+Agent [m-in]: So part of it is our fault, and part of it is the transport company's.
+Team leader [f-uk]: From the client's point of view, it's all our fault. They don't care who the transport company is. So, what do we offer them?
+Agent [m-in]: First, I think we should replace the twenty damaged mattresses immediately, with express delivery at our cost.
+Logistics [m-uk]: I can get them on a van tomorrow morning, which means they'd arrive by the afternoon.
+Team leader [f-uk]: Good. They've also lost money from the cancelled bookings. They haven't asked for compensation yet, but I'm sure they will.
+Agent [m-in]: We could offer a discount on their next order — maybe fifteen percent — rather than paying cash compensation.
+Team leader [f-uk]: That makes sense, and it encourages them to keep ordering from us. I'll check with the sales director, but I think fifteen is fine.
+Logistics [m-uk]: I'll also talk to the transport company. If they can't guarantee better communication, we should look for someone else.
+Team leader [f-uk]: Agreed. And we need to fix the packing process. Can you draft new packing guidelines for the warehouse by Friday?
+Logistics [m-uk]: Yes, I'll do that.
+Team leader [f-uk]: I'll phone the client personally this afternoon to apologise and explain what we're doing. An email isn't enough for something like this.
+--
+vocab: mattress = матрас | wrapped = упакован | stacked = сложены штабелем | compensation = компенсация | guarantee = гарантировать | draft = подготовить черновик | guidelines = инструкции
+gist: What is the purpose of the meeting? | *To decide how to respond to a serious complaint | To choose a new hotel client | To train new warehouse staff
+gap: The order arrived [[four|4]] days late.  #2
+gap: About [[20|twenty]] mattresses were damaged.  #2
+mcq: What worries the logistics manager most? | *The transport company didn't tell them about the problem | The lorry was too old | The client was rude  #4
+mcq: Why were the mattresses damaged? | *They were packed and stacked badly | They got wet | The client opened them wrongly  #6
+mcq: What will they offer instead of cash compensation? | *A 15% discount on the next order | Free mattresses for a year | A refund for the whole order  #12
+tf: The team leader will send the client an email. | F  #17
+dict: 4, 9, 12
+===
+id: bm05
+level: B2
+area: business
+format: meeting
+title: Choosing a new office
+ru: Выбор нового офиса
+setting: Three managers compare two office buildings.
+--
+Chair [m-us]: So, we've seen both buildings now. Let's try to make a decision today, because the agent needs an answer by Thursday.
+Chair [m-us]: Just to remind everyone: option A is the Harbour Building, in the city centre. Option B is the business park, about twenty minutes outside the city.
+Finance [f-uk]: From a cost point of view, it's not even close. The business park is about thirty percent cheaper per square metre, and parking is free.
+HR [f-au]: That's true, but I'm worried about our staff. Over half of them come to work by public transport, and there's only one bus an hour to the business park.
+Finance [f-uk]: Couldn't we run a shuttle bus from the train station?
+HR [f-au]: We could, but that's an extra cost, and it doesn't really solve the problem for people with children who need to leave at a fixed time.
+Chair [m-us]: What about recruitment? We're planning to hire fifteen people next year.
+HR [f-au]: That's my main concern. Young graduates want to work in the centre — near cafés, shops, the gym. In my experience, an out-of-town location makes hiring noticeably harder.
+Finance [f-uk]: But the Harbour Building has a much smaller kitchen, and there's no space for us to grow. If we hire fifteen people, we'll be full within two years.
+Chair [m-us]: The agent did mention that the floor above might become available.
+Finance [f-uk]: Might. We can't plan on "might".
+HR [f-au]: What if we took the Harbour Building on a shorter lease — say three years instead of five? That gives us flexibility if we need to move again.
+Finance [f-uk]: A shorter lease usually means a higher rent, but it could work if the difference isn't too big.
+Chair [m-us]: I'll ask the agent for a three-year price and an option on the floor above. If the difference is under ten percent, I'd recommend the Harbour Building.
+Finance [f-uk]: I can live with that, as long as we see the numbers first.
+HR [f-au]: Agreed.
+--
+vocab: square metre = квадратный метр | shuttle bus = автобус-шаттл | recruitment = подбор персонала | graduates = выпускники вузов | lease = аренда (договор) | option = право (на аренду)
+gist: What do they decide? | *To get a price for a shorter lease before choosing | To move to the business park | To stay in their current office
+mcq: Why does Finance prefer the business park? | *It's about 30% cheaper and parking is free | It's bigger | It's closer to the station  #3
+mcq: What is HR's first concern? | *Many staff use public transport | The building is too old | The rent will rise  #4
+gap: They plan to hire [[15|fifteen]] people next year.  #7
+mcq: What problem does the Harbour Building have? | *There's no space to grow | It's too far from shops | There's no parking at all  #9
+mcq: What does HR suggest? | *A three-year lease | A five-year lease | Sharing the building  #12
+tf: The chair will recommend the Harbour Building whatever the price. | F  #14
+dict: 4, 12, 14
+===
+id: bm06
+level: B2
+area: business
+format: meeting
+title: Brainstorming a product name
+ru: Мозговой штурм: название продукта
+setting: A marketing team chooses a name for a new fitness app.
+--
+Lead [f-us]: Right, the app is almost ready, and we still don't have a name. Our goal today is to get down to a shortlist of three. Let's hear some ideas — no bad ideas at this stage.
+Designer [m-uk]: I've been thinking about something short and active. What about "Stride"?
+Copywriter [f-au]: I like the energy, but I checked yesterday and there's already a running shoe brand called Stride. We could have legal problems.
+Lead [f-us]: Good point. We need to check every name against trademarks before we fall in love with it.
+Copywriter [f-au]: My favourite is "Pulse". It's about the heart, it's short, and it works in lots of languages.
+Designer [m-uk]: It's nice, but it feels a bit medical to me. People might think it's a hospital app.
+Lead [f-us]: That's a fair concern. Remember, our main users are busy professionals who want short workouts at home — not athletes.
+Designer [m-uk]: In that case, how about something about time? Like "Ten Minute Club"?
+Copywriter [f-au]: I love the idea, but it's long, and what if we later add twenty-minute workouts?
+Lead [f-us]: True. Could we shorten it? "TenFit"?
+Designer [m-uk]: TenFit… that's not bad. Easy to say, easy to remember, and it tells you what you get.
+Copywriter [f-au]: It might sound a bit like a gym chain, but I think it works. I'd test it with real users before deciding.
+Lead [f-us]: Absolutely. So, shortlist: Pulse, TenFit, and…?
+Designer [m-uk]: What about "Homeroom"? It's friendly, and it says "at home".
+Copywriter [f-au]: Hmm, in America a homeroom is a class at school. That could confuse people.
+Lead [f-us]: OK, let's keep it as a backup. So: Pulse, TenFit and Homeroom. I'll run a quick online survey with two hundred users this week, and legal will check all three.
+Lead [f-us]: Let's meet again next Tuesday with the results.
+--
+vocab: shortlist = шорт-лист, короткий список | trademark = товарный знак | workout = тренировка | backup = запасной вариант | confuse = сбивать с толку
+gist: What is the goal of the meeting? | *To choose three possible names for an app | To design the app | To decide the price of the app
+mcq: Why is "Stride" a problem? | *A shoe brand already uses the name | It's too long | It sounds medical  #3
+mcq: What does the designer think of "Pulse"? | *It sounds a bit medical | It's too long | It's hard to pronounce  #6
+mcq: Who are the main users of the app? | *Busy professionals working out at home | Professional athletes | Hospital patients  #7
+mcq: What is the problem with "Ten Minute Club"? | *It's long and may not fit future workouts | It's already a trademark | It sounds like a school  #9
+mcq: Why might "Homeroom" confuse people? | *It's a type of school class in the US | It sounds like a hotel | It's hard to spell  #15
+gap: The survey will be sent to [[200|two hundred]] users.  #16
+dict: 4, 7, 17
+===
+id: bm07
+level: B2
+area: business
+format: meeting
+title: Performance review
+ru: Оценка работы сотрудника
+setting: A manager holds an annual review with a team member.
+--
+Manager [m-uk]: Thanks for making time, Sofia. As you know, this is your annual review. I'd like to start by asking how you feel the year has gone.
+Sofia [f-ca]: Overall, I think it's gone well. The biggest thing for me was leading the migration to the new customer database. It was stressful, but we finished on time.
+Manager [m-uk]: I agree — that was a real achievement. Several people mentioned how well you kept everyone informed. The weekly updates were excellent.
+Sofia [f-ca]: Thank you. I wasn't sure if they were too long.
+Manager [m-uk]: They were detailed, but people read them, which says a lot. Now, is there anything you found difficult?
+Sofia [f-ca]: Honestly, presenting to the senior management team. I know the content, but I get nervous and I tend to speak too fast.
+Manager [m-uk]: That's very common. I noticed it in March, but your presentation in October was much calmer. Would some training help?
+Sofia [f-ca]: Yes, I'd really like that. Maybe a presentation skills course?
+Manager [m-uk]: There's a two-day course in February. I'll book you a place. I'd also like you to present our team's results at the next quarterly meeting, for practice.
+Sofia [f-ca]: That's a bit scary, but OK — it's a good way to improve.
+Manager [m-uk]: Now, looking ahead, where would you like to be in a year or two?
+Sofia [f-ca]: I'd like to move into a project management role. I enjoyed planning the migration more than the technical work.
+Manager [m-uk]: That makes sense. A good first step would be a professional qualification. The company pays for it if you stay for at least two years afterwards.
+Sofia [f-ca]: That sounds great. I'll look into the options.
+Manager [m-uk]: Good. In terms of your rating, I'm putting you down as "exceeds expectations", which also means a five percent salary increase from April.
+Sofia [f-ca]: Wow, thank you. I really appreciate that.
+Manager [m-uk]: You've earned it. I'll send you a summary of everything we've agreed by the end of the week.
+--
+vocab: annual review = ежегодная аттестация | migration = переход, перенос (данных) | achievement = достижение | senior management = высшее руководство | qualification = квалификация, сертификат | exceeds expectations = превосходит ожидания
+gist: What is the main outcome of the review? | *Sofia gets a good rating, training and a pay rise | Sofia is moved to a technical role | Sofia is asked to improve her reports
+mcq: What was Sofia's biggest project? | *Moving to a new customer database | Hiring new staff | Opening a new office  #2
+mcq: What did colleagues like about her work? | *Her weekly updates | Her presentations | Her technical skills  #3
+mcq: What does Sofia find difficult? | *Presenting to senior managers | Writing reports | Working in a team  #6
+mcq: When is the presentation course? | *In February | In March | In October  #9
+mcq: What is the condition for the company paying for her qualification? | *She must stay for at least two years | She must pass the first time | She must study at weekends  #13
+gap: Her salary will increase by [[5|five]] percent.  #15
+dict: 6, 12, 17

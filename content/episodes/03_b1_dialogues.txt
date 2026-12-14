@@ -1,0 +1,345 @@
+id: d01
+level: B1
+area: business
+format: dialogue
+title: Rescheduling a delivery
+ru: Перенос поставки
+setting: A buyer calls a supplier about a late delivery.
+--
+Supplier [f-uk]: Good morning, Hartley Components, Emma speaking.
+Buyer [m-us]: Hi Emma, this is Carlos Mendes from Vireo Electronics. I'm calling about order number PO-4471.
+Supplier [f-uk]: Let me pull that up. Yes, two thousand circuit boards, due on the twelfth.
+Buyer [m-us]: That's the one. Is it still on schedule? Our production line starts on the fifteenth.
+Supplier [f-uk]: I'm afraid there's a small delay. One of our machines broke down last week, so we're about three days behind.
+Buyer [m-us]: Three days? That would put it on the fifteenth — that's cutting it very close.
+Supplier [f-uk]: I understand. What we can do is send half the order on the twelfth, as planned, and the rest on the fifteenth.
+Buyer [m-us]: That could work. A thousand boards will keep us going for the first week.
+Supplier [f-uk]: Great. And because of the delay, we'll cover the cost of the second shipment.
+Buyer [m-us]: I appreciate that. Could you put it in an email so I can share it with my manager?
+Supplier [f-uk]: Of course. You'll have it within the hour.
+Buyer [m-us]: Thanks, Emma. That's really helpful.
+--
+vocab: on schedule = по графику | behind = отстаём (от графика) | cutting it close = впритык | shipment = партия, отгрузка | cover the cost = взять расходы на себя
+gist: What is the main purpose of the call? | *To check on an order and solve a delay | To cancel an order | To order new products
+gap: The order is for [[2,000|2000|two thousand]] circuit boards.  #3
+mcq: Why is the order late? | *A machine broke down | Staff were ill | The materials did not arrive  #5
+mcq: What does the supplier offer? | *To send the order in two parts | To give a discount | To send a different product  #7
+tf: The buyer must pay for the second shipment. | F  #9
+mcq: What does Carlos ask for at the end? | *The agreement in writing | A phone call to his manager | A new price list  #10
+dict: 5, 7, 11
+===
+id: d02
+level: B1
+area: general
+format: dialogue
+title: Booking a doctor's appointment
+ru: Запись к врачу
+setting: A patient phones a medical centre.
+--
+Receptionist [f-au]: Riverside Medical Centre, good morning.
+Patient [m-uk]: Hello. I'd like to make an appointment with a doctor, please. I've had a bad cough for about two weeks.
+Receptionist [f-au]: Are you registered with us?
+Patient [m-uk]: Yes. My name's Peter Hall, date of birth the third of March, 1985.
+Receptionist [f-au]: Thank you, Mr Hall. The earliest I have with Dr Patel is Thursday at 4:15.
+Patient [m-uk]: Is there anything sooner? I'm finding it hard to sleep.
+Receptionist [f-au]: I could put you on the list for an emergency call-back. A nurse will phone you today.
+Patient [m-uk]: That would be great. Can I also keep the Thursday appointment, just in case?
+Receptionist [f-au]: Yes, of course. Can I check your phone number? We have 07961 554 230.
+Patient [m-uk]: That's right.
+Receptionist [f-au]: OK. Expect a call before six this evening.
+--
+vocab: registered = прикреплён (к поликлинике) | sooner = пораньше | call-back = обратный звонок | just in case = на всякий случай
+gist: What does the patient want? | *To see a doctor soon | To cancel an appointment | To change his doctor
+mcq: How long has he had a cough? | *About two weeks | Two days | A month  #2
+gap: The appointment with Dr Patel is on Thursday at [[4:15|4.15|quarter past four|four fifteen]].  #5
+mcq: What will happen today? | *A nurse will call him | He will see Dr Patel | He will go to hospital  #7
+tf: He decides to cancel the Thursday appointment. | F  #8
+gap: The nurse will call before [[six|6|6 pm|6:00]] this evening.  #11
+dict: 2, 7, 11
+===
+id: d03
+level: B1
+area: business
+format: dialogue
+title: A job interview
+ru: Собеседование
+setting: An HR manager interviews a candidate for a sales job.
+--
+Interviewer [f-us]: Thanks for coming in, Daniel. Can you tell me a little about your current job?
+Candidate [m-uk]: Sure. I'm a sales assistant at a sports shop. I've been there for three years, and last year I became team leader.
+Interviewer [f-us]: What does that involve?
+Candidate [m-uk]: I organise the weekly rota, train new staff and deal with difficult customers.
+Interviewer [f-us]: Why do you want to move into business-to-business sales?
+Candidate [m-uk]: I enjoy building relationships with customers, and I'd like to work with bigger accounts and longer projects.
+Interviewer [f-us]: This role involves a lot of travel — about two days a week. Is that a problem?
+Candidate [m-uk]: Not at all. I have a driving licence and I actually enjoy travelling.
+Interviewer [f-us]: Good. What would you say is your main weakness?
+Candidate [m-uk]: I sometimes find it hard to say no to extra work. I'm learning to prioritise better.
+Interviewer [f-us]: That's honest. Do you have any questions for us?
+Candidate [m-uk]: Yes — what does a typical first month look like?
+--
+vocab: rota = график смен | B2B (business-to-business) = продажи между компаниями | account = клиент (крупный) | prioritise = расставлять приоритеты | weakness = слабая сторона
+gist: What job is Daniel applying for? | *A business-to-business sales role | A sports shop manager | A driving instructor
+gap: He has worked at the sports shop for [[three|3]] years.  #2
+mcq: Which is NOT one of his duties now? | *Ordering stock | Training new staff | Organising the rota  #4
+gap: The new job involves travel about [[two|2]] days a week.  #7
+mcq: What is his weakness? | *He finds it hard to refuse extra work | He is often late | He doesn't like travelling  #10
+tf: Daniel has no questions for the interviewer. | F  #12
+dict: 2, 6, 10
+===
+id: d04
+level: B1
+area: general
+format: dialogue
+title: Problem with an online order
+ru: Проблема с онлайн-заказом
+setting: A customer calls an online shop's helpline.
+--
+Agent [m-in]: Thank you for calling ShopNow. My name is Arjun. How can I help?
+Customer [f-uk]: Hi. I ordered a coffee machine last week, but the box arrived damaged and the machine doesn't work.
+Agent [m-in]: I'm very sorry to hear that. Can I have your order number, please?
+Customer [f-uk]: Yes, it's SN-58320.
+Agent [m-in]: Thank you, Mrs Price. I can see the order. Would you prefer a replacement or a refund?
+Customer [f-uk]: A replacement, please. I really need it for my new café.
+Agent [m-in]: No problem. A courier will collect the broken machine on Monday, and the new one will arrive the same day.
+Customer [f-uk]: Do I need to pack it in the original box?
+Agent [m-in]: Any box is fine. The courier will bring a returns label.
+Customer [f-uk]: Great. And do I have to pay anything?
+Agent [m-in]: No, everything is free of charge. I'll email you the details now.
+--
+vocab: damaged = повреждённый | replacement = замена | refund = возврат денег | courier = курьер | free of charge = бесплатно
+gist: Why is the customer calling? | *Her order arrived broken | Her order is late | She wants to order more
+gap: Her order number is [[SN-58320]].  #4
+mcq: What does she choose? | *A replacement | A refund | A discount  #6
+mcq: When will the new machine come? | *On Monday | Tomorrow | Next week  #7
+tf: She must use the original box. | F  #9
+dict: 2, 7, 11
+===
+id: d05
+level: B1
+area: business
+format: dialogue
+title: Planning a conference stand
+ru: Стенд на выставке
+setting: Two colleagues prepare for a trade fair.
+--
+Hannah [f-uk]: So the trade fair is in Frankfurt from the 8th to the 10th of October. Have we booked the stand?
+Luca [m-us]: Yes, stand 42, in Hall 3. It's near the main entrance, which is great for visitors.
+Hannah [f-uk]: Perfect. What about the display? Last year it looked a bit old-fashioned.
+Luca [m-us]: I've asked a design agency for a new one. They'll send three ideas by Friday.
+Hannah [f-uk]: And how many of us are going?
+Luca [m-us]: Four — you, me, Sanjay from sales and Grace from the technical team.
+Hannah [f-uk]: Good. We'll need someone technical to answer detailed questions. Have you booked the hotel?
+Luca [m-us]: Not yet. Hotels near the fair are very expensive, so I'm looking at one about twenty minutes away by train.
+Hannah [f-uk]: That's fine, as long as it's on a direct line. And let's print five hundred brochures this time — we ran out last year.
+Luca [m-us]: Five hundred. Got it. I'll put everything in a shared document.
+--
+vocab: trade fair = торговая выставка | stand = стенд | old-fashioned = старомодный | brochure = буклет | run out = закончиться
+gist: What are they planning? | *Their company's stand at a trade fair | A holiday in Germany | A training course
+gap: Their stand number is [[42|forty-two]].  #2
+mcq: Why is the stand location good? | *It's near the main entrance | It's the biggest stand | It's next to the café  #2
+mcq: Why is Grace going? | *To answer technical questions | To organise the hotel | To design the display  #7
+mcq: Why aren't they staying near the fair? | *The hotels there are too expensive | They're fully booked | They prefer the city centre  #8
+gap: They will print [[500|five hundred]] brochures.  #9
+dict: 4, 6, 10
+===
+id: d06
+level: B1
+area: general
+format: dialogue
+title: Looking for a flat
+ru: Поиск квартиры
+setting: A student calls about a flat to rent.
+--
+Agent [m-uk]: Greenway Lettings, James speaking.
+Student [f-ca]: Hi, I'm calling about the two-bedroom flat on Mill Street. Is it still available?
+Agent [m-uk]: Yes, it is. It's nine hundred pounds a month, and that includes water but not electricity.
+Student [f-ca]: OK. I'd be sharing with a friend. Is it furnished?
+Agent [m-uk]: Partly. There are beds, a sofa and a kitchen table, but no desks.
+Student [f-ca]: How far is it from the university?
+Agent [m-uk]: About fifteen minutes by bus. There's a stop right outside.
+Student [f-ca]: And is there a deposit?
+Agent [m-uk]: Yes, one month's rent, paid before you move in.
+Student [f-ca]: Could we come and see it?
+Agent [m-uk]: Of course. How about Wednesday at five thirty?
+Student [f-ca]: That's perfect.
+--
+vocab: available = свободна | furnished = меблированная | deposit = залог | move in = въехать
+gist: What is the student doing? | *Asking about a flat to rent | Selling her flat | Complaining to her landlord
+gap: The rent is £[[900|nine hundred]] a month.  #3
+tf: Electricity is included in the rent. | F  #3
+mcq: What furniture is missing? | *Desks | Beds | A sofa  #5
+mcq: How much is the deposit? | *One month's rent | Two months' rent | £500  #9
+gap: The viewing is on Wednesday at [[5:30|five thirty|half past five|5.30]].  #11
+dict: 3, 7, 9
+===
+id: d07
+level: B1
+area: business
+format: dialogue
+title: Explaining a sales report
+ru: Обсуждение отчёта о продажах
+setting: A manager asks an analyst about monthly figures.
+--
+Manager [m-au]: Priya, I've just looked at the sales report. March was much better than February, wasn't it?
+Analyst [f-in]: Yes, sales went up by eighteen percent. Most of that came from online orders.
+Manager [m-au]: Why the big jump?
+Analyst [f-in]: Mainly the spring promotion. We offered free delivery on orders over fifty dollars, and the average order size went up.
+Manager [m-au]: What about the shops?
+Analyst [f-in]: In-store sales were flat — almost exactly the same as February. The Brisbane shop actually fell by five percent because of the road works outside.
+Manager [m-au]: Right. Is the promotion still running?
+Analyst [f-in]: It finishes at the end of April. I'd recommend keeping free delivery but raising the minimum to sixty dollars.
+Manager [m-au]: Can you prepare a few numbers on that for Thursday's meeting?
+Analyst [f-in]: Sure, I'll have them ready by Wednesday afternoon.
+--
+vocab: figures = цифры, показатели | go up = расти | flat = без изменений | road works = дорожные работы | minimum = минимальная сумма
+gist: What are they discussing? | *Last month's sales results | A new shop | Staff holidays
+gap: Sales went up by [[18|eighteen]] percent.  #2
+mcq: What caused the increase? | *A free delivery promotion | Lower prices in shops | A new product  #4
+mcq: What happened to in-store sales? | *They stayed the same | They went up a lot | They fell by 18%  #6
+mcq: Why did the Brisbane shop do badly? | *Road works outside | A new competitor | Bad weather  #6
+gap: Priya suggests a new minimum order of $[[60|sixty]].  #8
+dict: 2, 4, 8
+===
+id: d08
+level: B1
+area: general
+format: dialogue
+title: Signing up for a course
+ru: Запись на курсы
+setting: An adult asks about evening classes at a college.
+--
+Woman [f-us]: Hi, I'm interested in your evening photography course.
+Officer [m-ca]: Great. We have a beginners' course on Tuesdays and an advanced one on Thursdays.
+Woman [f-us]: Beginners, definitely. I've just bought my first proper camera.
+Officer [m-ca]: OK. It runs for ten weeks, from seven to nine p.m., starting on the fourteenth of January.
+Woman [f-us]: How much does it cost?
+Officer [m-ca]: Two hundred and forty dollars, but there's a ten percent discount if you sign up before December.
+Woman [f-us]: Oh, good. Do I need to bring anything?
+Officer [m-ca]: Just your camera and a notebook. The college has computers for editing.
+Woman [f-us]: And how many people are in a class?
+Officer [m-ca]: A maximum of twelve, so you get plenty of attention.
+--
+vocab: beginners = начинающие | proper = настоящий | sign up = записаться | editing = обработка (фото)
+gist: What is the woman doing? | *Asking about a photography course | Buying a camera | Applying for a teaching job
+mcq: Which day is the beginners' course? | *Tuesday | Thursday | Saturday  #2
+gap: The course lasts [[ten|10]] weeks.  #4
+gap: The full price is $[[240|two hundred and forty]].  #6
+tf: Students must bring their own laptop. | F  #8
+gap: There are no more than [[12|twelve]] students in a class.  #10
+dict: 4, 6, 8
+===
+id: d09
+level: B1
+area: business
+format: dialogue
+title: Asking for a day off
+ru: Просьба об отгуле
+setting: An employee asks her manager for time off.
+--
+Employee [f-uk]: Have you got a minute, Martin?
+Manager [m-za]: Sure, come in. What's up?
+Employee [f-uk]: I was wondering if I could take next Friday off. My sister is getting married on Saturday, and I need to travel to Edinburgh.
+Manager [m-za]: Congratulations to her! Let me check the calendar. Next Friday is the twenty-first, isn't it?
+Employee [f-uk]: That's right.
+Manager [m-za]: Hmm, we have the client presentation that afternoon. Have you finished the slides?
+Employee [f-uk]: Almost. I could finish them by Wednesday, and Dan already knows the project well. He could present them.
+Manager [m-za]: OK, that sounds fine, as long as you go through them with Dan on Thursday.
+Employee [f-uk]: Of course. Should I book it as a holiday in the system?
+Manager [m-za]: Yes, please. You still have six days left this year, so that's no problem.
+Employee [f-uk]: Thanks so much, Martin.
+--
+vocab: take a day off = взять выходной | get married = выходить замуж, жениться | as long as = при условии, что | go through = просмотреть, разобрать
+gist: What does the employee want? | *A day off on Friday | A pay rise | To present to a client
+mcq: Why does she need the day off? | *Her sister's wedding | A doctor's appointment | A job interview  #3
+gap: Next Friday is the [[21st|twenty-first|21]].  #4
+mcq: Who will give the presentation? | *Dan | The manager | The employee  #7
+mcq: What must she do on Thursday? | *Go through the slides with Dan | Finish the slides | Book a train  #8
+gap: She has [[six|6]] days of holiday left.  #10
+dict: 3, 7, 10
+===
+id: d10
+level: B1
+area: general
+format: dialogue
+title: At the bank
+ru: В банке
+setting: A customer opens a bank account.
+--
+Clerk [m-sg]: Good morning. How can I help you today?
+Customer [f-us]: Hi. I've just moved here for work, and I'd like to open a current account.
+Clerk [m-sg]: Certainly. Do you have your passport and proof of address with you?
+Customer [f-us]: I have my passport, and this letter from my employer. Is that enough?
+Clerk [m-sg]: The letter is fine if it shows your address here. Yes, it does. Perfect.
+Customer [f-us]: Are there any monthly fees?
+Clerk [m-sg]: Our basic account is free. The premium account costs eight dollars a month, but it includes travel insurance.
+Customer [f-us]: I'll go with the basic one for now. How long does it take to get a card?
+Clerk [m-sg]: About five working days. It'll be posted to your home address. You can use online banking from today.
+Customer [f-us]: Great. And can I transfer money from my account back home?
+Clerk [m-sg]: Yes, international transfers are possible online. There's a small fee of three dollars per transfer.
+--
+vocab: current account = текущий счёт | proof of address = подтверждение адреса | fee = комиссия, плата | travel insurance = туристическая страховка | transfer = перевод
+gist: What is the customer doing? | *Opening a bank account | Applying for a loan | Changing money for a holiday
+mcq: What does she use as proof of address? | *A letter from her employer | A utility bill | Her passport  #4
+gap: The premium account costs $[[8|eight]] a month.  #7
+mcq: Which account does she choose? | *The basic one | The premium one | Neither  #8
+gap: The card takes about [[five|5]] working days.  #9
+mcq: How much is an international transfer? | *$3 | $8 | Free  #11
+dict: 2, 7, 9
+===
+id: d11
+level: B1
+area: business
+format: dialogue
+title: IT helpdesk call
+ru: Звонок в техподдержку
+setting: An employee can't log in to her email.
+--
+Helpdesk [m-in]: IT helpdesk, this is Vikram. How can I help?
+Employee [f-au]: Hi, I can't log in to my email. It keeps saying my password is wrong, but I'm sure it's right.
+Helpdesk [m-in]: OK. When did you last change your password?
+Employee [f-au]: I'm not sure. Maybe three months ago?
+Helpdesk [m-in]: That's probably the problem. Passwords expire every ninety days. I'll send a reset link to your phone.
+Employee [f-au]: Thanks. Oh, I've got it.
+Helpdesk [m-in]: Great. Choose a new password with at least twelve characters, including a number and a symbol.
+Employee [f-au]: Done. And… I'm in! Thank you.
+Helpdesk [m-in]: You're welcome. By the way, you can turn on reminders, so the system warns you a week before it expires.
+Employee [f-au]: That would be useful. How do I do that?
+Helpdesk [m-in]: Go to Settings, then Security. I'll also email you the instructions.
+--
+vocab: log in = войти в систему | expire = истекать (о сроке) | reset link = ссылка для сброса | character = символ, знак
+gist: What is the problem? | *The employee can't log in to her email | Her computer won't start | She lost her phone
+mcq: Why can't she log in? | *Her password has expired | She typed the wrong email | The server is down  #5
+gap: Passwords expire every [[90|ninety]] days.  #5
+gap: The new password needs at least [[12|twelve]] characters.  #7
+mcq: What can reminders do? | *Warn her a week before the password expires | Change her password automatically | Send her a new phone  #9
+mcq: Where are the reminder settings? | *Settings, then Security | Email, then Options | Phone, then Apps  #11
+dict: 2, 5, 9
+===
+id: d12
+level: B1
+area: general
+format: dialogue
+title: Returning a faulty phone
+ru: Возврат неисправного телефона
+setting: A customer returns a phone to a shop.
+--
+Assistant [f-ca]: Hi there, can I help you?
+Customer [m-ie]: Yes, I bought this phone here two weeks ago, and the battery doesn't last more than three hours.
+Assistant [f-ca]: That doesn't sound right. Do you have the receipt?
+Customer [m-ie]: It's on my phone… which is nearly dead. Here it is.
+Assistant [f-ca]: Thank you. Since it's within thirty days, you can choose a refund or an exchange.
+Customer [m-ie]: I'd like the same model, if it's not a general problem with it.
+Assistant [f-ca]: We haven't had any other complaints, so it's probably just this one. Let me get you a new one from the back.
+Customer [m-ie]: Great. Can you move my data to the new phone?
+Assistant [f-ca]: Yes, our technician can do that for free. It takes about forty minutes.
+Customer [m-ie]: OK, I'll go and get a coffee and come back.
+--
+vocab: faulty = неисправный | receipt = чек | exchange = обмен | technician = техник, мастер
+gist: Why is the customer in the shop? | *His new phone has a battery problem | He wants to buy a case | He lost his receipt
+gap: He bought the phone [[two|2]] weeks ago.  #2
+gap: The battery lasts only about [[three|3]] hours.  #2
+mcq: What does he choose? | *An exchange for the same model | A refund | A different model  #6
+mcq: What will the technician do? | *Move his data to the new phone | Repair the old battery | Give him a discount  #9
+gap: It takes about [[40|forty]] minutes.  #9
+dict: 2, 5, 9
