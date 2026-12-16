@@ -286,6 +286,8 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 .dlgmodes { margin: 6px 0 10px; }
 .dlglines { display: grid; gap: 8px; }
 .dline { display: grid; grid-template-columns: 92px 1fr; gap: 8px; margin: 0; line-height: 1.5; }
+.dline .tr { display: block; color: var(--soft); font-size: 14px; margin-top: 2px; }
+.ruline { text-align: left; border: 0; border-left: 3px solid var(--amber); background: var(--bg); border-radius: 6px; padding: 4px 8px; font-size: 15px; color: var(--ink); }
 .dline b { font-size: 12.5px; padding-top: 3px; }
 .dline.s0 b { color: var(--b2); } .dline.s1 b { color: var(--b1); } .dline.s2 b { color: var(--a2); }
 .dline mark { background: var(--amberbg); color: inherit; border-radius: 4px; padding: 0 3px; font-weight: 600; }

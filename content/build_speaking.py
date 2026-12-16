@@ -162,6 +162,8 @@ def parse_dialogues():
     """content/speaking/dialogues_*.txt: '=== uid | English title | Русское' then 'Name: text' lines ([[phrase]] = highlight), '(stage note)'."""
     out = {}
     for f in sorted(glob.glob(str(ROOT / "content" / "speaking" / "dialogues_*.txt"))):
+        if f.endswith("_ru.txt"):
+            continue
         for block in re.split(r"^=== ", Path(f).read_text(encoding="utf-8"), flags=re.M)[1:]:
             lines = [l.rstrip() for l in block.strip().split("\n") if l.strip()]
             uid, title, ru = [x.strip() for x in lines[0].split("|")]
@@ -181,6 +183,26 @@ def parse_dialogues():
             if uid in out:
                 errors.append(f"duplicate dialogue {uid}")
             out[uid] = d
+    # Russian translations: dialogues_*_ru.txt, '=== uid' then one line per dialogue line (same order)
+    for f in sorted(glob.glob(str(ROOT / "content" / "speaking" / "dialogues_*_ru.txt"))):
+        for block in re.split(r"^=== ", Path(f).read_text(encoding="utf-8"), flags=re.M)[1:]:
+            lines = [l.rstrip() for l in block.strip().split("\n") if l.strip()]
+            uid, tr = lines[0].strip(), lines[1:]
+            if uid not in out:
+                errors.append(f"translation for unknown dialogue {uid}"); continue
+            dl = out[uid]["lines"]
+            if len(tr) != len(dl):
+                errors.append(f"{uid}: {len(tr)} translated lines vs {len(dl)} dialogue lines"); continue
+            for l, r in zip(dl, tr):
+                if l.get("note"):
+                    l["ru"] = r.strip("() ")
+                else:
+                    if not re.search(r"[А-Яа-яЁё]", r):
+                        errors.append(f"{uid}: translation looks untranslated: {r[:40]}")
+                    l["ru"] = r
+    for uid, d in out.items():
+        if any("ru" not in l for l in d["lines"]):
+            errors.append(f"{uid}: dialogue has no Russian translation")
     return out
 
 

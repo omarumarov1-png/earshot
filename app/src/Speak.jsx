@@ -239,30 +239,39 @@ export function SpeakRun({ sp, uid, go }) {
 }
 
 // example dialogue: key phrases highlighted; "gaps" mode hides them for recall (tap a gap to reveal it)
+// example dialogue: key phrases highlighted. Modes: text · with translation · gaps (recall phrases) · from Russian (say it in English)
+const DMODES = [["text", "Текст"], ["tr", "Перевод"], ["gaps", "Скрыть фразы"], ["ru", "С русского"]];
+const DHINT = { text: "Прочитайте по ролям, затем «Скрыть фразы» и восстановите их, а в конце разыграйте сцену своими словами.",
+  tr: "Перевод — под каждой репликой. Сначала понять, потом читать по ролям.",
+  gaps: "Восстановите фразы по памяти, нажмите на пропуск, чтобы проверить.",
+  ru: "Видна только русская версия: скажите реплику по-английски, затем нажмите на неё, чтобы проверить." };
 function Dialogue({ d, onClose }) {
-  const [gaps, setGaps] = useState(false), [open, setOpen] = useState({});
-  useEffect(() => setOpen({}), [gaps]);
+  const [mode, setMode] = useState("text"), [open, setOpen] = useState({});
+  useEffect(() => setOpen({}), [mode]);
   if (!d) return null;
   const who = [...new Set(d.lines.filter((l) => l.who).map((l) => l.who))];
   let k = 0;
   const render = (t) => t.split(/(\[\[.*?\]\])/).map((part, i) => {
     const m = part.match(/^\[\[(.*)\]\]$/);
     if (!m) return part;
-    const id = k++;
-    if (gaps && !open[id]) return <button key={i} className="gap" onClick={() => setOpen((o) => ({ ...o, [id]: true }))}>{"_".repeat(Math.min(14, Math.max(5, m[1].length / 2)))}</button>;
+    const id = "g" + k++;
+    if (mode === "gaps" && !open[id]) return <button key={i} className="gap" onClick={() => setOpen((o) => ({ ...o, [id]: true }))}>{"_".repeat(Math.min(14, Math.max(5, m[1].length / 2)))}</button>;
     return <mark key={i}>{m[1]}</mark>;
   });
   return <div className="dlg">
     <div className="bankhead"><h3>💬 {d.title}</h3>{onClose && <button className="x" onClick={onClose}>✕</button>}</div>
     <p className="muted small">{d.ru}</p>
-    <div className="filter dlgmodes">
-      <button className={!gaps ? "on" : ""} onClick={() => setGaps(false)}>Текст</button>
-      <button className={gaps ? "on" : ""} onClick={() => setGaps(true)}>Скрыть фразы</button>
-    </div>
-    <div className="dlglines">{d.lines.map((l, i) => l.note
-      ? <p key={i} className="dnote">{l.note}</p>
-      : <p key={i} className={"dline s" + (who.indexOf(l.who) % 3)}><b>{l.who}</b><span>{render(l.t)}</span></p>)}</div>
-    <p className="muted small">{gaps ? "Восстановите фразы по памяти, нажмите на пропуск, чтобы проверить." : "Прочитайте по ролям, затем «Скрыть фразы» и восстановите их, а в конце разыграйте сцену своими словами."}</p>
+    <div className="filter dlgmodes">{DMODES.map(([v, l]) => <button key={v} className={mode === v ? "on" : ""} onClick={() => setMode(v)}>{l}</button>)}</div>
+    <div className="dlglines">{d.lines.map((l, i) => {
+      if (l.note) return <p key={i} className="dnote">{mode === "ru" || mode === "tr" ? l.ru : l.note}</p>;
+      const showEn = mode !== "ru" || open["l" + i];
+      return <div key={i} className={"dline s" + (who.indexOf(l.who) % 3)}><b>{l.who}</b>
+        {mode === "ru" && !open["l" + i]
+          ? <button className="ruline" onClick={() => setOpen((o) => ({ ...o, ["l" + i]: true }))}>{l.ru}</button>
+          : <span>{showEn && render(l.t)}{(mode === "tr" || mode === "ru") && l.ru && <small className="tr">{l.ru}</small>}</span>}
+      </div>;
+    })}</div>
+    <p className="muted small">{DHINT[mode]}</p>
   </div>;
 }
 
