@@ -158,12 +158,46 @@ def parse_unit(block, fname):
     return u
 
 
+def parse_dialogues():
+    """content/speaking/dialogues_*.txt: '=== uid | English title | Русское' then 'Name: text' lines ([[phrase]] = highlight), '(stage note)'."""
+    out = {}
+    for f in sorted(glob.glob(str(ROOT / "content" / "speaking" / "dialogues_*.txt"))):
+        for block in re.split(r"^=== ", Path(f).read_text(encoding="utf-8"), flags=re.M)[1:]:
+            lines = [l.rstrip() for l in block.strip().split("\n") if l.strip()]
+            uid, title, ru = [x.strip() for x in lines[0].split("|")]
+            d = {"title": title, "ru": ru, "lines": []}
+            for l in lines[1:]:
+                if l.startswith("("):
+                    d["lines"].append({"note": l.strip("() ")}); continue
+                m = re.match(r"([^:]{1,24}):\s*(.+)", l)
+                if not m:
+                    errors.append(f"{uid}: bad dialogue line {l[:50]}"); continue
+                t = m.group(2)
+                if t.count("[[") != t.count("]]"):
+                    errors.append(f"{uid}: unbalanced [[ ]] in {t[:50]}")
+                if re.search(r"[А-Яа-яЁё]", t):
+                    errors.append(f"{uid}: Cyrillic in dialogue: {t[:50]}")
+                d["lines"].append({"who": m.group(1).strip(), "t": t})
+            if uid in out:
+                errors.append(f"duplicate dialogue {uid}")
+            out[uid] = d
+    return out
+
+
 def main():
     units = []
-    for f in sorted(glob.glob(str(ROOT / "content" / "speaking" / "*.txt"))):
+    for f in sorted(glob.glob(str(ROOT / "content" / "speaking" / "[0-9]*.txt"))):
         for block in re.split(r"^=== ", Path(f).read_text(encoding="utf-8"), flags=re.M):
             if block.strip():
                 units.append(parse_unit(block, f))
+    dlg = parse_dialogues()
+    for u in units:
+        if u["id"] in dlg:
+            u["dialogue"] = dlg.pop(u["id"])
+        else:
+            errors.append(f"{u['id']}: no example dialogue")
+    for k in dlg:
+        errors.append(f"dialogue for unknown unit {k}")
     ids = [u["id"] for u in units]
     if len(ids) != len(set(ids)):
         errors.append("duplicate unit ids")

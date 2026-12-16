@@ -280,3 +280,15 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 .speak.bigtext .phrase .en, .speak.bigtext .ladder .cur { font-size: 34px; }
 .speak.bigtext .phrase .ru.big, .speak.bigtext .situation, .speak.bigtext .bubble, .speak.bigtext .form, .speak.bigtext .opt, .speak.bigtext .hintline { font-size: 24px; }
 .speak.bigtext .task { font-size: 19px; }
+.dlg { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; margin: 14px 0; }
+.dlg .bankhead h3 { margin: 0; }
+.dlg > .muted { margin: 2px 0 8px; }
+.dlgmodes { margin: 6px 0 10px; }
+.dlglines { display: grid; gap: 8px; }
+.dline { display: grid; grid-template-columns: 92px 1fr; gap: 8px; margin: 0; line-height: 1.5; }
+.dline b { font-size: 12.5px; padding-top: 3px; }
+.dline.s0 b { color: var(--b2); } .dline.s1 b { color: var(--b1); } .dline.s2 b { color: var(--a2); }
+.dline mark { background: var(--amberbg); color: inherit; border-radius: 4px; padding: 0 3px; font-weight: 600; }
+.dnote { font-style: italic; color: var(--soft); margin: 0; font-size: 14px; }
+.gap { border: 0; border-bottom: 2px solid var(--amber); background: var(--amberbg); border-radius: 4px; padding: 0 4px; color: var(--soft); letter-spacing: 1px; font-size: 14px; }
+.speak.bigtext .dline { font-size: 22px; grid-template-columns: 150px 1fr; }

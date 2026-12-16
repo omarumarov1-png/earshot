@@ -1,0 +1,259 @@
+=== u25 | Negotiating a supply contract | Переговоры о контракте
+Supplier: So, for the annual contract, we're offering twenty-two dollars per unit.
+Buyer: Thank you. [[Our main priority is]] reliable delivery, but [[that's a bit beyond our budget.]]
+Supplier: What were you thinking?
+Buyer: Around eighteen.
+Supplier: Eighteen is too low for us. [[We might be able to]] do twenty.
+Buyer: [[If you could]] do nineteen, [[we could]] sign for two years instead of one.
+Supplier: Two years… That's interesting. [[Provided that]] you order at least five thousand units a year, nineteen works.
+Buyer: [[As long as]] delivery is included.
+Supplier: Delivery within the city, yes. Outside the city would be extra.
+Buyer: Hmm, that could be [[a deal-breaker for us]] — our second warehouse is outside the city.
+Supplier: OK, [[we could meet you halfway]]: free delivery to both warehouses, but payment within thirty days.
+Buyer: [[I think we're on the same page.]] [[So, do we have a deal?]]
+Supplier: We do. [[Let's put that in writing.]]
+
+=== u26 | A difficult client request | Сложная просьба клиента
+Client: We'd like to change the whole design before the launch on Monday.
+Manager: [[I'm afraid that might be a bit tricky.]] The launch is in three days.
+Client: But the current design [[isn't quite what we had in mind.]]
+Manager: I understand. [[I was wondering if]] we could change the main colours now and the rest after launch?
+Client: Hmm. Also, [[I think there might be a small mistake]] in the prices on page two.
+Manager: Thank you, we'll fix that today. [[Unfortunately]], a full redesign [[could be a challenge]] by Monday.
+Client: Could you work over the weekend?
+Manager: [[I'm not sure that'll be possible]] with the whole team, [[to be honest]]. But two designers could.
+Client: OK. Colours and prices by Monday, the rest next week?
+Manager: That sounds realistic. [[It's not ideal]], but it's the safest option.
+Client: Agreed.
+
+=== u27 | Feedback after a client pitch | Обратная связь после питча
+Lead: Hi Arsen, [[have you got a minute to chat about]] the pitch?
+Arsen: Sure. How do you think it went?
+Lead: Honestly, [[you did a great job on]] the opening. [[I was really impressed by]] the story about the farmer.
+Arsen: Thanks! I was nervous.
+Lead: It didn't show. [[What worked really well was]] how you connected it to their problem.
+Arsen: Was there anything I could do better?
+Lead: [[One thing you could work on is]] the numbers slide. It was a bit too busy.
+Arsen: [[Fair point, I'll work on that.]] [[Could you give me an example?]]
+Lead: Sure — five numbers on one slide. [[Next time, it might be worth]] showing just the top two.
+Arsen: [[Thanks, that's really helpful.]]
+Lead: [[I'm happy to go through it with you]] before the next pitch.
+
+=== u28 | Quarterly results presentation | Презентация итогов квартала
+Presenter: Good morning, everyone. [[Today I'd like to talk about]] our results for the third quarter. [[I'll start with]] sales, [[then]] costs, and finish with next steps.
+Presenter: [[As you can see]] on this chart, [[sales went up by]] eighteen percent.
+Presenter: [[The key point here is]] that most of the growth came from our new app.
+Director: Impressive. Which regions?
+Presenter: Mainly the south and west. [[That brings me to]] costs.
+Presenter: [[Moving on to]] costs, they rose slightly, mostly because of marketing.
+Presenter: [[What's really important is]] that each new customer now costs us less than last year.
+Presenter: [[To wrap up]], [[the main takeaway is]]: the app works, and we should invest more in it.
+Presenter: Thank you. [[I'm happy to take any questions.]]
+
+=== u29 | Q&A session | Вопросы после доклада
+Guest: Thanks for the talk. How long will it take to see results?
+Speaker: [[That's a great question.]] [[If I understand correctly, you're asking]] about results for small companies?
+Guest: Yes, exactly.
+Speaker: Usually about three months. [[Does that answer your question?]]
+Guest: Yes, thanks.
+Guest 2: What will the software cost us next year?
+Speaker: [[Thanks for asking that.]] [[I don't have the figures with me, but I'll find out]] and email you today.
+Guest 3: Why did your company leave the European market?
+Speaker: [[That's a bit outside the scope of today]], but [[could we take that offline]]? I'm happy to chat after the session.
+Guest 3: Sure.
+Speaker: Any more questions? [[Does that make sense]] to everyone? Great, thank you!
+
+=== u30 | Convincing your manager | Убеждаем руководителя
+Aida: [[I'd highly recommend]] that we try a project management tool.
+Boss: We already use email. Why change?
+Aida: [[The main advantage is]] that everything is in one place. [[On top of that]], we'll stop losing tasks.
+Boss: [[I know what you mean, but]] it'll take time to learn.
+Aida: [[I get that, but]] think about the time we lose now. [[Take]] the Kazmunai project, [[for instance]] — we missed two deadlines because of lost emails.
+Boss: Hmm, true. But it costs money.
+Aida: [[It's worth it in the long run.]] And there's a free trial for a month.
+Boss: A free month?
+Aida: Yes. [[Why not give it a try?]] [[What have you got to lose?]]
+Boss: OK, one month. [[Trust me, it's worth it]] — that's what you're saying?
+Aida: Exactly!
+
+=== u31 | Pushing back on a new task | Отказываемся от лишней задачи
+Director: Can you also prepare the board presentation by Friday?
+Kanat: [[I understand this is important.]] [[My plate's pretty full right now]], though. I'm finishing the audit report.
+Director: The board meeting can't move.
+Kanat: [[If I take this on, the audit report will slip.]] [[Which is the priority]]: the audit or the presentation?
+Director: Both are important.
+Kanat: [[I don't think that's realistic]] by Friday. [[What I can do is]] prepare the slides with the key numbers, and Dina could write the text.
+Director: Dina's quite new.
+Kanat: She's very good with presentations. I'd check everything before it goes to you.
+Director: OK, that works. Thanks for being honest.
+Kanat: No problem. I'd rather say it now than miss the deadline.
+
+=== u32 | Project kick-off | Старт проекта
+Head: OK, [[let's get the ball rolling.]] We need a new website by June.
+Vlad: Do we have a budget?
+Head: [[Just a ballpark figure]] for now — about thirty thousand.
+Vlad: [[Off the top of my head]], that's enough for design, but tight for development.
+Head: Noted. [[Let's loop in]] the developers this week.
+Vlad: I'll [[touch base]] with them tomorrow.
+Head: Great. And [[keep me in the loop]].
+Vlad: Sure. Oh, the SEO audit — sorry, [[it fell through the cracks]] last month.
+Head: [[It's on my radar]] too. Let's add it to the plan.
+Vlad: [[Are we on the same page]] about the June deadline?
+Head: Yes. [[Let's circle back to this]] on Friday. I think [[we can call it a day.]]
+
+=== u33 | Missed chances | Упущенные шансы
+Alma: Did you hear? The company is offering free MBA courses.
+Bek: What? [[If I'd known]], I [[would have]] applied!
+Alma: The deadline was yesterday.
+Bek: [[I wish I'd]] checked my email. [[I should have]] read the newsletter.
+Alma: [[If I were you, I'd]] ask HR. Maybe there's a second round.
+Bek: Good idea. [[What if]] they say no?
+Alma: [[Imagine if]] they say yes!
+Bek: True. [[If I had more time]], I'd study every evening.
+Alma: [[If money were no object]], what would you study?
+Bek: Probably design. [[I'd love to]] change careers [[one day]].
+Alma: [[Good thing]] you're starting now, then!
+
+=== u34 | Networking at an event | Нетворкинг на мероприятии
+Erlan: Hi, [[mind if I join you?]]
+Sophie: Not at all! I'm Sophie.
+Erlan: Erlan. [[Is this your first time at]] this conference?
+Sophie: Yes. And you?
+Erlan: My third. [[So, how do you know]] the organisers?
+Sophie: I used to work with one of them. I'm in renewable energy now.
+Erlan: [[That sounds fascinating.]] [[How did you get into that?]]
+Sophie: I was an engineer at an oil company, then I switched.
+Erlan: [[Funny you should say that]] — I'm an engineer too, in mining.
+Sophie: Small world!
+Erlan: [[Shall we connect on LinkedIn?]]
+Sophie: Sure. [[Here's my card]] as well.
+Erlan: Thanks. Well, [[I'll let you mingle]]. [[It's been great talking to you.]]
+Sophie: You too. [[Let's stay in touch!]]
+
+=== u35 | Choosing between two options | Выбираем из двух вариантов
+Head: Customers are leaving. What's going on?
+Analyst: [[The root of the problem is]] delivery time. It's five days now.
+Head: Options?
+Analyst: [[One option is]] opening a second warehouse. [[Alternatively, we could]] work with a delivery partner.
+Head: Pros and cons?
+Analyst: [[The upside]] of a warehouse [[is]] control. [[The downside is]] the cost — about half a million.
+Head: And the partner?
+Analyst: Cheaper and faster to start, but we lose some control. [[It's a trade-off.]]
+Head: [[Another way to look at it is]] — we test the partner first.
+Analyst: [[On balance, I think the best option is]] a partner for six months.
+Head: [[Let's go with]] that. [[Who's going to]] find the partner?
+Analyst: I'll handle it. [[Let's review it in]] three months.
+
+=== u36 | Friday catch-up | Пятничный созвон
+Boss: So, where are we with the client proposal?
+Asem: We've [[fallen behind]] a bit, but we'll [[catch up]] by Tuesday.
+Boss: What happened?
+Asem: The client [[called off]] Wednesday's meeting, so we had to [[put off]] the final decision.
+Boss: OK. Did the team [[come up with]] a new idea for the design?
+Asem: Yes, Marat [[came up with]] two options. I'll [[go over]] them with you on Monday.
+Boss: Great. Who's [[filling in for]] Dana while she's on holiday?
+Asem: I am. I'll [[deal with]] her clients.
+Boss: Perfect. And the invoice?
+Asem: I'll [[follow up on]] it this afternoon.
+Boss: Excellent. Let's [[wrap up]] then. Have a good weekend!
+
+=== u53 | Chairing the monthly meeting | Ведём ежемесячное совещание
+Chair: Right, [[shall we get started?]] [[Thanks for coming.]] [[The aim of today's meeting is]] to agree on the autumn campaign.
+Chair: [[We've got three items on the agenda]]: budget, timeline, and the event. [[Let's start with]] the budget. [[Anna, would you like to start?]]
+Anna: Sure. We have forty thousand, which is ten percent less than last year.
+Tom: And we also need new laptops, the old ones are so slow, and—
+Chair: Good point, Tom, but [[can we park that for now?]] [[Let's move on to item two]], the timeline. [[What's your view on this]], Mark?
+Mark: Launch on the first of September.
+Chair: Great. [[We're running short of time]], so [[let's keep this brief.]] Item three — the event?
+Anna: We'll decide by next week.
+Chair: OK, [[let's wrap up there.]] [[So, to confirm the action points]]: Anna finalises the budget, Mark the timeline. [[I'll send round the minutes]] today.
+
+=== u54 | Calming a team argument | Успокаиваем спор в команде
+Dana: I'm tired of fixing Ruslan's mistakes!
+Ruslan: My mistakes? You never tell me what you need!
+Lead: OK, [[let's take a step back.]] [[I can see you're both frustrated.]]
+Dana: I just want the reports to be correct.
+Lead: [[I understand why you're upset.]] Ruslan, [[from your point of view]], what's the problem?
+Ruslan: [[I feel that]] I get the instructions too late.
+Dana: [[That came out wrong]] — I didn't mean it was all your fault.
+Ruslan: [[Fair enough]]. I could ask more questions too.
+Lead: [[You both want]] good reports. [[Let's focus on the solution.]] [[What would work for you]]?
+Dana: A short call every Monday.
+Ruslan: That works for me.
+Lead: Great. Let's try it for a month.
+
+=== u55 | Handing over a task | Передаём задачу
+Manager: Aliya, [[would you be up for]] organising the client workshop?
+Aliya: Me? I've never done one.
+Manager: [[You'd be great at this because]] you know the client better than anyone. [[The reason I'm asking you is]] your presentation skills.
+Aliya: OK, I'll try. What's the deadline?
+Manager: [[Could you have]] the plan [[ready by]] next Wednesday?
+Aliya: Yes, that's fine.
+Manager: [[No rush]] with the details, [[but ideally]] the venue by Friday.
+Aliya: What if I get stuck with the budget?
+Manager: [[Let me know if you get stuck.]] [[I'm here if you need anything.]]
+Aliya: Thanks.
+Manager: [[Let's check in on]] Monday. And [[keep me posted]] about the venue.
+
+=== u56 | Explaining the sales chart | Объясняем график продаж
+Analyst: Let me talk you through this chart. In January and February, sales [[remained stable]] at around forty thousand.
+Analyst: In March, they [[rose sharply]], and they [[peaked at]] seventy thousand in April.
+Director: Why the jump?
+Analyst: [[This was mainly because of]] the spring campaign.
+Analyst: After that, sales [[declined gradually]] and [[levelled off]] in summer.
+Director: And September?
+Analyst: They [[fell dramatically]] — by thirty percent. [[This was due to]] a problem with our website.
+Director: Is it fixed?
+Analyst: Yes. [[We expect]] sales [[to]] recover by November. [[If the trend continues]], we'll beat last year's total.
+
+=== u57 | Pitch at a startup event | Питч на стартап-мероприятии
+Investor: Hi! So, what's your startup?
+Founder: [[Have you ever]] thrown away food because it went bad?
+Investor: Every week, probably.
+Founder: [[Here's the problem]]: restaurants throw away tonnes of food every day. [[In a nutshell, we help]] restaurants sell leftover food at half price through our app.
+Investor: Others do that.
+Founder: True, but [[unlike other]] apps, we also pick up food for charities. [[This means]] restaurants save money and help people.
+Investor: Any traction?
+Founder: [[In just six months]], we've signed eighty restaurants and saved twelve tonnes of food.
+Investor: Impressive.
+Founder: Thanks! [[I'd love to tell you more.]] [[Could we set up a call]] next week?
+Investor: Sure. [[Send me some details]] first.
+
+=== u58 | Owning a big mistake | Признаём крупную ошибку
+Client: Your team sent our salary data to the wrong company!
+Manager: You're absolutely right, and [[I take full responsibility.]] [[I sincerely apologise.]]
+Client: How could this happen?
+Manager: [[What happened was]] a wrong email address was saved in the system. [[It was a mistake on our side.]]
+Client: This is very serious.
+Manager: I know. [[This shouldn't have happened.]] [[We've already]] contacted the other company, and they've deleted the file. We have it in writing.
+Client: And what now?
+Manager: [[Here's what we're doing to fix it]]: all your data now goes through a secure portal, not email.
+Client: And how do I know it won't happen again?
+Manager: [[To make sure it doesn't happen again]], [[we've changed our process]]. [[From now on]], two people check every file before it's sent.
+Client: OK. I appreciate your honesty.
+
+=== u59 | Debate club | Дебатный клуб
+Host: Today's motion: "Remote work is better than office work". Aidar, you're against.
+Aidar: Thank you. [[Granted]], remote work saves time on travel. [[Even so]], we lose something important: team spirit.
+Kate: [[That may be true, but]] studies show remote workers are more productive.
+Aidar: [[I take your point, but]] productivity isn't everything. [[Look at]] young employees — they learn by watching colleagues.
+Kate: So you're saying juniors can't learn online?
+Aidar: [[That's not quite what I said.]] I'm saying they learn faster in person.
+Kate: [[Admittedly]], mentoring is harder online. But video calls exist.
+Aidar: [[The thing is]], nobody has a quick coffee chat on Zoom.
+Kate: [[With respect, that's not the point]] — we're talking about results.
+Aidar: [[At the end of the day]], results come from people, and people need each other.
+Host: Great arguments from both sides!
+
+=== u60 | The mystery of the missing cake | Загадка пропавшего торта
+Gulya: The birthday cake for Pavel was here an hour ago. Now it's gone!
+Sanzhar: Someone [[must have]] put it in the fridge.
+Gulya: I checked. [[It can't be]] there.
+Sanzhar: Then maybe the cleaners took it? [[They could have]] thought it was old.
+Gulya: [[There's no way]] they threw away a whole cake.
+Sanzhar: Look — crumbs on Max's desk! [[It looks like]] Max found it.
+Gulya: Max is on holiday! [[He can't have]] eaten it.
+Sanzhar: Hmm. Pavel left early today… [[Judging by]] the empty plate in the kitchen, [[I'd say]] Pavel found his own cake.
+Gulya: Oh no! He [[must be]] so confused.
+Sanzhar: [[Chances are]] he thinks it was a present. [[I bet]] he shared it with his team.
+Gulya: Well, [[it's probably]] for the best. Happy birthday, Pavel!

@@ -1,0 +1,261 @@
+# Example dialogues. === unit id | English title | Русское название ; lines "Name: text"; [[key phrase]] is highlighted.
+=== u01 | Monday at the coffee machine | Понедельник у кофемашины
+Kate: Morning, Dan! [[How's it going?]]
+Dan: [[Not bad, thanks. How about you?]]
+Kate: [[Bit tired, actually.]] I didn't sleep much.
+Dan: Oh no. [[Busy weekend?]]
+Kate: Yeah, my sister visited. Hey, is that Sam? [[Long time no see!]]
+Sam: Kate! Dan! [[It's been ages!]] [[How have you been?]]
+Kate: [[Pretty good.]] We missed you! How was the business trip?
+Sam: Long, but good. [[Good to see you again.]]
+Dan: Let's catch up at lunch. I have to run to a call now. [[Catch you later!]]
+Sam: [[Take care!]]
+
+=== u02 | Meeting at a conference | Знакомство на конференции
+Emma: Hi, I don't think we've met. I'm Emma.
+Ruslan: Hi Emma, I'm Ruslan. Nice to meet you.
+Emma: Nice to meet you too. [[So, what do you do?]]
+Ruslan: [[I work in]] logistics. [[I'm responsible for]] our warehouses in Central Asia.
+Emma: Oh, interesting! [[Where are you based?]]
+Ruslan: [[I'm based in]] Almaty, but [[I grew up in]] Taraz.
+Emma: [[How long have you been]] with the company?
+Ruslan: [[About four years now.]] [[What about you?]]
+Emma: [[I'm a]] designer. [[I work for a small company]] in Berlin. [[I've just started]], actually.
+Ruslan: Congratulations! How do you like it?
+Emma: [[The best part is]] the team. They're great.
+
+=== u03 | A busy day in the office | Суматошный день в офисе
+Lena: Hi Mark, [[do you have a minute?]]
+Mark: [[Sure]], what's up?
+Lena: [[Could you send me]] the sales file, [[please]]? I need it for the report.
+Mark: [[No problem.]] I'll send it now.
+Lena: Thanks. Oh, and [[can I borrow]] your charger? My laptop's dying.
+Mark: [[Of course]], [[go ahead.]]
+Lena: [[Would you mind]] closing the window? It's a bit cold.
+Mark: [[Not at all.]] There you go.
+Lena: And one more thing — [[is it OK if I]] leave at four today? I have a dentist appointment.
+Mark: That's fine, just tell the team.
+Lena: Thanks a lot, you're a star!
+
+=== u04 | Lunch at a café | Обед в кафе
+Waiter: Hi there! [[What can I get you?]]
+Aidana: Hi! [[What do you recommend?]]
+Waiter: The chicken wrap is really popular.
+Aidana: [[Is it spicy?]]
+Waiter: Just a little.
+Aidana: OK, [[I'll have]] the chicken wrap, [[without onions]], please. [[And can I get]] a lemonade?
+Waiter: Sure. [[For here or to take away?]]
+Aidana: [[For here, please.]]
+Waiter: [[Anything else?]]
+Aidana: [[No, that's everything, thanks.]] [[Can I pay by card?]]
+Waiter: Of course. That's eleven fifty.
+
+=== u05 | Friday plans | Планы на пятницу
+Nick: Hey, a few of us are going to that new pizza place on Friday. [[Do you want to come?]]
+Zarina: [[Sounds good!]] What time?
+Nick: Around seven. Then maybe karaoke after.
+Zarina: Hmm, [[I'm not sure about]] karaoke. [[Let me think about it.]]
+Nick: No pressure! Pizza at seven, then [[we'll see.]]
+Zarina: [[That works for me.]] Should we book a table?
+Nick: Good idea. Inside or outside?
+Zarina: [[I don't mind]]. [[Either is fine.]]
+Nick: And are you coming to Mike's barbecue on Sunday?
+Zarina: [[I'd love to, but I can't]]. My parents are visiting. [[Maybe next time.]]
+
+=== u06 | Booking a meeting | Назначаем встречу
+Olga: Hi Peter, we need to talk about the new website. [[Are you free on]] Tuesday?
+Peter: Tuesday's difficult, sorry. [[What does your week look like?]]
+Olga: [[How about]] Wednesday afternoon?
+Peter: [[Does three o'clock work for you?]]
+Olga: [[Perfect.]] Online or in the office?
+Peter: In the office. [[Let's say]] meeting room two.
+Olga: [[Great, it's in my calendar.]]
+Peter: Oh wait, I've just remembered — I have a training at three. [[Could we make it]] four?
+Olga: [[No problem.]] Four it is.
+Peter: Thanks. [[See you then!]]
+
+=== u07 | A confusing phone call | Сложный телефонный звонок
+Agent: Hello, Speedy Courier, Dave speaking. Your parcel will arrive on the fifteenth between two and four.
+Asel: [[Sorry, I didn't catch that.]] [[Could you say that again?]]
+Agent: The fifteenth, between two and four.
+Asel: [[Did you say]] the fifteenth or the fiftieth? Oh — sorry, there's no fiftieth!
+Agent: Ha, yes. One-five. And please leave a safe place note.
+Asel: [[What do you mean by]] "safe place note"?
+Agent: A note on your door saying where we can leave the parcel.
+Asel: I see. [[Could you speak a bit more slowly?]] What should the note say?
+Agent: Just "Please leave the parcel with the neighbour at number 12", for example.
+Asel: [[Just to check]] — so I write where to leave it, and you leave it there?
+Agent: Exactly!
+Asel: Great, thanks for your help.
+
+=== u08 | Oops! | Упс!
+Jamal: Hi Sara. [[Sorry I'm late]] — the metro was stuck.
+Sara: [[No worries]], we've just started.
+Jamal: Oh, and [[I'm so sorry]] about yesterday. I sent you the wrong file.
+Sara: [[Don't worry about it.]] The new one was perfect.
+Jamal: [[Thanks for]] your patience.
+Sara: Oh! [[Sorry]] — I just spilt my tea on your notes.
+Jamal: [[It's fine, really.]] [[No harm done.]] I have a copy.
+Sara: Phew. Thanks [[so much]] for helping me with the presentation, by the way.
+Jamal: [[Any time!]]
+Sara: [[I really appreciate it.]]
+Jamal: [[My pleasure.]]
+
+=== u09 | Calling a supplier | Звоним поставщику
+Reception: Good morning, Blue Paper Ltd. How can I help?
+Timur: [[Hi, this is]] Timur [[from]] Nova Print. [[Could I speak to]] Ms Clark, please?
+Reception: [[Hold on a second]]… [[I'm afraid she's in a meeting.]] [[Can I take a message?]]
+Timur: Yes, please. [[I'm calling about]] our last order. Some boxes were missing.
+Reception: I'm sorry to hear that. What's your number?
+Timur: [[My number is]] 0701 234 5678.
+Reception: Let me read that back: 0701 234 5678.
+Timur: That's right. [[Could you ask her to call me back]] today?
+Reception: Of course, I'll pass that on.
+Timur: Thanks a lot. Bye!
+
+=== u10 | Back at the shop | Снова в магазине
+Assistant: Hi there, can I help you with anything?
+Dina: Hi! [[I'd like to return]] this jacket.
+Assistant: Sure. Is there a problem?
+Dina: [[It's the wrong size.]] It's too tight.
+Assistant: Would you like [[a refund]] or [[an exchange]]?
+Dina: [[Can I exchange it?]] [[Have you got this in a large?]]
+Assistant: Let me check… Yes, here you go.
+Dina: [[Can I try it on?]]
+Assistant: Of course, the changing rooms are over there.
+Dina: …Perfect, it fits! Oh, and [[is this on sale]] too? The scarf?
+Assistant: Yes, it's twenty percent off.
+Dina: Great, I'll take it. [[How much is it?]]
+
+=== u11 | A visitor on the wrong floor | Гость не на том этаже
+Visitor: [[Excuse me]], I'm looking for the marketing department.
+Aliya: Oh, it's not on this floor. It's on the fifth floor.
+Visitor: [[How do I get there?]]
+Aliya: Take the lift — [[it's just down the corridor, on your left]].
+Visitor: Great. And when I get out of the lift?
+Aliya: [[Turn right]] and [[go straight on]]. Marketing is [[the second door on your left]], [[next to]] the kitchen.
+Visitor: [[Is there a toilet]] on that floor?
+Aliya: Yes, [[it's opposite]] the lift.
+Visitor: And one more question — [[is it far]] to the metro from here?
+Aliya: No, [[it's a five-minute walk]]. [[It's just around the corner.]]
+Visitor: Thank you so much!
+
+=== u12 | Monday morning catch-up | Понедельничный обмен новостями
+Max: Hi Aruzhan! [[How was your weekend?]]
+Aruzhan: [[It was great, thanks!]] [[How was yours?]]
+Max: [[Pretty quiet, actually.]] [[I just stayed in and relaxed.]] [[What did you get up to?]]
+Aruzhan: [[We went to]] Charyn Canyon on Saturday.
+Max: Wow! [[Who did you go with?]]
+Aruzhan: With some friends from university. We had a picnic and walked for hours.
+Max: Lucky you! Was it hot?
+Aruzhan: Very! But [[the best part was]] the sunset.
+Max: Sounds amazing. [[Did you do anything]] on Sunday?
+Aruzhan: [[Nothing much.]] I watched a film and went to bed early. I was so tired!
+
+=== u37 | A new flatmate | Новый сосед
+Sam: So, tell me about yourself. [[Are you into]] sport?
+Dana: Not really. Sport [[isn't really my thing]]. [[I'm really into]] music, though.
+Sam: Cool! [[What kind of]] music do you like?
+Dana: Mostly indie and jazz. [[I'm a big fan of]] Norah Jones.
+Sam: [[I quite like]] jazz too. What about food? [[Do you like]] cooking?
+Dana: [[I love]] cooking, especially Asian food.
+Sam: Great! [[I can't stand]] cooking, but I love eating!
+Dana: Ha, perfect match. [[Do you like]] spicy food?
+Sam: [[It's OK]]. Not too spicy, please.
+Dana: Deal. And early mornings?
+Sam: [[I can't stand]] them!
+Dana: [[Me neither!]]
+
+=== u38 | Talking about home | Разговор о доме
+Liam: [[Where are you from originally]], Saule?
+Saule: [[I'm from a small town near]] Kostanay, in the north.
+Liam: [[What's it like?]]
+Saule: [[It's quite small]] and very cold in winter, but [[it's a nice place to live.]]
+Liam: [[Have you got any brothers or sisters?]]
+Saule: [[I've got two brothers.]] [[I'm the oldest.]]
+Liam: Do they still live there?
+Saule: My youngest brother does — [[he's still at school]]. The other one works in Astana.
+Liam: [[Are you close?]]
+Saule: Yes, [[we're really close]]. We talk every day.
+Liam: That's lovely. [[Do you miss]] your hometown?
+Saule: Sometimes. [[I miss]] my mum's cooking most of all!
+
+=== u39 | Hotel reception | Ресепшен отеля
+Receptionist: Good evening. Welcome to the Grand Hotel.
+Arman: Hi, [[I have a reservation under]] Seitkali, for two nights.
+Receptionist: Let me check… Yes. Could I see your passport, please?
+Arman: [[Here's my passport.]] [[What time is breakfast?]]
+Receptionist: From seven to ten thirty, on the first floor.
+Arman: Great. [[What's the Wi-Fi password?]]
+Receptionist: It's on your key card. Room 512.
+Arman: Thanks. Oh, and [[could you call me a taxi]] for six tomorrow morning?
+Receptionist: Of course.
+(later, on the phone)
+Arman: Hi, this is room 512. [[The air conditioning isn't working]], and [[could I have an extra towel?]]
+Receptionist: I'm so sorry. I'll send someone up right away.
+
+=== u40 | Calling in sick | Звоним начальнику — заболел
+Aigerim: Hi Paul, it's Aigerim. [[I don't feel very well]] today.
+Paul: Oh no. What's wrong?
+Aigerim: [[I've got a temperature]] and [[a sore throat]]. [[I think I'm coming down with something.]]
+Paul: [[That sounds awful.]] Stay at home.
+Aigerim: Thanks. [[I need to take the day off]]. I'll check my email if I feel better.
+Paul: Don't worry about email. Just rest.
+Aigerim: Can someone take my two o'clock meeting?
+Paul: I'll ask Tom. [[Get well soon!]]
+Aigerim: Thanks, Paul.
+Paul: [[Take care of yourself]], and let me know how you are tomorrow.
+
+=== u41 | At the airport | В аэропорту
+Agent: Good morning. Where are you flying today?
+Bakyt: To Istanbul.
+Agent: Passport, please. Any bags to check in?
+Bakyt: Just one. [[Could I have an aisle seat, please?]]
+Agent: Sure. Seat 14C.
+Bakyt: Thanks. [[Is the flight running on time?]]
+Agent: I'm afraid [[it's been delayed]] by forty minutes.
+Bakyt: Oh no. I have a connection in Istanbul. [[How long does it take]] to change planes there?
+Agent: You'll have about an hour. That should be fine.
+Bakyt: OK. And [[where do I]] go now?
+Agent: Gate 23. Go through security and turn left.
+Bakyt: Great, thank you!
+
+=== u42 | Weekend hobbies | Хобби на выходных
+Anya: [[What do you do for fun]], Ben?
+Ben: [[In my free time I]] climb. I go to a climbing wall [[twice a week.]]
+Anya: Wow! [[How did you get into that?]]
+Ben: A friend took me once, and I loved it. [[I've been doing it for]] three years now.
+Anya: [[Is it hard to learn?]]
+Ben: Not really. [[It keeps me fit]], and [[it's a great way to meet people.]]
+Anya: Cool. I've [[just started]] pottery classes.
+Ben: Pottery! That's so cool. [[How often]] do you go?
+Anya: Once a week, on Thursdays. [[It helps me relax]] after work.
+Ben: Can you make me a mug?
+Anya: Maybe in a year!
+
+=== u43 | Who's who at the party | Кто есть кто на вечеринке
+Rita: See the woman by the window? [[She's tall with short dark hair.]]
+Omar: The one [[wearing a green dress]]?
+Rita: Yes. That's my new boss.
+Omar: Oh! [[What's she like?]]
+Rita: [[She's really friendly]] and very [[easy-going]].
+Omar: And the guy next to her? [[He's in his fifties]], with glasses?
+Rita: That's her husband. [[He's quite shy.]]
+Omar: By the way, what's that thing in your hand?
+Rita: Oh, [[it's a kind of]] speaker. [[It's used for]] music. [[It's about this big]], but very loud!
+Omar: Ha! [[It looks like]] a can of cola.
+Rita: Everyone says that!
+
+=== u44 | Birthday invitation | Приглашение на день рождения
+Alina: Hey Tom! [[We're having a party on Saturday.]] It's my birthday. [[Can you come?]]
+Tom: Happy early birthday! [[I'd love to!]] [[What time?]]
+Alina: [[It starts at eight.]] [[It's at my place.]]
+Tom: Great. [[What should I bring?]]
+Alina: [[Just bring yourself!]] [[It's a casual thing.]]
+Tom: [[Can I bring a friend?]] My cousin is visiting.
+Alina: Of course! The more the merrier.
+Tom: [[Is there a dress code?]]
+Alina: No, just come as you are.
+Tom: Perfect. [[Count me in!]]
+Alina: And Zhenya? [[Do you fancy coming]] too?
+Zhenya: [[Thanks so much, but I can't make it]] — I'm away that weekend. Have a great time!

@@ -192,7 +192,7 @@ export function SpeakRun({ sp, uid, go }) {
     const steps = keys.map((k) => { const [u, i] = k.split(":"); const un = sp.units.find((x) => x.id === u); return un && un.steps[+i] && { ...un.steps[+i], _key: k }; }).filter(Boolean);
     return { id: "hard", title: "Трудные фразы", ru: "Повторяем то, что не получилось", level: "B1", bank: [], steps };
   }, [uid]);
-  const [i, setI] = useState(hardMode ? 0 : -1), [res, setRes] = useState([]), [cur, setCur] = useState(null), [book, setBook] = useState(false);
+  const [i, setI] = useState(hardMode ? 0 : -1), [res, setRes] = useState([]), [cur, setCur] = useState(null), [book, setBook] = useState(false), [dlg, setDlg] = useState(false);
   useEffect(() => { window.scrollTo(0, 0); setCur(null); }, [i]);
   if (!unit) return <div className="screen"><p>Урок не найден.</p></div>;
   const n = unit.steps.length;
@@ -214,15 +214,18 @@ export function SpeakRun({ sp, uid, go }) {
       <button className="x" onClick={() => go("speak")} aria-label="Закрыть">✕</button>
       <div className="bar"><i style={{ width: (Math.max(0, i) / n) * 100 + "%" }} /></div>
       <button className="chip" onClick={() => setSp("big", !(st.spSet && st.spSet.big))} title="Крупный шрифт для проектора">Aa</button>
-      {unit.bank.length > 0 && <button className="chip" onClick={() => setBook(!book)}>📖</button>}
+      {unit.dialogue && <button className="chip" onClick={() => { setDlg(!dlg); setBook(false); }} title="Пример диалога">💬</button>}
+      {unit.bank.length > 0 && <button className="chip" onClick={() => { setBook(!book); setDlg(false); }} title="Фразы урока">📖</button>}
     </div>
+    {dlg && <Dialogue d={unit.dialogue} onClose={() => setDlg(false)} />}
     {book && <Bank unit={unit} onClose={() => setBook(false)} />}
     {i === -1 && <div className="intro">
       <span className={"lvl " + unit.level}>{unit.level}</span>
       <h1 className="h1">{unit.title}</h1><p className="lead">{unit.ru}</p>
       <p>{unit.intro}</p>
+      <Dialogue d={unit.dialogue} />
       <Bank unit={unit} />
-      <p className="muted small">Сначала проговорите фразы урока: учитель читает, класс повторяет хором.</p>
+      <p className="muted small">Порядок: прочитайте диалог по ролям → проговорите фразы урока хором → задания.</p>
       <button className="cta" onClick={() => setI(0)}><b>Начать · {n} заданий</b><span>{[...new Set(unit.steps.map((x) => KIND_RU[x.k][0]))].join(" · ")}</span></button>
     </div>}
     {s && <div className="stepcard" key={i}>
@@ -232,6 +235,34 @@ export function SpeakRun({ sp, uid, go }) {
       {!cur && <button className="link skip" onClick={() => next("no")}>пропустить задание</button>}
     </div>}
     {i >= n && <Done unit={unit} res={res} go={go} sp={sp} hardMode={hardMode} />}
+  </div>;
+}
+
+// example dialogue: key phrases highlighted; "gaps" mode hides them for recall (tap a gap to reveal it)
+function Dialogue({ d, onClose }) {
+  const [gaps, setGaps] = useState(false), [open, setOpen] = useState({});
+  useEffect(() => setOpen({}), [gaps]);
+  if (!d) return null;
+  const who = [...new Set(d.lines.filter((l) => l.who).map((l) => l.who))];
+  let k = 0;
+  const render = (t) => t.split(/(\[\[.*?\]\])/).map((part, i) => {
+    const m = part.match(/^\[\[(.*)\]\]$/);
+    if (!m) return part;
+    const id = k++;
+    if (gaps && !open[id]) return <button key={i} className="gap" onClick={() => setOpen((o) => ({ ...o, [id]: true }))}>{"_".repeat(Math.min(14, Math.max(5, m[1].length / 2)))}</button>;
+    return <mark key={i}>{m[1]}</mark>;
+  });
+  return <div className="dlg">
+    <div className="bankhead"><h3>💬 {d.title}</h3>{onClose && <button className="x" onClick={onClose}>✕</button>}</div>
+    <p className="muted small">{d.ru}</p>
+    <div className="filter dlgmodes">
+      <button className={!gaps ? "on" : ""} onClick={() => setGaps(false)}>Текст</button>
+      <button className={gaps ? "on" : ""} onClick={() => setGaps(true)}>Скрыть фразы</button>
+    </div>
+    <div className="dlglines">{d.lines.map((l, i) => l.note
+      ? <p key={i} className="dnote">{l.note}</p>
+      : <p key={i} className={"dline s" + (who.indexOf(l.who) % 3)}><b>{l.who}</b><span>{render(l.t)}</span></p>)}</div>
+    <p className="muted small">{gaps ? "Восстановите фразы по памяти, нажмите на пропуск, чтобы проверить." : "Прочитайте по ролям, затем «Скрыть фразы» и восстановите их, а в конце разыграйте сцену своими словами."}</p>
   </div>;
 }
 
