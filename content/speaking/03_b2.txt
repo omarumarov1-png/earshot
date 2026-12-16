@@ -1,0 +1,493 @@
+=== u25
+level: B2
+title: Meet me halfway
+ru: Переговоры
+voice: m-uk
+other: f-us
+intro: Переговоры — это язык условий и уступок. Тренируем: предложить, торговаться, уступить и закрыть сделку.
+
+bank: Позиция = Our main priority is… ; What we're looking for is… ; We'd need… to make this work.
+bank: Условие = If you could…, we could… ; Provided that… ; As long as…
+bank: Уступка = We could meet you halfway. ; We might be able to… ; I'm willing to… if…
+bank: Отказ = I'm afraid that's not something we can do. ; That's a bit beyond our budget. ; That's a deal-breaker for us.
+bank: Закрыть = So, do we have a deal? ; I think we're on the same page. ; Let's put that in writing.
+--
+echo: We could meet you halfway on the price. | Мы могли бы пойти вам навстречу по цене.
+echo: That's a bit beyond our budget, I'm afraid. | Боюсь, это немного выше нашего бюджета.
+chain: If you could / commit to a two-year contract, / we could lower the price. | Если вы подпишетесь на два года, мы могли бы снизить цену.
+chain: As long as / delivery is included, / we have a deal. | При условии, что доставка включена, — договорились.
+say: Наш главный приоритет — качество. => Our main priority is quality. ; What we're looking for, above all, is quality.
+say: Для нас это неприемлемо. => That's a deal-breaker for us. ; I'm afraid that's not something we can accept.
+say: Мы готовы на это, если... => We're willing to do that if… ; We could do that, provided that…
+say: Давайте зафиксируем это письменно. => Let's put that in writing. ; Let's get that down in writing.
+reply: [f-us] The best we can do is fifteen thousand. => That's a bit beyond our budget. Could you meet us halfway? ; If you could do twelve, we'd sign today. ~ Поторгуйтесь
+reply: [m-au] We'd need payment within fourteen days. => Could we make it thirty days? ; I'm afraid fourteen days is tricky for us. ~ Возразите по срокам оплаты
+reply: [f-uk] So, do we have a deal? => I think we do. ; Yes, as long as delivery is included. ; Almost — there's just one more thing. ~ Закройте или поставьте условие
+up(diplomatic): No. Too expensive. => I'm afraid that's a bit beyond our budget. ; That's more than we were expecting to pay. ~ Дипломатично
+up(diplomatic): You must give us a discount. => Would you be able to offer a discount? ; Is there any flexibility on the price? ~ Дипломатично
+tf(conditional): Lower the price and we sign. => If you lower the price, we'll sign. ; If you could lower the price, we'd sign today.
+pick: Поставщик просит на 20% больше, чем вы готовы платить => *I appreciate the quality, but that's beyond our budget. Is there any flexibility? | That's a joke, right? (агрессивно) | OK, fine, whatever you want. (сдались сразу)
+blitz: [f-us] What's your main priority in this deal? => Our main priority is… ; What we're really looking for is… ; Above all, we need…
+role: Price negotiation | Переговоры о цене
+A [f-us]: So, for five hundred units, the price is twenty dollars each.
+B: I'm afraid that's a bit beyond our budget. We were thinking more like sixteen. ; That's more than we expected. Is there any flexibility? ~ Дорого — назовите 16
+A: Sixteen is too low for us. We could do eighteen.
+B: What if we ordered a thousand units? Could you do seventeen? ; If we doubled the order, could you meet us at seventeen? ~ Предложите удвоить заказ за 17
+A: For a thousand units, seventeen works.
+B: Great. As long as delivery is included, we have a deal. ; Perfect. Provided delivery is included, it's a deal. ~ Условие: доставка включена
+A: Delivery is included. Let's put it in writing.
+end
+talk: 90 | Договоритесь с арендодателем о снижении аренды: аргументы, условие, уступка => our main priority ; if you could ; we'd be willing to ; meet halfway ; do we have a deal
+
+=== u26
+level: B2
+title: That might be a bit tricky
+ru: Дипломатичный язык
+voice: f-uk
+other: m-us
+intro: Англичане смягчают почти всё. «Не получится» = «That might be a bit tricky». Учимся говорить неприятное красиво.
+
+bank: Смягчить = a bit ; slightly ; not entirely ; quite
+bank: Вместо «нет» = That might be a bit tricky. ; I'm not sure that'll be possible. ; That could be a challenge.
+bank: Вместо «вы ошиблись» = I think there might be a small mistake. ; I'm not sure that's quite right.
+bank: Вместо «плохо» = It's not quite what we had in mind. ; It's not ideal. ; There's room for improvement.
+bank: Смягчающие начала = I'm afraid… ; Unfortunately… ; To be honest… ; I was wondering if…
+--
+echo: I'm afraid that might be a bit tricky. | Боюсь, это может быть сложновато.
+echo: It's not quite what we had in mind. | Это не совсем то, что мы задумывали.
+chain: I think / there might be / a small mistake in the figures. | Мне кажется, в цифрах небольшая ошибка.
+chain: I was wondering / if we could possibly / push the deadline back. | Я хотел спросить, нельзя ли немного отодвинуть срок.
+say: Это не идеально. => It's not ideal. ; That's not ideal.
+say: Есть куда расти. => There's room for improvement. ; There's still some room for improvement.
+say: Я не совсем уверена, что это правильно. => I'm not sure that's quite right. ; I'm not entirely sure that's right.
+say: К сожалению, мы немного не успеваем. => Unfortunately, we're running slightly behind. ; I'm afraid we're a bit behind schedule.
+reply: [m-us] Can you finish this by tomorrow morning? => That might be a bit tricky. Could we say tomorrow afternoon? ; I'm not sure that'll be possible, to be honest. ~ Дипломатично откажите
+reply: [f-au] What do you think of the new logo? => It's not quite what I expected, to be honest. ; There's some room for improvement. ~ Мягко раскритикуйте
+reply: [m-uk] I've calculated the total as nine thousand. => I think there might be a small mistake. I got eight thousand. ; I'm not sure that's quite right. ~ Укажите на ошибку мягко
+up(diplomatic): This report is bad. => The report isn't quite there yet. ; There's some room for improvement in the report. ~ Дипломатично
+up(diplomatic): You are late again. => I noticed you've been a bit late recently. Is everything OK? ~ Дипломатично
+up(diplomatic): We can't do it. => Unfortunately, that might not be possible. ; I'm afraid that could be a challenge. ~ Дипломатично
+tf(soften): It's expensive. => It's a bit on the expensive side. ; It's slightly more than we expected.
+pick: Клиент прислал дизайн, который вам не нравится => *Thanks for this. It's a great start, but I'm not sure it's quite what we had in mind. | This design is ugly. (оскорбительно) | Perfect! (нечестно — проблема останется)
+blitz: [m-us] Can you lend me your car for a month? => That might be a bit tricky… ; I'm afraid that's not really possible. ; Hmm, I'm not sure about that.
+role: Difficult request | Трудная просьба
+A [m-us]: We need the whole website translated by Friday. Is that OK?
+B: I'm afraid that might be a bit tricky. It's over a hundred pages. ; That could be a challenge, to be honest. It's a lot of pages. ~ Дипломатично: сложно, много страниц
+A: Hmm. What could you do by Friday?
+B: We could probably do the main pages by Friday and the rest next week. ; I think we could manage the key pages, and finish the rest by Wednesday. ~ Предложите частично
+A: OK, that's not ideal, but it works.
+B: Great. I'll send you a plan this afternoon. ; Thanks for understanding. I'll send a schedule today. ~ Поблагодарите, пообещайте план
+end
+talk: 60 | Скажите другу, что его бизнес-идея пока сырая — честно, но очень дипломатично => I'm not sure ; it might be worth ; room for improvement ; to be honest ; I really like
+
+=== u27
+level: B2
+title: Can I give you some feedback?
+ru: Обратная связь
+voice: m-us
+other: f-uk
+intro: Хвалить конкретно, критиковать конструктивно, принимать критику спокойно. Модели SBI и «похвала — рост — поддержка».
+
+bank: Начать = Can I give you some feedback? ; Have you got a minute to chat about…? ; I wanted to talk about…
+bank: Похвала = You did a great job on… ; I was really impressed by… ; What worked really well was…
+bank: Рост = One thing you could work on is… ; Next time, it might be worth… ; It would be even better if…
+bank: Принять = Thanks, that's really helpful. ; Fair point, I'll work on that. ; Could you give me an example?
+bank: Поддержка = Let me know if you need any help. ; I'm happy to go through it with you.
+--
+echo: I was really impressed by your presentation. | На меня произвела впечатление ваша презентация.
+echo: Thanks, that's really helpful feedback. | Спасибо, это очень полезный отзыв.
+chain: One thing / you could work on / is your timing. | Над чем стоит поработать — это тайминг.
+chain: Next time, / it might be worth / sending the agenda earlier. | В следующий раз, наверное, стоит отправлять повестку раньше.
+say: Было бы ещё лучше, если бы... => It would be even better if… ; It'd be even better if…
+say: Можете привести пример? => Could you give me an example? ; Can you give me an example?
+say: Справедливо, я над этим поработаю. => Fair point, I'll work on that. ; That's fair, I'll work on it.
+say: Что получилось особенно хорошо — это... => What worked really well was… ; What I really liked was…
+reply: [f-uk] How did you think my presentation went? => You did a great job. One thing you could work on is the timing. ; It was really clear. It would be even better with more examples. ~ Похвала + зона роста
+reply: [m-au] I think your reports are sometimes a bit too long. => Fair point. Could you give me an example? ; Thanks, that's helpful. I'll keep them shorter. ~ Примите критику
+reply: [f-us] I'm not sure what to improve. => Next time, it might be worth practising with a timer. ; I'm happy to go through it with you. ~ Предложите конкретику и помощь
+up(constructive): Your presentation was boring. => It might be worth adding a few stories or examples to keep people engaged. ~ Конструктивно
+up(specific): Good job! => You did a great job on the client email — it was clear and really friendly. ~ Конкретная похвала
+tf(would be better): Add more pictures. => It would be even better if you added more pictures.
+pick: Сотрудник снова сдал отчёт с ошибками => *Can we have a quick chat about the report? I noticed a few errors — let's look at how to avoid them. | You always make mistakes. (обобщение, обидно) | (ничего не говорить и исправить самому) (проблема повторится)
+blitz: [m-us] Can you give me some feedback on my English? => What works really well is… ; One thing you could work on is… ; I was really impressed by…
+role: Feedback chat | Разговор об обратной связи
+A [f-uk]: You wanted to see me?
+B: Yes, I wanted to talk about last week's workshop. You did a great job. ; Yes. First of all, I was really impressed by your workshop. ~ Начните с похвалы
+A: Oh, thank you!
+B: What worked really well was the group activity. One thing you could work on is timing. ; The activities were great. It would be even better if it finished on time. ~ Конкретно: что хорошо + тайминг
+A: Yes, it ran over. Any tips?
+B: Next time, it might be worth having a timer. And I'm happy to help you plan it. ; Maybe cut one activity. Let me know if you need any help. ~ Совет + предложение помощи
+end
+talk: 90 | Дайте обратную связь стажёру после его первого месяца: похвала, зона роста, поддержка => you did a great job ; what worked really well ; one thing you could work on ; it might be worth ; let me know
+
+=== u28
+level: B2
+title: Let me walk you through it
+ru: Презентация идей
+voice: f-us
+other: m-uk
+intro: Структура делает речь убедительной. Учимся «указателям»: начать, перейти, выделить главное, закончить.
+
+bank: Начать = Today I'd like to talk about… ; Let me walk you through… ; I'll start with…, then…
+bank: Перейти = Moving on to… ; That brings me to… ; Now let's look at…
+bank: Главное = The key point here is… ; What's really important is… ; Let me highlight…
+bank: Цифры = As you can see, … ; Sales went up by… ; This represents…
+bank: Закончить = To wrap up… ; So, the main takeaway is… ; I'm happy to take any questions.
+--
+echo: Let me walk you through the main results. | Позвольте провести вас по главным результатам.
+echo: That brings me to my next point. | Это подводит меня к следующему пункту.
+chain: I'll start with / the background, / then move on to the results. | Начну с предыстории, потом перейду к результатам.
+chain: As you can see, / sales went up / by twelve percent. | Как видите, продажи выросли на двенадцать процентов.
+say: Главное здесь — это... => The key point here is… ; What's really important here is…
+say: Переходим к бюджету. => Moving on to the budget. ; Now let's look at the budget.
+say: Подводя итог... => To wrap up… ; To sum up…
+say: Я с удовольствием отвечу на вопросы. => I'm happy to take any questions. ; I'd be happy to answer any questions.
+reply: [m-uk] So, what's the main takeaway? => The main takeaway is that we need to invest in training. ; The key point is that customers want faster delivery. ~ Сформулируйте вывод
+reply: [f-au] Can you explain this chart? => Sure. As you can see, sales went up in spring. ; Of course. This line shows our monthly revenue. ~ Объясните график
+reply: [m-us] Could you go back a slide? => Sure, here you go. ; Of course. So, as I was saying… ~ Вернитесь к слайду
+up(structured): And then there is also the budget thing. => Moving on to the budget. ; That brings me to the budget. ~ Структурно
+up(structured): OK, that's all, bye. => To wrap up, the main takeaway is… I'm happy to take any questions. ~ Профессиональное окончание
+tf(signpost): Now the costs. => Now let's look at the costs. ; Moving on to the costs.
+pick: Как начать презентацию для руководства? => *Good morning. Today I'd like to walk you through our results and suggest two next steps. | Hi guys, so, um, yeah, stuff. (без структуры) | I am going to read my slides now. (скучно)
+blitz: [f-us] In one sentence, what's your project about? => Basically, it's about… ; In a nutshell… ; The key idea is…
+role: Presenting results | Представляем результаты
+A [m-uk]: OK, everyone's here. Over to you.
+B: Thanks. Today I'd like to walk you through our results for the first quarter. ; Thank you. Let me walk you through our Q1 results. ~ Начните презентацию о первом квартале
+A: Great.
+B: As you can see, sales went up by fifteen percent. The key point is that online sales doubled. ; As you can see here, we grew fifteen percent, mainly online. ~ Рост 15%, онлайн удвоился
+A: Impressive. And what about costs?
+B: That brings me to my next point. Costs went up too, but only slightly. ; Good question — moving on to costs. They rose by just three percent. ~ Переход к расходам
+A: Thanks. Any final thoughts?
+B: To wrap up, the main takeaway is that online is our future. I'm happy to take any questions. ; So, to sum up, we should invest more in online. Any questions? ~ Итог + вопросы
+end
+talk: 120 | Мини-презентация: расскажите о любимом продукте/приложении как о проекте (начало, 2 пункта, итог) => today I'd like to ; first of all ; moving on to ; the key point is ; to wrap up
+
+=== u29
+level: B2
+title: That's a great question
+ru: Ответы на вопросы и трудные вопросы
+voice: m-uk
+other: f-au
+intro: Самое страшное в выступлении — вопросы. Учимся принимать их, уточнять, отвечать честно, даже когда не знаешь ответа.
+
+bank: Принять вопрос = That's a great question. ; Thanks for asking that. ; I'm glad you asked.
+bank: Уточнить = If I understand correctly, you're asking… ; Do you mean…? ; Could you clarify what you mean by…?
+bank: Не знаю = I don't have the figures with me, but I'll find out. ; I'll have to check and get back to you.
+bank: Не по теме = That's a bit outside the scope of today, but… ; Could we take that offline?
+bank: Проверить = Does that answer your question? ; Is that clear? ; Does that make sense?
+--
+echo: Thanks for asking that. | Спасибо за этот вопрос.
+echo: I'll have to check and get back to you. | Мне нужно уточнить, и я вам отвечу.
+chain: If I understand / correctly, / you're asking about the costs. | Если я правильно понимаю, вы спрашиваете о расходах.
+chain: Could we / take that offline / after the meeting? | Можем обсудить это отдельно после встречи?
+say: Это отвечает на ваш вопрос? => Does that answer your question? ; Does that answer it?
+say: Цифр у меня с собой нет, но я узнаю. => I don't have the figures with me, but I'll find out. ; I don't have the numbers here, but I'll check.
+say: Вы имеете в виду в краткосрочной перспективе? => Do you mean in the short term? ; Are you asking about the short term?
+say: Это немного выходит за рамки сегодняшней темы. => That's a bit outside the scope of today. ; That's slightly beyond what we're covering today.
+reply: [f-au] What will this cost us next year? => That's a great question. I don't have the exact figures, but I'll get back to you. ; Thanks for asking. Roughly ten percent more. ~ Примите вопрос и ответьте честно
+reply: [m-us] But what about the risks? => Do you mean the financial risks? ; If I understand correctly, you're asking about the risks for the team? ~ Уточните вопрос
+reply: [f-uk] Why did the last project fail? => That's a bit outside the scope of today, but I'm happy to discuss it later. ; Could we take that offline? ~ Отложите вопрос не по теме
+up(professional): I don't know. => That's a good question. I'll have to check and get back to you. ~ Профессионально
+up(professional): What? I don't understand your question. => Sorry, could you clarify what you mean by "efficiency"? ~ Профессионально
+tf(clarify): You're asking about prices. => If I understand correctly, you're asking about prices? ; So, your question is about prices?
+pick: Вам задали вопрос, ответа на который вы не знаете => *That's a great question. I don't want to guess, so let me check and email you today. | (придумать цифру) (опасно — потом всплывёт) | That's a stupid question. (грубо)
+blitz: [f-au] How do you know your plan will work? => That's a fair question… ; Well, based on… ; We've tested it with…
+role: Q&A after a talk | Вопросы после выступления
+A [f-au]: Thanks for the talk. How long will it take to see results?
+B: Thanks for asking. Do you mean for the sales team or the whole company? ; That's a great question. Are you asking about sales specifically? ~ Поблагодарите и уточните
+A: For the whole company.
+B: I'd say about six months. Does that answer your question? ; Roughly six months, based on the pilot. Does that make sense? ~ Около полугода + проверьте
+A: Yes. And how much will the software cost?
+B: I don't have the exact figures with me, but I'll find out and email you. ; I'll have to check and get back to you on that. ~ Не знаете — пообещайте узнать
+end
+talk: 60 | Ответьте на трудный вопрос «Почему мы должны выбрать вас, а не конкурентов?» по структуре: принять — ответить — проверить => that's a great question ; the main reason is ; for example ; does that answer your question
+
+=== u30
+level: B2
+title: Trust me, it's worth it
+ru: Убеждать и рекомендовать
+voice: f-us
+other: m-uk
+intro: Убедить — значит дать причину, пример и выгоду. Тренируем рекомендации от дружеских до деловых.
+
+bank: Рекомендовать = You should definitely… ; I'd highly recommend… ; If I were you, I'd…
+bank: Аргумент = The main advantage is… ; What's great about it is… ; On top of that…
+bank: Пример = For example… ; Take… , for instance. ; Just look at…
+bank: Ответ на сомнение = I know what you mean, but… ; I get that, but think about… ; It's worth it in the long run.
+bank: Призыв = Why not give it a try? ; Trust me, it's worth it. ; What have you got to lose?
+--
+echo: Trust me, it's worth it. | Поверь, оно того стоит.
+echo: If I were you, I'd take the job. | На твоём месте я бы согласился на эту работу.
+chain: What's great about it / is that you can / cancel any time. | Что классно — можно отменить в любой момент.
+chain: I know what you mean, / but it'll save you / a lot of time. | Понимаю, но это сэкономит тебе кучу времени.
+say: Я очень рекомендую этот курс. => I'd highly recommend this course. ; I really recommend this course.
+say: Почему бы не попробовать? => Why not give it a try? ; Why don't you give it a try?
+say: Вдобавок ко всему, это дёшево. => On top of that, it's cheap. ; And on top of that, it's really cheap.
+say: В долгосрочной перспективе это окупится. => It'll pay off in the long run. ; It's worth it in the long run.
+reply: [m-uk] I'm not sure I should go to that conference. It's expensive. => I know, but the contacts are really worth it. ; If I were you, I'd go. You'll meet so many people. ~ Убедите пойти
+reply: [f-au] Which laptop should I buy? => I'd highly recommend the lighter one. ; If I were you, I'd get the one with more battery. ~ Порекомендуйте
+reply: [m-us] I don't have time to learn a new language. => I get that, but even ten minutes a day helps. ; What have you got to lose? Try it for a week. ~ Ответьте на возражение
+up(persuasive): This software is good. => What's great about this software is that it saves hours every week. ; I'd highly recommend it — it saves us hours. ~ Убедительнее
+up(persuasive): Maybe try yoga. => You should definitely try yoga — it's done wonders for my back. ~ Убедительнее
+tf(if I were you): You should talk to her. => If I were you, I'd talk to her.
+pick: Коллега сомневается, стоит ли идти на курсы английского от компании => *You should definitely go — it's free, it's during work hours, and it'll really help in meetings. | Your English is bad, so go. (обидно) | Do what you want. (безразлично)
+blitz: [f-us] Why should I visit your city? => You should definitely… ; What's great about it is… ; Trust me…
+role: Convincing a friend | Убеждаем друга
+A [m-uk]: I'm thinking about joining a gym, but I'm not sure.
+B: You should definitely do it! What's great about it is you'll have more energy. ; I'd highly recommend it. It's done wonders for me. ~ Горячо порекомендуйте
+A: But it's so expensive.
+B: I know what you mean, but it's worth it in the long run. On top of that, many gyms have a free trial. ; I get that, but think about your health. And lots of gyms offer a free week. ~ Ответьте на «дорого»
+A: Hmm, a free trial sounds good.
+B: Exactly. Why not give it a try? What have you got to lose? ; Trust me, it's worth it. Give it a go! ~ Призыв
+end
+talk: 90 | Убедите нас прочитать вашу любимую книгу или посмотреть фильм => you should definitely ; what's great about it ; on top of that ; trust me ; why not
+
+=== u31
+level: B2
+title: I'm going to have to push back
+ru: Сказать «нет» на работе
+voice: m-uk
+other: f-us
+intro: Отказать начальнику, клиенту, коллеге — и сохранить отношения. Формула: признать, объяснить, предложить альтернативу.
+
+bank: Признать = I understand this is important. ; I can see why you'd want that. ; I'd really like to help.
+bank: Объяснить = My plate's pretty full right now. ; I'm already committed to… ; If I take this on, … will slip.
+bank: Возразить = I'm going to have to push back on that. ; I'm not comfortable with… ; I don't think that's realistic.
+bank: Альтернатива = What I can do is… ; Could someone else…? ; Which is the priority: X or Y?
+bank: Твёрдо = I'm afraid my answer is no. ; That's not going to work for me.
+--
+echo: I'm going to have to push back on that. | Мне придётся возразить.
+echo: My plate's pretty full right now. | У меня сейчас очень много дел.
+chain: If I take this on, / the client report / will slip. | Если я возьмусь за это, отчёт для клиента задержится.
+chain: What I can do / is look at it / on Monday. | Что я могу — это посмотреть в понедельник.
+say: Что в приоритете: А или Б? => Which is the priority: A or B? ; Which should I prioritise, A or B?
+say: Не думаю, что это реалистично. => I don't think that's realistic. ; I'm not sure that's realistic.
+say: Боюсь, мой ответ — нет. => I'm afraid my answer is no. ; I'm afraid I'll have to say no.
+say: Мне некомфортно это делать. => I'm not comfortable doing that. ; I don't feel comfortable doing that.
+reply: [f-us] Could you take over the Dubai project too? => I'd like to help, but my plate's pretty full. Which is the priority? ; If I take that on, the Smith report will slip. ~ Признайте + объясните
+reply: [m-au] We need you to work this weekend. => I understand it's urgent, but I'm already committed this weekend. What I can do is start early on Monday. ~ Откажите + альтернатива
+reply: [f-uk] Can you just change the numbers so they look better? => I'm not comfortable with that. ; I'm afraid that's not something I can do. ~ Твёрдо откажите
+up(professional): No, I'm too busy. => I'd really like to help, but I'm already committed to the launch this week. ~ Признать + объяснить
+up(professional): That deadline is crazy. => I don't think that deadline is realistic. Could we look at the scope? ~ Профессионально
+tf(alternative): I can't do it today. => I can't do it today, but what I can do is send it first thing tomorrow.
+pick: Начальник в пятницу вечером даёт срочную задачу, а у вас уже три срочных => *I can see it's urgent. If I take this on, the client report will slip — which should I prioritise? | No way, I'm going home. (непрофессионально) | Sure! (и потом сорвать всё) (обещание, которое нельзя выполнить)
+blitz: [f-us] Can you cover my shift on Saturday? => I'd like to help, but… ; I'm afraid I can't… ; What I can do is…
+role: Too much work | Слишком много работы
+A [f-us]: Hi, I need you to prepare the investor deck by Thursday.
+B: I understand it's important, but my plate's pretty full this week. ; I can see why it's urgent, but I'm already working on the budget. ~ Признайте + много работы
+A: Hmm. But we really need it.
+B: If I take this on, the budget will slip. Which is the priority? ; In that case, which is more important: the deck or the budget? ~ Спросите о приоритете
+A: The deck, definitely.
+B: OK. Then what I can do is finish the deck by Thursday and the budget next Tuesday. ; Fine. I'll do the deck first and move the budget to next week. ~ Предложите план
+A: That works. Thanks for flagging it.
+end
+talk: 60 | Откажите (вежливо, по формуле) другу, который просит помочь с переездом в субботу => I'd really like to help ; I'm already committed ; what I can do is ; I hope you understand
+
+=== u32
+level: B2
+title: Let's touch base
+ru: Деловые идиомы
+voice: f-uk
+other: m-us
+intro: «Touch base», «ballpark figure», «on the same page» — их слышно в каждом офисе. Учим понимать и уместно использовать.
+
+bank: Созвониться/связаться = Let's touch base next week. ; I'll loop you in. ; Let's circle back to this.
+bank: Понимание = Are we on the same page? ; Let's get everyone on board. ; I'll keep you in the loop.
+bank: Цифры = Just a ballpark figure. ; Off the top of my head… ; It's a rough estimate.
+bank: Задачи = It's on my radar. ; Let's get the ball rolling. ; It fell through the cracks.
+bank: Итоги = Let's call it a day. ; That's a win-win. ; Back to the drawing board.
+--
+echo: Let's touch base next week. | Давайте свяжемся на следующей неделе.
+echo: Can you give me a ballpark figure? | Можете назвать примерную цифру?
+chain: I'll keep you / in the loop / about the changes. | Буду держать вас в курсе изменений.
+chain: Off the top of my head, / I'd say / about fifty thousand. | Навскидку — около пятидесяти тысяч.
+say: Мы на одной волне? => Are we on the same page? ; Are we all on the same page?
+say: Давайте начнём (запустим процесс). => Let's get the ball rolling. ; Let's get things started.
+say: На сегодня хватит. => Let's call it a day. ; I think we can call it a day.
+say: Это выгодно обеим сторонам. => It's a win-win. ; That's a win-win situation.
+reply: [m-us] How much will it cost, roughly? => Off the top of my head, about ten thousand. ; Just a ballpark figure — around twenty K. ~ Назовите примерную цифру
+reply: [f-au] Did you send the contract? => Sorry, it fell through the cracks. I'll do it now. ; It's on my radar — I'll send it today. ~ Ответьте с идиомой
+reply: [m-uk] The client rejected our idea. => OK, back to the drawing board. ; Well, let's circle back and try again. ~ Отреагируйте идиомой
+up(idiomatic): Please inform me about the news. => Keep me in the loop. ; Could you keep me in the loop? ~ Идиоматично
+up(plain): Let's circle back offline and touch base re: the deliverables. => Let's talk about this later. ; Let's discuss the results later, just us. ~ Наоборот — переведите корпоративный жаргон на простой английский
+tf(idiom): I forgot about it completely. => It fell through the cracks. ; Sorry, it slipped my mind.
+pick: Предложите коллеге коротко созвониться в пятницу насчёт запуска => *Let's touch base on Friday about the launch. | Let us establish contact on Friday regarding the launch. (слишком официально) | Let's touch the base on Friday. (ошибка в идиоме)
+blitz: [m-us] Can you give me a rough idea of the timeline? => Off the top of my head… ; As a ballpark… ; Roughly…
+role: Project kick-off | Старт проекта
+A [m-us]: OK, let's get the ball rolling. Any idea of the budget?
+B: Off the top of my head, about forty thousand. ; Just as a ballpark figure, forty K. ~ Навскидку 40 тысяч
+A: Great. Who else needs to be involved?
+B: Let's loop in the design team, and keep finance in the loop. ; We should get design on board and keep finance in the loop. ~ Подключить дизайнеров, держать финансы в курсе
+A: Perfect. Are we on the same page about the deadline?
+B: Yes, end of March. Let's touch base again next Monday. ; I think so — March. Let's touch base on Monday. ~ Март; созвон в понедельник
+end
+talk: 60 | Расскажите о реальном рабочем проекте, используя минимум 4 идиомы => get the ball rolling ; on the same page ; keep in the loop ; ballpark ; touch base
+
+=== u33
+level: B2
+title: If I'd known…
+ru: Гипотезы и сожаления
+voice: m-us
+other: f-uk
+intro: «Что если», «на твоём месте», «знал бы я». Условные предложения — в живом разговоре, а не в учебнике.
+
+bank: Что если = What if we…? ; Suppose we… ; Imagine if…
+bank: Совет = If I were you, I'd… ; I wouldn't… if I were you.
+bank: Сожаление = If I'd known, I would have… ; I wish I'd… ; I should have…
+bank: Мечта = If I had more time, I'd… ; I'd love to… one day. ; If money were no object…
+bank: Облегчение = Good thing we… ; Imagine if we hadn't…!
+--
+echo: If I'd known, I would have called you. | Если бы я знал, я бы тебе позвонил.
+echo: I wish I'd started earlier. | Жаль, что я не начал раньше.
+chain: Imagine if / we hadn't / backed up the files! | Представь, если бы мы не сделали резервную копию!
+chain: If money / were no object, / I'd travel the world. | Если бы деньги не имели значения, я бы путешествовал по миру.
+say: Надо было мне сказать раньше. => I should have said something earlier. ; I should've told you earlier.
+say: На твоём месте я бы не стал. => I wouldn't, if I were you. ; If I were you, I wouldn't.
+say: Что если мы попробуем другой подход? => What if we tried a different approach? ; What if we try a different approach?
+say: Хорошо, что мы проверили! => Good thing we checked! ; It's a good thing we checked!
+reply: [f-uk] I missed the deadline because I didn't know about it. => Oh no. If I'd known, I would have reminded you. ; That's a shame. You should have asked me. ~ Посочувствуйте с условным
+reply: [m-au] What would you do if you won the lottery? => If I won the lottery, I'd buy a house by the sea. ; I'd quit my job and travel! ~ Мечтайте
+reply: [f-us] Should I accept the offer? => If I were you, I'd ask for more money first. ; I'd take it, if I were you. ~ Дайте совет
+up(natural): It is a pity that I didn't study harder. => I wish I'd studied harder. ; I should have studied harder. ~ Естественнее
+up(natural): In the case that we will be late, we will call. => If we're late, we'll call. ~ Проще
+tf(third conditional): I didn't know, so I didn't come. => If I'd known, I would have come.
+tf(wish): I don't speak French. => I wish I spoke French.
+pick: Друг жалеет, что не купил биткоин в 2012 => *Ha, I know! If we'd known, we'd all be millionaires. | You are stupid. (обидно) | If you will buy, you will be rich. (грамматическая ошибка)
+blitz: [m-us] What would you change about your city? => If I could, I'd… ; I wish we had… ; I'd love to see…
+blitz: [f-uk] Is there anything you regret? => I wish I'd… ; I should have… ; If I could go back, I'd…
+role: Missed opportunity | Упущенная возможность
+A [f-uk]: Did you hear? Lisa got the job in London.
+B: Really? I wish I'd applied too! ; No way! I should have applied as well. ~ Пожалейте, что не подали
+A: Why didn't you?
+B: I didn't think I had enough experience. If I'd known they were flexible, I would have tried. ; Honestly, I was scared. If I'd known, I would've gone for it. ~ Объясните + третье условное
+A: Well, they're hiring again in autumn.
+B: Really? Then I'll definitely apply. If I were you, I'd apply too! ; Great! This time I won't miss it. ~ Решите подать
+end
+talk: 90 | Если бы вы могли изменить одно решение в прошлом и одно в будущем — какие? => if I'd known ; I wish I'd ; I should have ; if I could ; I'd love to
+
+=== u34
+level: B2
+title: So, how do you know the host?
+ru: Нетворкинг
+voice: f-au
+other: m-uk
+intro: Как начать разговор с незнакомцем, поддержать его и красиво закончить. Самый полезный навык на конференциях.
+
+bank: Начать = Mind if I join you? ; So, how do you know the host? ; Is this your first time at…?
+bank: Поддержать = That sounds fascinating. ; How did you get into that? ; What's the most interesting part?
+bank: Общее = Oh, me too! ; Funny you should say that. ; I was just thinking the same.
+bank: Закончить = It's been great talking to you. ; I'll let you mingle. ; I should go and say hello to…
+bank: Контакты = Shall we connect on LinkedIn? ; Here's my card. ; Let's stay in touch.
+--
+echo: Mind if I join you? | Не возражаете, если я присоединюсь?
+echo: It's been great talking to you. | Было очень приятно поговорить.
+chain: How did you / get into / product design? | Как вы попали в продуктовый дизайн?
+chain: I should go / and say hello / to my old boss. | Мне надо подойти поздороваться с бывшим начальником.
+say: Это ваш первый раз на этой конференции? => Is this your first time at this conference? ; Is this your first time here?
+say: Звучит очень интересно. => That sounds fascinating. ; That sounds really interesting.
+say: Давайте оставаться на связи. => Let's stay in touch. ; Let's keep in touch.
+say: Добавимся в LinkedIn? => Shall we connect on LinkedIn? ; Let's connect on LinkedIn.
+reply: [m-uk] So, how do you know Maria? => We used to work together. ; We met at university. ; I'm actually her neighbour! ~ Ответьте
+reply: [f-us] I work in renewable energy. => That sounds fascinating. How did you get into that? ; Oh really? What's the most interesting part? ~ Проявите интерес вопросом
+reply: [m-us] Well, I should probably go and find my colleagues. => Of course. It's been great talking to you. ; Sure. Let's stay in touch! ~ Закончите разговор
+up(natural): Hello. What is your profession and what is your company? => Hi, I'm Anna. So, what brings you here? ; Hi! What do you do? ~ Мягче как начало разговора
+up(polite): I want to go now. Bye. => It's been great talking to you. I'll let you mingle. ~ Вежливо уйти
+tf(question tag): The coffee here is good. => The coffee here is good, isn't it?
+pick: Вы на конференции, у стола с кофе стоит незнакомец => *The coffee's surprisingly good here, isn't it? Is this your first time at the event? | What is your salary? (неуместно) | Hello. I am selling software. (сразу продажа — отталкивает)
+blitz: [f-au] So, what brings you here today? => I'm here because… ; I'm actually… ; My company…
+role: At a conference | На конференции
+A [m-uk]: Hi, mind if I join you?
+B: Not at all! I'm Dana. Is this your first time here? ; Of course! I'm Dana, by the way. ~ Пригласите, представьтесь
+A: I'm Chris. Yes, it is. I work in fintech.
+B: Oh, that sounds fascinating. How did you get into that? ; Interesting! What's the most exciting part of your job? ~ Проявите интерес
+A: Long story! I started as a programmer at a bank. What about you?
+B: Funny you should say that — I work at a bank too, in marketing. ; Oh, me too! I'm in marketing at a bank. ~ Найдите общее
+A: Small world! Shall we connect on LinkedIn?
+B: Definitely. It's been great talking to you. ; Sure, let's stay in touch! ~ Согласитесь и тепло завершите
+end
+talk: 90 | Представьте, что вы подходите к незнакомцу на конференции: начните, поддержите и завершите разговор (обе роли) => mind if I join you ; what brings you here ; that sounds fascinating ; let's stay in touch
+
+=== u35
+level: B2
+title: Let's weigh up the options
+ru: Решать проблемы и принимать решения
+voice: m-uk
+other: f-us
+intro: Описать проблему, взвесить варианты, принять решение — на совещании и в жизни.
+
+bank: Проблема = The main issue is… ; What's causing this is… ; The root of the problem is…
+bank: Варианты = One option is… ; Alternatively, we could… ; Another way to look at it is…
+bank: Взвесить = The upside is… ; The downside is… ; On balance… ; It's a trade-off.
+bank: Решить = Let's go with… ; I think the best option is… ; Let's sleep on it.
+bank: Следующий шаг = So, the next step is… ; Who's going to…? ; Let's review it in a month.
+--
+echo: The root of the problem is poor communication. | Корень проблемы — плохая коммуникация.
+echo: On balance, I think we should go with option B. | В целом я думаю, нам стоит выбрать вариант Б.
+chain: The upside / is that it's fast; / the downside is the cost. | Плюс в том, что это быстро; минус — цена.
+chain: Let's sleep on it / and make a decision / tomorrow. | Давайте подумаем до утра и решим завтра.
+say: Это компромисс. => It's a trade-off. ; It's a bit of a trade-off.
+say: Давайте выберем первый вариант. => Let's go with the first option. ; Let's go with option one.
+say: Есть другой взгляд на это... => Another way to look at it is… ; There's another way to look at it.
+say: Кто будет этим заниматься? => Who's going to handle this? ; Who's going to take care of this?
+reply: [f-us] Why are we losing customers? => The main issue is our delivery times. ; I think the root of the problem is the price. ~ Назовите проблему
+reply: [m-au] Should we hire a new person or use a freelancer? => On balance, a freelancer. The upside is flexibility. ; It's a trade-off: a new hire costs more but stays longer. ~ Взвесьте
+reply: [f-uk] I can't decide right now. => That's fine. Let's sleep on it. ; No rush. Let's review it tomorrow. ~ Отложите решение
+up(structured): Problem is people. Maybe change the people. Or maybe training. => The main issue is the team's skills. One option is training; alternatively, we could hire. ~ Структурно
+up(decisive): I don't know, maybe this one, maybe that one. => On balance, I think the best option is the cheaper one. Let's go with it. ~ Решительно
+tf(pros and cons): Remote work: freedom, but loneliness. => The upside is freedom; the downside is that it can be lonely.
+pick: Команда не может выбрать между двумя поставщиками уже месяц => *Let's list the pros and cons of each, and make a final decision on Friday. | Let's wait another month. (бесконечное откладывание) | I'll just choose randomly. (несерьёзно)
+blitz: [f-us] Car or public transport? => On balance… ; The upside of… is… ; It's a trade-off…
+role: Choosing a solution | Выбираем решение
+A [f-us]: Customers keep complaining about slow replies. Ideas?
+B: The main issue is that we only have two people on support. ; I think the root of the problem is that the team is too small. ~ Назовите корень проблемы
+A: So, hire more people?
+B: That's one option. Alternatively, we could use a chatbot for simple questions. ; One option is hiring. Another option is a chatbot. ~ Два варианта
+A: What are the pros and cons?
+B: A chatbot is cheaper, but the downside is that some customers hate them. It's a trade-off. ; The upside of a chatbot is the cost; the downside is the quality. ~ Взвесьте
+A: Hmm. What do you suggest?
+B: On balance, let's go with one new hire and review it in three months. ; I think the best option is to hire one person and see. ~ Примите решение
+end
+talk: 90 | Проанализируйте проблему (например, пробки в вашем городе): причина, 2 решения, плюсы-минусы, вывод => the main issue is ; one option is ; alternatively ; the downside is ; on balance
+
+=== u36
+level: B2
+title: Let's follow up on that
+ru: Фразовые глаголы на работе
+voice: f-us
+other: m-uk
+intro: Фразовые глаголы делают речь живой. Выбрали самые частые офисные: follow up, put off, come up with, run out of, take on…
+
+bank: Задачи = follow up on ; take on ; deal with ; sort out ; carry on
+bank: Время = put off ; bring forward ; run out of time ; fall behind ; catch up
+bank: Идеи = come up with ; think over ; point out ; bring up ; go over
+bank: Люди = get on with ; fill in for ; back up ; turn down ; let down
+bank: Конец = wrap up ; hand in ; call off ; sign off ; finish off
+--
+echo: I'll follow up on that tomorrow. | Я завтра вернусь к этому вопросу.
+echo: We've run out of time, so let's wrap up. | Время вышло — давайте закругляться.
+chain: Could you / fill in for me / at the meeting? | Можешь заменить меня на совещании?
+chain: She came up / with a brilliant idea / for the campaign. | Она придумала блестящую идею для кампании.
+say: Давай не будем откладывать. => Let's not put it off. ; Let's not put it off any longer.
+say: Встречу отменили. => The meeting's been called off. ; They called off the meeting.
+say: Я разберусь с этим. => I'll sort it out. ; I'll deal with it.
+say: Можем перенести встречу на пораньше? => Can we bring the meeting forward? ; Could we bring the meeting forward?
+reply: [m-uk] Did you reply to the client? => Not yet, I'll follow up on it this afternoon. ; Yes, and I'll follow up next week. ~ Ответьте с follow up
+reply: [f-au] Why didn't you take the job in Dubai? => I turned it down because of my family. ; I thought it over and decided to stay. ~ С turn down / think over
+reply: [m-us] We're behind schedule. => Let's see how we can catch up. ; Maybe we could bring in someone to back us up. ~ С catch up / back up
+up(phrasal): We must postpone the launch. => We'll have to put off the launch. ; We need to put the launch off. ~ С фразовым глаголом
+up(phrasal): Can you invent a new name? => Can you come up with a new name? ~ С фразовым глаголом
+up(phrasal): Let's finish the meeting. => Let's wrap up. ; Let's wrap things up. ~ С фразовым глаголом
+tf(phrasal): Somebody must deal with the problem. => Someone needs to sort it out. ; Someone has to deal with it.
+pick: Как сказать начальнику, что вы не успеваете? => *I'm falling a bit behind on the report — could we push the deadline back a day? | I'm late. Sorry. (без решения) | The report is delayed by the reasons. (неестественно)
+blitz: [f-us] What's something you keep putting off? => I keep putting off… ; I've been meaning to… ; I really need to…
+blitz: [m-uk] How do you get on with your colleagues? => I get on really well with… ; Mostly fine, although… ; We get on great.
+role: End of the week | Конец недели
+A [m-uk]: So, where are we with the proposal?
+B: We've fallen a bit behind, but we'll catch up by Monday. ; I'm afraid we're behind, but I'll sort it out over the weekend. ~ Отстали, но наверстаете
+A: OK. Did Mark come up with any ideas for the design?
+B: Yes, he came up with three options. I'll go over them with you on Monday. ; He did. Let's go over them together on Monday. ~ Да, три варианта — обсудим в понедельник
+A: Great. And the client call?
+B: They called it off, so I'll follow up by email. ; It was called off. I'll follow up with them next week. ~ Звонок отменили — напишете
+A: Perfect. Let's wrap up then. Have a good weekend!
+end
+talk: 90 | Расскажите о своей рабочей неделе, используя минимум 5 фразовых глаголов => deal with ; put off ; come up with ; follow up ; wrap up ; run out of

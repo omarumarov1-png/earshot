@@ -1,0 +1,496 @@
+=== u13
+level: B1
+title: If you ask me…
+ru: Мнение: высказать и спросить
+voice: m-uk
+other: f-us
+intro: «I think» — хорошо, но однообразно. Учимся начинать мнение по-разному и показывать степень уверенности.
+
+bank: Я думаю = I reckon… ; If you ask me… ; Personally, I think… ; The way I see it…
+bank: Уверенно = I'm pretty sure that… ; There's no doubt that… ; I'm convinced that…
+bank: Осторожно = I might be wrong, but… ; I'm not a hundred percent sure, but… ; It seems to me that…
+bank: Спросить мнение = What do you reckon? ; What's your take on this? ; How do you feel about…?
+bank: Честно говоря = To be honest… ; To be fair… ; Honestly…
+--
+echo: If you ask me, it's a waste of money. | Если хотите знать моё мнение, это пустая трата денег.
+echo: What's your take on the new office? | Что думаете про новый офис?
+chain: I might be wrong, / but I don't think / it'll be ready on time. | Может, я ошибаюсь, но не думаю, что это будет готово вовремя.
+chain: To be fair, / the price is / quite reasonable. | Справедливости ради, цена вполне разумная.
+say: Лично я думаю, что это хорошая идея. => Personally, I think it's a good idea. ; If you ask me, it's a good idea. ; I reckon it's a good idea.
+say: А ты что думаешь? => What do you reckon? ; What do you think? ; What's your take?
+say: Честно говоря, я не уверен. => To be honest, I'm not sure. ; Honestly, I'm not so sure.
+say: Мне кажется, они слишком торопятся. => It seems to me they're rushing it. ; I feel like they're rushing it. ; I think they're going too fast.
+reply: [f-us] What do you think about working from home? => Personally, I love it. ; To be honest, I prefer the office. ; I think it depends on the job. ~ Выскажите мнение
+reply: [m-au] Is the new manager any good? => I reckon she's great. ; It's too early to say. ; I might be wrong, but she seems fine. ~ Мнение о менеджере
+reply: [f-uk] Do you think prices will go up? => I'm pretty sure they will. ; Probably, yes. ; I doubt it, to be honest. ~ Покажите уверенность или сомнение
+up(natural): I think, I think, I think. => If you ask me… ; The way I see it… ; Personally, I reckon… ~ Назовите три замены «I think»
+up(soft): Your idea is bad. => I'm not sure that would work. ; I might be wrong, but I see a few problems. ~ Смягчите
+up(confident): Maybe it's possible it will work. => I'm pretty sure it'll work. ; There's no doubt it'll work. ~ Скажите уверенно
+tf(question): You think it's too expensive. => Do you think it's too expensive?
+pick: Начальник спрашивает ваше мнение о плане, который вам не нравится => *To be honest, I have a few concerns about the timeline. | Your plan is stupid. (грубо) | I don't know, whatever. (безразлично)
+blitz: [f-us] What do you think of social media? => Personally, I think… ; If you ask me… ; To be honest…
+blitz: [m-uk] Is it better to rent or to buy a flat? => I reckon… ; It depends on… ; The way I see it…
+role: Choosing a venue | Выбираем место для корпоратива
+A [f-us]: So, what do you reckon? The hotel or the restaurant?
+B: If you ask me, the restaurant is better. ; Personally, I'd go for the restaurant. ~ Скажите, что ресторан лучше
+A: Really? Why?
+B: It's cheaper, and to be honest, the food is much better. ; The food's better, and it's cheaper too. ~ Дешевле и еда лучше
+A: Hmm, but the hotel has more space.
+B: That's true, but I don't think we need that much space. ; Fair point, but we're only twenty people. ~ Признайте довод, но возразите
+end
+talk: 60 | Ваше мнение: нужна ли четырёхдневная рабочая неделя? => if you ask me ; to be honest ; I might be wrong, but ; on the other hand ; overall
+
+=== u14
+level: B1
+title: Fair enough, but…
+ru: Согласие и несогласие
+voice: f-uk
+other: m-us
+intro: Англичане редко говорят «You're wrong». Тренируем согласие разной силы и вежливое несогласие.
+
+bank: Полностью согласен = Absolutely. ; Exactly! ; I couldn't agree more. ; That's exactly what I think.
+bank: Отчасти = I see your point, but… ; Fair enough, but… ; That's true, but… ; Up to a point.
+bank: Не согласен = I'm not sure about that. ; I see it differently. ; I'm afraid I disagree.
+bank: Не согласен (с другом) = Come on! ; No way! ; I don't buy it.
+bank: Признать = You've got a point. ; Good point. ; I hadn't thought of that.
+--
+echo: I couldn't agree more. | Полностью согласен.
+echo: I see your point, but I'm not sure it'll work. | Понимаю, но не уверен, что это сработает.
+chain: That's a fair point, / but have you thought / about the cost? | Справедливо, но вы подумали о стоимости?
+chain: I'm afraid / I see it / a bit differently. | Боюсь, я смотрю на это немного иначе.
+say: Точно! (два варианта) => Exactly! ; Absolutely!
+say: Хорошее замечание, я об этом не подумал. => Good point, I hadn't thought of that. ; You've got a point. I hadn't thought of that.
+say: Отчасти да. => Up to a point. ; To some extent. ; Partly, yes.
+say: Не уверена насчёт этого. => I'm not sure about that. ; I'm not so sure about that.
+reply: [m-us] Meetings are a total waste of time. => I see your point, but some are useful. ; Up to a point. ; I couldn't agree more! ~ Отреагируйте
+reply: [f-au] We should hire more people. => Absolutely, we're overloaded. ; Fair enough, but can we afford it? ~ Согласитесь или «да, но…»
+reply: [m-uk] Everyone loves open-plan offices. => I'm not sure about that. ; Come on, not everyone! ; I see it differently. ~ Не согласитесь
+up(polite): You are wrong. => I'm afraid I see it differently. ; I'm not sure I agree with that. ~ Вежливо
+up(natural): I agree with you one hundred percent. => I couldn't agree more. ; Absolutely. ; Exactly. ~ Как носитель
+tf(negative): I agree with that. => I don't agree with that. ; I disagree with that.
+pick: Клиент считает, что ваш продукт дорогой. Вы не согласны => *I understand, but when you look at the long-term savings, it's actually quite good value. | No, it's cheap. (спорит в лоб) | You don't understand prices. (оскорбительно)
+blitz: [m-us] Coffee is better than tea. => Absolutely! ; I'm not sure about that. ; Up to a point.
+blitz: [f-uk] Big cities are better places to live. => I see your point, but… ; I couldn't agree more. ; I see it differently.
+role: Planning the budget | Планируем бюджет
+A [m-us]: I think we should cut the training budget this year.
+B: I see your point, but I'm not sure that's a good idea. ; Fair enough, but I'm not so sure. ~ Мягко не согласитесь
+A: Why not? We need to save money somewhere.
+B: That's true, but training helps us keep good people. ; Absolutely, but if we cut training, people might leave. ~ Признайте, приведите довод
+A: Hmm, you've got a point. What about travel?
+B: I couldn't agree more. We can do most trips online. ; Exactly! Most of those meetings could be video calls. ~ Полностью согласитесь
+end
+talk: 60 | «Дети не должны пользоваться смартфонами до 14 лет». Согласитесь частично и аргументируйте => I see your point ; up to a point ; that's true, but ; at the end of the day
+
+=== u15
+level: B1
+title: Why don't we…?
+ru: Предложения и реакции
+voice: m-us
+other: f-uk
+intro: Предложить идею, ответить на чужую, предложить альтернативу — без «You must».
+
+bank: Предложить = Why don't we…? ; How about…ing? ; We could always… ; What if we…?
+bank: Предложить мягко = Maybe we should… ; It might be worth…ing. ; Have you thought about…?
+bank: Принять = Good idea! ; Let's do that. ; That makes sense. ; I'm up for that.
+bank: Отклонить = I'm not sure that'll work. ; That might be tricky. ; I'd rather not.
+bank: Альтернатива = Or we could… ; Another option is… ; Instead, why don't we…?
+--
+echo: Why don't we take a short break? | Давайте сделаем короткий перерыв?
+echo: It might be worth asking the client first. | Возможно, стоит сначала спросить клиента.
+chain: What if we / moved the launch / to next month? | А что, если перенести запуск на следующий месяц?
+chain: We could always / order pizza / instead. | Можно ведь заказать пиццу вместо этого.
+say: Как насчёт того, чтобы поужинать вместе? => How about having dinner together? ; Why don't we have dinner together?
+say: Может, нам стоит подождать? => Maybe we should wait. ; Maybe we should wait a bit.
+say: Я за! => I'm up for that! ; I'm in! ; Count me in!
+say: Есть другой вариант... => Another option is… ; Or we could…
+reply: [f-uk] Why don't we work late tonight and finish it? => I'd rather not, I'm exhausted. ; Good idea, let's get it done. ; Or we could start early tomorrow? ~ Примите или предложите альтернативу
+reply: [m-au] How about a team lunch on Friday? => I'm up for that! ; Good idea! ; Friday might be tricky. ~ Отреагируйте
+reply: [f-us] What if we hire a freelancer? => That makes sense. ; That might be expensive. ; Have you thought about the cost? ~ Обсудите идею
+up(soft): You must call the client. => Maybe you should call the client. ; It might be worth calling the client. ~ Мягче
+up(natural): I propose that we go to the cinema. => Why don't we go to the cinema? ; How about going to the cinema? ~ Разговорнее
+tf(how about): Let's take a taxi. => How about taking a taxi?
+tf(why don't we): Let's ask Sarah. => Why don't we ask Sarah?
+pick: Команда спорит час. Вы хотите предложить перерыв => *Why don't we take ten minutes and come back with fresh heads? | Stop talking now. (приказ) | I propose a break of the duration ten minutes. (неестественно)
+blitz: [f-uk] We've got a free afternoon. Any ideas? => Why don't we… ; How about… ; We could always…
+role: Team problem | Проблема в команде
+A [f-uk]: We're behind schedule again. What should we do?
+B: Why don't we have a short meeting every morning? ; What if we did a quick check-in every morning? ~ Предложите короткие утренние встречи
+A: Hmm, people already have too many meetings.
+B: Fair enough. Or we could use a shared task list instead. ; OK, another option is a shared task board. ~ Предложите альтернативу
+A: That makes sense. Can you set it up?
+B: Sure, I'm up for that. I'll do it today. ; Of course. I'll set it up this afternoon. ~ Согласитесь взять на себя
+end
+talk: 60 | Предложите три идеи, как сделать ваш офис или класс лучше => why don't we ; how about ; it might be worth ; another option is
+
+=== u16
+level: B1
+title: I'm afraid there's a problem
+ru: Жалобы и решение проблем
+voice: f-us
+other: m-uk
+intro: Жаловаться твёрдо, но вежливо — и уметь принять жалобу. Обе стороны.
+
+bank: Начать жалобу = I'm afraid there's a problem with… ; I'd like to make a complaint. ; I'm not very happy with…
+bank: Описать = It's still not working. ; It was supposed to arrive on Monday. ; This is the second time…
+bank: Чего хотите = I'd like a refund. ; Could you replace it? ; What can you do about it?
+bank: Принять жалобу = I'm really sorry to hear that. ; Let me look into it. ; I completely understand.
+bank: Решение = We'll send a replacement. ; I'll sort it out right away. ; Let me offer you a discount.
+--
+echo: I'm afraid there's a problem with my order. | Боюсь, с моим заказом проблема.
+echo: Let me look into it right away. | Позвольте, я сразу разберусь.
+chain: This is / the second time / this has happened. | Это уже второй раз.
+chain: It was supposed / to arrive / last Monday. | Это должно было прийти в прошлый понедельник.
+say: Мне очень жаль это слышать. => I'm really sorry to hear that. ; I'm so sorry to hear that.
+say: Я сейчас всё улажу. => I'll sort it out right away. ; I'll sort it out now. ; I'll deal with it right now.
+say: Что вы можете с этим сделать? => What can you do about it? ; What can you do to fix this?
+say: Я не очень доволен обслуживанием. => I'm not very happy with the service. ; I'm not really happy with the service.
+reply: [m-uk] Hello, customer service. How can I help? => Hi, I'm afraid there's a problem with my order. ; Hello, I'd like to make a complaint. ~ Начните жалобу
+reply: [f-au] My laptop still isn't working after the repair. => I'm really sorry to hear that. Let me look into it. ; I completely understand. We'll fix it today. ~ Вы — сотрудник поддержки
+reply: [m-us] What would you like us to do? => I'd like a refund, please. ; Could you send a replacement? ~ Скажите, чего хотите
+up(polite): Your service is terrible! I want money back! => I'm not very happy with the service, and I'd like a refund, please. ~ Твёрдо, но вежливо
+up(natural): We apologise for the inconvenience caused. => Sorry about that! ; I'm really sorry about this. ~ Проще, по-человечески
+tf(passive): They didn't deliver my order. => My order wasn't delivered.
+pick: В отеле не работает кондиционер, уже второй вечер => *Hi, I'm afraid the air conditioning in room 305 still isn't working. Could someone take a look? | Fix it now or I leave! (агрессивно) | Excuse me, maybe, if possible, the air is little warm? (слишком робко)
+blitz: [m-uk] Is everything OK with your meal? => Actually, it's a bit cold. ; Yes, it's lovely, thanks. ; I'm afraid it's too salty.
+role: Late delivery | Задержка доставки
+A [m-uk]: Good morning, Fast Parcel. How can I help?
+B: Hi, I'm afraid my parcel hasn't arrived. It was supposed to come on Monday. ; Hi, I'm calling about a late delivery. ~ Посылка должна была прийти в понедельник
+A: I'm sorry to hear that. Can I have your order number?
+B: Sure, it's FP-3392. ; Yes, it's FP-3392. ~ Номер FP-3392
+A: Thanks. It looks like it's stuck at the depot. It should arrive tomorrow.
+B: This is the second time this has happened. Could you give me a discount? ; OK, but this is the second time. What can you do about it? ~ Второй раз — попросите компенсацию
+A: Of course. I'll refund the delivery fee.
+end
+talk: 60 | Пожалуйтесь (вежливо и твёрдо) на интернет-провайдера: что не так, сколько длится, что хотите => I'm afraid ; it was supposed to ; this is the second time ; I'd like you to
+
+=== u17
+level: B1
+title: Can I just jump in here?
+ru: Совещание: вмешаться и вернуть тему
+voice: m-uk
+other: f-us
+intro: На совещании побеждает тот, кто умеет вставить слово. Вмешаться, добавить, вернуть разговор к теме.
+
+bank: Вмешаться = Sorry to interrupt, but… ; Can I just jump in here? ; If I could just add something…
+bank: Не дайте себя перебить = Sorry, can I just finish? ; Just one more thing… ; Let me finish my point.
+bank: Передать слово = What do you think, Anna? ; Go ahead. ; Sorry, you were saying?
+bank: Вернуть к теме = Let's get back to… ; Can we stick to the agenda? ; Coming back to…
+bank: Подвести итог = So, to sum up… ; Let's recap. ; So, the next steps are…
+--
+echo: Can I just jump in here? | Можно я вставлю слово?
+echo: Sorry, you were saying? | Простите, вы говорили?
+chain: Sorry to interrupt, / but we only have / ten minutes left. | Простите, что перебиваю, но у нас осталось десять минут.
+chain: Coming back / to the budget, / where are we? | Возвращаясь к бюджету — что у нас?
+say: Можно я закончу мысль? => Sorry, can I just finish? ; Let me just finish my point. ; Can I finish, please?
+say: Давайте вернёмся к главному вопросу. => Let's get back to the main point. ; Can we get back to the main issue?
+say: Итак, подведём итоги. => So, to sum up. ; Let's recap. ; So, to sum up…
+say: А вы что думаете, Олег? => What do you think, Oleg? ; Oleg, what's your view?
+reply: [f-us] …and the other thing about the logo is the colour, and also the font, and… => Sorry to interrupt, but we're running out of time. ; Can I just jump in here? ~ Вежливо вмешайтесь
+reply: [m-au] Sorry, I didn't mean to interrupt. => No, go ahead. ; That's fine, please go ahead. ~ Уступите слово
+reply: [f-uk] So, what are the next steps? => So, Tom will send the report, and I'll call the client. ; Let's recap: we need the budget by Friday. ~ Подведите итоги
+up(polite): Stop! I want to speak. => Sorry, can I just come in here? ; If I could just add something… ~ Вежливо
+up(polite): This is not the topic. => Can we get back to the agenda? ; I think we're getting a bit off track. ~ Вежливо
+tf(question): We have time for one more point. => Do we have time for one more point?
+pick: Коллега говорит уже 10 минут не по теме => *Sorry to jump in, but I'm conscious of time — could we get back to the budget? | Please be quiet. (грубо) | You talk too much. (оскорбительно)
+blitz: [f-us] Does anyone have anything to add? => Yes, just one thing… ; If I could just add… ; No, I think we've covered everything.
+role: Weekly meeting | Еженедельное совещание
+A [f-us]: …so I think we should change the supplier, and also, about the parking —
+B: Sorry to interrupt, but can we stick to the agenda? ; Sorry, can I just jump in? We're a bit off track. ~ Вежливо верните к повестке
+A: Oh, sure, sorry. Go ahead.
+B: Thanks. Coming back to the supplier, I agree we should change. ; Thanks. So, about the supplier — I agree. ~ Вернитесь к теме поставщика и согласитесь
+A: Great. So what are the next steps?
+B: Let's recap. I'll get three quotes, and you'll talk to finance. ; So, to sum up, I'll find new suppliers and you'll check the budget. ~ Подведите итоги
+end
+talk: 60 | Проведите конец совещания: подведите итоги, назовите задачи и сроки => to sum up ; next steps ; by Friday ; is everyone happy with
+
+=== u18
+level: B1
+title: Let me think…
+ru: Выиграть время и заполнить паузу
+voice: f-au
+other: m-uk
+intro: Молчание в разговоре пугает. Носители заполняют паузы фразами — и вы сможете. Это главный секрет беглости.
+
+bank: Дай подумать = Let me think… ; Hmm, let me see… ; Give me a second.
+bank: Хороший вопрос = That's a good question. ; That's an interesting question. ; I've never really thought about it.
+bank: Как бы сказать = How can I put it? ; What's the word? ; It's kind of like…
+bank: Забыл слово = It's on the tip of my tongue. ; What do you call it? ; The thing you use for…
+bank: Связки = Well… ; I mean… ; You know… ; Actually… ; Basically…
+--
+echo: That's a good question, let me think. | Хороший вопрос, дайте подумать.
+echo: It's on the tip of my tongue. | Вертится на языке.
+chain: How can I put it? / It's kind of like / a mix of both. | Как бы сказать? Это что-то вроде смеси того и другого.
+chain: I've never / really thought / about it before. | Я никогда об этом раньше не задумывался.
+say: Как это называется? Штука, которой... => What do you call it? The thing you use for… ; What's the word? The thing you use to…
+say: Ну, в общем... => Well, basically… ; Basically…
+say: Я имею в виду... => I mean… ; What I mean is…
+say: Дайте секунду. => Give me a second. ; Just a second. ; Hang on a second.
+reply: [m-uk] What's the most important skill in your job? => That's a good question. I'd say communication. ; Hmm, let me think. Probably time management. ~ Начните с фразы-паузы
+reply: [f-us] Why did you choose this profession? => That's an interesting question. Well, basically… ; Hmm, I've never really thought about it. I guess… ~ Выиграйте время, затем ответьте
+reply: [m-us] What's that thing called? You know, for opening wine? => Oh, a corkscrew! ; You mean a corkscrew? ~ «Штопор» — помогите вспомнить
+up(natural): Eeeeh… mmmm… eeeh… => Let me think… ; Hmm, let me see… ; That's a good question… ~ Замените мычание на фразу
+up(natural): I forgot the word. => It's on the tip of my tongue. ; What's the word? ~ Как носитель
+tf(describe): I don't know the word "ladder". => It's the thing you use to climb up to high places. ; It's like stairs that you can carry.
+pick: На собеседовании вам задали неожиданный вопрос => *That's a really interesting question — let me think for a second. | ...(молчите 10 секунд) (неловко) | I don't know. Next question. (обрывает)
+blitz: [f-au] What would you do with a million dollars? => Hmm, let me think… ; That's a good question… ; Well, first of all…
+blitz: [m-uk] Describe your perfect day. => Let me see… ; I mean… ; Basically, I'd…
+role: An unexpected question | Неожиданный вопрос
+A [m-uk]: So, if you could work in any country, where would it be?
+B: Ooh, that's a good question. Let me think. ; Hmm, I've never really thought about it. ~ Выиграйте время
+A: Take your time.
+B: Well, probably Japan. I mean, I love the culture. ; I guess Canada. You know, it's so beautiful. ~ Ответьте со связками well / I mean / you know
+A: Interesting! What would you miss about home?
+B: Hmm, how can I put it? Basically, my family and the food. ; Let me see… probably my friends, and our food, of course. ~ Снова пауза-фраза + ответ
+end
+talk: 60 | Опишите предмет, не называя его (например, зонт или ключ), используя фразы-описания => it's a thing you use to ; it's kind of like ; you know ; basically
+
+=== u19
+level: B1
+title: So basically…
+ru: Рассказать историю
+voice: m-us
+other: f-uk
+intro: Рассказы — основа любой беседы. Учим «каркас» истории: начало, поворот, развязка, реакция слушателя.
+
+bank: Начать = So, basically… ; You'll never guess what happened. ; The other day…
+bank: Поворот = Anyway… ; And then, all of a sudden… ; Turns out…
+bank: Конец = In the end… ; Long story short… ; So yeah, that's what happened.
+bank: Слушатель = No way! ; Really? ; What happened next? ; Then what?
+bank: Реакции = That's hilarious! ; Oh no! ; That's crazy! ; You're joking!
+--
+echo: You'll never guess what happened yesterday. | Ни за что не угадаешь, что вчера случилось.
+echo: Long story short, we missed the flight. | Короче, мы опоздали на рейс.
+chain: And then, / all of a sudden, / the lights went out. | И тут вдруг погас свет.
+chain: Turns out / he'd been working there / the whole time. | Оказалось, он всё это время там работал.
+say: Короче говоря... => Long story short… ; To cut a long story short…
+say: Ну и что дальше? => What happened next? ; Then what? ; And then what happened?
+say: Да ладно! / Не может быть! => No way! ; You're joking! ; Seriously?
+say: В итоге всё закончилось хорошо. => In the end, everything worked out fine. ; In the end, it all worked out.
+reply: [f-uk] You'll never guess who I saw at the airport! => Who? ; No idea, who? ; Go on, who? ~ Проявите интерес
+reply: [m-au] …and then my phone died in the middle of the presentation. => Oh no! What did you do? ; No way! Then what? ~ Отреагируйте и спросите дальше
+reply: [f-us] So the client cancelled, then called back and doubled the order! => That's crazy! ; No way, that's brilliant! ~ Удивитесь
+up(natural): Firstly I went to shop. Secondly I saw my friend. Thirdly we drank coffee. => So I went to the shop, and guess who I saw? My old friend! Anyway, we went for a coffee. ~ Как живой рассказ
+up(natural): And after that... and after that... => And then… ; Anyway… ; After a while… ~ Разнообразьте связки
+tf(past continuous): I walk home when it starts to rain. => I was walking home when it started to rain.
+pick: Друг рассказывает, что потерял паспорт перед отпуском => *Oh no! What did you do? | OK. (безразлично) | That's your problem. (грубо)
+blitz: [m-us] What's the funniest thing that's happened to you at work? => So, basically… ; The other day… ; You'll never guess…
+role: A crazy day | Безумный день
+A [f-uk]: You look tired. Are you OK?
+B: You'll never guess what happened this morning. ; Oh, I've had the craziest morning. ~ Заинтригуйте
+A: Oh no, what?
+B: So, basically, I got stuck in the lift for an hour. ; Well, I got stuck in a lift on the way to work. ~ Застряли в лифте
+A: No way! What did you do?
+B: I called security, and in the end a technician got me out. ; I pressed the alarm, and eventually someone came. ~ Позвонили охране, в итоге вытащили
+A: That's crazy! Were you late for the meeting?
+B: Long story short, I missed the whole meeting. ; Yes, I missed it completely. ~ «Короче», пропустили всё совещание
+end
+talk: 90 | Расскажите историю о путешествии, где что-то пошло не так => so basically ; and then ; all of a sudden ; anyway ; in the end ; long story short
+
+=== u20
+level: B1
+title: That's brilliant!
+ru: Эмоции и реакции
+voice: f-uk
+other: m-us
+intro: Реакция — это половина разговора. Учимся радоваться, сочувствовать, удивляться и раздражаться — естественно.
+
+bank: Радость = That's brilliant! ; That's amazing news! ; Good for you! ; I'm so happy for you!
+bank: Сочувствие = Oh no, I'm sorry to hear that. ; That's awful. ; What a shame. ; That must be hard.
+bank: Удивление = Really? ; Seriously? ; I can't believe it! ; Wow, I had no idea!
+bank: Раздражение = What a pain! ; That's so annoying. ; I'm fed up with… ; It drives me crazy.
+bank: Облегчение = Thank goodness! ; What a relief! ; Phew!
+--
+echo: I'm so happy for you! | Я так рада за тебя!
+echo: Oh no, that must be really stressful. | О нет, это, должно быть, очень тяжело.
+chain: I'm fed up / with all these / pointless meetings. | Меня достали эти бессмысленные совещания.
+chain: What a relief, / I thought / I'd lost it! | Какое облегчение, я думал, что потерял это!
+say: Как жаль! => What a shame! ; That's a shame! ; What a pity!
+say: Ты молодец! / Рад за тебя! => Good for you! ; Well done! ; I'm happy for you!
+say: Это так раздражает! => That's so annoying! ; What a pain! ; It drives me crazy!
+say: Я понятия не имел! => I had no idea! ; Wow, I had no idea!
+reply: [m-us] I got the job! => That's brilliant! Congratulations! ; Amazing news! Well done! ~ Порадуйтесь
+reply: [f-au] My flight's been cancelled again. => Oh no, what a pain! ; That's so annoying! What will you do? ~ Посочувствуйте
+reply: [m-uk] I've been feeling really stressed lately. => I'm sorry to hear that. That must be hard. ; Oh no. Do you want to talk about it? ~ Поддержите
+reply: [f-us] We found your wallet! It was in the meeting room. => Oh, thank goodness! ; What a relief! Thank you! ~ Облегчение
+up(natural): It is very sad information. => Oh no, that's awful. ; What a shame. ; I'm so sorry to hear that. ~ Естественная реакция
+up(natural): I am angry about the traffic. => The traffic drives me crazy! ; I'm so fed up with the traffic! ~ Живее
+tf(exclamation): The view is beautiful. => What a beautiful view! ; The view is so beautiful!
+pick: Коллега рассказывает, что у него заболела мама => *Oh, I'm so sorry to hear that. If you need anything, just let me know. | Oh. OK. So about the report… (бездушно) | Haha, no way! (неуместно)
+blitz: [m-us] I'm getting married next month! => Congratulations! ; That's amazing news! ; Oh wow, I'm so happy for you!
+blitz: [f-uk] The printer's broken again. => What a pain! ; Seriously? Again? ; That's so annoying.
+role: News at work | Новости на работе
+A [m-us]: Guess what? I got promoted!
+B: That's brilliant! Congratulations! ; No way! I'm so happy for you! ~ Порадуйтесь
+A: Thanks! But it means I'm moving to the Berlin office.
+B: Really? I had no idea! When are you leaving? ; Seriously? Wow! When? ~ Удивитесь и спросите когда
+A: Next month. I'm excited but a bit nervous too.
+B: That's completely normal. You'll be great! ; I'm sure you'll be amazing. We'll miss you! ~ Поддержите
+end
+talk: 60 | Расскажите, что вас раздражает в современной жизни, и что радует => it drives me crazy ; I'm fed up with ; what a pain ; on the bright side ; I love it when
+
+=== u21
+level: B1
+title: Could you give me a hand?
+ru: Попросить и предложить помощь
+voice: m-au
+other: f-us
+intro: Попросить о помощи так, чтобы хотелось помочь, — и предложить помощь, не навязываясь.
+
+bank: Попросить = Could you give me a hand? ; I was wondering if you could help me. ; Do you have a sec?
+bank: Предложить = Do you need a hand? ; Want me to…? ; Let me help you with that. ; Shall I…?
+bank: Принять = That would be great, thanks. ; If you don't mind. ; You're a lifesaver!
+bank: Отказаться = Thanks, but I'm fine. ; That's kind of you, but I've got it. ; Don't worry, I can manage.
+bank: Нет времени помочь = I'd love to, but I'm swamped. ; Can it wait till tomorrow? ; I can help after lunch.
+--
+echo: Could you give me a hand with this? | Можешь мне помочь с этим?
+echo: You're a lifesaver! | Ты меня спас!
+chain: I was wondering / if you could / have a look at my CV. | Я хотел спросить, не могли бы вы посмотреть моё резюме.
+chain: I'd love to, / but I'm completely swamped / right now. | С удовольствием бы, но я сейчас завален работой.
+say: Тебе помочь? => Do you need a hand? ; Want some help? ; Can I help?
+say: Давай я понесу. => Let me carry that. ; Let me take that for you.
+say: Спасибо, но я справлюсь. => Thanks, but I can manage. ; That's kind of you, but I'm fine. ; Don't worry, I've got it.
+say: Это может подождать до завтра? => Can it wait till tomorrow? ; Could it wait until tomorrow?
+reply: [f-us] Do you need a hand with those bags? => That would be great, thanks! ; Thanks, but I'm fine. ~ Примите или откажитесь
+reply: [m-uk] Could you look at my presentation before lunch? => Sure, send it over. ; I'd love to, but I'm swamped. Can I do it after lunch? ~ Согласитесь или перенесите
+reply: [f-uk] I can't get this formula to work in Excel. => Want me to have a look? ; Let me help you with that. ~ Предложите помощь
+up(polite): Help me with this. => Could you give me a hand with this? ; I was wondering if you could help me with this. ~ Вежливо
+up(natural): Do you want that I help you? => Do you want me to help? ; Want me to help you? ~ Исправьте ошибку
+tf(offer): I'll open the door. => Shall I open the door? ; Do you want me to open the door?
+pick: Новичок явно не разбирается с системой => *Hey, do you need a hand? It took me ages to figure that out too. | You're doing it wrong. (обидно) | Ask somebody else. (грубо)
+blitz: [f-us] Could you lend me five dollars? => Sure, no problem. ; Sorry, I don't have any cash. ; Of course, here you go.
+role: A busy colleague | Занятой коллега
+A [f-us]: Hey, sorry to bother you. Do you have a sec?
+B: Sure, what's up? ; Yeah, of course. What do you need? ~ Да, что случилось?
+A: I was wondering if you could help me with the sales report.
+B: I'd love to, but I'm a bit swamped right now. Can it wait till after lunch? ; I'm really busy right now. Could we do it after lunch? ~ Сейчас занят — после обеда
+A: Sure, after lunch is perfect.
+B: Great. Come over around two. ; OK, let's say two o'clock. ~ Назначьте время
+A: Thanks, you're a lifesaver!
+end
+talk: 60 | Расскажите, как вам кто-то сильно помог (или вы кому-то) => I was wondering ; give me a hand ; lifesaver ; I really appreciated
+
+=== u22
+level: B1
+title: I'm thinking of…
+ru: Планы и прогнозы
+voice: f-us
+other: m-uk
+intro: Планы бывают точными и туманными. Учимся говорить о будущем гибко: от «I'm going to» до «Chances are…».
+
+bank: Точный план = I'm going to… ; I'm meeting… on Friday. ; We've booked…
+bank: Неточный план = I'm thinking of…ing. ; I might… ; I'm planning to… ; I'd like to…
+bank: Прогноз = It'll probably… ; Chances are… ; I bet… ; It's likely that…
+bank: Неуверенность = I doubt it. ; It depends on… ; We'll see. ; Who knows?
+bank: Спросить о планах = Any plans for the weekend? ; What are you up to on Friday? ; Are you doing anything special?
+--
+echo: I'm thinking of changing jobs. | Подумываю сменить работу.
+echo: Chances are it'll rain tomorrow. | Скорее всего, завтра будет дождь.
+chain: I might / take a few days off / in June. | Возможно, возьму несколько выходных в июне.
+chain: It depends / on the weather / and the budget. | Зависит от погоды и бюджета.
+say: Какие планы на выходные? => Any plans for the weekend? ; What are you up to this weekend?
+say: Посмотрим. => We'll see. ; Let's see.
+say: Спорим, он опоздает. => I bet he'll be late. ; I bet he's going to be late.
+say: Сомневаюсь. => I doubt it. ; I doubt that.
+reply: [m-uk] Any plans for the summer? => I'm thinking of going to Turkey. ; Not yet, but I might visit my parents. ; We've booked a trip to Georgia. ~ Расскажите о планах
+reply: [f-au] Do you think the project will finish on time? => I doubt it, to be honest. ; Probably, if nothing goes wrong. ; It depends on the client. ~ Прогноз
+reply: [m-us] Are you going to the conference? => I might, it depends on my workload. ; Yes, I've already registered. ; Probably not this year. ~ Ответьте
+up(natural): Maybe I will possibly go. => I might go. ; I'm thinking of going. ~ Проще
+up(confident): Maybe they will win. => I bet they'll win. ; Chances are they'll win. ~ Увереннее
+tf(future): I visit my grandma next week (уже договорились). => I'm visiting my grandma next week.
+pick: Начальник спрашивает, закончите ли вы к пятнице — вы не уверены => *It should be done by Friday, but it depends on getting the data from IT. | Yes, 100%. (рискованное обещание) | Who knows? (безответственно)
+blitz: [f-us] Where do you see yourself in five years? => I'd like to… ; I'm hoping to… ; Who knows? Maybe…
+blitz: [m-uk] What are you up to tonight? => I'm meeting… ; Nothing much, I might… ; I'm going to…
+role: Holiday plans | Планы на отпуск
+A [m-uk]: So, any plans for your holiday?
+B: I'm thinking of going to Georgia. ; I might go to Georgia. ~ Подумываете о Грузии
+A: Oh, lovely! Have you booked anything?
+B: Not yet. It depends on the flight prices. ; Not yet, I'm waiting for cheaper flights. ~ Ещё нет, зависит от цен
+A: Chances are they'll go up in summer.
+B: True, so I'll probably book this week. ; I know, I'm going to book this weekend. ~ Скажите, что забронируете на этой неделе
+end
+talk: 60 | Расскажите о планах на следующий год: точные и не очень => I'm going to ; I'm thinking of ; I might ; it depends on ; we'll see
+
+=== u23
+level: B1
+title: Tell me about yourself
+ru: Собеседование: основы
+voice: m-uk
+other: f-uk
+intro: Самые частые вопросы на собеседовании и готовые «каркасы» ответов. Говорите конкретно, со структурой.
+
+bank: О себе = I've been working in… for… years. ; Currently, I'm… ; Before that, I…
+bank: Сильные стороны = I'm good at… ; One of my strengths is… ; People say I'm…
+bank: Слабые стороны = I sometimes… but I'm working on it. ; I used to… , so now I…
+bank: Почему вы = I'm really interested in… ; I'd love to… ; I think I'd be a good fit because…
+bank: Вопросы им = Could you tell me more about the team? ; What does a typical day look like? ; What are the next steps?
+--
+echo: I've been working in logistics for five years. | Я работаю в логистике пять лет.
+echo: One of my strengths is staying calm under pressure. | Одна из моих сильных сторон — спокойствие под давлением.
+chain: I sometimes take on / too much, / but I'm working on it. | Иногда я беру на себя слишком много, но я над этим работаю.
+chain: What does / a typical day / look like? | Как выглядит типичный день?
+say: Сейчас я работаю менеджером проектов. => Currently, I'm working as a project manager. ; At the moment, I'm a project manager.
+say: Думаю, я вам подойду, потому что... => I think I'd be a good fit because… ; I'd be a good fit for this role because…
+say: Расскажите подробнее о команде. => Could you tell me more about the team? ; Can you tell me a bit more about the team?
+say: Каковы следующие шаги? => What are the next steps? ; What are the next steps in the process?
+reply: [f-uk] So, tell me about yourself. => I've been working in sales for six years. Currently, I'm… ; Sure. I'm a marketing specialist with… ~ Начните рассказ о себе
+reply: [m-us] What's your biggest weakness? => I sometimes find it hard to say no, but I'm working on it. ; I used to be quite disorganised, so now I plan everything. ~ Слабость + как работаете над ней
+reply: [f-us] Why do you want to work here? => I'm really interested in your products. ; I'd love to work in an international team. ~ Почему именно здесь
+reply: [m-au] Do you have any questions for us? => Yes, what does a typical day look like? ; Could you tell me more about the team? ~ Задайте вопрос
+up(professional): I am very good worker and very responsible. => I'm very reliable, and I always meet my deadlines. ; One of my strengths is that I'm very reliable. ~ Конкретнее и профессиональнее
+up(professional): I want more money. => I'm looking for a role with more responsibility and growth. ~ Дипломатично о причине смены работы
+tf(present perfect continuous): I work here since 2021. => I've been working here since 2021.
+pick: Вас спрашивают, почему вы уходите с текущей работы => *I've learned a lot there, but I'm ready for a new challenge. | My boss is terrible. (никогда не ругайте прошлого работодателя) | I just want more money. (слишком прямо)
+blitz: [f-uk] What are you most proud of in your career? => I'm really proud of… ; One thing I'm proud of is… ; Last year I…
+blitz: [m-uk] How do you deal with stress? => I usually… ; I try to… ; When I'm stressed, I…
+role: Job interview | Собеседование
+A [f-uk]: Thanks for coming in. So, tell me a bit about yourself.
+B: Sure. I've been working in customer service for four years. Currently, I'm a team leader at a bank. ; Of course. I'm a customer service team leader with four years' experience. ~ 4 года в клиентском сервисе, сейчас тимлид в банке
+A: Great. And what would you say is your main strength?
+B: One of my strengths is staying calm with difficult customers. ; I'm good at solving problems quickly. ~ Назовите сильную сторону
+A: Why are you interested in this position?
+B: I'd love to work for an international company, and I think I'd be a good fit. ; I'm really interested in your products, and I'm ready for a new challenge. ~ Объясните интерес
+A: Do you have any questions for me?
+B: Yes, could you tell me more about the team? ; Yes, what does a typical day look like? ~ Задайте вопрос
+end
+talk: 90 | Ответьте на «Tell me about yourself» для собеседования мечты => I've been working ; currently ; one of my strengths ; I'm really interested in ; that's why
+
+=== u24
+level: B1
+title: Gonna, wanna, kinda
+ru: Звучать естественно: разговорные формы
+voice: f-us
+other: m-uk
+intro: В живой речи «going to» превращается в «gonna», «what are you» — в «whatcha». Учимся слышать и (осторожно!) использовать разговорные формы.
+
+bank: gonna / wanna / gotta = I'm gonna call her. ; Do you wanna come? ; I gotta go.
+bank: kinda / sorta = It's kinda weird. ; I sorta know him.
+bank: Сокращения = I'd've told you. ; It'll be fine. ; She's been there.
+bank: Слияния = What are you doing? (whatcha) ; Did you eat? (d'ya) ; Let me see. (lemme)
+bank: Короткие ответы = Yep. ; Nope. ; Sure thing. ; You bet.
+--
+echo: I'm gonna grab a coffee. Do you wanna come? | Я схожу за кофе. Пойдёшь?
+echo: Sorry, I gotta go. | Извини, мне пора.
+echo: What are you up to this weekend? | Что делаешь на выходных?
+chain: Let me know / if you wanna / come along. | Дай знать, если захочешь пойти с нами.
+chain: It's kinda / hard to explain, / to be honest. | Честно говоря, это сложно объяснить.
+say: Мне пора идти. (разговорно) => I gotta go. ; I've gotta go. ; I have to go.
+say: Хочешь пойти? (разговорно) => Do you wanna come? ; Wanna come?
+say: Это немного странно. (разговорно) => It's kinda weird. ; It's a bit weird.
+say: Ага / Неа => Yep. Nope. ; Yeah. No.
+reply: [m-uk] Wanna grab lunch? => Yeah, sure! ; Sounds good, let's go. ; Can't, sorry. I gotta finish this. ~ Ответьте неформально
+reply: [f-au] Whatcha doing later? => Not much. You? ; I'm gonna watch a film. ~ Что делаешь позже?
+reply: [m-us] D'you need anything from the shop? => Nope, I'm good, thanks. ; Yep, could you get some milk? ~ Нужно что-то из магазина?
+up(casual): I am going to telephone her later. => I'm gonna call her later. ~ Разговорно
+up(formal): I gotta go, I wanna finish this. => I have to go. I want to finish this. ~ Наоборот — для письма/официально
+tf(casual): Do you want to come with us? => Wanna come with us? ; Do you wanna come with us?
+pick: Вы пишете в рабочий чат, что опоздаете на созвон => *Sorry, I'm gonna be five minutes late! | We regret to inform you that I shall be delayed. (слишком официально для чата) | I am gonna to be late. (ошибка: gonna уже содержит to)
+blitz: [m-uk] Whatcha gonna do after work? => I'm gonna… ; Probably just… ; Not sure, maybe…
+role: Quick chat | Быстрый разговор
+A [m-uk]: Hey! Whatcha up to?
+B: Not much. Just gonna grab a coffee. Wanna come? ; Nothing much. I'm gonna get a coffee. Do you wanna come? ~ Идёте за кофе — позовите
+A: Yeah, sure. Lemme just finish this email.
+B: No rush. I'll wait. ; Sure, take your time. ~ Не торопитесь
+A: OK, done. Let's go!
+end
+talk: 45 | Расскажите о планах на вечер расслабленно, как другу, используя gonna/wanna/kinda => gonna ; wanna ; kinda ; I gotta
+

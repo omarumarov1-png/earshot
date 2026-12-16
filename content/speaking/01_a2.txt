@@ -1,0 +1,495 @@
+=== u01
+level: A2
+title: How's it going?
+ru: Приветствия и small talk
+voice: f-uk
+other: m-us
+intro: Носители почти никогда не говорят «I'm fine, thank you, and you?». Выучим живые короткие ответы — и как продолжить разговор.
+
+bank: Как дела? = How's it going? ; How are you doing? ; How's everything? ; How have you been?
+bank: Нормально / хорошо = Not bad, thanks. ; Pretty good. ; Can't complain. ; Good, thanks. You?
+bank: Так себе = Not great, to be honest. ; Bit tired, actually. ; I've been better.
+bank: Вернуть вопрос = And you? ; How about you? ; What about you? ; You?
+bank: Давно не виделись = Long time no see! ; It's been ages! ; Good to see you again.
+bank: Попрощаться = See you later. ; Take care. ; Have a good one. ; Catch you later.
+--
+echo: How's it going? | Как дела?
+echo: Not bad, thanks. How about you? | Неплохо, спасибо. А у тебя?
+chain: I've been / really busy / with work lately. | Я в последнее время очень занят работой.
+say: Неплохо, жаловаться не на что. => Can't complain. ; Not bad, can't complain. ; Pretty good, can't complain.
+say: Давно не виделись! => Long time no see! ; It's been ages! ; It's been a long time!
+say: Рада тебя снова видеть. => Good to see you again. ; Nice to see you again. ; Great to see you again.
+say: Пока, хорошего дня! => See you, have a good day! ; Bye, have a good one! ; See you later, have a nice day!
+reply: How's it going? => Not bad, thanks. You? ; Pretty good, how about you? ; Good, thanks. And you? ~ Ответьте и верните вопрос
+reply: [f-au] How have you been? => Really good, thanks. ; Busy, but good. ; Not bad at all, thanks. ~ Как вы были всё это время?
+reply: [m-uk] Busy day? => Yeah, pretty busy. ; Not too bad, actually. ; Yes, really busy today. ~ Тяжёлый день?
+up(natural): I am fine, thank you. And you? => Good, thanks. You? ; Not bad, thanks. How about you? ; Pretty good, and you? ~ Скажите это так, как сказал бы носитель
+up(natural): Goodbye. I wish you a good day. => Bye, have a good day! ; See you, have a good one! ~ Короче и проще
+tf(question): You are busy today. => Are you busy today?
+tf(question): You had a good weekend. => Did you have a good weekend?
+pick: Вы встречаете коллегу у кофемашины утром в понедельник => *Morning! How was your weekend? | Good morning. I wish you a productive week. (звучит как открытка) | Hello. How do you do? (очень старомодно)
+blitz: [f-us] How's your week going so far? => Pretty good so far. ; Quite busy, actually. ; Not bad, thanks.
+blitz: [m-uk] How was your morning? => It was fine, thanks. ; Pretty busy. ; Quite relaxed, actually.
+role: Meeting a colleague | Встреча с коллегой
+A [m-us]: Hey! Long time no see!
+B: Hi! It's been ages! How are you? ; Hey! Long time no see! How have you been? ~ Обрадуйтесь, скажите, что давно не виделись, спросите, как дела
+A: Good, thanks. Really busy with the new project. How about you?
+B: Not bad, can't complain. ; Pretty good, thanks. ~ Скажите, что у вас всё неплохо
+A: Great. Listen, I have to run, but let's grab a coffee sometime.
+B: Sure, sounds good. See you later! ; Yeah, definitely. Take care! ~ Согласитесь и попрощайтесь
+end
+talk: 30 | Ответьте подробно на вопрос «How's your week been?» => pretty busy ; to be honest ; at the moment ; but overall
+
+=== u02
+level: A2
+title: So, what do you do?
+ru: О себе и своей работе
+voice: m-us
+other: f-uk
+intro: Вопрос «What do you do?» — это про работу. Тренируем короткие ясные ответы о себе: кто вы, где работаете, чем занимаетесь.
+
+bank: Кем работаете = I work as a… ; I'm a… ; I work in sales. ; I work for a small company.
+bank: Чем занимаетесь = I'm responsible for… ; I deal with… ; I look after… ; My job is mainly…
+bank: Откуда вы = I'm from… ; I grew up in… ; I live in… ; I'm based in…
+bank: Как давно = I've been there for two years. ; I started last year. ; I've just started.
+bank: Ответ на «а вы?» = What about you? ; And what do you do? ; How about you?
+--
+echo: So, what do you do? | Так кем вы работаете?
+echo: I work in marketing. | Я работаю в маркетинге.
+chain: I've been working / for the same company / for three years. | Я работаю в той же компании уже три года.
+chain: I'm responsible / for our / social media accounts. | Я отвечаю за наши аккаунты в соцсетях.
+say: Я работаю в продажах. => I work in sales. ; I'm in sales.
+say: Я работаю в небольшой IT-компании. => I work for a small IT company. ; I work at a small IT company.
+say: Я живу в Алматы, но я из Шымкента. => I live in Almaty, but I'm from Shymkent. ; I'm based in Almaty, but I'm originally from Shymkent.
+say: Я только начал(а) на этой работе. => I've just started this job. ; I've only just started. ; I just started this job.
+reply: So, what do you do? => I work as a teacher. ; I'm a manager at a bank. ; I work in finance. ~ Назовите свою работу
+reply: [m-au] Where are you based? => I'm based in Astana. ; I live in Tashkent. ; I'm in Bishkek. ~ Где вы живёте/работаете
+reply: [f-us] How long have you worked there? => About two years now. ; For three years. ; I've just started, actually. ~ Как долго
+up(natural): My profession is engineer. => I'm an engineer. ; I work as an engineer. ~ Так не говорят — исправьте
+up(natural): I am working in this company since 2020. => I've been working at this company since 2020. ; I've worked here since 2020. ~ Исправьте типичную ошибку
+tf(question): She works in finance. => Does she work in finance?
+tf(negative): I work from home. => I don't work from home.
+pick: На нетворкинге вас спрашивают «What do you do?» => *I'm a project manager at a logistics company. | I do my work every day. (не отвечает на вопрос) | I am do the projects. (грамматическая ошибка)
+blitz: [f-uk] What do you do? => I work as… ; I'm a… ; I work in…
+blitz: [m-us] What's the best part of your job? => The best part is… ; I really like… ; I enjoy…
+role: Small talk at a training | Знакомство на тренинге
+A [f-uk]: Hi, I'm Kate. I don't think we've met.
+B: Hi Kate, I'm Daniel. Nice to meet you. ; Hi, I'm Daniel. Nice to meet you. ~ Представьтесь
+A: Nice to meet you too. So, what do you do, Daniel?
+B: I work in sales for a furniture company. ; I'm a sales manager at a furniture company. ~ Скажите, что работаете в продажах в мебельной компании
+A: Oh, interesting. How long have you been there?
+B: About three years now. What about you? ; For three years. How about you? ~ Около трёх лет — и спросите в ответ
+A: I'm a designer. I've just moved here from London.
+end
+talk: 45 | Расскажите о своей работе (или учёбе) за 45 секунд => I work as ; I'm responsible for ; the best part is ; at the moment
+
+=== u03
+level: A2
+title: Could you…?
+ru: Вежливые просьбы
+voice: f-us
+other: m-uk
+intro: «Give me…» звучит грубо. Тренируем мягкие формы: Can I…? Could you…? Would you mind…? — и как на них отвечать.
+
+bank: Попросить вещь = Can I have…? ; Could I get…? ; Can I borrow…?
+bank: Попросить сделать = Can you…? ; Could you…, please? ; Would you mind…ing?
+bank: Разрешение = Is it OK if I…? ; Do you mind if I…? ; Can I…?
+bank: Да, конечно = Sure. ; Of course. ; No problem. ; Go ahead.
+bank: Отказать мягко = Sorry, I can't right now. ; I'm afraid not. ; Actually, I need it, sorry.
+--
+echo: Could you send me the file, please? | Не могли бы вы прислать мне файл?
+echo: Do you mind if I open the window? | Вы не против, если я открою окно?
+chain: Would you mind / closing / the door? | Не могли бы вы закрыть дверь?
+chain: Is it OK / if I leave / a bit early today? | Ничего, если я сегодня уйду чуть раньше?
+say: Можно взять твою ручку? => Can I borrow your pen? ; Could I borrow your pen?
+say: Не могли бы вы повторить? => Could you repeat that, please? ; Could you say that again, please?
+say: Можно я здесь сяду? => Can I sit here? ; Is it OK if I sit here? ; Do you mind if I sit here?
+say: Не могли бы вы говорить чуть медленнее? => Could you speak a bit more slowly, please? ; Could you slow down a bit, please?
+reply: Can I borrow your charger for a minute? => Sure, go ahead. ; Of course, here you go. ; Sorry, I need it right now. ~ Разрешите (или вежливо откажите)
+reply: [f-uk] Would you mind helping me with these boxes? => Not at all. ; No problem. ; Sure, no problem. ~ Внимание: «Would you mind» → «Not at all» значит «да, помогу»
+reply: [m-us] Do you mind if I call you later? => No, that's fine. ; Not at all, call me any time. ; Sure, no problem. ~ Согласитесь
+up(polite): Give me the report. => Could you send me the report, please? ; Can I have the report, please? ~ Сделайте вежливо
+up(polite): Repeat it. => Sorry, could you repeat that? ; Could you say that again, please? ~ Сделайте вежливо
+up(polite): Close the window. => Would you mind closing the window? ; Could you close the window, please?
+tf(polite): Can you help me? => Could you help me, please? ; Would you mind helping me?
+pick: Вам нужно, чтобы незнакомый коллега переслал письмо => *Hi, could you forward me that email, please? | Forward me the email. (приказ) | I want that you send me email. (ошибка + грубо)
+blitz: [f-us] Is it OK if I take this chair? => Sure, go ahead. ; Yes, of course. ; Sorry, someone's sitting there.
+role: In the office | В офисе
+A [m-uk]: Hi, do you have a minute?
+B: Sure, what's up? ; Yes, of course. What's up? ~ Да, конечно, что случилось?
+A: Could you help me with the printer? It isn't working.
+B: Sure, no problem. Let me have a look. ; Of course. Let me take a look. ~ Согласитесь помочь и скажите «давайте посмотрю»
+A: Thanks! Oh, and can I borrow your stapler too?
+B: Sure, here you go. ; Of course, go ahead. ~ Конечно, держите
+end
+talk: 30 | Попросите коллегу о трёх вещах (файл, ручка, помочь с задачей) => could you ; can I borrow ; would you mind ; thanks a lot
+
+=== u04
+level: A2
+title: Can I get a latte?
+ru: Кафе и заказ еды
+voice: m-uk
+other: f-us
+intro: В кафе говорят «Can I get…?» или «I'll have…». Учимся заказывать, уточнять и платить без пауз.
+
+bank: Заказать = Can I get…, please? ; I'll have… ; Could I have…? ; I'd like…
+bank: С собой / здесь = To take away, please. ; To go, please. (US) ; For here, please. ; Eat in, please.
+bank: Уточнить = What do you recommend? ; Is it spicy? ; Does it come with…? ; Do you have oat milk?
+bank: Это всё = That's all, thanks. ; That's everything. ; Nothing else, thanks.
+bank: Оплата = Can I pay by card? ; Can I get the bill, please? ; Can we split the bill?
+--
+echo: Can I get a large latte, please? | Можно большой латте?
+echo: To take away, please. | С собой, пожалуйста.
+chain: Could I have / the chicken salad / without onions? | Можно салат с курицей без лука?
+chain: Can we / get the bill, / please? | Можно счёт, пожалуйста?
+say: Я возьму суп дня. => I'll have the soup of the day. ; Can I get the soup of the day? ; Could I have the soup of the day?
+say: Что вы посоветуете? => What do you recommend? ; What would you recommend?
+say: Можно оплатить картой? => Can I pay by card? ; Do you take cards? ; Can I pay with my card?
+say: Это всё, спасибо. => That's all, thanks. ; That's everything, thanks. ; Nothing else, thanks.
+reply: Hi there, what can I get you? => Can I get a cappuccino, please? ; I'll have a black coffee, please. ; Could I have a tea, please? ~ Закажите напиток
+reply: [f-uk] Is that for here or to take away? => To take away, please. ; For here, please. ; To go, please. ~ Здесь или с собой
+reply: [m-us] Anything else? => No, that's all, thanks. ; That's everything, thanks. ; Yes, a croissant, please. ~ Что-нибудь ещё?
+reply: [f-us] Would you like any sauce with that? => Yes, ketchup, please. ; No, thanks. ; Some mayo, please. ~ Соус?
+up(natural): I want one coffee. => Can I get a coffee, please? ; I'll have a coffee, please. ~ Так заказывают носители
+up(polite): Bring the bill. => Could we have the bill, please? ; Can I get the bill, please?
+tf(question): You have vegetarian dishes. => Do you have any vegetarian dishes?
+pick: Официант принёс не то блюдо => *Sorry, I think I ordered the fish, not the chicken. | This is wrong. Take it. (грубо) | I am not order this. (ошибка)
+blitz: [m-uk] What would you like to drink? => Just water, please. ; I'll have an orange juice. ; Can I get a coffee?
+role: At a café | В кафе
+A [f-us]: Hi! What can I get for you?
+B: Hi, can I get a medium latte with oat milk, please? ; Could I have a medium latte with oat milk? ~ Средний латте на овсяном молоке
+A: Sure. Is that for here or to go?
+B: To go, please. ; To take away, please. ~ С собой
+A: Anything else?
+B: Yes, one of those croissants, please. ; A croissant too, please. ~ Ещё круассан
+A: That's six fifty. Cash or card?
+B: Card, please. ; By card, please. ~ Картой
+end
+talk: 40 | Вы угощаете друга в кафе: закажите на двоих еду и напитки => can I get ; I'll have ; with no ; to take away ; that's all
+
+=== u05
+level: A2
+title: Sounds good!
+ru: Да, нет, может быть — мягко
+voice: f-au
+other: m-uk
+intro: Короткие реакции делают речь живой. «Yes» и «No» — слишком сухо. Тренируем: Sounds good, I'm not sure, Maybe another time.
+
+bank: Да! = Sounds good! ; Sure, why not? ; Definitely! ; I'd love to.
+bank: Согласен с планом = That works for me. ; Fine by me. ; OK, let's do that.
+bank: Не уверен = I'm not sure. ; Maybe. ; Let me think about it. ; I'll let you know.
+bank: Мягкое «нет» = I'd love to, but I can't. ; Maybe another time. ; Not this time, sorry. ; I'll pass, thanks.
+bank: Мне всё равно = I don't mind. ; Either is fine. ; Up to you.
+--
+echo: Sounds good to me! | По-моему, отлично!
+echo: I'd love to, but I can't tonight. | С удовольствием бы, но сегодня не могу.
+chain: Let me / check my calendar / and get back to you. | Дайте я проверю календарь и отвечу вам.
+say: Отличная идея! => Sounds great! ; Great idea! ; Sounds good!
+say: Мне без разницы. => I don't mind. ; Either is fine. ; It's up to you.
+say: Может, в другой раз. => Maybe another time. ; Maybe next time. ; Another time, maybe.
+say: Я дам знать. => I'll let you know. ; Let me get back to you.
+reply: Do you want to join us for lunch? => Sure, I'd love to! ; Sounds good! ; Sorry, I can't today. ~ Согласитесь или мягко откажитесь
+reply: [f-us] Tea or coffee? => Either is fine. ; I don't mind. ; Coffee, please. ~ Скажите, что всё равно
+reply: [m-au] Shall we start at ten? => That works for me. ; Sure, fine by me. ; Ten is fine. ~ Согласитесь с планом
+reply: [f-uk] Are you coming to the party on Friday? => I'm not sure yet. ; I'll let you know. ; Maybe, I'll see. ~ Скажите, что ещё не знаете
+up(soft): No. => Sorry, I can't this time. ; Maybe another time. ; I'd love to, but I can't. ~ Сделайте отказ мягким
+up(natural): Yes, I agree with this plan. => Sounds good. ; That works for me. ; Fine by me.
+tf(future): I tell you tomorrow. => I'll tell you tomorrow.
+pick: Коллега зовёт выпить после работы, но вы устали => *Thanks, but I'm really tired today. Maybe another time? | No. (грубо) | I don't want. (резко и с ошибкой)
+blitz: [m-uk] Do you want to go for a walk later? => Sure, why not? ; Sounds good! ; Maybe, if I have time.
+blitz: [f-au] Pizza or sushi tonight? => I don't mind. ; Sushi sounds good. ; Either is fine.
+role: Weekend plans | Планы на выходные
+A [m-uk]: Hey, a few of us are going bowling on Saturday. Want to come?
+B: Sounds fun! What time? ; Sure, why not? What time? ~ Обрадуйтесь, спросите во сколько
+A: Around seven. And we might get dinner after.
+B: I'd love to, but I'm not sure about dinner. ; Great. I'm not sure about dinner, though. ~ Скажите, что насчёт ужина не уверены
+A: No problem. Just let me know.
+B: Will do. I'll let you know by Friday. ; OK, I'll let you know tomorrow. ~ Пообещайте сообщить
+end
+talk: 30 | Друг предлагает три плана — реагируйте на каждый по-разному => sounds good ; I'm not sure ; maybe another time ; I don't mind
+
+=== u06
+level: A2
+title: Are you free on Thursday?
+ru: Договориться о встрече
+voice: m-us
+other: f-uk
+intro: Время, дни, «давай перенесём». Самые нужные фразы для встреч — на работе и с друзьями.
+
+bank: Свободен? = Are you free on…? ; Do you have time on…? ; What does your week look like?
+bank: Предложить время = How about…? ; What about…? ; Does three o'clock work for you? ; Let's say ten.
+bank: Подходит = That works. ; Perfect. ; See you then. ; Great, it's in my calendar.
+bank: Не подходит = I can't do Monday. ; I'm busy then. ; Could we make it later?
+bank: Перенести = Can we reschedule? ; Could we move it to…? ; Something came up.
+--
+echo: Are you free on Thursday afternoon? | Вы свободны в четверг днём?
+echo: Does ten thirty work for you? | Вам удобно в 10:30?
+chain: Something came up, / so could we / move it to Friday? | Кое-что случилось, можем перенести на пятницу?
+chain: Let's say / three o'clock / at the main entrance. | Давайте в три у главного входа.
+say: Как насчёт вторника? => How about Tuesday? ; What about Tuesday?
+say: В понедельник не могу. => I can't do Monday. ; Monday doesn't work for me. ; I'm busy on Monday.
+say: Можем перенести встречу? => Can we reschedule? ; Could we reschedule the meeting? ; Can we move the meeting?
+say: До встречи тогда! => See you then! ; See you then, bye!
+reply: Are you free tomorrow morning? => Yes, I'm free after ten. ; Sorry, I'm busy tomorrow morning. ; I think so. What time? ~ Ответьте про завтра
+reply: [m-uk] How about two o'clock? => Two is perfect. ; That works for me. ; Could we make it three? ~ Согласитесь или предложите другое
+reply: [f-us] Something came up. Can we move our call? => Sure, no problem. When suits you? ; Of course. How about tomorrow? ~ Согласитесь и спросите, когда удобно
+up(polite): I can't come. Change the time. => Sorry, I can't make it. Could we reschedule? ; Could we find another time? ~ Вежливо
+up(natural): Is it convenient for you on Monday? => Does Monday work for you? ; Are you free on Monday? ~ Звучит книжно — упростите
+tf(question): The meeting is at nine. => What time is the meeting? ; Is the meeting at nine?
+pick: Вам нужно перенести встречу с клиентом => *I'm really sorry, something came up. Could we move our meeting to Thursday? | I can't. Bye. (грубо) | Meeting is cancel. (ошибка и резко)
+blitz: [f-uk] When are you free next week? => I'm free on… ; Tuesday works for me. ; Any time after…
+role: Setting up a meeting | Назначаем встречу
+A [f-uk]: Hi, I'd like to set up a quick call this week. When are you free?
+B: How about Wednesday morning? ; I'm free on Wednesday morning. ~ Предложите среду утром
+A: Wednesday morning's tricky for me. Could we do the afternoon?
+B: Sure. Does two o'clock work for you? ; Of course. How about two? ~ Согласитесь, предложите 14:00
+A: Two is perfect.
+B: Great. See you then! ; Perfect, I'll send an invite. ~ Подтвердите
+end
+talk: 40 | Назначьте встречу на следующей неделе: предложите день, время, место => how about ; does it work for you ; let's say ; see you then
+
+=== u07
+level: A2
+title: Sorry, what was that?
+ru: Переспросить и уточнить
+voice: f-uk
+other: m-in
+intro: Не понять — нормально. Главное — переспросить спокойно и уверенно, а не молчать.
+
+bank: Не расслышал = Sorry? ; Sorry, what was that? ; Sorry, I didn't catch that.
+bank: Повторите = Could you say that again? ; Could you repeat that, please?
+bank: Медленнее = Could you speak a bit more slowly? ; Sorry, a bit slower, please.
+bank: Что значит? = What do you mean by…? ; What does … mean? ; Sorry, what's the word for…?
+bank: Проверить понимание = So you mean…? ; Just to check, … ; Did you say fifteen or fifty?
+--
+echo: Sorry, I didn't catch that. | Извините, я не расслышал.
+echo: Did you say fifteen or fifty? | Вы сказали пятнадцать или пятьдесят?
+chain: Sorry, / could you spell / your surname for me? | Извините, не могли бы вы продиктовать фамилию по буквам?
+chain: Just to check, / the meeting is / on Tuesday at ten? | Просто уточню: встреча во вторник в десять?
+say: Что вы имеете в виду? => What do you mean? ; What do you mean by that? ; Sorry, what do you mean?
+say: Не могли бы вы продиктовать по буквам? => Could you spell that, please? ; Could you spell that for me?
+say: Как это сказать по-английски? => How do you say that in English? ; What's the word for that in English?
+say: То есть вы имеете в виду...? => So you mean…? ; So what you're saying is…?
+reply: [m-in] The deadline is the fifteenth. => Sorry, the fifteenth or the fiftieth? ; Did you say the fifteenth? ; Just to check, the fifteenth? ~ Уточните дату
+reply: [f-us] We need to touch base before the launch. => Sorry, what do you mean by touch base? ; What does touch base mean? ~ Спросите, что значит выражение
+reply: [m-uk] My name is Siobhan. => Sorry, could you spell that? ; How do you spell that? ; Could you spell that for me? ~ Попросите продиктовать
+up(polite): What? Again! => Sorry, could you say that again? ; Sorry, what was that? ~ Вежливо
+up(natural): I don't understand your words. => Sorry, I didn't quite get that. ; Sorry, I'm not sure I follow. ~ Естественнее
+tf(question): You said Tuesday. => Did you say Tuesday?
+pick: На созвоне клиент говорит слишком быстро => *Sorry, could you speak a bit more slowly? The line isn't great. | Speak slow! (грубо) | I not understand you English. (ошибки)
+blitz: [m-in] Our office is at 48 Bridge Street. => Sorry, was that 48? ; Did you say 48 or 84? ; Could you repeat the number?
+role: A noisy phone call | Звонок с плохой связью
+A [m-in]: Hello, this is Raj from Delta. I'm calling about the order.
+B: Sorry, I didn't catch your name. ; Sorry, who's calling? ~ Вы не расслышали имя
+A: It's Raj, R-A-J, from Delta Supplies.
+B: Thanks, Raj. How can I help? ; Got it, thanks. What can I do for you? ~ Поблагодарите, спросите, чем помочь
+A: The delivery will arrive on the thirteenth.
+B: Sorry, did you say the thirteenth or the thirtieth? ; Just to check, the thirteenth? ~ Уточните дату
+A: The thirteenth. One three.
+B: Great, thanks for checking. ; Perfect, got it. Thanks! ~ Поблагодарите
+end
+talk: 30 | Представьте, что не поняли инструкцию начальника — переспросите тремя разными способами => sorry ; could you say that again ; what do you mean by ; just to check
+
+=== u08
+level: A2
+title: No worries!
+ru: Спасибо, извините и как отвечать
+voice: m-au
+other: f-uk
+intro: «You're welcome» — правильно, но носители чаще говорят «No worries», «Any time», «No problem». Тренируем благодарности и извинения.
+
+bank: Спасибо = Thanks a lot. ; Thanks so much. ; I really appreciate it. ; Cheers! (UK)
+bank: Пожалуйста = No problem. ; No worries. ; Any time. ; My pleasure.
+bank: Извините = Sorry about that. ; My mistake. ; I'm so sorry. ; My bad. (очень разговорно)
+bank: Ничего страшного = That's OK. ; Don't worry about it. ; It's fine, really. ; No harm done.
+bank: Извиниться за опоздание = Sorry I'm late. ; Sorry to keep you waiting.
+--
+echo: Thanks so much, I really appreciate it. | Огромное спасибо, очень ценю.
+echo: Don't worry about it. | Не переживайте.
+chain: Sorry / to keep you / waiting. | Извините, что заставил ждать.
+chain: Thanks / for your help / with the presentation. | Спасибо за помощь с презентацией.
+say: Не за что! (3 варианта) => No problem! ; No worries! ; Any time!
+say: Извините, моя ошибка. => Sorry, my mistake. ; Sorry, that's my fault. ; Sorry, my bad.
+say: Ничего страшного, правда. => It's fine, really. ; That's OK, really. ; Don't worry about it.
+say: Спасибо, что подождали. => Thanks for waiting. ; Thanks for your patience.
+reply: Thanks for your help yesterday! => No problem! ; Any time! ; No worries, happy to help. ~ Ответьте на благодарность
+reply: [f-us] Sorry, I spilt coffee on your notes. => Don't worry about it. ; It's fine, really. ; No harm done. ~ Успокойте человека
+reply: [m-uk] Sorry I'm late, the traffic was terrible. => No worries, we've just started. ; That's OK, take a seat. ~ Скажите, что всё нормально
+up(natural): You are welcome. => No problem. ; No worries. ; Any time. ~ Как чаще говорят в разговоре
+up(polite): Sorry. => I'm so sorry about that. ; Sorry, my mistake. I'll fix it now. ~ Извинитесь полнее
+tf(past): I forget your email. => I forgot your email.
+pick: Вы отправили клиенту не тот файл => *I'm so sorry, I sent the wrong file. Here's the right one. | My bad, lol. (слишком фамильярно) | It is not my problem. (грубо)
+blitz: [f-uk] Thanks for the coffee! => No worries! ; Any time! ; My pleasure.
+role: A small mistake | Небольшая ошибка
+A [f-uk]: Hi, I think you sent me the old version of the report.
+B: Oh, sorry about that! My mistake. ; Oh no, I'm so sorry! ~ Извинитесь
+A: It's OK. Could you send the new one?
+B: Of course, I'll send it right now. ; Sure, I'll send it straight away. ~ Пообещайте прислать сейчас
+A: Got it. Thanks a lot!
+B: No problem. Sorry again! ; No worries. Sorry for the confusion. ~ Ответьте на «спасибо»
+end
+talk: 30 | Поблагодарите коллегу за помощь на этой неделе: за что именно и почему это важно => thanks so much ; I really appreciate ; you really helped ; if you ever need
+
+=== u09
+level: A2
+title: Hello, this is…
+ru: Телефон: первые фразы
+voice: f-us
+other: m-uk
+intro: По телефону нет жестов — нужны готовые формулы. Как представиться, попросить человека, оставить сообщение.
+
+bank: Представиться = Hi, this is Anna from… ; Hello, it's Anna here.
+bank: Попросить кого-то = Could I speak to…? ; Is … available? ; I'm calling about…
+bank: Ответить = Speaking. ; Hold on a second. ; I'll put you through.
+bank: Его нет = I'm afraid she's not in. ; She's in a meeting. ; Can I take a message?
+bank: Сообщение = Could you ask him to call me back? ; My number is… ; I'll call back later.
+--
+echo: Hi, this is Anna from Bright Travel. | Здравствуйте, это Анна из Bright Travel.
+echo: Could I speak to Mr Jones, please? | Могу я поговорить с мистером Джонсом?
+chain: Could you ask her / to call me back / when she's free? | Не могли бы вы попросить её перезвонить, когда освободится?
+chain: I'm calling / about the invoice / we sent last week. | Я звоню насчёт счёта, который мы отправили на прошлой неделе.
+say: Одну секунду, пожалуйста. => Hold on a second, please. ; Just a moment, please. ; One second, please.
+say: Он сейчас на совещании. => He's in a meeting at the moment. ; I'm afraid he's in a meeting.
+say: Можно оставить сообщение? => Can I leave a message? ; Could I leave a message?
+say: Я перезвоню позже. => I'll call back later. ; I'll try again later.
+reply: [m-uk] Good morning, Taylor and Co. How can I help? => Hi, could I speak to Sarah Lee, please? ; Hello, this is Anna. Is Sarah available? ~ Попросите Сару Ли
+reply: [f-uk] I'm afraid she's out of the office today. => Could I leave a message? ; OK, could you ask her to call me back? ~ Попросите передать сообщение
+reply: [m-us] Who's calling, please? => It's Anna from Bright Travel. ; This is Anna Petrova. ~ Представьтесь
+up(natural): I am Anna. I call you about the order. => Hi, this is Anna. I'm calling about the order. ~ Так говорят по телефону
+up(polite): Where is Mr Smith? Give him the phone. => Could I speak to Mr Smith, please? ; Is Mr Smith available?
+tf(question): She is available. => Is she available?
+pick: Вы звоните в компанию впервые => *Hello, this is Max from Orion. Could I speak to someone in accounts? | Hello, who are you? (странно) | Give me accounts. (грубо)
+blitz: [m-uk] Can I take your number? => Sure, it's… ; Yes, it's oh-seven… ; Of course. My number is…
+role: Leaving a message | Оставляем сообщение
+A [m-uk]: Good afternoon, Green Office Supplies.
+B: Hi, this is Lena from Polar Bank. Could I speak to Mark Hill, please? ; Hello, it's Lena from Polar Bank. Is Mark Hill available? ~ Представьтесь и попросите Марка Хилла
+A: I'm afraid he's in a meeting. Can I take a message?
+B: Yes, could you ask him to call me back? ; Yes, please. Could he call me back today? ~ Попросите перезвонить
+A: Of course. What's your number?
+B: It's oh-seven-seven-two, four-five-six, nine-one-one. ; My number is 0772 456 911. ~ Продиктуйте номер 0772 456 911
+A: Great, I'll pass that on.
+B: Thanks a lot. Bye! ; Thank you, goodbye! ~ Поблагодарите и попрощайтесь
+end
+talk: 40 | Оставьте голосовое сообщение: кто вы, зачем звоните, как с вами связаться => this is ; I'm calling about ; could you call me back ; my number is
+
+=== u10
+level: A2
+title: Have you got this in a medium?
+ru: Магазин и проблемы с покупкой
+voice: m-uk
+other: f-au
+intro: Размер, цена, возврат. Короткие фразы, которые нужны в магазине и при проблемах с заказом.
+
+bank: Искать = I'm looking for… ; Do you have this in…? ; Have you got this in a medium?
+bank: Просто смотрю = I'm just looking, thanks. ; Just browsing.
+bank: Цена = How much is this? ; Is this on sale? ; Is there a discount?
+bank: Возврат = I'd like to return this. ; Can I get a refund? ; Can I exchange it?
+bank: Проблема = It doesn't work. ; It's the wrong size. ; It arrived damaged.
+--
+echo: Have you got this in a medium? | У вас есть это в размере M?
+echo: I'm just looking, thanks. | Я просто смотрю, спасибо.
+chain: I'd like / to return this jacket. / It's too small. | Я бы хотел вернуть эту куртку. Она мала.
+chain: The order / arrived yesterday, / but it's damaged. | Заказ пришёл вчера, но он повреждён.
+say: Сколько это стоит? => How much is this? ; How much does this cost?
+say: Можно примерить? => Can I try it on? ; Could I try this on?
+say: Можно получить деньги обратно? => Can I get a refund? ; Could I get my money back?
+say: Это не работает. => It doesn't work. ; It isn't working.
+reply: [f-au] Can I help you with anything? => I'm just looking, thanks. ; Yes, I'm looking for a jacket. ~ Просто смотрите (или скажите, что ищете)
+reply: [m-us] What's the problem with it? => It doesn't turn on. ; It's the wrong size. ; It arrived broken. ~ Объясните проблему
+reply: [f-uk] Would you like a refund or an exchange? => A refund, please. ; Could I exchange it for a bigger size? ~ Выберите
+up(polite): This is broken. I want money. => Sorry, this is broken. Could I get a refund, please? ~ Вежливо
+up(natural): Do you have this in size M? => Have you got this in a medium? ; Do you have this in a medium? ~ Так спрашивают про размер
+tf(question): It comes in blue. => Does it come in blue?
+pick: Вы получили неработающие наушники => *Hi, I bought these headphones last week, but they don't work. Could I exchange them? | Your headphones are rubbish. (грубо) | I buy, not work. (ошибки)
+blitz: [f-au] Would you like a bag? => No, thanks. ; Yes, please. ; I'm fine, thanks.
+role: Returning an item | Возврат товара
+A [f-au]: Hi there, how can I help?
+B: Hi, I'd like to return these shoes. ; Hi, I bought these shoes here and I'd like to return them. ~ Хотите вернуть обувь
+A: Sure. Is there a problem with them?
+B: Yes, they're too small. ; They're the wrong size, unfortunately. ~ Малы
+A: Would you like to exchange them for a bigger size?
+B: Yes, please. Have you got them in a forty-two? ; That would be great. Do you have a forty-two? ~ Попросите 42-й размер
+end
+talk: 40 | Расскажите, как вы вернули неудачную покупку (или придумайте историю) => I bought ; it didn't ; so I asked for ; in the end
+
+=== u11
+level: A2
+title: It's just down the corridor
+ru: Как пройти: офис и город
+voice: f-us
+other: m-uk
+intro: Спрашиваем дорогу и объясняем её сами — коротко и понятно.
+
+bank: Спросить = Excuse me, where's…? ; How do I get to…? ; Is there a … near here?
+bank: Прямо / поворот = Go straight on. ; Turn left. ; Take the second right.
+bank: Где = It's on your left. ; It's next to… ; It's opposite… ; It's just down the corridor.
+bank: Далеко? = Is it far? ; It's a five-minute walk. ; It's just around the corner.
+bank: Не знаю = Sorry, I'm not from around here. ; I'm not sure, sorry.
+--
+echo: Excuse me, how do I get to the station? | Извините, как пройти к вокзалу?
+echo: It's just around the corner. | Это прямо за углом.
+chain: Go straight on, / then take / the second left. | Идите прямо, потом второй поворот налево.
+chain: The meeting room / is on the third floor, / next to the kitchen. | Переговорка на третьем этаже, рядом с кухней.
+say: Это далеко? => Is it far? ; Is it far from here?
+say: Пять минут пешком. => It's a five-minute walk. ; It's about five minutes on foot.
+say: Извините, я не местный. => Sorry, I'm not from around here. ; Sorry, I'm not from here.
+say: Туалет прямо по коридору. => The toilets are just down the corridor. ; The bathroom is just down the hall.
+reply: [m-uk] Excuse me, is there a pharmacy near here? => Yes, there's one on the next street. ; Sorry, I'm not sure. ; Yes, it's just around the corner. ~ Ответьте
+reply: [f-uk] Where's the meeting room? => It's on the second floor, on your left. ; It's just down the corridor. ~ Объясните
+reply: [m-us] How long does it take to walk there? => About ten minutes. ; It's a five-minute walk. ~ Сколько идти
+up(natural): You must go forward and then go to the left. => Go straight on and then turn left. ~ Проще и естественнее
+up(polite): Where is the bank? => Excuse me, could you tell me where the bank is? ~ Вежливый вопрос (обратите внимание на порядок слов!)
+tf(indirect): Where is the station? => Could you tell me where the station is? ; Do you know where the station is?
+pick: Гость не может найти ресепшен в вашем офисе => *Reception is on the ground floor, just past the lifts. I'll show you. | Go find it. (грубо) | Reception is down. Floor zero. (неясно)
+blitz: [m-uk] Where's the nearest metro station? => It's about… ; Go straight and… ; Sorry, I'm not sure.
+role: A visitor in your office | Гость в вашем офисе
+A [m-uk]: Hi, I'm here for a meeting with Olga Kim. Where should I go?
+B: Hi! She's on the fourth floor. Take the lift on your right. ; Welcome! Take the lift to the fourth floor. ~ 4-й этаж, лифт справа
+A: Great. And where's the meeting room?
+B: When you get out of the lift, it's the second door on your left. ; It's the second door on the left. ~ Вторая дверь слева
+A: Thanks. Is there a toilet on that floor too?
+B: Yes, it's just opposite the meeting room. ; Yes, right opposite the meeting room. ~ Напротив переговорки
+end
+talk: 40 | Объясните дорогу от вашего дома до ближайшего магазина или кафе => go straight ; turn left ; it's next to ; about five minutes
+
+=== u12
+level: A2
+title: What did you get up to?
+ru: Рассказать о выходных
+voice: m-us
+other: f-uk
+intro: Понедельничный small talk: «What did you get up to at the weekend?». Учимся отвечать живо, в прошедшем времени.
+
+bank: Спросить = How was your weekend? ; What did you get up to? ; Did you do anything fun?
+bank: Спокойно = Nothing much. ; It was pretty quiet. ; I just stayed in and relaxed.
+bank: Активно = I went hiking with friends. ; We had a barbecue. ; I caught up with some friends.
+bank: Оценка = It was great! ; It was really nice. ; It was a bit boring, to be honest.
+bank: Ответный вопрос = What about you? ; How was yours? ; Did you do anything nice?
+--
+echo: What did you get up to at the weekend? | Чем занимался на выходных?
+echo: Nothing much, I just stayed in. | Ничего особенного, сидел дома.
+chain: We went / to the mountains / on Saturday. | В субботу мы ездили в горы.
+chain: I caught up / with some old friends / from university. | Встретился со старыми друзьями из университета.
+say: Ничего особенного. => Nothing much. ; Nothing special. ; Not much, really.
+say: Было очень тихо. => It was pretty quiet. ; It was really quiet.
+say: А как твои? => How was yours? ; What about yours? ; And yours?
+say: Я посмотрел отличный фильм. => I watched a great film. ; I saw a really good movie.
+reply: [f-uk] How was your weekend? => Really nice, thanks. How was yours? ; Pretty quiet, actually. You? ~ Ответьте и спросите в ответ
+reply: [m-au] Did you do anything fun? => Yes, I went to a concert. ; Not really, I just relaxed. ~ Да или нет + деталь
+reply: [f-us] Oh nice! Who did you go with? => With some friends from work. ; With my sister. ; Just my family. ~ С кем
+up(natural): On weekend I was at home and I was resting. => At the weekend I just stayed in and relaxed. ; I just stayed home and chilled out. ~ Естественнее
+up(natural): It was very very good. => It was amazing! ; It was brilliant! ; It was really great. ~ Ярче
+tf(past): We go to the park. => We went to the park.
+tf(past): I don't do anything special. => I didn't do anything special.
+pick: Коллега спрашивает в понедельник про выходные => *Pretty good! I finally went to that new Georgian place. How about yours? | Normal. (сухо, обрывает разговор) | Why do you ask? (подозрительно)
+blitz: [m-us] What did you do last night? => I just… ; I watched… ; I went to…
+role: Monday morning | Утро понедельника
+A [f-uk]: Morning! Did you have a good weekend?
+B: Yes, it was great, thanks! ; Really good, thanks! ~ Отлично, спасибо
+A: Oh nice. What did you get up to?
+B: I went to the lake with some friends. ; We drove to the lake and had a picnic. ~ Ездили на озеро с друзьями
+A: Lucky you! The weather was amazing.
+B: It was! How about you? Did you do anything nice? ; Yeah, it was perfect. How was yours? ~ Согласитесь и спросите в ответ
+A: Not really, I just stayed in and caught up on some sleep.
+end
+talk: 45 | Расскажите о своих прошлых выходных: где были, с кем, что понравилось => on Saturday ; we went ; it was ; the best part was ; then

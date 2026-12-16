@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useStore, streak } from "./lib";
 import Episode from "./Episode";
 import { DrillHub, DrillRun } from "./Drills";
+import { SpeakHub, SpeakRun, Phrasebook } from "./Speak";
 import { STAGE_RU, FORMAT_RU, QTYPE_RU, DRILL_RU } from "./meta";
 
 const route = () => decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("?")[0];
@@ -12,8 +13,8 @@ export default function App() {
   const [data, setData] = useState(null);
   useEffect(() => { const f = () => setR(route()); addEventListener("hashchange", f); return () => removeEventListener("hashchange", f); }, []);
   useEffect(() => {
-    Promise.all([fetch("data/episodes.json").then((x) => x.json()), fetch("data/drills.json").then((x) => x.json())])
-      .then(([eps, drills]) => setData({ eps, drills })).catch(() => setData({ eps: [], drills: [], err: true }));
+    Promise.all([fetch("data/episodes.json").then((x) => x.json()), fetch("data/drills.json").then((x) => x.json()), fetch("data/speaking.json").then((x) => x.json())])
+      .then(([eps, drills, sp]) => setData({ eps, drills, sp })).catch(() => setData({ eps: [], drills: [], sp: { units: [] }, err: true }));
   }, []);
   useEffect(() => { window.scrollTo(0, 0); }, [r]);
   if (!data) return <div className="loading">Загрузка…</div>;
@@ -24,14 +25,17 @@ export default function App() {
     body = i < 0 ? <Home data={data} /> : <Episode key={p1 + location.hash} ep={data.eps[i]} next={data.eps[i + 1]} go={go} />;
   } else if (p0 === "drills") body = <DrillHub drills={data.drills} go={go} />;
   else if (p0 === "drill") body = <DrillRun key={location.hash} drills={data.drills} kind={p1} go={go} />;
+  else if (p0 === "speak" && p1) body = <SpeakRun key={p1} sp={data.sp} uid={p1} go={go} />;
+  else if (p0 === "speak") body = <SpeakHub sp={data.sp} go={go} />;
+  else if (p0 === "phrasebook") body = <Phrasebook sp={data.sp} go={go} />;
   else if (p0 === "progress") body = <Progress data={data} />;
   else body = <Home data={data} />;
-  const tab = p0 === "drills" || p0 === "drill" ? "drills" : p0 === "progress" ? "progress" : "";
+  const tab = p0 === "drills" || p0 === "drill" ? "drills" : p0 === "speak" || p0 === "phrasebook" ? "speak" : p0 === "progress" ? "progress" : "";
   return (
     <div className="app">
       {body}
-      {p0 !== "ep" && p0 !== "drill" && <nav className="tabs">
-        {[["", "Маршрут", "M4 6h16M4 12h10M4 18h6"], ["drills", "Тренажёры", "M5 9v6M9 6v12M13 9v6M17 4v16M21 10v4"], ["progress", "Прогресс", "M4 20V10M10 20V4M16 20v-8M22 20H2"]].map(([k, n, d]) =>
+      {p0 !== "ep" && p0 !== "drill" && !(p0 === "speak" && p1) && <nav className="tabs">
+        {[["", "Маршрут", "M4 6h16M4 12h10M4 18h6"], ["drills", "Тренажёры", "M5 9v6M9 6v12M13 9v6M17 4v16M21 10v4"], ["speak", "Говорим", "M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3"], ["progress", "Прогресс", "M4 20V10M10 20V4M16 20v-8M22 20H2"]].map(([k, n, d]) =>
           <button key={k} className={tab === k ? "on" : ""} onClick={() => go(k)}><svg viewBox="0 0 24 24"><path d={d} /></svg>{n}</button>)}
       </nav>}
     </div>

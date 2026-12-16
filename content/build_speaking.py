@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""Parse content/speaking/*.txt (see speaking/FORMAT.md) → app/public/data/speaking.json + content/speaking_clips.json.
+Teacher-led speaking: no audio; the teacher models and checks, the app shows prompts and reveals answers."""
+import glob, hashlib, json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RATE = {"A2": "-8%", "B1": "-3%", "B2": "+0%"}
+VOICES = {"f-uk", "m-uk", "f-us", "m-us", "f-au", "m-au", "f-in", "m-in", "m-ie", "f-za", "m-za", "f-ca", "m-ca", "f-sg", "m-sg"}
+KINDS = {"echo", "chain", "say", "reply", "up", "tf", "pick", "blitz", "talk", "role"}
+clips = {}
+errors = []
+
+
+def clip(text, voice, level):
+    # teacher-led: no audio is rendered; only guard against Russian leaking into English lines
+    if re.search(r"[А-Яа-яЁё]", text):
+        errors.append(f"Cyrillic in English text: {text[:60]}")
+    return None
+
+
+def strip(o):
+    if isinstance(o, dict):
+        return {k: strip(v) for k, v in o.items() if k not in ("clip", "clips", "qclip")}
+    if isinstance(o, list):
+        return [strip(x) for x in o]
+    return o
+
+
+def forms(s):
+    return [x.strip() for x in s.split(" ; ") if x.strip()]
+
+
+def split_note(s):
+    if " ~ " in s:
+        a, b = s.split(" ~ ", 1)
+        return a.strip(), b.strip()
+    return s.strip(), ""
+
+
+def voice_tag(s, default):
+    m = re.match(r"\[([a-z]-[a-z]{2})\]\s*(.*)", s)
+    if m:
+        if m.group(1) not in VOICES:
+            errors.append(f"bad voice {m.group(1)}")
+        return m.group(1), m.group(2)
+    return default, s
+
+
+def parse_unit(block, fname):
+    head, _, body = block.partition("\n--\n")
+    lines = head.strip().split("\n")
+    uid = lines[0].strip()
+    u = {"id": uid, "bank": []}
+    for l in lines[1:]:
+        if not l.strip():
+            continue
+        k, _, v = l.partition(":")
+        k, v = k.strip(), v.strip()
+        if k == "bank":
+            name, _, rest = v.partition(" = ")
+            u["bank"].append({"name": name.strip(), "forms": forms(rest)})
+        else:
+            u[k] = v
+    for k in ("level", "title", "ru", "voice", "other"):
+        if k not in u:
+            errors.append(f"{uid}: missing {k}")
+    lv, mv, ov = u.get("level", "B1"), u.get("voice", "f-uk"), u.get("other", "m-us")
+    for b in u["bank"]:
+        notes = [(re.match(r"(.*?)\s*\(([^)]*)\)\s*$", f) or None) for f in b["forms"]]
+        b["notes"] = [m.group(2) if m else "" for m in notes]
+        b["forms"] = [m.group(1) if m else f for m, f in zip(notes, b["forms"])]
+        b["clips"] = [clip(f, mv, lv) for f in b["forms"]]
+    steps = []
+    it = iter(body.strip().split("\n"))
+    for raw in it:
+        raw = raw.rstrip()
+        if not raw.strip() or raw.startswith("#"):
+            continue
+        m = re.match(r"(\w+)(?:\(([^)]*)\))?:\s*(.*)", raw)
+        if not m or m.group(1) not in KINDS:
+            errors.append(f"{uid}: bad line: {raw[:60]}"); continue
+        kind, arg, rest = m.group(1), m.group(2), m.group(3)
+        rest, note = split_note(rest)
+        s = {"k": kind}
+        if note:
+            s["note"] = note
+        if kind in ("echo", "chain"):
+            en, _, ru = rest.partition(" | ")
+            if kind == "chain":
+                chunks = [c.strip() for c in en.split(" / ")]
+                if len(chunks) < 2:
+                    errors.append(f"{uid}: chain needs ' / ': {en}")
+                s["steps"] = [" ".join(chunks[i:]) for i in range(len(chunks) - 1, -1, -1)]
+                s["clips"] = [clip(x, mv, lv) for x in s["steps"]]
+                en = " ".join(chunks)
+            s["en"], s["ru"] = en.strip(), ru.strip()
+            s["clip"] = clip(s["en"], mv, lv)
+            if not s["ru"]:
+                errors.append(f"{uid}: {kind} without RU: {en}")
+        elif kind in ("say", "up", "tf", "reply", "blitz"):
+            if " => " not in rest:
+                errors.append(f"{uid}: {kind} needs =>: {rest[:60]}"); continue
+            q, _, a = rest.partition(" => ")
+            s["forms"] = forms(a)
+            if kind in ("reply", "blitz"):
+                v, q = voice_tag(q.strip(), ov)
+                s["q"] = q.strip(); s["qclip"] = clip(s["q"], v, lv)
+            else:
+                s["q"] = q.strip()
+            if arg:
+                s["mode"] = arg
+            if kind != "blitz":
+                s["clips"] = [clip(f, mv, lv) for f in s["forms"]]
+            if kind in ("up", "tf") and not arg:
+                errors.append(f"{uid}: {kind} needs (mode)")
+        elif kind == "pick":
+            q, _, opts = rest.partition(" => ")
+            o = []
+            for x in opts.split(" | "):
+                x = x.strip(); ok = x.startswith("*"); x = x.lstrip("*").strip()
+                mm = re.match(r"(.*?)\s*\(([^)]*)\)\s*$", x)
+                txt, why = (mm.group(1), mm.group(2)) if mm and not ok else (x, "")
+                o.append({"t": txt, "ok": ok, "why": why})
+            if sum(x["ok"] for x in o) != 1:
+                errors.append(f"{uid}: pick needs exactly one *: {rest[:60]}")
+            s["q"], s["opts"] = q.strip(), o
+            s["clip"] = clip(next(x["t"] for x in o if x["ok"]), mv, lv) if any(x["ok"] for x in o) else None
+        elif kind == "talk":
+            secs, _, r2 = rest.partition(" | ")
+            q, _, ph = r2.partition(" => ")
+            s["secs"], s["q"], s["phrases"] = int(secs), q.strip(), forms(ph)
+        elif kind == "role":
+            en, _, ru = rest.partition(" | ")
+            s["title"], s["ru"], s["turns"] = en.strip(), ru.strip(), []
+            for rl in it:
+                rl = rl.rstrip()
+                if rl.strip() == "end":
+                    break
+                if not rl.strip():
+                    continue
+                mm = re.match(r"([AB])(?:\s*\[([a-z]-[a-z]{2})\])?:\s*(.*)", rl)
+                if not mm:
+                    errors.append(f"{uid}: bad role line: {rl[:60]}"); continue
+                who, v, txt = mm.groups()
+                txt, hint = split_note(txt)
+                if who == "A":
+                    s["turns"].append({"a": txt, "clip": clip(txt, v or ov, lv)})
+                else:
+                    f = forms(txt)
+                    s["turns"].append({"b": f, "hint": hint, "clips": [clip(x, mv, lv) for x in f]})
+                    if not hint:
+                        errors.append(f"{uid}: B turn without ~ hint: {txt[:50]}")
+            else:
+                errors.append(f"{uid}: role without end")
+        steps.append(s)
+    u["steps"] = steps
+    return u
+
+
+def main():
+    units = []
+    for f in sorted(glob.glob(str(ROOT / "content" / "speaking" / "*.txt"))):
+        for block in re.split(r"^=== ", Path(f).read_text(encoding="utf-8"), flags=re.M):
+            if block.strip():
+                units.append(parse_unit(block, f))
+    ids = [u["id"] for u in units]
+    if len(ids) != len(set(ids)):
+        errors.append("duplicate unit ids")
+    if errors:
+        print("\n".join(errors)); sys.exit(1)
+    for u in units:
+        u["n"] = units.index(u)
+    out = ROOT / "app" / "public" / "data" / "speaking.json"
+    out.write_text(json.dumps({"units": strip(units)}, ensure_ascii=False, separators=(",", ":")))
+    from collections import Counter
+    c = Counter(s["k"] for u in units for s in u["steps"])
+    print(f"{len(units)} units, {sum(c.values())} steps {dict(c)}")
+
+
+if __name__ == "__main__":
+    main()
