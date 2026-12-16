@@ -1,0 +1,311 @@
+=== u45
+level: B1
+title: First, make sure you…
+ru: Объяснить, как что-то делать
+intro: Инструкции на работе и в жизни: шаги, предупреждения, проверка понимания.
+
+bank: Начать = First of all… ; The first thing you need to do is… ; Start by…ing.
+bank: Шаги = Then… ; After that… ; Once you've done that… ; Finally…
+bank: Важно = Make sure you… ; Don't forget to… ; Be careful not to… ; Whatever you do, don't…
+bank: Проверить = Does that make sense? ; Are you with me? ; Any questions so far?
+bank: Переспросить = So, after I…, I…? ; Sorry, what was the step after…? ; Could you show me again?
+--
+echo: Once you've done that, click Save. | Когда сделаете это, нажмите «Сохранить».
+echo: Whatever you do, don't press this button. | Что бы ни случилось, не нажимайте эту кнопку.
+chain: Make sure / you log out / before you leave. | Обязательно выходите из системы, прежде чем уйти.
+chain: The first thing / you need to do / is fill in this form. | Первое, что нужно сделать, — заполнить эту форму.
+say: Начните с того, что включите компьютер. => Start by turning on the computer. ; First, turn on the computer.
+say: Будьте осторожны, не удалите файл. => Be careful not to delete the file. ; Make sure you don't delete the file.
+say: Пока понятно? => Are you with me? ; Does that make sense so far? ; Any questions so far?
+say: Можете показать ещё раз? => Could you show me again? ; Can you show me one more time?
+reply: How do I book a meeting room? => First, open the calendar. Then click New Room. ; Start by logging into the portal. ~ Объясните первые шаги
+reply: Sorry, I'm a bit lost. => No problem. Let's go back a step. ; Sure, let me show you again. ~ Помогите
+reply: So I just press Enter? => Yes, but make sure you save first. ; Exactly, and then wait a few seconds. ~ Подтвердите + предупредите
+up(structured): Do this, this, this and this. => First, open the file. Then edit it. After that, save it. Finally, send it. ~ Со связками
+up(polite): Don't touch it! => Be careful not to touch that, it's hot. ~ Вежливо предупредите
+tf(imperative): You should check the address. => Make sure you check the address. ; Don't forget to check the address.
+pick: Новичок нажимает всё подряд в системе => *Let me walk you through it. First, open the dashboard — and make sure you don't delete anything. | Stop! You're breaking it! (паника) | It's easy, figure it out. (не помогает)
+blitz: How do you make a good cup of tea? => First, you… ; Start by… ; Make sure you…
+role: Teaching a new colleague | Учим нового коллегу
+A: Hi, can you show me how to send an invoice?
+B: Sure. First, open the accounting system and click New Invoice. ; Of course. Start by logging into the system. ~ Первый шаг
+A: OK, done. What next?
+B: Then fill in the client's details. Make sure the email is correct. ; After that, add the client details. Don't forget the email. ~ Следующий шаг + предупреждение
+A: Got it. And then I just send it?
+B: Almost. Once you've done that, click Preview, then Send. Does that make sense? ; Yes, but check the preview first. Any questions? ~ Последний шаг + проверка
+end
+talk: 60 | Объясните, как приготовить ваше любимое блюдо, по шагам => first of all ; then ; once you've done that ; make sure ; finally
+
+=== u46
+level: B1
+title: Have you ever…?
+ru: Опыт и впечатления
+intro: «Have you ever…?» — главный вопрос для разговора о жизни. Учимся спрашивать, отвечать и рассказывать детали.
+
+bank: Спросить = Have you ever been to…? ; Have you ever tried…? ; What's the best… you've ever…?
+bank: Да = Yes, I have. I went there in… ; Yes, a few times. ; Yes, once, years ago.
+bank: Нет = No, never. ; Not yet, but I'd love to. ; No, I've never had the chance.
+bank: Детали = It was amazing. ; I'd definitely go back. ; It wasn't what I expected.
+bank: Лучший / худший = It's the best… I've ever… ; It's the worst… I've ever had.
+--
+echo: Have you ever been to Japan? | Ты когда-нибудь был в Японии?
+echo: Not yet, but I'd love to. | Пока нет, но очень хочу.
+chain: It's the best / meal / I've ever had. | Это лучшая еда в моей жизни.
+chain: I've never / had the chance / to go abroad. | У меня никогда не было возможности поехать за границу.
+say: Ты когда-нибудь пробовал суши? => Have you ever tried sushi? ; Have you ever had sushi?
+say: Да, один раз, давно. => Yes, once, years ago. ; Yes, once, a long time ago.
+say: Это было не то, что я ожидал. => It wasn't what I expected. ; It wasn't what I'd expected.
+say: Я бы обязательно поехал туда снова. => I'd definitely go back. ; I'd definitely go there again.
+reply: Have you ever been to Georgia? => Yes, I went there last year. It was amazing! ; No, never, but I'd love to. ~ Ответьте с деталью
+reply: What's the most interesting place you've ever been to? => Probably Istanbul. ; I think it's the Altai mountains. ~ Самое интересное место
+reply: I've never ridden a horse. => Really? You should try it! ; Me neither. ; Oh, I have! It's great fun. ~ Отреагируйте
+up(natural): I was in London two times. => I've been to London twice. ~ Естественнее (present perfect)
+up(natural): Did you ever eat horse meat? => Have you ever tried horse meat? ~ Present perfect
+tf(question): She has met the CEO. => Has she ever met the CEO? ; Has she met the CEO?
+tf(past simple): I've been to Paris. (when: 2019) => I went to Paris in 2019.
+pick: Коллега спрашивает «Have you ever been to Dubai?» — вы были там в прошлом месяце => *Yes, I have! I went last month, actually. | Yes, I have been there last month. (ошибка: с датой — past simple) | Yes, I go. (ошибка)
+blitz: Have you ever met anyone famous? => Yes, I once met… ; No, never. ; Not really, but…
+blitz: What's the best film you've ever seen? => The best film I've ever seen is… ; Probably… ; I think…
+role: Travel experiences | Путешествия
+A: Have you ever been abroad?
+B: Yes, a few times. I've been to Turkey and Georgia. ; Yes, I have. I went to Turkey last summer. ~ Да, несколько раз
+A: Oh nice! Which did you like more?
+B: Georgia, definitely. The food was the best I've ever had. ; I loved Georgia. I'd definitely go back. ~ Грузия, еда лучшая
+A: I've never been, but I'd love to go.
+B: You should! Have you ever been to the Caucasus? ; You'd love it. Have you ever tried khinkali? ~ Посоветуйте и спросите
+end
+talk: 60 | Расскажите о самом необычном опыте в вашей жизни => I've never ; the first time I ; it was ; it's the best ; I'd definitely
+
+=== u47
+level: B1
+title: Have you tried turning it off and on?
+ru: Техника и IT-проблемы
+intro: Описать проблему с компьютером, обратиться в поддержку, помочь коллеге. Конкретно и спокойно.
+
+bank: Проблема = It keeps crashing. ; It won't turn on. ; It's really slow. ; I can't log in.
+bank: Ошибка = I get an error message. ; It says… ; The screen just freezes.
+bank: Когда = It started after the update. ; It happens every time I… ; It was fine yesterday.
+bank: Совет = Have you tried restarting it? ; Try clearing the cache. ; Check if it's plugged in.
+bank: Результат = That fixed it! ; It's still not working. ; It worked for a minute, then…
+--
+echo: My laptop keeps crashing. | Мой ноутбук постоянно зависает и вылетает.
+echo: Have you tried restarting it? | Пробовали перезагрузить?
+chain: It started / after the update / last night. | Это началось после вчерашнего обновления.
+chain: Every time / I open the file, / the screen freezes. | Каждый раз, когда я открываю файл, экран зависает.
+say: Он не включается. => It won't turn on. ; It doesn't turn on.
+say: Я не могу войти в систему. => I can't log in. ; I can't log into the system.
+say: Выдаёт ошибку. => I get an error message. ; It shows an error.
+say: Помогло! => That fixed it! ; That worked!
+reply: IT support, how can I help? => Hi, my laptop won't connect to the Wi-Fi. ; Hi, I can't log into my email. ~ Опишите проблему
+reply: When did it start? => This morning, after the update. ; It's been like this since Monday. ~ Когда началось
+reply: My printer isn't working. => Have you tried turning it off and on again? ; Is it plugged in? ~ Дайте совет
+up(specific): The computer is bad. => My computer keeps freezing when I open Excel. ~ Конкретно
+up(natural): The program is dead. => The program has stopped working. ; The app keeps crashing. ~ Естественнее
+tf(keep): It crashes again and again. => It keeps crashing.
+pick: Вы звоните в поддержку уже третий раз => *Hi, I'm calling about ticket 4521 — the problem is back again. Could someone come and look? | Your IT is useless! (грубо) | Computer no work again. (неясно)
+blitz: What would you do if your phone stopped working right now? => I'd probably… ; First I'd… ; I'd panic!
+role: Calling IT support | Звоним в поддержку
+A: IT help desk, Sam speaking.
+B: Hi Sam, I can't open any files on the shared drive. ; Hi, I've got a problem with the shared drive. ~ Не открываются файлы на общем диске
+A: OK. Do you get an error message?
+B: Yes, it says "Access denied". ; Yes, it says I don't have permission. ~ Пишет «Доступ запрещён»
+A: When did this start?
+B: This morning. It was fine yesterday. ; After the update last night, I think. ~ Сегодня утром
+A: I'll reset your permissions. Try again now.
+B: Yes, that fixed it! Thanks a lot. ; Perfect, it's working now. Thank you! ~ Помогло!
+end
+talk: 60 | Опишите технику, которая вас раздражает, и как вы решаете проблемы с ней => it keeps ; every time I ; I usually try ; that usually fixes it
+
+=== u48
+level: B1
+title: If I were you…
+ru: Совет: попросить и дать
+intro: Попросить совета, дать его мягко или прямо, ответить на совет — естественно и без давления.
+
+bank: Попросить = What would you do? ; Can I ask your advice? ; What do you think I should do?
+bank: Мягко = Maybe you could… ; Have you thought about…? ; It might help to…
+bank: Прямо = You should… ; If I were you, I'd… ; You'd better… ; Definitely…
+bank: Не советовать = I wouldn't… if I were you. ; I don't think you should…
+bank: Ответить = That's a good idea. ; I'll give it a try. ; I'm not sure that'd work for me.
+--
+echo: What would you do in my situation? | Что бы ты сделал на моём месте?
+echo: Have you thought about talking to your manager? | Ты не думал поговорить с начальником?
+chain: If I were you, / I'd look / for another job. | На твоём месте я бы поискал другую работу.
+chain: I wouldn't / sign anything / yet. | Я бы пока ничего не подписывал.
+say: Можно спросить твоего совета? => Can I ask your advice? ; Can I ask you for some advice?
+say: Может, тебе стоит отдохнуть. => Maybe you could take a break. ; Maybe you should take a break.
+say: Лучше тебе поторопиться. => You'd better hurry. ; You'd better hurry up.
+say: Попробую. => I'll give it a try. ; I'll try that.
+reply: I can't sleep at night. What should I do? => Have you thought about switching off your phone earlier? ; Maybe you could try some exercise. ~ Посоветуйте мягко
+reply: Should I accept a job in another city? => If I were you, I'd take it. ; It depends. What does your family think? ~ Посоветуйте
+reply: You should really learn to say no. => That's a good point. I'll try. ; I know, but it's hard for me. ~ Ответьте на совет
+up(soft): You must go to the doctor. => Maybe you should see a doctor. ; Have you thought about seeing a doctor? ~ Мягче
+up(direct): Maybe it's possibly a good idea to save some money. => You should definitely save some money. ~ Прямее
+tf(if I were you): Call her now. => If I were you, I'd call her now.
+pick: Друг хочет уволиться без другой работы на примете => *Have you thought about finding something new first? It might be less stressful. | That's crazy, don't do it. (давит) | Do what you want. (безразлично)
+blitz: I want to learn English faster. Any tips? => You should… ; Have you tried…? ; If I were you…
+role: Asking for advice | Просим совета
+A: You look worried. What's up?
+B: Can I ask your advice? My boss wants me to lead a project, but I'm nervous. ; I need some advice. I've been asked to lead a project. ~ Попросите совета
+A: That's great news! What are you worried about?
+B: I've never managed people before. What would you do? ; I'm not sure I'm ready. What do you think I should do? ~ Объясните страх
+A: If I were you, I'd say yes and ask for some training.
+B: That's a good idea. I'll give it a try. ; You're right. I'll talk to my boss about training. ~ Примите совет
+end
+talk: 60 | Дайте совет человеку, который только переехал в ваш город => you should definitely ; have you thought about ; if I were you ; I wouldn't
+
+=== u49
+level: B1
+title: I used to…
+ru: Раньше и теперь: перемены
+intro: Как изменилась ваша жизнь, город, работа? «Used to», «not any more», «these days» — инструменты для сравнения.
+
+bank: Раньше = I used to… ; When I was younger, I… ; Back then…
+bank: Теперь = These days… ; Now I… ; Not any more. ; I don't… any more.
+bank: Изменение = It's changed a lot. ; It's got much busier. ; Things have really changed.
+bank: Привыкнуть = I'm used to it now. ; I'm getting used to… ; It took me a while to get used to…
+bank: Ностальгия = I miss the old days. ; It was better back then. ; Actually, it's better now.
+--
+echo: I used to live in a small village. | Раньше я жил в маленькой деревне.
+echo: I'm getting used to working from home. | Я привыкаю работать из дома.
+chain: It took me / a while to get used / to the cold. | Мне понадобилось время, чтобы привыкнуть к холоду.
+chain: The city / has got much busier / in the last ten years. | Город стал намного оживлённее за последние десять лет.
+say: Раньше я много играл в футбол. => I used to play a lot of football. ; I used to play football a lot.
+say: Я больше не курю. => I don't smoke any more. ; I've stopped smoking.
+say: Сейчас я привык. => I'm used to it now.
+say: Всё сильно изменилось. => Things have really changed. ; It's changed a lot.
+reply: Did you use to like school? => Yes, I loved it. ; Not really, I used to hate maths. ~ Ответьте с used to
+reply: How has your city changed? => It's got much bigger. ; There are so many new buildings now. ~ Перемены в городе
+reply: Do you still play the piano? => Not any more, sadly. ; Yes, but not as much as I used to. ~ Ответьте
+up(natural): Before, I was smoking, but now no. => I used to smoke, but I don't any more. ~ Естественнее
+up(natural): I am not used to wake up early. => I'm not used to waking up early. ~ Исправьте ошибку
+tf(used to): When I was a child, I had long hair. => I used to have long hair.
+tf(negative): I used to like coffee. => I didn't use to like coffee.
+pick: Вы говорите о том, что в детстве каждое лето ездили к бабушке => *We used to visit my grandma every summer. | We were used to visit my grandma. (ошибка) | We use to visit my grandma. (ошибка: нужно used to)
+blitz: What did you use to do as a kid that you don't do now? => I used to… ; When I was a kid, I… ; I don't… any more.
+blitz: What was hard to get used to in your job? => It took me a while to get used to… ; At first… ; I'm still getting used to…
+role: Then and now | Раньше и сейчас
+A: How long have you lived here?
+B: About five years. I used to live in a small town in the north. ; Five years now. Before that, I used to live in the north. ~ Пять лет, раньше жили на севере
+A: Was it hard to move?
+B: Yes, it took me a while to get used to the traffic. ; A bit. I wasn't used to such a big city. ~ Трудно было привыкнуть к пробкам
+A: And now?
+B: Now I'm used to it. Actually, I love the energy here. ; I'm used to it now, and I wouldn't go back. ~ Привыкли, нравится
+end
+talk: 60 | Сравните свою жизнь 10 лет назад и сейчас => I used to ; these days ; I don't any more ; it took me a while ; it's changed
+
+=== u50
+level: B1
+title: How can I help you today?
+ru: Обслужить клиента
+intro: Теперь вы — та сторона, которая помогает: приветствие, уточнение, решение, вежливое завершение.
+
+bank: Приветствие = How can I help you today? ; What can I do for you? ; Thanks for calling.
+bank: Уточнить = Could I take your name? ; Can I just check…? ; Let me make sure I've got this right.
+bank: Подождать = Bear with me a moment. ; Just one second, please. ; Thanks for waiting.
+bank: Решение = What I can do is… ; I've gone ahead and… ; You'll get an email shortly.
+bank: Завершить = Is there anything else I can help with? ; Have a great day! ; Thanks for your patience.
+--
+echo: Bear with me a moment, please. | Минуточку, пожалуйста.
+echo: Is there anything else I can help you with? | Могу ли я ещё чем-то помочь?
+chain: Let me / make sure / I've got this right. | Позвольте убедиться, что я правильно понял.
+chain: I've gone ahead / and cancelled / your old order. | Я уже отменил ваш старый заказ.
+say: Как к вам обращаться? (имя) => Could I take your name, please? ; Can I take your name?
+say: Спасибо, что подождали. => Thanks for waiting. ; Thanks for your patience.
+say: Вы скоро получите письмо. => You'll get an email shortly. ; You'll receive an email shortly.
+say: Что я могу сделать — это... => What I can do is…
+reply: Hi, I'd like to change my booking. => Of course. Could I take your name, please? ; Sure. Can I have your booking number? ~ Уточните данные
+reply: I've been waiting for ages! => I'm really sorry about the wait. How can I help? ; Thanks for your patience. Let's sort this out. ~ Извинитесь и помогите
+reply: Can I get a refund? => Let me check… Yes, I've gone ahead and refunded you. ; What I can do is give you a voucher. ~ Решите проблему
+up(professional): Wait. => Bear with me a moment, please. ; Just one second, please. ~ Профессионально
+up(professional): What do you want? => How can I help you today? ~ Профессионально
+tf(check): Your address is 5 Park Street. => Can I just check your address — is it 5 Park Street?
+pick: Клиент кричит, что заказ опять потерян => *I completely understand how frustrating that is. Let me find out what happened right now. | Calm down! (злит ещё больше) | That's not my department. (отфутболивание)
+blitz: Thanks, that's all! => You're welcome! Have a great day! ; My pleasure. Take care! ; Thanks for calling!
+role: You work at a gym reception | Вы на ресепшене спортзала
+A: Hi, I'd like to cancel my membership.
+B: Of course. Could I take your name, please? ; Sure, I can help with that. What's your name? ~ Узнайте имя
+A: It's Dana Ross.
+B: Thanks, Dana. Can I just ask why you're cancelling? ; Bear with me a moment… Can I ask why you're leaving? ~ Спросите причину
+A: I'm moving to another city.
+B: I see. Actually, what I can do is transfer your membership to our gym there. ; We have a gym there too. I could transfer your membership. ~ Предложите перевод абонемента
+A: Oh, that's great!
+end
+talk: 60 | Вы продавец: поприветствуйте клиента, уточните, что он ищет, и предложите два варианта => how can I help ; can I just check ; what I can do is ; is there anything else
+
+=== u51
+level: B1
+title: It's much cheaper than…
+ru: Сравнения и выбор
+intro: Сравнить два варианта, найти разницу, объяснить выбор. Comparatives в живой речи.
+
+bank: Больше / меньше = It's much cheaper than… ; It's a bit bigger. ; It's not as good as…
+bank: Самый = It's by far the best. ; It's the most expensive one. ; It's one of the easiest…
+bank: Одинаково = They're pretty similar. ; There's not much difference. ; They're both fine.
+bank: Разница = The main difference is… ; Unlike…, this one… ; Whereas…
+bank: Выбор = I'd go for… ; I'd rather… than… ; I prefer… to…
+--
+echo: It's not as expensive as I thought. | Это не так дорого, как я думал.
+echo: I'd go for the blue one. | Я бы выбрал синий.
+chain: The main difference / is that this one / has more memory. | Главное отличие — у этого больше памяти.
+chain: I'd rather / take the train / than drive. | Я бы лучше поехал поездом, чем на машине.
+say: Это намного удобнее. => It's much more convenient. ; It's a lot more convenient.
+say: Они почти одинаковые. => They're pretty similar. ; There's not much difference.
+say: Это, безусловно, лучший. => It's by far the best. ; It's definitely the best one.
+say: Я предпочитаю чай кофе. => I prefer tea to coffee.
+reply: Which phone should I get? => I'd go for the cheaper one. It's just as good. ; The main difference is the camera. ~ Посоветуйте
+reply: Is Almaty bigger than Astana? => Yes, quite a bit bigger. ; Yes, but Astana is growing really fast. ~ Сравните
+reply: Train or plane? => I'd rather take the train. It's more relaxing. ; The plane is much faster. ~ Выберите и объясните
+up(natural): This is more better. => This is much better. ; This is better. ~ Исправьте ошибку
+up(natural): This car is expensive, that car is more expensive. => This car is cheaper than that one. ; That car isn't as cheap as this one. ~ Одним предложением
+tf(not as … as): My flat is smaller than yours. => My flat isn't as big as yours.
+pick: Начальник спрашивает, какого поставщика выбрать => *I'd go for Delta. They're slightly more expensive, but much more reliable. | Delta. (без причины) | Delta is more good. (ошибка)
+blitz: City or countryside? => I'd rather live in… ; I prefer… because… ; The city, because it's more…
+blitz: What's the best season in your country? => By far the best is… ; I'd say… ; Probably…, because…
+role: Choosing a laptop | Выбираем ноутбук
+A: I can't decide between these two laptops.
+B: What's the main difference? ; Hmm, they look pretty similar. What's the difference? ~ Спросите о разнице
+A: This one's lighter, but that one has a bigger screen.
+B: I'd go for the lighter one. It's much easier to carry. ; If you travel a lot, I'd go for the lighter one. ~ Посоветуйте лёгкий
+A: But it's more expensive.
+B: True, but it's not as heavy, and the battery lasts longer. ; Only a bit more expensive, and the battery is much better. ~ Аргументируйте
+end
+talk: 60 | Сравните два города (или две работы, две машины) и сделайте выбор => much more ; not as ; the main difference ; I'd rather ; I'd go for
+
+=== u52
+level: B1
+title: You have to try the plov
+ru: Рекомендовать места
+intro: Ваш город глазами туриста: что посмотреть, где поесть, чего избегать. Говорим как местный гид.
+
+bank: Обязательно = You have to try… ; You can't miss… ; It's a must.
+bank: Лучше всего = The best time to go is… ; It's best to go early. ; Go on a weekday.
+bank: Избегать = I'd avoid… ; It's a bit of a tourist trap. ; It gets really crowded.
+bank: Как добраться = It's easy to get to. ; It's a short walk from… ; Get a taxi, it's cheap.
+bank: Описать место = It's got a great atmosphere. ; It's really cosy. ; The view is amazing.
+--
+echo: You have to try the plov at the old bazaar. | Обязательно попробуйте плов на старом базаре.
+echo: It's a bit of a tourist trap. | Это немного ловушка для туристов.
+chain: The best time / to go / is early in the morning. | Лучше всего идти рано утром.
+chain: It's a short walk / from the main square, / so you can't miss it. | Это недалеко от главной площади, не пропустите.
+say: Это обязательно! => It's a must! ; You have to see it!
+say: Там очень людно по выходным. => It gets really crowded at weekends. ; It's really crowded at the weekend.
+say: Я бы избегал центра в час пик. => I'd avoid the centre at rush hour.
+say: Там отличная атмосфера. => It's got a great atmosphere. ; The atmosphere is great.
+reply: I'm visiting your city next month. Any tips? => You have to try the local food! ; You can't miss the old town. ~ Порекомендуйте
+reply: Where's a good place for dinner? => There's a cosy Georgian place near the park. ; I'd go to the restaurant on the river. ~ Посоветуйте ресторан
+reply: Is the TV tower worth visiting? => Definitely, the view is amazing. ; Honestly, it's a bit of a tourist trap. ~ Стоит ли
+up(enthusiastic): The museum is OK. You can go. => You have to see the museum — it's amazing! ~ С энтузиазмом
+up(natural): Don't go to there, there are many peoples. => I'd avoid it — it gets really crowded. ~ Естественнее
+tf(must): You should see the mountains. => You have to see the mountains. ; The mountains are a must.
+pick: Иностранный коллега спрашивает, куда сходить в выходные => *You have to go to the mountains — it's only an hour away, and the views are amazing. | Nothing interesting here. (отбивает интерес) | Go somewhere. (бесполезно)
+blitz: What's the one thing tourists must see in your city? => You have to see… ; You can't miss… ; It's a must…
+role: Helping a tourist | Помогаем туристу
+A: Excuse me, I've only got one day here. What should I see?
+B: You have to see the old town. It's a short walk from here. ; You can't miss the old town — it's really close. ~ Старый город, рядом
+A: Great! And where can I eat something local?
+B: Try the café on Abai Street. Their plov is amazing. ; You have to try the plov at the market. ~ Посоветуйте место для еды
+A: Is the market crowded?
+B: It gets busy at lunchtime, so it's best to go early. ; A bit, so I'd go before twelve. ~ Лучше пойти рано
+end
+talk: 90 | Проведите для гостей «экскурсию» по своему городу: 3 места, еда, чего избегать => you have to ; it's a must ; the best time to go ; I'd avoid ; it's got a great atmosphere

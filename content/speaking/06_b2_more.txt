@@ -1,0 +1,316 @@
+=== u53
+level: B2
+title: Shall we get started?
+ru: Вести совещание
+intro: Вы — председатель: открыть встречу, держать время, давать слово, фиксировать решения и закрыть.
+
+bank: Открыть = Shall we get started? ; Thanks for coming. ; The aim of today's meeting is…
+bank: Повестка = We've got three items on the agenda. ; Let's start with… ; Let's move on to item two.
+bank: Слово = Anna, would you like to start? ; What's your view on this, Tom? ; Let's hear from…
+bank: Время = We're running short of time. ; Let's keep this brief. ; Can we park that for now?
+bank: Закрыть = Let's wrap up there. ; So, to confirm the action points… ; I'll send round the minutes.
+--
+echo: Shall we get started? | Начнём?
+echo: Can we park that for now? | Давайте пока отложим это?
+chain: The aim / of today's meeting / is to agree on the budget. | Цель сегодняшней встречи — согласовать бюджет.
+chain: So, / to confirm / the action points… | Итак, подтвердим задачи…
+say: У нас три пункта в повестке. => We've got three items on the agenda. ; There are three items on the agenda.
+say: Давайте перейдём ко второму пункту. => Let's move on to item two. ; Moving on to item two.
+say: Давайте послушаем отдел продаж. => Let's hear from sales. ; Let's hear from the sales team.
+say: Я разошлю протокол. => I'll send round the minutes. ; I'll send out the minutes.
+reply: Sorry I'm late. What did I miss? => No problem. We're just starting item two. ; We've just agreed the budget. I'll fill you in later. ~ Введите опоздавшего в курс
+reply: Can we talk about the office party? => Good point, but can we park that for now? ; Let's add it to the end of the agenda. ~ Отложите
+reply: So, what have we decided? => To confirm: Tom will draft the plan, and Anna will check the costs. ; We've agreed to delay the launch by two weeks. ~ Подтвердите решения
+up(professional): OK guys, start. => Right, shall we get started? Thanks for coming. ~ Профессиональное начало
+up(professional): Stop talking about this. => Let's park that for now and come back to it at the end. ~ Профессионально
+tf(signpost): Next topic: hiring. => Let's move on to the next item: hiring.
+pick: Обсуждение ушло в сторону, осталось 5 минут => *We're running short of time, so let's park this and agree on the action points. | Shut up please, time is over. (грубо) | (молча ждать) (встреча провалится)
+blitz: Open a meeting about next year's budget. => Shall we get started? ; Thanks for coming. The aim… ; Right, let's begin…
+role: Chairing a meeting | Ведём совещание
+A: Morning, everyone's here.
+B: Great, shall we get started? Thanks for coming. ; Perfect. Right, let's get started. ~ Откройте встречу
+A: What's the plan for today?
+B: We've got two items: the new website and the summer schedule. ; The aim is to agree on the website and the schedule. ~ Два пункта
+A: About the website — I think it's too expensive, and also the parking situation is…
+B: Thanks. Can we park the parking for now? What's your view on the price, Lisa? ; Good point on the cost. Let's keep parking for later. ~ Отложите парковку, дайте слово Лизе
+A: Lisa thinks we can save twenty percent.
+B: Great. So, to confirm, Lisa will get new quotes by Friday. I'll send round the minutes. ; Let's wrap up there. Lisa will check prices, and I'll send the minutes. ~ Закройте с задачами
+end
+talk: 90 | Проведите 1,5 минуты начала совещания: цель, повестка, первое слово => shall we get started ; the aim of ; on the agenda ; let's start with ; would you like to
+
+=== u54
+level: B2
+title: I can see you're frustrated
+ru: Конфликт и напряжение
+intro: Снизить градус, выслушать, найти решение. Язык, который превращает спор в разговор.
+
+bank: Признать чувства = I can see you're frustrated. ; I understand why you're upset. ; That must be really annoying.
+bank: Остановиться = Let's take a step back. ; Can we start again? ; I don't think this is helping.
+bank: Говорить о себе = I feel that… ; From my point of view… ; What worries me is…
+bank: Найти общее = We both want… ; Let's focus on the solution. ; What would work for you?
+bank: Извиниться = I'm sorry, I didn't mean it like that. ; That came out wrong. ; Fair enough, I was wrong about that.
+--
+echo: I can see you're frustrated. | Я вижу, что вы расстроены.
+echo: That came out wrong. | Прозвучало не так, как я хотел.
+chain: Let's take / a step back / and look at the facts. | Давайте сделаем шаг назад и посмотрим на факты.
+chain: What worries me / is that we keep / missing deadlines. | Меня беспокоит, что мы постоянно срываем сроки.
+say: Мы оба хотим, чтобы проект удался. => We both want this project to succeed. ; We both want the project to work.
+say: Давайте сосредоточимся на решении. => Let's focus on the solution. ; Let's focus on solving it.
+say: Что бы вас устроило? => What would work for you? ; What would you suggest?
+say: Справедливо, тут я был неправ. => Fair enough, I was wrong about that. ; That's fair. I was wrong there.
+reply: You never listen to my ideas! => I'm sorry you feel that way. Let's talk about it now. ; I can see you're frustrated. Tell me more. ~ Признайте чувства
+reply: This is all your fault! => I don't think blaming each other is helping. Let's take a step back. ; Let's focus on fixing it first. ~ Снизьте градус
+reply: Why did you say my report was useless? => I'm sorry, that came out wrong. I meant it needs more data. ; I didn't mean it like that. ~ Извинитесь за формулировку
+up(calm): You are always late and lazy! => I feel that the delays are affecting the team. Can we talk about it? ~ «Я-высказывание»
+up(calm): Stop shouting! => Let's take a breath. I really want to understand your point. ~ Спокойно
+tf(I-statement): You make me angry. => I feel frustrated when…
+pick: Двое коллег спорят на совещании, вы руководитель => *I can see you both care about this. Let's take a step back — what do we both want here? | Stop it, both of you! (обрывает) | Tom is right. (сразу принимает сторону)
+blitz: Your colleague says your idea is stupid. What do you say? => I'm sorry you feel that way… ; Can you tell me what worries you? ; Let's look at…
+role: An angry colleague | Рассерженный коллега
+A: I've just seen the new rota. Why am I working every weekend again?
+B: I can see you're frustrated. Let's sit down and talk about it. ; I understand why you're upset. Let me explain. ~ Признайте чувства
+A: It's not fair. I've done three weekends in a row.
+B: You're right, that's not fair. What would work for you? ; Fair enough, I made a mistake there. What would you suggest? ~ Признайте ошибку, спросите решение
+A: Maybe one weekend a month?
+B: That sounds reasonable. Let's focus on fixing the rota today. ; OK, let's do that. I'll change it this afternoon. ~ Согласитесь
+end
+talk: 90 | Помирите двух друзей, которые поссорились из-за денег — говорите «как медиатор» => I can see ; let's take a step back ; you both want ; what would work for you ; let's focus on
+
+=== u55
+level: B2
+title: Could you take this on?
+ru: Делегировать задачи
+intro: Поручить задачу так, чтобы её сделали: что, зачем, к какому сроку, с какой поддержкой.
+
+bank: Поручить = Could you take this on? ; I'd like you to handle… ; Would you be up for…?
+bank: Зачем = The reason I'm asking you is… ; You'd be great at this because… ; This will help us…
+bank: Срок = Could you have it ready by…? ; The deadline is… ; No rush, but ideally by…
+bank: Поддержка = Let me know if you get stuck. ; I'm here if you need anything. ; Feel free to ask.
+bank: Контроль = Let's check in on Wednesday. ; Keep me posted. ; How's it going with…?
+--
+echo: Would you be up for leading the training? | Ты бы взялся провести тренинг?
+echo: Keep me posted. | Держи меня в курсе.
+chain: The reason / I'm asking you / is your experience with clients. | Я прошу тебя из-за твоего опыта с клиентами.
+chain: Could you / have it ready / by Thursday afternoon? | Можешь подготовить к четвергу после обеда?
+say: Дай знать, если застрянешь. => Let me know if you get stuck. ; Let me know if you need help.
+say: Давай сверимся в среду. => Let's check in on Wednesday. ; Let's catch up on Wednesday.
+say: Не срочно, но в идеале к пятнице. => No rush, but ideally by Friday.
+say: Как продвигается отчёт? => How's it going with the report? ; How's the report going?
+reply: Why me? => You'd be great at this because you know the client well. ; The reason I'm asking you is your Excel skills. ~ Объясните выбор
+reply: I'm not sure I can do it alone. => Don't worry, I'm here if you need anything. ; Let's check in every few days. ~ Поддержите
+reply: When do you need it by? => Ideally by Friday, but Monday is fine. ; The deadline is the 15th. ~ Назовите срок
+up(motivating): Do this report. => Could you take this report on? You're great with numbers. ~ Мотивируйте
+up(clear): Do it soon please maybe. => Could you have it ready by Thursday at noon? ~ Конкретный срок
+tf(polite request): Prepare the slides. => Would you be up for preparing the slides? ; Could you take on the slides?
+pick: Вы даёте новую задачу самому загруженному сотруднику => *I know your plate's full — could we look at your list together and see what can move? | Just do it, everyone's busy. (давит) | (дать задачу молча по почте) (без обсуждения)
+blitz: Delegate this: organise the team lunch. => Could you take on… ; Would you be up for… ; I'd like you to…
+role: Delegating | Делегируем
+A: Hi, you wanted to see me?
+B: Yes. Would you be up for organising the client visit next week? ; Yes. I'd like you to handle the client visit. ~ Предложите задачу
+A: Sure. Why me, though?
+B: You'd be great at it — you know the client better than anyone. ; The reason I'm asking is your experience with them. ~ Объясните
+A: OK. When do you need the plan?
+B: Ideally by Wednesday. Let's check in then. And let me know if you get stuck. ; Could you have it ready by Wednesday? I'm here if you need anything. ~ Срок + поддержка
+end
+talk: 60 | Распределите три задачи между тремя коллегами (подготовка, бюджет, презентация) => could you take on ; you'd be great at ; by Friday ; keep me posted
+
+=== u56
+level: B2
+title: Sales levelled off
+ru: Цифры и тренды
+intro: Описать график: рост, падение, стабилизация, причины. Точные глаголы и наречия для отчётов.
+
+bank: Рост = rose sharply ; increased steadily ; went up slightly ; peaked at…
+bank: Падение = fell dramatically ; dropped by… ; declined gradually ; hit a low of…
+bank: Без изменений = levelled off ; remained stable ; stayed the same ; fluctuated
+bank: Причина = This was due to… ; This was mainly because of… ; As a result of…
+bank: Прогноз = We expect… to… ; It's likely to… ; If the trend continues…
+--
+echo: Sales rose sharply in the first quarter. | Продажи резко выросли в первом квартале.
+echo: Then they levelled off. | Затем они стабилизировались.
+chain: Profits fell / by twelve percent, / mainly due to higher costs. | Прибыль упала на двенадцать процентов, в основном из-за роста затрат.
+chain: If the trend / continues, / we'll hit our target by May. | Если тенденция сохранится, мы достигнем цели к маю.
+say: Число клиентов стабильно росло. => The number of customers increased steadily. ; Customer numbers rose steadily.
+say: Продажи достигли пика в декабре. => Sales peaked in December.
+say: Это было в основном из-за погоды. => This was mainly because of the weather. ; This was mainly due to the weather.
+say: Цены немного колебались. => Prices fluctuated slightly.
+reply: What happened to sales in summer? => They dropped slightly, as usual. ; They remained stable, actually. ~ Опишите тренд
+reply: Why did costs go up? => Mainly due to higher energy prices. ; As a result of the new office. ~ Причина
+reply: What do you expect next year? => We expect sales to rise by about ten percent. ; If the trend continues, we'll double our users. ~ Прогноз
+up(precise): Sales went up a lot, very fast. => Sales rose sharply. ; Sales increased dramatically. ~ Точнее
+up(precise): The number didn't go up or down. => It remained stable. ; It levelled off. ~ Точнее
+tf(noun): Sales increased sharply. => There was a sharp increase in sales.
+pick: На графике продажи упали на 2% → как описать? => *Sales dipped slightly. | Sales collapsed. (слишком драматично для 2%) | Sales went to the floor. (неестественно)
+blitz: Describe your English level over the last year as a graph. => It rose steadily… ; It went up sharply… ; It levelled off…
+role: Explaining a chart | Объясняем график
+A: Can you talk us through this chart?
+B: Sure. As you can see, sales rose steadily from January to April. ; Of course. Sales increased steadily until April. ~ Рост до апреля
+A: And then?
+B: They peaked in May and then fell sharply in June. ; They peaked at fifty thousand in May, then dropped sharply. ~ Пик в мае, резкое падение в июне
+A: Why the drop?
+B: This was mainly due to a problem with our supplier. ; Mainly because of delivery delays. ~ Причина — поставщик
+A: What's the forecast?
+B: We expect sales to recover by September. ; If things go as planned, sales should rise again in autumn. ~ Прогноз — восстановление
+end
+talk: 90 | Опишите «график» своей жизни (настроение, работа или учёба за год) => rose steadily ; peaked ; fell sharply ; levelled off ; this was due to
+
+=== u57
+level: B2
+title: In a nutshell…
+ru: Питч за 60 секунд
+intro: Elevator pitch: кто вы или что за идея, какая проблема, решение, выгода и призыв — за минуту.
+
+bank: Зацепка = Have you ever…? ; Imagine if… ; Here's the problem:
+bank: Суть = In a nutshell… ; Basically, we help… to… ; What we do is…
+bank: Выгода = This means you can… ; It saves… ; Unlike other…, we…
+bank: Доказательство = We've already… ; Our clients say… ; In just six months…
+bank: Призыв = I'd love to tell you more. ; Could we set up a call? ; Shall I send you some details?
+--
+echo: In a nutshell, we help small shops sell online. | Если вкратце, мы помогаем маленьким магазинам продавать онлайн.
+echo: Could we set up a call next week? | Можем созвониться на следующей неделе?
+chain: Unlike other apps, / ours works / without the internet. | В отличие от других приложений, наше работает без интернета.
+chain: In just six months, / we've grown / to ten thousand users. | Всего за полгода мы выросли до десяти тысяч пользователей.
+say: Представьте, если бы... => Imagine if… ; Just imagine if…
+say: Это экономит часы каждую неделю. => It saves hours every week. ; It saves you hours every week.
+say: Хотите, пришлю подробности? => Shall I send you some details? ; Can I send you more details?
+say: Вот в чём проблема: => Here's the problem: ; The problem is this:
+reply: So, what does your company do? => In a nutshell, we help restaurants cut food waste. ; Basically, we make accounting simple for freelancers. ~ Суть за одно предложение
+reply: Why is it better than the others? => Unlike others, we offer support in Russian and Kazakh. ; It's cheaper and much easier to use. ~ Отличие
+reply: Interesting. Tell me more. => I'd love to. Could we set up a call next week? ; Shall I send you some details? ~ Призыв к действию
+up(persuasive): Our product is good and nice. => Our app saves teachers five hours a week on marking. ~ Конкретная выгода
+up(concise): So, well, our company, it was started in 2020 and we have many things… => In a nutshell, we help schools go paperless. ~ Коротко
+tf(hook): Many people waste time in traffic. => Have you ever wasted an hour in traffic? ; Imagine never sitting in traffic again.
+pick: Инвестор в лифте спрашивает «So, what do you do?» → у вас 20 секунд => *We help small farms sell directly to restaurants — no middlemen. We've signed forty farms in six months. | Well, it's complicated, I'll start from 2015… (слишком длинно) | We are a very innovative disruptive synergy platform. (пустые слова)
+blitz: Pitch yourself as a candidate in one sentence. => In a nutshell, I… ; I help… to… ; What I do best is…
+role: Elevator pitch | Питч в лифте
+A: Hi! I saw your talk. So, what does your startup do?
+B: In a nutshell, we help people learn languages with short daily videos. ; Basically, we make language learning fun with short videos. ~ Суть
+A: Lots of apps do that.
+B: True, but unlike them, ours uses real teachers, not robots. ; Unlike others, every lesson is made by real teachers. ~ Отличие
+A: Interesting. Any results?
+B: We've already got twenty thousand users in six months. ; In just six months, twenty thousand people have joined. ~ Результат
+A: Impressive.
+B: Thanks! Could we set up a call next week? ; Shall I send you some details? ~ Призыв
+end
+talk: 60 | Питч на 60 секунд: идея приложения, которое вы бы создали => have you ever ; in a nutshell ; unlike ; this means you can ; could we
+
+=== u58
+level: B2
+title: We dropped the ball
+ru: Серьёзная ошибка: извиниться и исправить
+intro: Ошибка на работе — не конец. Взять ответственность, объяснить без оправданий, исправить и предотвратить.
+
+bank: Признать = I take full responsibility. ; We dropped the ball on this. ; This shouldn't have happened.
+bank: Извиниться = I sincerely apologise. ; I'm really sorry for the trouble this has caused.
+bank: Объяснить = What happened was… ; It was a mistake on our side. ; We missed a step.
+bank: Исправить = We've already… ; Here's what we're doing to fix it. ; By tomorrow, you'll have…
+bank: Предотвратить = To make sure it doesn't happen again… ; We've changed our process. ; From now on…
+--
+echo: I take full responsibility. | Я беру на себя полную ответственность.
+echo: We dropped the ball on this one. | Мы тут прокололись.
+chain: I'm really sorry / for the trouble / this has caused. | Мне очень жаль за проблемы, которые это вызвало.
+chain: To make sure / it doesn't happen again, / we've added a second check. | Чтобы это не повторилось, мы добавили вторую проверку.
+say: Этого не должно было случиться. => This shouldn't have happened.
+say: Это была ошибка с нашей стороны. => It was a mistake on our side. ; It was our mistake.
+say: Вот что мы делаем, чтобы это исправить. => Here's what we're doing to fix it.
+say: С этого момента... => From now on…
+reply: Your team sent the wrong data to our investors! => I sincerely apologise. We've already sent the correct version. ; You're right, and I take full responsibility. ~ Возьмите ответственность
+reply: How did this happen? => What happened was we missed a check before sending. ; It was a mistake on our side — someone used an old file. ~ Объясните без оправданий
+reply: How can I be sure it won't happen again? => We've changed our process. Every file is now checked twice. ; From now on, I'll review everything personally. ~ Как предотвратите
+up(responsible): It's not my fault, the system was bad. => It was our mistake, and here's how we're fixing it. ~ Ответственно
+up(professional): Sorry sorry sorry! => I sincerely apologise for the trouble this has caused. ~ Профессионально
+tf(should have): We didn't check it. => We should have checked it.
+pick: Из-за вашей ошибки клиент получил счёт в 10 раз больше => *I'm so sorry — that was our mistake. I've cancelled it, and the correct invoice is in your inbox. | The computer did it. (перекладывает вину) | Just pay it, we'll refund later. (неприемлемо)
+blitz: Tell your boss you missed an important deadline. => I'm afraid I… ; I take full responsibility… ; Here's what I'm doing…
+role: Damage control | Исправляем ошибку
+A: I've just seen the newsletter. You sent it to all our clients with the wrong prices!
+B: You're right, and I'm really sorry. I take full responsibility. ; I know. We dropped the ball on this, and I'm sorry. ~ Признайте и извинитесь
+A: How did it happen?
+B: What happened was we used last year's price list by mistake. ; It was a mistake on our side — an old file was attached. ~ Объясните
+A: So what now?
+B: We've already sent a correction, and I'll call our biggest clients today. ; Here's what we're doing: a correction email is out, and I'm calling key clients. ~ Что уже сделали
+A: And in future?
+B: From now on, every newsletter will be checked by two people. ; To make sure it doesn't happen again, we've added a second check. ~ Как предотвратите
+end
+talk: 90 | Вы опоздали со сдачей проекта на неделю — объясните ситуацию клиенту по схеме: признать — объяснить — исправить — предотвратить => I take full responsibility ; what happened was ; we've already ; from now on
+
+=== u59
+level: B2
+title: Granted, but…
+ru: Спор и контраргументы
+intro: Дебаты: признать довод соперника и разбить его. «Granted», «That may be true, but», «Even so».
+
+bank: Признать = Granted, … ; That may be true, but… ; I take your point, but… ; Admittedly…
+bank: Возразить = Even so… ; The thing is… ; That doesn't change the fact that…
+bank: Аргумент = The main reason is… ; Look at… ; Studies show that… ; Take… for example.
+bank: Поймать = That's not quite what I said. ; With respect, that's not the point. ; Let's stick to the facts.
+bank: Итог = At the end of the day… ; All things considered… ; On the whole…
+--
+echo: Granted, it's expensive, but it's worth it. | Согласен, это дорого, но оно того стоит.
+echo: That doesn't change the fact that we're late. | Это не меняет того, что мы опаздываем.
+chain: I take your point, / but the thing is, / we don't have the budget. | Понимаю ваш довод, но дело в том, что бюджета нет.
+chain: At the end of the day, / it's the customer / who decides. | В конечном счёте решает клиент.
+say: Это не совсем то, что я сказал. => That's not quite what I said.
+say: Допустим, но... => Granted, but… ; Admittedly, but…
+say: При всём уважении, дело не в этом. => With respect, that's not the point.
+say: Возьмём, например, Японию. => Take Japan, for example. ; Look at Japan, for example.
+reply: Working from home makes people lazy. => That may be true for some, but studies show productivity goes up. ; I take your point, but look at our results this year. ~ Возразите
+reply: But your plan costs too much! => Granted, it costs more at first. Even so, it saves money in the long run. ~ Признайте + контраргумент
+reply: So you're saying we should fire everyone? => That's not quite what I said. I'm saying we need to restructure. ; With respect, that's not the point. ~ Поправьте искажение
+up(debate): No, you are wrong, because… => I take your point, but the thing is… ~ Как в дебатах
+up(debate): Yes, OK, it's cheap, but it's bad. => Admittedly, it's cheaper. Even so, the quality is much lower. ~ Как в дебатах
+tf(concession): It's popular. It isn't good. => Granted, it's popular, but that doesn't make it good. ; It may be popular, but it isn't good.
+pick: Оппонент в дебатах переходит на личности => *Let's stick to the facts, shall we? The numbers clearly show… | You're just jealous. (в ответ на личности) | (промолчать) (уступаете позицию)
+blitz: Should homework be banned? Argue for. => The main reason is… ; Granted, … but… ; Take… for example.
+blitz: Is social media good for society? Argue against. => The thing is… ; That may be true, but… ; At the end of the day…
+role: A debate | Дебаты
+A: Cars should be banned from city centres. They cause pollution and traffic.
+B: I take your point about pollution, but the thing is, people need to get to work. ; Granted, they cause pollution. Even so, many people depend on cars. ~ Признайте + возразите
+A: There's public transport.
+B: That may be true in big cities, but in our town the buses are terrible. ; Admittedly, but our public transport isn't good enough yet. ~ Контраргумент
+A: So you're saying we should do nothing?
+B: That's not quite what I said. I'm saying we need better buses first. ; With respect, that's not the point. We need to fix transport first. ~ Поправьте искажение
+A: Fair enough.
+B: At the end of the day, we both want cleaner cities. ; All things considered, a step-by-step approach is best. ~ Подведите итог
+end
+talk: 120 | Мини-дебаты: «Искусственный интеллект заменит учителей». Займите позицию и опровергните два довода «против» => granted ; that may be true, but ; the thing is ; take for example ; at the end of the day
+
+=== u60
+level: B2
+title: She must have missed the train
+ru: Предположения и выводы
+intro: Делать выводы по фактам: must be, can't be, might have… Как детектив — на работе и в жизни.
+
+bank: Уверен (да) = It must be… ; She must have… ; That must have been…
+bank: Уверен (нет) = It can't be… ; He can't have… ; There's no way that…
+bank: Возможно = It might be… ; She could have… ; Maybe they…
+bank: Вероятно = It's probably… ; Chances are… ; I bet…
+bank: Догадка = It looks like… ; It sounds like… ; Judging by…, I'd say…
+--
+echo: She must have missed the train. | Она, должно быть, опоздала на поезд.
+echo: That can't be right. | Не может быть, чтобы это было правильно.
+chain: Judging by his face, / I'd say / the meeting went badly. | Судя по его лицу, встреча прошла плохо.
+chain: They might / have sent it / to the wrong address. | Возможно, они отправили это не по тому адресу.
+say: Ты, должно быть, устал. => You must be tired. ; You must be exhausted.
+say: Он не мог этого сказать. => He can't have said that. ; There's no way he said that.
+say: Похоже, будет дождь. => It looks like it's going to rain. ; It looks like rain.
+say: Спорим, они опоздают. => I bet they'll be late.
+reply: Tom isn't answering his phone. => He might be in a meeting. ; His battery must have died. ~ Предположите
+reply: The office is completely empty today. => It must be a holiday! ; Everyone must be working from home. ~ Сделайте вывод
+reply: Anna says she finished the whole project in one day. => That can't be true! ; She must have worked all night. ~ Выразите сомнение или вывод
+up(certain): Maybe 100% he is sick. => He must be ill. ; He must be sick. ~ Уверенный вывод
+up(natural): It is impossible that she forgot. => She can't have forgotten. ~ Модальный глагол
+tf(past deduction): I'm sure he left early. => He must have left early.
+tf(past deduction): I'm sure she didn't see the email. => She can't have seen the email.
+pick: Клиент не ответил на три письма → что сказать начальнику? => *He might be on holiday, or our emails could have gone to spam. I'll try calling. | He must hate us. (необоснованно) | He can't be alive. (абсурдно)
+blitz: Your colleague comes in smiling and carrying flowers. Why? => It must be… ; She might have… ; I bet…
+blitz: The coffee machine is broken again. What happened? => Someone must have… ; It might be… ; It can't have…
+role: Office mystery | Офисная загадка
+A: Have you seen my laptop? It was on my desk an hour ago.
+B: Someone might have moved it to the meeting room. ; It could be in the meeting room. Did you have a call there? ~ Предположите
+A: No, I haven't been there today.
+B: Then IT must have taken it for the update. They mentioned it yesterday. ; IT might have taken it. They were updating laptops. ~ Другая версия
+A: But they can't have done it without asking me!
+B: Judging by the email they sent, I'd say they did. Let's call them. ; They must have. Look, there's a note on your chair! ~ Вывод
+end
+talk: 60 | «Детектив»: на столе коллеги чемодан, билеты и цветы. Сделайте как можно больше выводов => must be ; must have ; can't have ; might ; judging by

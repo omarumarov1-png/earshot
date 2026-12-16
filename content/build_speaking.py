@@ -62,7 +62,7 @@ def parse_unit(block, fname):
             u["bank"].append({"name": name.strip(), "forms": forms(rest)})
         else:
             u[k] = v
-    for k in ("level", "title", "ru", "voice", "other"):
+    for k in ("level", "title", "ru"):
         if k not in u:
             errors.append(f"{uid}: missing {k}")
     lv, mv, ov = u.get("level", "B1"), u.get("voice", "f-uk"), u.get("other", "m-us")
@@ -169,8 +169,9 @@ def main():
         errors.append("duplicate unit ids")
     if errors:
         print("\n".join(errors)); sys.exit(1)
-    for u in units:
-        u["n"] = units.index(u)
+    units.sort(key=lambda u: ["A2", "B1", "B2"].index(u["level"]))   # stable: file order within a level
+    for n, u in enumerate(units):
+        u["n"] = n
     out = ROOT / "app" / "public" / "data" / "speaking.json"
     out.write_text(json.dumps({"units": strip(units)}, ensure_ascii=False, separators=(",", ":")))
     from collections import Counter

@@ -1,0 +1,312 @@
+=== u37
+level: A2
+title: I'm really into…
+ru: Нравится — не нравится
+intro: «I like» — только начало. Учимся говорить, что нравится, что нет и насколько, — и спрашивать об этом других.
+
+bank: Очень нравится = I love… ; I'm really into… ; I'm a big fan of… ; I can't get enough of…
+bank: Нравится = I like… ; I quite like… ; I enjoy…ing.
+bank: Так себе = It's OK. ; It's not bad. ; I don't mind it.
+bank: Не нравится = I'm not a big fan of… ; It's not really my thing. ; I can't stand…
+bank: Спросить = Do you like…? ; Are you into…? ; What kind of… do you like?
+--
+echo: I'm really into Korean food. | Я обожаю корейскую еду.
+echo: It's not really my thing. | Это не совсем моё.
+chain: I'm not / a big fan / of horror films. | Я не большой поклонник фильмов ужасов.
+chain: What kind / of music / are you into? | Какую музыку ты любишь?
+say: Я терпеть не могу пробки. => I can't stand traffic jams. ; I hate traffic jams.
+say: Мне вполне нравится джаз. => I quite like jazz. ; Jazz is not bad.
+say: Мне всё равно, могу и то, и то. => I don't mind. ; I don't mind either.
+say: Я большой фанат футбола. => I'm a big fan of football. ; I'm really into football.
+reply: Do you like cooking? => Yes, I love it! ; It's OK. ; Not really, it's not my thing. ~ Скажите, насколько нравится
+reply: What kind of films are you into? => I'm really into comedies. ; Mostly action films. ; I like documentaries. ~ Какие фильмы
+reply: I can't stand early mornings. => Me neither! ; Really? I quite like them. ; Same here. ~ Согласитесь или нет
+up(natural): I very like pizza. => I really like pizza. ; I love pizza. ~ Исправьте ошибку
+up(natural): I don't like it very very much. => I can't stand it. ; I really don't like it. ~ Ярче
+tf(question): You like spicy food. => Do you like spicy food?
+tf(negative): She enjoys shopping. => She doesn't enjoy shopping.
+pick: Друг предлагает пойти на рок-концерт, а вы не любите рок => *Thanks, but rock isn't really my thing. Have fun! | Rock is terrible music. (грубо к вкусу друга) | I am not liking rock. (ошибка)
+blitz: What's your favourite food? => My favourite is… ; I'm really into… ; I love…
+blitz: Is there anything you can't stand? => I can't stand… ; I really don't like… ; I hate it when…
+role: Getting to know a flatmate | Знакомимся с соседом
+A: So, do you cook much?
+B: Not really. Cooking isn't really my thing. ; A bit. I quite like making pasta. ~ Скажите, что готовка — не ваше
+A: Oh, I love cooking! Do you like spicy food?
+B: Yes, I'm a big fan of spicy food! ; I love it! The spicier, the better. ~ Обожаете острое
+A: Great. And what kind of music are you into?
+B: Mostly pop, but I don't mind rock. What about you? ; I'm really into hip-hop. How about you? ~ Ответьте и спросите в ответ
+end
+talk: 45 | Расскажите, что вы любите и что терпеть не можете (еда, музыка, погода) => I'm really into ; I quite like ; it's not really my thing ; I can't stand
+
+=== u38
+level: A2
+title: I've got two brothers
+ru: Семья и родной город
+intro: Один из самых частых вопросов при знакомстве. Учимся коротко и тепло рассказывать о семье и о месте, откуда вы.
+
+bank: Семья = I've got two brothers. ; I'm an only child. ; I'm the oldest. ; We're a big family.
+bank: Кто чем занимается = My mum is a teacher. ; My dad's retired. ; My sister's still at school.
+bank: Отношения = We're really close. ; We get on well. ; I see them every weekend.
+bank: Город = I'm from a small town near… ; It's quite small. ; It's famous for…
+bank: Оценка = It's a nice place to live. ; It's a bit boring, to be honest. ; I miss it.
+--
+echo: I've got one sister and two brothers. | У меня одна сестра и два брата.
+echo: We're really close. | Мы очень близки.
+chain: I'm from / a small town / near the mountains. | Я из маленького города у гор.
+chain: It's famous / for its apples / and its old bazaar. | Он знаменит яблоками и старым базаром.
+say: Я единственный ребёнок в семье. => I'm an only child.
+say: Я самый младший. => I'm the youngest. ; I'm the youngest in the family.
+say: Мой папа на пенсии. => My dad's retired. ; My father is retired.
+say: Я скучаю по родному городу. => I miss my hometown. ; I really miss my hometown.
+reply: Have you got any brothers or sisters? => Yes, I've got a younger sister. ; No, I'm an only child. ; Yes, two brothers. ~ Ответьте про братьев и сестёр
+reply: Where are you from originally? => I'm from Turkestan, in the south. ; I grew up in a small village. ~ Откуда вы родом
+reply: What's it like there? => It's quiet and really green. ; It's a bit boring, to be honest. ; It's beautiful in spring. ~ Опишите город
+up(natural): In my family there are four persons. => There are four of us in my family. ; We're a family of four. ~ Естественнее
+up(natural): My city is very famous with its history. => My city is famous for its history. ~ Исправьте ошибку
+tf(question): Your brother lives in Almaty. => Does your brother live in Almaty?
+tf(past): I grow up in a village. => I grew up in a village.
+pick: Коллега спрашивает о вашей семье, а вы не хотите вдаваться в детали => *Oh, just the usual — parents, a sister. What about you? | That is private. (слишком резко) | My family is my family. (странно)
+blitz: Who are you closest to in your family? => I'm closest to… ; Probably my… ; We're really close, me and…
+blitz: What's your hometown famous for? => It's famous for… ; People go there for… ; Not much, but…
+role: Small talk on a trip | Разговор в поездке
+A: So, where are you from?
+B: I'm from Shymkent, in the south of Kazakhstan. ; I grew up in Shymkent, in the south. ~ Назовите город
+A: Oh, what's it like?
+B: It's big, sunny and the food is amazing. ; It's really warm, and it's famous for its markets. ~ Опишите
+A: Sounds great. Does your family still live there?
+B: Yes, my parents and my younger brother. We're really close. ; Yes, all of them. I miss them a lot. ~ Да — родители и брат
+end
+talk: 60 | Расскажите о своей семье и родном городе => I've got ; we're really close ; I'm from ; it's famous for ; I miss
+
+=== u39
+level: A2
+title: I have a reservation
+ru: В гостинице
+intro: Заселение, просьбы, проблемы с номером, выезд. Всё, что нужно сказать на ресепшене.
+
+bank: Заселение = I have a reservation under… ; I'd like to check in. ; Here's my passport.
+bank: Спросить = What time is breakfast? ; What's the Wi-Fi password? ; Is there a lift?
+bank: Попросить = Could I have an extra towel? ; Could you call me a taxi? ; Can I leave my bags here?
+bank: Проблема = The air conditioning isn't working. ; There's no hot water. ; The room is quite noisy.
+bank: Выезд = I'd like to check out. ; Can I check out a bit later? ; Can I have the receipt, please?
+--
+echo: Hi, I have a reservation under Ivanova. | Здравствуйте, у меня бронь на имя Иванова.
+echo: Can I leave my bags here until six? | Можно оставить сумки до шести?
+chain: Could I / possibly check out / a bit later? | Можно выехать немного позже?
+chain: There's no / hot water / in my room. | В моём номере нет горячей воды.
+say: Во сколько завтрак? => What time is breakfast? ; When is breakfast?
+say: Какой пароль от Wi-Fi? => What's the Wi-Fi password? ; Could I have the Wi-Fi password?
+say: Можно ещё одно полотенце? => Could I have an extra towel? ; Can I get another towel, please?
+say: В номере довольно шумно. => The room is quite noisy. ; It's quite noisy in my room.
+reply: Good evening! Checking in? => Yes, I have a reservation under Kim. ; Yes, please. The name is Kim. ~ Назовите фамилию
+reply: How can I help you? => The air conditioning in my room isn't working. ; Could you call me a taxi, please? ~ Попросите о чём-нибудь
+reply: How was your stay? => Really nice, thank you. ; Lovely, thanks. The breakfast was great. ~ Оцените проживание
+up(polite): Give me another room. => Would it be possible to change rooms? ; Could I move to a different room, please? ~ Вежливо
+up(natural): I want to make the check-out. => I'd like to check out, please. ~ Естественнее
+tf(question): Breakfast is included. => Is breakfast included?
+pick: В номере третий раз не работает душ => *Hi, I'm sorry, but the shower still isn't working. Could I possibly change rooms? | This hotel is the worst! (агрессивно) | Excuse me... maybe... water? (непонятно)
+blitz: Would you like a wake-up call? => Yes, at seven, please. ; No, thanks. ; That would be great, thanks.
+role: Checking in | Заселение
+A: Good afternoon. How can I help?
+B: Hi, I have a reservation under Petrov, for three nights. ; Hello, I'd like to check in. The name's Petrov. ~ Бронь на Петрова, три ночи
+A: Yes, here it is. Can I see your passport, please?
+B: Sure, here you go. What time is breakfast? ; Of course. Is breakfast included? ~ Дайте паспорт, спросите о завтраке
+A: From seven to ten, in the restaurant downstairs.
+B: Great. And what's the Wi-Fi password? ; Perfect. Could I have the Wi-Fi password too? ~ Спросите пароль от Wi-Fi
+end
+talk: 45 | Позвоните на ресепшен и решите две проблемы с номером => I'm afraid ; isn't working ; could you ; would it be possible
+
+=== u40
+level: A2
+title: I don't feel very well
+ru: Самочувствие, аптека, врач
+intro: Сказать, что болит, отпроситься с работы, купить лекарство. Простые, но очень важные фразы.
+
+bank: Плохо = I don't feel very well. ; I feel a bit sick. ; I think I'm coming down with something.
+bank: Что болит = I've got a headache. ; My back hurts. ; I've got a sore throat. ; I've got a temperature.
+bank: Отпроситься = I need to take the day off. ; I'm calling in sick today. ; I'll work from home today.
+bank: В аптеке = Have you got anything for a cold? ; How often should I take it? ; Do I need a prescription?
+bank: Пожелать = Get well soon! ; Take care of yourself. ; I hope you feel better.
+--
+echo: I don't feel very well today. | Мне сегодня нехорошо.
+echo: Get well soon! | Выздоравливай!
+chain: I think / I'm coming down / with something. | Кажется, я заболеваю.
+chain: Have you got / anything / for a sore throat? | У вас есть что-нибудь от боли в горле?
+say: У меня болит голова. => I've got a headache. ; I have a headache.
+say: У меня температура. => I've got a temperature. ; I have a fever.
+say: Как часто это принимать? => How often should I take it? ; How often do I take this?
+say: Сегодня я на больничном. => I'm off sick today. ; I'm calling in sick today.
+reply: You look pale. Are you OK? => Not really, I've got a headache. ; I feel a bit sick, actually. ~ Скажите, что плохо
+reply: What seems to be the problem? => I've had a sore throat for three days. ; My back really hurts. ~ Вы у врача
+reply: I've got a terrible cold. => Oh no! Get well soon. ; Take care of yourself. ; I hope you feel better soon. ~ Пожелайте выздоровления
+up(natural): My head is ill. => I've got a headache. ; My head hurts. ~ Исправьте
+up(polite): I'm sick. I don't come today. => Sorry, I'm not feeling well, so I won't be in today. ~ Вежливо начальнику
+tf(past): I feel terrible yesterday. => I felt terrible yesterday.
+tf(question): You have a temperature. => Do you have a temperature? ; Have you got a temperature?
+pick: Вы пишете начальнику утром, что заболели => *Hi Anna, I'm not feeling well today, so I'll need to take a sick day. Sorry for the short notice. | I'm sick. Bye. (слишком коротко) | I will not come because my body is broken. (странно)
+blitz: How are you feeling today? => Much better, thanks. ; Still a bit tired. ; Not great, to be honest.
+role: At the pharmacy | В аптеке
+A: Hi, can I help you?
+B: Yes, have you got anything for a cold? ; Hi, I need something for a sore throat. ~ Нужно что-то от простуды
+A: Sure. Do you have a temperature?
+B: No, just a sore throat and a runny nose. ; A little, and my throat hurts. ~ Опишите симптомы
+A: These lozenges are good. And this spray.
+B: Great. How often should I take them? ; Thanks. How many times a day? ~ Спросите, как принимать
+A: Every four hours. Hope you feel better!
+end
+talk: 45 | Опишите, как вы болели в последний раз и что делали => I felt ; I had a ; I took ; I stayed in bed ; after a few days
+
+=== u41
+level: A2
+title: Is this the right train?
+ru: Транспорт и аэропорт
+intro: Билеты, пересадки, задержки, такси. Фразы для поездок — по городу и по миру.
+
+bank: Билеты = A single to…, please. ; A return ticket, please. ; How much is a ticket to…?
+bank: Уточнить = Is this the right platform for…? ; Does this bus go to…? ; Where do I change?
+bank: Время = What time does it leave? ; How long does it take? ; Is it running on time?
+bank: Аэропорт = Window or aisle? ; I'd like an aisle seat, please. ; My flight's been delayed.
+bank: Такси = Could you take me to…? ; How much will it be? ; You can drop me here.
+--
+echo: Does this bus go to the city centre? | Этот автобус идёт в центр?
+echo: My flight's been delayed. | Мой рейс задержали.
+chain: Excuse me, / is this the right platform / for Almaty? | Извините, это правильная платформа до Алматы?
+chain: Could you / drop me / at the next corner? | Высадите меня на следующем углу?
+say: Билет в одну сторону до Астаны, пожалуйста. => A single to Astana, please. ; A one-way ticket to Astana, please.
+say: Сколько ехать? => How long does it take? ; How long is the journey?
+say: Где мне пересесть? => Where do I change? ; Where do I need to change?
+say: Можно место у прохода? => Could I have an aisle seat? ; Can I get an aisle seat, please?
+reply: Where to? => To the airport, please. ; The Hilton hotel, please. ~ Вы в такси
+reply: Window or aisle? => Window, please. ; Aisle, please. ; I don't mind. ~ Ответьте на регистрации
+reply: Sorry, this train doesn't stop at Lake Station. => Oh! Which one should I take? ; Where do I change, then? ~ Уточните, как доехать
+up(polite): Stop the car here. => You can drop me here, thanks. ; Could you stop here, please? ~ Вежливо
+up(natural): How many money is the ticket? => How much is the ticket? ~ Исправьте ошибку
+tf(question): The train leaves at six. => What time does the train leave? ; Does the train leave at six?
+pick: Ваш рейс задержали на 4 часа, вы у стойки авиакомпании => *Hi, my flight's been delayed four hours. Is there an earlier flight I could take? | Why is your company so bad? (агрессивно) | Plane late. What now? (слишком упрощённо)
+blitz: How do you usually get to work? => I usually take the bus. ; I drive. ; I walk, it's not far.
+role: Buying a ticket | Покупаем билет
+A: Next, please! Where to?
+B: A return to Taraz, please. ; Hi, a return ticket to Taraz, please. ~ Туда-обратно до Тараза
+A: For today?
+B: Yes, on the next train. What time does it leave? ; Yes, please. When's the next one? ~ Да, спросите время
+A: At 14:20, from platform three.
+B: Great. How long does it take? ; Thanks. And how long is the journey? ~ Спросите, сколько ехать
+A: About four hours.
+end
+talk: 45 | Расскажите, как добраться от вашего дома до аэропорта или вокзала => first ; take the ; change at ; it takes about
+
+=== u42
+level: A2
+title: What do you do for fun?
+ru: Хобби и свободное время
+intro: Хобби — лучшая тема для живого разговора. Как часто, с кем, давно ли — и как расспросить собеседника.
+
+bank: Хобби = In my free time I… ; I'm into… ; I've just started… ; I go… twice a week.
+bank: Как часто = every day ; once a week ; now and then ; hardly ever
+bank: Как давно = I've been doing it for… ; I started when I was… ; I used to…, but…
+bank: Почему = It helps me relax. ; It keeps me fit. ; It's a great way to meet people.
+bank: Расспросить = How did you get into that? ; How often do you…? ; Is it hard to learn?
+--
+echo: In my free time I play tennis. | В свободное время я играю в теннис.
+echo: It helps me relax after work. | Это помогает расслабиться после работы.
+chain: I've been / playing the guitar / for about two years. | Я играю на гитаре около двух лет.
+chain: It's a great way / to meet / new people. | Это отличный способ знакомиться с людьми.
+say: Я хожу в спортзал два раза в неделю. => I go to the gym twice a week. ; I work out twice a week.
+say: Я почти никогда не смотрю телевизор. => I hardly ever watch TV. ; I almost never watch TV.
+say: Я только начал заниматься йогой. => I've just started doing yoga. ; I've just taken up yoga.
+say: Сложно этому научиться? => Is it hard to learn? ; Is it difficult to learn?
+reply: What do you do for fun? => I play football with friends. ; I'm really into photography. ; I read a lot. ~ Хобби
+reply: How did you get into that? => My friend showed me. ; I saw a video online. ; My dad taught me. ~ Как начали
+reply: I've started learning to draw. => Oh, cool! How's it going? ; That's great! Is it hard? ~ Проявите интерес
+up(natural): I am doing sport two times in a week. => I do sport twice a week. ; I work out twice a week. ~ Естественнее
+up(natural): My hobby is reading books. => I love reading. ; I'm really into books. ~ Живее
+tf(present perfect): I play chess. I started five years ago. => I've been playing chess for five years. ; I've played chess for five years.
+pick: Новый знакомый говорит, что занимается скалолазанием => *Oh, wow! How did you get into that? | That's dangerous and stupid. (грубо) | OK. (обрывает разговор)
+blitz: What did you do last weekend in your free time? => I went… ; I spent time… ; I just…
+blitz: Is there a hobby you'd like to try? => I'd love to try… ; I've always wanted to… ; Maybe…
+role: Hobbies chat | Разговор о хобби
+A: So, what do you like doing at the weekend?
+B: I'm really into hiking. I go almost every weekend. ; I love hiking. I go to the mountains most weekends. ~ Походы, почти каждые выходные
+A: Nice! How did you get into that?
+B: A friend took me once, and I loved it. ; My brother got me into it a few years ago. ~ Друг взял с собой
+A: I'd love to try it, but I'm not very fit.
+B: Come with us! It's a great way to get fit. ; You should come! We do easy routes too. ~ Пригласите
+end
+talk: 60 | Расскажите о своём хобби: что, как давно, как часто, почему нравится => I'm really into ; I've been doing it for ; once a week ; it helps me
+
+=== u43
+level: A2
+title: It's kind of round
+ru: Описать вещь или человека
+intro: Не знаете слова? Опишите! Размер, цвет, материал, для чего, на что похоже — и как описать человека.
+
+bank: Вещь = It's a kind of… ; It's made of… ; It's used for… ; It looks like…
+bank: Размер и форма = It's quite small. ; It's long and thin. ; It's kind of round. ; It's about this big.
+bank: Человек = She's tall with short dark hair. ; He's in his thirties. ; He's wearing a blue jacket.
+bank: Характер = She's really friendly. ; He's quite shy. ; She's very easy-going.
+bank: Похоже = It's similar to… ; It's a bit like… ; It's the opposite of…
+--
+echo: It's made of metal and it's quite heavy. | Он из металла и довольно тяжёлый.
+echo: She's tall with long dark hair. | Она высокая, с длинными тёмными волосами.
+chain: It's the thing / you use / to open bottles. | Это штука, которой открывают бутылки.
+chain: He's the guy / in the grey suit / by the window. | Это тот парень в сером костюме у окна.
+say: Это что-то вроде сумки. => It's a kind of bag. ; It's like a bag.
+say: Она очень лёгкая в общении. => She's very easy-going. ; She's really easy to talk to.
+say: Ему около сорока. => He's about forty. ; He's in his forties.
+say: Это похоже на телефон, но больше. => It's similar to a phone, but bigger. ; It looks like a phone, but bigger.
+reply: What does your new manager look like? => She's quite short with curly hair. ; He's tall and he wears glasses. ~ Опишите внешность
+reply: What's she like? => She's really friendly and funny. ; He's quite quiet but very kind. ~ Характер (What's she like = какая она?)
+reply: What's that thing in your bag? => It's a power bank. It charges your phone. ; It's a kind of charger. ~ Объясните
+up(natural): He has the black hairs. => He's got black hair. ; He has black hair. ~ Исправьте ошибку
+up(natural): This thing is for doing cutting of paper. => It's used for cutting paper. ; You use it to cut paper. ~ Естественнее
+tf(question): She is friendly. => What's she like? ; Is she friendly?
+pick: Вам нужно найти в аэропорту коллегу, которого вы не знаете в лицо. Вы звоните ему => *Hi, I'm by the coffee shop — I'm wearing a red coat and I've got a black suitcase. | I am a woman. (недостаточно) | I look normal. (бесполезно)
+blitz: Describe your best friend. => She's… ; He's really… ; My best friend is…
+role: Lost property | Бюро находок
+A: Hello, lost property. How can I help?
+B: Hi, I left my bag on the train this morning. ; Hello, I think I lost my bag on the bus. ~ Оставили сумку в поезде
+A: What does it look like?
+B: It's a small brown leather bag with a long strap. ; It's quite small, brown, made of leather. ~ Опишите: маленькая, коричневая, кожаная
+A: What's inside?
+B: My wallet, some keys and a blue notebook. ; A wallet, keys and a notebook. ~ Кошелёк, ключи, блокнот
+A: Let me check… Yes, I think we have it!
+end
+talk: 45 | Опишите предмет, не называя его, — пусть класс угадает => it's a kind of ; it's made of ; it's used for ; it looks like
+
+=== u44
+level: A2
+title: Do you fancy coming?
+ru: Приглашения
+intro: Пригласить на день рождения, ужин, прогулку — и ответить так, чтобы никого не обидеть.
+
+bank: Пригласить = Do you fancy…ing? ; Would you like to come to…? ; We're having a party on Saturday. Can you come?
+bank: Детали = It starts at eight. ; It's at my place. ; Just bring yourself! ; It's a casual thing.
+bank: Принять = I'd love to! ; Count me in! ; Sounds great. What should I bring?
+bank: Отказать = Thanks so much, but I can't make it. ; I'm busy that day, sorry. ; I'd love to, but…
+bank: Уточнить = What time? ; Where is it? ; Can I bring a friend? ; Is there a dress code?
+--
+echo: Do you fancy coming to my birthday party? | Хочешь прийти на мой день рождения?
+echo: Count me in! | Я в деле!
+chain: We're having / a barbecue / on Sunday afternoon. | Мы устраиваем барбекю в воскресенье днём.
+chain: Thanks so much, / but I can't make it / this time. | Огромное спасибо, но в этот раз не смогу.
+say: Что мне принести? => What should I bring? ; Can I bring anything?
+say: Можно прийти с другом? => Can I bring a friend? ; Is it OK if I bring a friend?
+say: Ничего не надо, просто приходи! => Just bring yourself! ; You don't need to bring anything!
+say: Я в тот день занят, извини. => I'm busy that day, sorry. ; Sorry, I've got plans that day.
+reply: Would you like to come for dinner on Friday? => I'd love to! What time? ; Thanks, but I can't make it. ~ Ответьте
+reply: It's at my place, around seven. => Great, what should I bring? ; Perfect. See you then! ~ Отреагируйте
+reply: Can you come to the team dinner tonight? => Sorry, I can't tonight. Maybe next time! ; Sure, count me in! ~ Примите или откажите
+up(polite): I can't come. => Thanks so much for inviting me, but I can't make it. ~ Вежливо
+up(natural): I invite you to my party. => Do you fancy coming to my party? ; Would you like to come to my party? ~ Естественнее
+tf(fancy): Do you want to go for a walk? => Do you fancy going for a walk?
+pick: Вас пригласили на свадьбу коллеги, а вы в этот день уезжаете => *That's so kind of you! Unfortunately I'm away that weekend, but congratulations! | No, I'm busy. (сухо) | Why do you invite me? (странно)
+blitz: What are you doing on Saturday night? => Nothing yet, why? ; I'm meeting some friends. ; I'm staying in.
+role: A dinner invitation | Приглашение на ужин
+A: Hey, we're having a few friends over on Saturday. Do you fancy coming?
+B: I'd love to! What time? ; Sounds great! When does it start? ~ Согласитесь, спросите время
+A: Around seven. It's a casual thing.
+B: Great. What should I bring? ; Perfect. Can I bring anything? ~ Что принести
+A: Just bring yourself! Oh, and you can bring your partner.
+B: Thanks! We'll see you on Saturday then. ; Lovely, thanks. See you then! ~ Поблагодарите
+end
+talk: 45 | Пригласите группу на своё мероприятие: что, где, когда, что взять => do you fancy ; it starts at ; it's at ; just bring ; let me know

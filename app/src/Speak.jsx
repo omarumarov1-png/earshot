@@ -12,14 +12,22 @@ export const KIND_RU = {
 const UP_RU = { natural: "Скажите естественнее", polite: "Скажите вежливее", casual: "Скажите разговорнее", formal: "Скажите официальнее",
   diplomatic: "Скажите дипломатичнее", soft: "Смягчите", confident: "Скажите увереннее", professional: "Скажите профессиональнее",
   phrasal: "Используйте фразовый глагол", idiomatic: "Скажите идиомой", plain: "Скажите простым английским", structured: "Скажите структурно",
-  decisive: "Скажите решительно", persuasive: "Скажите убедительнее", specific: "Похвалите конкретно", constructive: "Скажите конструктивно" };
+  decisive: "Скажите решительно", persuasive: "Скажите убедительнее", specific: "Похвалите конкретно", constructive: "Скажите конструктивно",
+  debate: "Скажите как в дебатах", concise: "Скажите коротко", certain: "Скажите уверенно", enthusiastic: "Скажите с энтузиазмом",
+  responsible: "Возьмите ответственность", direct: "Скажите прямее", clear: "Скажите чётко", motivating: "Скажите мотивирующе",
+  calm: "Скажите спокойно", precise: "Скажите точнее" };
 const TF_RU = { question: "Сделайте вопрос", negative: "Сделайте отрицание", past: "В прошедшее время", future: "В будущее время", polite: "Вежливее",
   indirect: "Косвенный вопрос", passive: "Пассивный залог", "how about": "Начните с How about…", "why don't we": "Начните с Why don't we…",
   offer: "Предложите помощь", conditional: "Условное предложение", "third conditional": "Третий тип условных", wish: "Начните с I wish…",
   "if I were you": "Начните с If I were you…", soften: "Смягчите", clarify: "Уточните вопрос", signpost: "Связка для перехода",
   alternative: "Добавьте альтернативу", "pros and cons": "Плюсы и минусы", idiom: "Скажите идиомой", phrasal: "Фразовым глаголом",
   casual: "Разговорно", "present perfect continuous": "Present Perfect Continuous", "past continuous": "Past Continuous",
-  exclamation: "Восклицание", describe: "Опишите слово", "would be better": "Начните с It would be even better if…", "question tag": "Добавьте хвостик-вопрос" };
+  exclamation: "Восклицание", describe: "Опишите слово", "would be better": "Начните с It would be even better if…", "question tag": "Добавьте хвостик-вопрос",
+  keep: "Используйте keep …ing", "past simple": "В Past Simple", "I-statement": "Скажите о своих чувствах (I feel…)",
+  "past deduction": "Вывод о прошлом: must have / can't have", "present perfect": "Present Perfect", imperative: "Инструкция: Make sure / Don't forget",
+  noun: "Через существительное: There was a…", fancy: "Начните с Do you fancy…", must: "Скажите, что это обязательно",
+  "used to": "Используйте used to", "not as … as": "Используйте not as … as", concession: "Признайте и возразите в одном предложении",
+  "should have": "Используйте should have", hook: "Сделайте зацепку для питча", check: "Уточните у клиента", "polite request": "Вежливая просьба" };
 const firstLetters = (s) => s.split(" ").map((w) => w.replace(/^([^A-Za-z]*[A-Za-z])([A-Za-z']*)/, (_, a, b) => a + "·".repeat(Math.min(b.length, 6)))).join(" ");
 const spSet = () => getState().spSet || {};
 const setSp = (k, v) => update((s) => ({ spSet: { ...(s.spSet || {}), [k]: v } }));
@@ -263,7 +271,7 @@ export function SpeakHub({ sp, go }) {
   const STAGE = { A2: ["Первые фразы", "короткие ответы, просьбы, small talk"], B1: ["Живой разговор", "мнения, истории, совещания, реакции"], B2: ["Деловая речь", "переговоры, дипломатия, презентации"] };
   return <div className="screen speak">
     <h1 className="h1">Говорим</h1>
-    <p className="lead">36 уроков говорения для занятия с учителем: от первых фраз до переговоров. 10 видов упражнений — повторение, наращивание, перевод, быстрые ответы, «скажи лучше», выбор тона, блиц, монологи на время и ролевые игры.</p>
+    <p className="lead">{sp.units.length} уроков говорения для занятия с учителем: от первых фраз до переговоров. 10 видов упражнений — повторение, наращивание, перевод, быстрые ответы, «скажи лучше», выбор тона, блиц, монологи на время и ролевые игры.</p>
     {nextU && <button className="cta" onClick={() => go("speak/" + nextU.id)}><span>{Object.keys(prog).length ? "Продолжить" : "Начать"}</span><b>{nextU.title}</b><i>{nextU.ru}</i></button>}
     <div className="sprow">
       <button className="dcard" disabled={!hard} onClick={() => go("speak/hard")}><b>Трудные фразы</b><span>{hard ? `${hard} на повтор` : "пока пусто"}</span></button>
