@@ -1,0 +1,208 @@
+id: cm01
+level: C1
+area: business
+format: meeting
+title: A data breach: what do we tell customers?
+ru: Утечка данных: что сказать клиентам?
+setting: A crisis team at an online retailer discusses how to respond to a data breach.
+--
+CEO [m-uk]: Right, let's not waste time. Ravi, where are we?
+Security lead [m-in]: As of an hour ago, we've confirmed that an attacker accessed a database containing names, emails and delivery addresses for roughly two hundred thousand customers. Payment details are stored separately and, as far as we can tell, weren't touched.
+CEO [m-uk]: "As far as we can tell" — how confident are you?
+Security lead [m-in]: Fairly, but I wouldn't stake my career on it yet. The forensic team needs another forty-eight hours to be certain.
+Legal [f-us]: Which is a problem, because we're legally obliged to notify the regulator within seventy-two hours of becoming aware, and that clock started yesterday afternoon.
+Communications [f-au]: And realistically, it'll leak before then. Someone will post on social media, and we'll be reacting instead of leading.
+CEO [m-uk]: So the question is whether we go public now with incomplete information or wait until we know more.
+Legal [f-us]: My instinct is to notify the regulator today and customers tomorrow morning. We say clearly what we know, what we don't, and what we're doing about it.
+Communications [f-au]: I'd go further. Tell customers today. If we wait and it comes out through a journalist, the headline becomes "company hid breach", not "company was attacked".
+Security lead [m-in]: My worry is that if we announce and then discover payment data was affected after all, we look incompetent.
+Communications [f-au]: That's a risk, but a manageable one, as long as we don't overstate our certainty. We say "we currently have no evidence that payment details were accessed", not "your payment details are safe".
+CEO [m-uk]: That wording matters. Make sure it's precise.
+Legal [f-us]: And we should advise customers on phishing. With names and addresses, attackers can send very convincing fake emails.
+CEO [m-uk]: Agreed. What about compensation?
+Communications [f-au]: I'd hold off on that until we know the full scope. Offering something now might look like an attempt to buy silence.
+CEO [m-uk]: Fine. Decision: we notify the regulator this morning and email customers by six this evening. Ravi, I want an update every four hours. Nobody speaks to the press except through comms.
+--
+vocab: breach = утечка, взлом | stake one's career on = ставить карьеру на кон | forensic = криминалистический | notify = уведомить | regulator = надзорный орган | overstate = преувеличивать | phishing = фишинг
+gist: What does the CEO decide? | *To inform the regulator and customers today, with careful wording | To wait until all the facts are known | To offer compensation immediately
+gap: About [[two hundred thousand|200,000|200000]] customers were affected.  #2
+mcq: How long must they wait for the forensic results? | *Another 48 hours | 72 hours | A week  #4
+mcq: Why does communications want to tell customers today? | *To avoid the story being "company hid breach" | Because the law requires it | Because payment data was stolen  #9
+mcq: What is the security lead's concern? | *Looking incompetent if more data was affected | The cost of the investigation | Losing his job  #10
+mcq: Why is the wording "we currently have no evidence" better? | *It doesn't overstate certainty | It is shorter | It sounds more friendly  #11
+mcq: Why does communications want to delay compensation? | *It might look like buying silence | It's too expensive | Legal won't allow it  #15
+dict: 7, 10, 12
+===
+id: cm02
+level: C1
+area: business
+format: meeting
+title: Should we enter the Japanese market?
+ru: Выходить ли на японский рынок?
+setting: The leadership of a skincare brand debates international expansion.
+--
+Chair [f-uk]: The proposal on the table is to launch in Japan next year. Marcus, you've done the groundwork — give us the headline.
+Strategy [m-us]: In short, the opportunity is real. Japan is one of the largest skincare markets in the world, consumers spend more per person than almost anywhere, and our ingredients — natural, minimal — fit current trends there.
+Finance [f-za]: I don't doubt the size of the market. What worries me is the cost of entry. Your plan assumes we'll break even in year three. That strikes me as optimistic.
+Strategy [m-us]: It's based on two comparable European brands that entered in the last five years.
+Finance [f-za]: Both of which had a local distribution partner from day one. We don't.
+Strategy [m-us]: That's fair. We're in talks with two distributors, but nothing's signed.
+Operations [m-sg]: There's also regulation to consider. Several of our ingredients would need approval, and some products would have to be reformulated. That alone could take nine to twelve months.
+Chair [f-uk]: So even if we decided today, we wouldn't realistically be on shelves until the year after next.
+Marketing [f-ca]: And I'd add a softer point. Japanese consumers are famously demanding about packaging and presentation. Our current packaging is designed to look simple and eco-friendly, which could come across as cheap.
+Strategy [m-us]: I'd push back slightly. There's a growing segment that values exactly that simplicity. But I take the point that we'd need local research rather than assumptions.
+Finance [f-za]: Can I suggest a middle path? Rather than a full launch, we test the market online first, through a major Japanese e-commerce platform. Lower cost, real data.
+Operations [m-sg]: We'd still need regulatory approval to sell there, but it avoids warehouses and retail contracts.
+Chair [f-uk]: I like the sound of that. Marcus, does a phased approach undermine the plan?
+Strategy [m-us]: It slows us down, but it doesn't kill it. If the online test meets agreed targets, we'd go to retail with much stronger arguments for a distributor.
+Chair [f-uk]: Then let's take that forward. Marcus and Operations to cost an online-only entry, with clear targets that would trigger a full launch. Back to this group in six weeks.
+--
+vocab: groundwork = подготовительная работа | break even = выйти на безубыточность | distribution partner = дистрибьютор | reformulate = изменить состав | come across as = производить впечатление | phased = поэтапный | undermine = подрывать
+gist: What do they agree to do? | *Investigate a smaller online-only test before a full launch | Launch fully in Japan next year | Abandon the idea completely
+mcq: Why does finance think the break-even estimate is optimistic? | *The comparable brands had local partners from the start | The market is shrinking | Prices in Japan are low  #5
+mcq: What regulatory problem does operations mention? | *Some ingredients need approval and products may need reformulating | They need a licence to import | Taxes are very high  #7
+mcq: What is marketing's concern about packaging? | *Simple eco packaging might look cheap | It is too colourful | It is too expensive to produce  #9
+mcq: How does strategy react to marketing's point? | *He partly disagrees but accepts the need for research | He agrees completely | He ignores it  #10
+mcq: What is the main advantage of the online test? | *Lower cost and real data | No need for regulatory approval | Faster profits  #11
+tf: They will meet again to decide in six months. | F  #15
+dict: 5, 11, 14
+===
+id: cm03
+level: C1
+area: general
+format: meeting
+title: A school board debates phones in class
+ru: Школьный совет обсуждает телефоны на уроках
+setting: Members of a school's governing board discuss a proposed phone ban.
+--
+Chair [m-ca]: The item before us is the head teacher's proposal for a full ban on phones during the school day. Phones would be locked in pouches from arrival until the end of lessons. Let's hear views.
+Head teacher [f-uk]: Thank you. I'll be brief. Staff report that phones are the single biggest source of disruption. And beyond lessons, we've seen a worrying number of cases of bullying through group chats during the day itself.
+Parent governor [m-us]: I'm broadly supportive, but I've had a lot of messages from parents who are uneasy. Their main concern is safety — not being able to reach their child in an emergency.
+Head teacher [f-uk]: I understand that, but I'd gently point out that in a genuine emergency, the school office is a far more reliable route. If something happens in school, a child on their phone is the last thing we want.
+Teacher governor [f-in]: My concern is different. We've spent years teaching students to use technology responsibly. A total ban feels like giving up on that rather than teaching it.
+Parent governor [m-us]: That's a fair point, although I'm not sure fourteen-year-olds learn self-control by being surrounded by temptation all day.
+Teacher governor [f-in]: Perhaps not. But some of our lessons genuinely use phones — language apps, filming in drama, research.
+Head teacher [f-uk]: We have tablets for that. They're managed by the school and don't have social media on them.
+Chair [m-ca]: What does the evidence actually say? I've seen headlines pointing in both directions.
+Head teacher [f-uk]: Honestly, it's mixed. Some studies show improvements in results, particularly for lower-achieving students. Others find little effect. What's more consistent is improvement in concentration and in how students say they feel.
+Teacher governor [f-in]: Then could we trial it for a term and measure it properly, rather than making it permanent straight away?
+Parent governor [m-us]: I'd support that, as long as we survey parents and students before and after.
+Head teacher [f-uk]: I'm happy with a trial, provided it's long enough to get past the initial resistance. A term at minimum.
+Chair [m-ca]: Then I'll put it to a vote: a one-term trial from January, with surveys before and after and a report to this board in April.
+--
+vocab: governing board = попечительский совет | pouch = чехол | disruption = срыв (урока) | uneasy = обеспокоенный | temptation = соблазн | lower-achieving = отстающие | initial resistance = первоначальное сопротивление
+gist: What is proposed at the end? | *A one-term trial of the phone ban with surveys | A permanent ban starting tomorrow | Rejecting the ban
+mcq: Besides disruption, what problem does the head teacher mention? | *Bullying through group chats during the day | Theft of phones | Cheating in exams  #2
+mcq: What are parents mainly worried about? | *Not reaching their child in an emergency | The cost of pouches | Their children's grades  #3
+mcq: What is the teacher governor's objection? | *A ban gives up on teaching responsible use | Phones are needed for every lesson | Students will protest  #5
+mcq: How does the parent governor respond to it? | *He doubts students learn self-control when surrounded by temptation | He fully agrees | He changes the subject  #6
+mcq: What does the head teacher say about the evidence? | *It is mixed, but concentration and wellbeing improve more consistently | It strongly supports a ban | It shows no effect at all  #10
+tf: The head teacher wants a trial of only a few weeks. | F  #13
+dict: 8, 9, 13
+===
+id: cm04
+level: C1
+area: business
+format: meeting
+title: A rebrand that's running late
+ru: Ребрендинг отстаёт от графика
+setting: A client and an external design agency hold a tense progress meeting.
+--
+Client [f-us]: I'll be candid. We're three weeks behind schedule, and the board's starting to ask questions I can't answer.
+Agency director [m-uk]: That's fair, and I want to take responsibility for our part in that. Let me walk you through where things stand and why.
+Client [f-us]: Please.
+Agency director [m-uk]: The logo and colour palette are finished. The delay is in the packaging. Our original designs were approved in March, but in April your team requested a change to the product names.
+Client [f-us]: That came from our legal team. Two of the names turned out to be trademarked in Europe.
+Agency director [m-uk]: Understood, and I'm not suggesting anyone was at fault. But it meant redesigning forty packaging items, which wasn't in the original scope.
+Client [f-us]: I'd have appreciated hearing that clearly at the time, rather than discovering it now.
+Agency director [m-uk]: You're right. We flagged it in a weekly report, but frankly, it was buried on page six. That was a communication failure on our side.
+Designer [f-sg]: If it helps, we've already completed about half of the redesigns. The remaining twenty are simpler variations.
+Client [f-us]: So what's a realistic new date? And I mean realistic, not optimistic.
+Designer [f-sg]: If your team can give feedback within two working days each round, we can deliver final files by the twelfth of next month.
+Client [f-us]: Two days is tight for us. Our approvals go through three people.
+Agency director [m-uk]: Then could we suggest one person with authority to approve the packaging? Even just for this phase. Three separate rounds of comments is where most of the time goes.
+Client [f-us]: I can raise that, though I can't promise. And the extra cost?
+Agency director [m-uk]: We'll absorb half of it, given the communication issue on our side. The other half we'd ask you to cover, since it was a change in scope.
+Client [f-us]: That seems reasonable. Put it in writing, with the revised timeline, and I'll take it to the board on Thursday.
+--
+vocab: candid = откровенный | take responsibility = взять на себя ответственность | trademarked = зарегистрированный как товарный знак | flag = обозначить, отметить | buried = похоронен, затерян | absorb a cost = взять расходы на себя
+gist: How is the problem resolved? | *A new timeline, faster approvals and shared extra costs | The agency is fired | The client pays all extra costs
+gap: The project is [[three|3]] weeks behind schedule.  #1
+mcq: Why did the packaging need redesigning? | *Some product names were already trademarked | The client disliked the colours | The logo changed  #5
+mcq: What does the agency admit? | *They didn't communicate the issue clearly | They missed design mistakes | They lost files  #8
+mcq: What does the agency need to meet the new date? | *Feedback within two working days each round | A bigger budget | More designers  #11
+mcq: What does the director suggest to speed up approvals? | *One person with authority to approve | Fewer packaging items | Weekend work  #13
+mcq: How will the extra cost be shared? | *Half each | The client pays everything | The agency pays everything  #15
+dict: 7, 12, 15
+===
+id: cm05
+level: C1
+area: business
+format: meeting
+title: Responding to a negative press article
+ru: Как ответить на негативную статью
+setting: Senior managers at a delivery company discuss a newspaper investigation into working conditions.
+--
+HR director [f-uk]: You've all seen the article. It claims our drivers routinely work over twelve hours and are penalised for taking breaks. I want to be careful that our response is based on facts, not on how angry we are.
+Operations [m-au]: Some of it is simply untrue. We don't penalise breaks. That's not company policy.
+HR director [f-uk]: That may be the policy. The question is whether it's the practice. The journalist quotes nine drivers, and their stories are quite consistent.
+Operations [m-au]: Nine out of four thousand.
+Legal [m-us]: I'd avoid that line in public, for what it's worth. "Only nine drivers" sounds dismissive, and if more come forward, it'll look terrible.
+Communications [f-ca]: Agreed. Can we establish what actually happens? Do we have the data?
+Operations [m-au]: We have tracking data for every route. I can pull working hours for the last six months.
+HR director [f-uk]: Please do, and not just averages. Averages can hide a lot. I want to know how many drivers exceeded the legal limit at least once.
+Operations [m-au]: I'm going to be honest — I suspect the routing software sometimes assigns more stops than can realistically be done in a shift, especially before Christmas. Local managers may be putting pressure on drivers to finish.
+HR director [f-uk]: Then that's the real story, and it's something we can fix.
+Communications [f-ca]: For today, I'd propose a short statement: we take the concerns seriously, we've launched an independent review of working hours, and we'll publish the findings.
+Legal [m-us]: Make sure we don't admit anything specific before we have the data. But "independent review" is good.
+Communications [f-ca]: And we shouldn't attack the journalist. That never ends well.
+HR director [f-uk]: Agreed. Who leads the review?
+Legal [m-us]: It should be an outside firm, otherwise it won't be credible.
+HR director [f-uk]: Fine. Let's also set up an anonymous line for drivers to report problems directly to HR, bypassing local managers.
+Operations [m-au]: I'll support that. If there's a problem in the depots, I'd rather hear it from us than from a newspaper.
+--
+vocab: routinely = регулярно, систематически | penalise = наказывать, штрафовать | consistent = согласующийся | dismissive = пренебрежительный | exceed = превышать | credible = заслуживающий доверия | bypass = обходить
+gist: What approach does the team agree on? | *Investigate the facts independently and respond carefully | Deny everything and attack the journalist | Ignore the article
+mcq: What does the HR director want to distinguish? | *Company policy and actual practice | Old and new drivers | Different newspapers  #3
+mcq: Why does legal advise against saying "only nine drivers"? | *It sounds dismissive and could backfire | It's not accurate | It's against the law  #5
+mcq: Why does HR want more than averages? | *Averages can hide individual cases | Averages are too complicated | The journalist used averages  #8
+mcq: What does operations suspect is the cause? | *Software assigning too many stops, plus local pressure | Lazy drivers | Bad weather  #9
+mcq: Why should the review be done by an outside firm? | *To be credible | It's cheaper | The law requires it  #15
+mcq: What is the purpose of the anonymous line? | *To let drivers report problems directly to HR | To talk to journalists | To complain about customers  #16
+dict: 3, 10, 13
+===
+id: cm06
+level: C1
+area: general
+format: meeting
+title: Planning a festival on a tight budget
+ru: Фестиваль при ограниченном бюджете
+setting: The organising committee of a town music festival deals with a funding cut.
+--
+Chair [f-sg]: The bad news first. Our council grant has been cut by forty percent. That leaves us roughly thirty thousand short for July.
+Programme [m-uk]: Which is more or less the fee for our headline act.
+Treasurer [f-ca]: Exactly. So we've got three options as I see them: find more money, spend less, or change the format.
+Programme [m-uk]: I'm reluctant to drop the headliner. They're the reason a lot of people buy tickets in advance, and early sales pay for everything else.
+Treasurer [f-ca]: But we'd be betting a third of our budget on one act. If it rains on Saturday night, we're in serious trouble.
+Volunteer lead [m-za]: What about a smaller headliner and more local acts? Our survey last year showed people rated the local stage almost as highly as the main one.
+Programme [m-uk]: Rated it, yes. But would they pay for it? That's not the same thing.
+Chair [f-sg]: Fair challenge. Do we have any data on that?
+Treasurer [f-ca]: Indirectly. Ticket sales rose most sharply after we announced the headliner, not the local line-up. So I'd say Tom has a point.
+Volunteer lead [m-za]: Then on the income side — could we introduce a cheaper ticket that only covers the afternoon? Families might come who can't afford the full day.
+Treasurer [f-ca]: That could work, if we're careful not to cannibalise full-day sales.
+Chair [f-sg]: What about sponsorship? We've always been a bit squeamish about it.
+Programme [m-uk]: Because the last sponsor wanted their logo on everything, including the stage. It felt like an advert with music.
+Chair [f-sg]: Then let's set clear limits up front. One main sponsor, logo on the website and the programme, nothing on stage.
+Treasurer [f-ca]: If we could get fifteen thousand from a sponsor and save five by reducing the number of stages from four to three, we'd still need around ten.
+Volunteer lead [m-za]: A crowdfunding campaign could cover that. People are fond of this festival — they might chip in to save it.
+Chair [f-sg]: Good. So: keep the headliner for now, look for one sponsor with conditions, three stages, afternoon tickets and a crowdfunding campaign. We'll review in a month. If the sponsor falls through, we revisit the headliner.
+--
+vocab: grant = грант, субсидия | headline act = главный исполнитель | reluctant = неохотно | cannibalise = отъедать продажи у собственного продукта | squeamish = брезгливый, щепетильный | chip in = скинуться | fall through = сорваться
+gist: What is the overall plan? | *Keep the headliner and raise money in several ways, with a review later | Cancel the festival | Replace the headliner with local acts
+gap: The council grant has been cut by [[forty|40]] percent.  #1
+mcq: Why does the programme manager want to keep the headliner? | *Early ticket sales depend on them | They are a friend | The contract cannot be cancelled  #4
+mcq: What does the treasurer's data suggest? | *Ticket sales rose most after the headliner announcement | Local acts sold more tickets | Rain reduced sales  #9
+mcq: What is the risk of an afternoon ticket? | *It could reduce full-day ticket sales | It's too expensive | Families won't come  #11
+mcq: Why were they uncomfortable with sponsorship before? | *The last sponsor put its logo everywhere | The sponsor didn't pay | It was illegal  #13
+mcq: What will happen if the sponsor falls through? | *They will reconsider the headliner | They will cancel the festival | They will raise ticket prices  #17
+dict: 7, 11, 14

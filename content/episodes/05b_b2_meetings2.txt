@@ -1,0 +1,221 @@
+id: bm08
+level: B2
+area: business
+format: meeting
+title: Delayed software launch
+ru: Запуск софта откладывается
+setting: A product team discusses whether to delay the launch of a new app.
+--
+Product manager [f-us]: Thanks for joining at short notice. I'll get straight to the point: testing has found more bugs than we expected, and the launch is in nine days.
+Developer [m-in]: To be specific, we've got forty-three open bugs. Most are minor, but six are serious. Two of them can make the app crash when people pay.
+Marketing [f-uk]: That's worrying. The whole campaign is built around the launch date. The ads are booked and we've invited twenty journalists.
+Product manager [f-us]: Raj, realistically, how long would it take to fix the six serious ones?
+Developer [m-in]: The payment bugs, about four days. The other four, maybe a week, but I can't promise. Some of them are hard to reproduce.
+Marketing [f-uk]: What if we launch on time but without the payment feature? People could still use the free version.
+Developer [m-in]: Technically possible. We could hide the payment screen with a switch in the settings.
+Product manager [f-us]: But paid subscriptions are the main reason for this launch. Without them, there's no revenue for at least a month.
+Finance [m-au]: From my side, a two-week delay costs us less than a bad launch. If people's payments fail, they'll leave bad reviews and we'll never get them back.
+Marketing [f-uk]: I'm not against a delay, but I need to know today. Moving the ads after Friday will cost us a cancellation fee.
+Product manager [f-us]: How much is the fee?
+Marketing [f-uk]: Around fifteen percent of the media budget, so roughly twelve thousand dollars.
+Finance [m-au]: That's acceptable compared to the risk.
+Product manager [f-us]: OK. Here's my proposal: we move the launch back by two weeks. Raj, your team focuses only on the six serious bugs. The minor ones can wait for the first update.
+Developer [m-in]: That works. I'd like one extra tester, though, for the final week.
+Product manager [f-us]: I'll borrow someone from the web team. Sarah, can you tell the journalists today and offer them early access as an apology?
+Marketing [f-uk]: Good idea. An exclusive preview might even get us better coverage.
+Product manager [f-us]: Great. Let's meet again on Monday to check progress.
+--
+vocab: at short notice = в последний момент | bug = ошибка в программе | crash = падать (о программе) | reproduce = воспроизвести | revenue = выручка | cancellation fee = штраф за отмену | coverage = освещение в СМИ
+gist: What do they decide? | *To delay the launch by two weeks and fix the serious bugs | To launch on time without payments | To cancel the launch completely
+gap: Testing found [[forty-three|43|forty three]] open bugs.  #2
+mcq: What do the two worst bugs affect? | *Payments | The login screen | Notifications  #2
+mcq: What does marketing first suggest? | *Launching without the payment feature | Cancelling the ads | Hiring more developers  #6
+mcq: Why does the finance person support a delay? | *Failed payments would lead to bad reviews and lost customers | The budget is already spent | Journalists are not interested  #9
+gap: The cancellation fee is roughly [[twelve thousand|12,000|12000]] dollars.  #12
+tf: The minor bugs will be fixed before the launch. | F  #14
+mcq: What will the journalists be offered? | *Early access as an apology | A discount | Free subscriptions for a year  #16
+dict: 6, 9, 14
+===
+id: bm09
+level: B2
+area: business
+format: meeting
+title: Reducing the office's energy bill
+ru: Как сократить расходы на энергию в офисе
+setting: The facilities team meets to cut the company's electricity costs.
+--
+Facilities manager [m-uk]: As you've seen in the report, our electricity bill went up thirty-one percent this year. The board has asked us to bring it down by at least fifteen.
+Consultant [f-ca]: I've walked around the building twice, at lunchtime and at nine in the evening. The biggest problem is simple: things are left on.
+Facilities manager [m-uk]: Such as?
+Consultant [f-ca]: On the third floor, every light was on at nine p.m. and there was nobody there. Also, about sixty monitors were on standby overnight.
+IT manager [m-za]: The monitors we can solve tonight. I can set every computer to switch off automatically at eight p.m., unless someone is using it.
+Facilities manager [m-uk]: What about the lights?
+Consultant [f-ca]: Motion sensors. They cost around forty pounds each, and they usually pay for themselves within a year.
+Finance [f-sg]: How many would we need?
+Consultant [f-ca]: About a hundred and twenty for the whole building, so roughly five thousand pounds including installation.
+Finance [f-sg]: And what saving would that give us?
+Consultant [f-ca]: Lighting is about a quarter of your bill. Sensors usually cut lighting costs by thirty to forty percent.
+Facilities manager [m-uk]: The other big one is the air conditioning. People complain it's too cold in summer.
+Consultant [f-ca]: That's very common. It's set to nineteen degrees. Raising it to twenty-three would save energy and probably make people happier.
+IT manager [m-za]: Our server room has to stay cool, though.
+Consultant [f-ca]: Of course — that has its own system. I'm only talking about the open offices.
+Finance [f-sg]: I'd like to see all of this in one table — cost, saving and payback time — before we go to the board.
+Consultant [f-ca]: I'll have it ready by Thursday.
+Facilities manager [m-uk]: Good. Meanwhile, let's start with the computers tonight, since that costs nothing.
+--
+vocab: bill = счёт | board = совет директоров | standby = режим ожидания | motion sensor = датчик движения | pay for themselves = окупиться | payback time = срок окупаемости
+gist: What is the purpose of the meeting? | *To find ways to reduce electricity costs | To plan a new office building | To repair the air conditioning
+gap: The electricity bill went up [[thirty-one|31|thirty one]] percent this year.  #1
+mcq: What did the consultant find on the third floor? | *All the lights were on with nobody there | The heating was broken | The windows were open  #4
+mcq: What will IT do with the computers? | *Make them switch off automatically at 8 p.m. | Replace them | Move them to the server room  #5
+gap: The sensors would cost roughly [[five thousand|5,000|5000]] pounds including installation.  #9
+mcq: What does the consultant suggest for the air conditioning? | *Raising the temperature to 23 degrees | Switching it off in summer | Buying a new system  #13
+tf: The server room will also be set to 23 degrees. | F  #15
+dict: 5, 13, 18
+===
+id: bm10
+level: B2
+area: business
+format: meeting
+title: Choosing between two candidates
+ru: Выбираем из двух кандидатов
+setting: An interview panel discusses two final candidates for a team leader role.
+--
+HR [f-uk]: So, we've seen both finalists. Let's go round the table. Who would like to start?
+Director [m-us]: I will. For me, it's Olivia. She has eight years' experience, she's already managed a team of ten, and she knows our industry.
+Team member [f-in]: I liked Olivia too, but I was more impressed by David's answers to the problem-solving task.
+Director [m-us]: In what way?
+Team member [f-in]: When we gave him the case with the unhappy client, he asked three or four questions before suggesting anything. Olivia went straight to a solution.
+HR [f-uk]: That's a fair point. David listened more. But he's never officially managed people.
+Team member [f-in]: He's led projects, though — informally. He said he coordinated six people across two countries.
+Director [m-us]: Coordinating isn't the same as managing. Managing means difficult conversations — performance problems, people who don't get on.
+HR [f-uk]: Let's look at the references. Olivia's previous manager was very positive. David's was positive, but mentioned he sometimes takes too long to make decisions.
+Team member [f-in]: That's the other side of listening a lot, I suppose.
+Director [m-us]: Exactly. And this team needs someone decisive right now, after the restructuring.
+HR [f-uk]: There's also salary. Olivia is asking for the top of our range. David would accept the middle.
+Director [m-us]: I'd pay more for experience in this case.
+Team member [f-in]: Could we offer David a different role? We're hiring a senior analyst next month, and he'd be excellent.
+HR [f-uk]: I like that idea. I can call him and ask if he'd be interested.
+Director [m-us]: So, are we agreed? Offer the team leader role to Olivia, and talk to David about the analyst position.
+Team member [f-in]: Agreed — but I'd like Olivia to get some coaching on listening skills.
+HR [f-uk]: Noted. I'll include it in her development plan.
+--
+vocab: finalist = финалист | impressed = впечатлён | informally = неофициально | reference = рекомендация | decisive = решительный | restructuring = реструктуризация
+gist: What is the final decision? | *Olivia gets the job; David may be offered another role | David gets the job | They will interview more candidates
+gap: Olivia has [[eight|8]] years' experience.  #2
+mcq: What impressed the team member about David? | *He asked questions before suggesting a solution | His long experience | His salary expectations  #5
+mcq: What did David's reference say? | *He sometimes takes too long to decide | He is not a good listener | He is often late  #9
+mcq: Why does the director want a decisive leader? | *The team has just been restructured | The team is very new | The company is growing fast  #11
+tf: David is asking for a higher salary than Olivia. | F  #12
+mcq: What role might David get? | *Senior analyst | Project coordinator | HR manager  #14
+dict: 5, 9, 14
+===
+id: bm11
+level: B2
+area: business
+format: meeting
+title: A customer is threatening to leave
+ru: Ключевой клиент грозит уйти
+setting: An account team discusses how to keep an important unhappy client.
+--
+Account director [f-au]: Bad news, I'm afraid. Harmon Logistics emailed this morning. They're thinking of not renewing their contract in March.
+Account manager [m-uk]: That's our second biggest client. What exactly did they say?
+Account director [f-au]: Three things: deliveries were late four times last quarter, it's hard to reach anyone in support, and a competitor has offered them a lower price.
+Operations [m-us]: The late deliveries were real. Two were because of the port strike in October, but two were our fault — a planning mistake.
+Account manager [m-uk]: Did we explain the strike to them at the time?
+Operations [m-us]: Not well enough, honestly. We sent a general email to all clients. Nothing personal.
+Support lead [f-sg]: On support, I checked the numbers. Their average waiting time on the phone was eleven minutes. Our target is three.
+Account director [f-au]: So two of their three complaints are fair. I think we start by admitting that.
+Account manager [m-uk]: Agreed. I'd suggest we visit them in person rather than send another email.
+Account director [f-au]: Yes. What can we actually offer?
+Support lead [f-sg]: A dedicated contact person. One named person who knows their account and answers within an hour.
+Operations [m-us]: And I can give them weekly delivery reports, so they see problems before they happen.
+Account director [f-au]: And the price?
+Account manager [m-uk]: I'd rather not start with a discount. If we do, it looks like the only thing that matters. Maybe a small one — five percent — but only with a two-year contract.
+Account director [f-au]: That makes sense. Price is the third issue on their list, not the first.
+Support lead [f-sg]: Who will be their dedicated contact?
+Account director [f-au]: Would you be willing to do it yourself for the first three months, Lin? It would show them we're serious.
+Support lead [f-sg]: Happy to.
+Account director [f-au]: Great. I'll ask for a meeting with their head of logistics next week.
+--
+vocab: renew = продлить | quarter = квартал | strike = забастовка | admit = признать | dedicated = выделенный, персональный | issue = вопрос, проблема
+gist: What is the team's strategy? | *Admit the problems, visit the client and offer better service first | Offer a big discount immediately | Let the client go to the competitor
+gap: Deliveries were late [[four|4]] times last quarter.  #3
+mcq: Why were two deliveries late? | *A port strike | Bad weather | A computer failure  #4
+gap: The client's average waiting time on the phone was [[eleven|11]] minutes.  #7
+mcq: What does the support lead offer? | *One named contact person | A new phone system | A 24-hour hotline  #11
+mcq: Under what condition would they give a discount? | *A two-year contract | Paying in advance | Ordering more  #14
+tf: Lin will be the client's contact person permanently. | F  #17
+dict: 8, 11, 14
+===
+id: bm12
+level: B2
+area: general
+format: meeting
+title: Planning a charity fun run
+ru: Планируем благотворительный забег
+setting: Volunteers on a community committee plan a five-kilometre charity run.
+--
+Chair [f-ca]: Right, let's get started. Our charity fun run is on the fourteenth of June, so we have about ten weeks. Let's go through the main jobs.
+Volunteer 1 [m-ie]: First, the route. I've walked a possible five-kilometre loop through the park. It's flat and mostly on paths, so it's fine for families and wheelchairs.
+Chair [f-ca]: Do we need permission from the council?
+Volunteer 1 [m-ie]: Yes. They need eight weeks' notice and a safety plan, so we have to apply this week.
+Volunteer 2 [f-us]: I can write the safety plan. I did one for the school fair last year. We'll need first aid, marshals at every crossing, and water halfway.
+Chair [f-ca]: How many marshals?
+Volunteer 2 [f-us]: For that route, at least fifteen. I'll ask the running club — they usually help.
+Chair [f-ca]: Now, money. Last year we raised just under four thousand pounds. This year's goal is six thousand for the children's hospital.
+Treasurer [m-uk]: Entry is ten pounds for adults and free for under-twelves. If we get three hundred adults, that's three thousand. The rest must come from sponsorship.
+Volunteer 1 [m-ie]: The bakery and the bike shop both said they'd sponsor. Maybe two hundred and fifty each.
+Treasurer [m-uk]: We should also ask runners to collect sponsorship from friends. That's usually where the real money is.
+Chair [f-ca]: What about medals and T-shirts?
+Treasurer [m-uk]: T-shirts are expensive. I'd suggest medals for everyone and T-shirts only for people who raise over fifty pounds.
+Volunteer 2 [f-us]: That's a nice motivation.
+Chair [f-ca]: Agreed. Let's summarise: Sean applies to the council this week, Maria writes the safety plan and finds marshals, and Peter contacts sponsors.
+Treasurer [m-uk]: And I'll set up the online registration page by Friday.
+Chair [f-ca]: Perfect. Next meeting in two weeks.
+--
+vocab: charity = благотворительность | route = маршрут | council = городской совет | marshal = распорядитель (на трассе) | raise money = собрать деньги | sponsorship = спонсорство
+gist: What is the meeting about? | *Organising a charity run | Training for a marathon | Spending money from last year's event
+gap: The fun run is on the [[fourteenth|14th|14]] of June.  #1
+mcq: Why must they apply to the council this week? | *The council needs eight weeks' notice | The park is closing | The price goes up next week  #4
+mcq: How many marshals are needed? | *At least fifteen | Eight | Fifty  #7
+gap: This year's goal is [[six thousand|6,000|6000]] pounds.  #8
+mcq: How much does entry cost for children under twelve? | *Nothing | Five pounds | Ten pounds  #9
+tf: Every runner will get a free T-shirt. | F  #13
+dict: 4, 9, 13
+===
+id: bm13
+level: B2
+area: business
+format: meeting
+title: Moving to a four-day week
+ru: Переход на четырёхдневку
+setting: Managers at a design agency discuss a trial of a four-day working week.
+--
+CEO [m-us]: As you know, several staff have asked about a four-day week. I've read the research, and I'm open to a trial. But I want to hear your concerns first.
+Studio manager [f-uk]: My biggest concern is clients. If we're all off on Fridays, who answers when there's an urgent problem?
+HR [f-za]: Most companies in the trials don't close on the same day. Half the team takes Monday off and half takes Friday.
+Studio manager [f-uk]: That helps, but it makes planning meetings harder.
+CEO [m-us]: Let's be clear about the model. It's the same salary, thirty-two hours instead of forty, and we expect the same results.
+Finance [m-in]: That last part is key. How do we measure "the same results"?
+CEO [m-us]: Good question. For billable work, it's easy — hours billed to clients and projects delivered on time. For other roles, we'd agree targets with each person.
+HR [f-za]: The research is quite positive. In the big UK trial, most companies kept the four-day week afterwards. Sick days and staff turnover went down.
+Finance [m-in]: But those were mostly office companies. We sell hours. If people work fewer hours, we bill fewer hours.
+CEO [m-us]: Not necessarily. Honestly, how much of a normal week is real, focused work? Meetings take up a huge amount of time.
+Studio manager [f-uk]: That's true. Our weekly status meetings could easily be half as long.
+HR [f-za]: Many trial companies cut meetings to thirty minutes maximum and introduced "focus mornings" with no emails.
+Finance [m-in]: I'm not against it, but I want a clear exit plan. If billable hours drop by more than ten percent, we stop.
+CEO [m-us]: That's fair. So: a six-month trial starting in September, staggered days off, and we review the numbers every month.
+Studio manager [f-uk]: And we tell clients in advance, so nobody is surprised.
+CEO [m-us]: Absolutely. HR, could you draft a plan for the next meeting?
+HR [f-za]: Will do.
+--
+vocab: concern = опасение | urgent = срочный | billable = оплачиваемый клиентом | staff turnover = текучесть кадров | staggered = поочерёдный, со сдвигом | exit plan = план выхода
+gist: What do the managers agree to? | *A six-month trial of a four-day week with clear conditions | To introduce a four-day week permanently | To reject the idea
+mcq: What is the studio manager's main concern? | *Clients needing help when staff are off | Lower salaries | Staff working too much  #2
+mcq: How would they solve that problem? | *Half the team takes Monday off, half Friday | Everyone works Saturdays | They hire more staff  #3
+gap: Staff would work [[thirty-two|32|thirty two]] hours instead of forty.  #5
+mcq: Why is finance worried? | *The agency sells hours to clients | Salaries will rise | The research is negative  #9
+tf: The trial will stop if billable hours fall by more than ten percent. | T  #13
+mcq: When will the trial start? | *In September | Next month | In January  #14
+dict: 5, 9, 12

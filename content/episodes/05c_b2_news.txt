@@ -1,0 +1,206 @@
+id: n01
+level: B2
+area: general
+format: news
+title: News: A city bans cars from its centre
+ru: Новости: город закрывает центр для машин
+setting: A radio news report about a city that has closed its centre to private cars.
+--
+Newsreader [f-uk]: From Monday, private cars will no longer be allowed in the centre of Harbridge. The city council says the ban will cut pollution and make the streets safer. Our reporter Tom Ellis is there.
+Reporter [m-uk]: Thanks, Kate. I'm standing on what used to be one of the busiest roads in the city. From Monday, only buses, taxis, delivery vans and bicycles will be allowed here between seven in the morning and seven in the evening.
+Reporter [m-uk]: Drivers who ignore the rules will be photographed by cameras and fined sixty pounds. Residents with a permit and disabled drivers will still be able to enter.
+Reporter [m-uk]: The council points to a similar scheme in a Dutch city, where air pollution fell by a quarter in two years. But not everyone is convinced. I spoke to Raj Mehta, who owns a furniture shop on the high street.
+Shop owner [m-in]: My customers buy big things — sofas, tables. They can't carry a sofa on the bus. I'm worried I'll lose a third of my business.
+Reporter [m-uk]: The council says shops can arrange deliveries outside the restricted hours, and it's opening two new car parks on the edge of the centre, with a free shuttle bus every ten minutes.
+Reporter [m-uk]: Cyclists, unsurprisingly, are delighted. A local cycling group says it expects the number of people cycling to work to double by next summer.
+Reporter [m-uk]: The ban will be reviewed after eighteen months. If air quality hasn't improved by at least fifteen percent, the council says it will consider changes. Tom Ellis, Radio Harbridge News, in the city centre.
+--
+vocab: ban = запрет | pollution = загрязнение | fine = штрафовать | permit = разрешение, пропуск | convinced = убеждён | restricted hours = часы ограничения | shuttle bus = автобус-челнок
+gist: What is the report about? | *A ban on private cars in a city centre and reactions to it | A new bus company | Rising car prices
+mcq: When does the ban apply? | *From 7 a.m. to 7 p.m. | 24 hours a day | Only at weekends  #2
+gap: Drivers who ignore the rules will be fined [[sixty|60]] pounds.  #3
+mcq: Why is the shop owner worried? | *Customers can't carry large furniture on the bus | His rent will go up | His staff can't get to work  #5
+mcq: What will the council offer drivers? | *New car parks with a free shuttle bus | Cheaper bus tickets | Free bicycles  #6
+tf: The ban will be reviewed after two years. | F  #8
+dict: 5, 7
+===
+id: n02
+level: B2
+area: business
+format: news
+title: Business news: Chocolate prices rise
+ru: Деловые новости: шоколад дорожает
+setting: A business news report explains why chocolate is getting more expensive.
+--
+Newsreader [m-us]: Chocolate lovers may have noticed their favourite bars getting smaller or more expensive. Our business correspondent Amara Osei explains why.
+Correspondent [f-za]: The main reason is the price of cocoa, which has nearly tripled in the last eighteen months. About seventy percent of the world's cocoa comes from West Africa, and two bad harvests in a row have reduced supply.
+Correspondent [f-za]: Unusual weather is part of the problem — heavy rain followed by a long dry season — and so is a plant disease that has damaged many older trees.
+Correspondent [f-za]: For manufacturers, that's a serious challenge. Cocoa is their most important ingredient, and most of them buy it months in advance. The higher prices they paid last year are only now reaching the shops.
+Correspondent [f-za]: Many companies are responding in a way that's become known as "shrinkflation" — selling smaller bars for the same price. One popular bar has gone from one hundred and twenty grams to one hundred, with no change in price.
+Correspondent [f-za]: Others are changing their recipes, using less cocoa and more milk or sugar, or adding nuts and biscuit pieces to fill the bar.
+Correspondent [f-za]: Analysts say prices are unlikely to fall soon. New cocoa trees take four to five years to produce beans, so even if farmers plant now, supply won't recover quickly.
+Correspondent [f-za]: There is one possible winner: cocoa farmers themselves. In several countries, governments have raised the price they guarantee to farmers by up to fifty percent — though farmers' groups say it's still not enough to cover their rising costs.
+--
+vocab: correspondent = корреспондент | harvest = урожай | supply = предложение (товара) | manufacturer = производитель | ingredient = ингредиент | shrinkflation = «шринкфляция» (уменьшение упаковки при той же цене)
+gist: What is the main reason chocolate is more expensive? | *The price of cocoa has risen sharply because of poor harvests | Sugar prices have tripled | Shops want higher profits
+mcq: Where does most of the world's cocoa come from? | *West Africa | South America | Asia  #2
+mcq: Why are higher prices only reaching the shops now? | *Manufacturers buy cocoa months in advance | Shops were closed | Transport was delayed  #4
+gap: One bar has gone from one hundred and twenty grams to [[one hundred|100|a hundred]].  #5
+mcq: Why won't prices fall soon? | *New trees take four to five years to produce beans | Demand is falling | Farmers refuse to sell  #7
+tf: Farmers' groups say the new guaranteed prices are completely sufficient. | F  #8
+dict: 1, 6
+===
+id: n03
+level: B2
+area: general
+format: news
+title: Science news: Teenagers and sleep
+ru: Научные новости: подростки и сон
+setting: A science report on a school that started lessons later in the morning.
+--
+Newsreader [f-au]: A school that moved its start time to ten o'clock says its students are happier and getting better results. Our science reporter has been finding out why.
+Reporter [m-ca]: Scientists have known for years that teenagers' body clocks are different. During puberty, the hormone that makes us sleepy is released up to two hours later in the evening. So a sixteen-year-old who can't fall asleep before midnight isn't being lazy — it's biology.
+Reporter [m-ca]: Ridgeway Academy decided to test this. For one year, lessons started at ten instead of eight forty-five, and finished an hour later.
+Reporter [m-ca]: The results, published this week, are striking. Students slept on average forty-three minutes more per night. Absences fell by a fifth, and exam results in maths and science improved noticeably.
+Head teacher [f-uk]: The biggest change was in the first lesson. Before, half the class looked like zombies. Now they actually talk, ask questions, argue. That's what learning looks like.
+Reporter [m-ca]: But the change isn't simple for every family. Some parents found it harder to organise childcare for younger children, and the later finish meant less time for sports and part-time jobs.
+Reporter [m-ca]: Sleep researchers say even a smaller change helps. Starting thirty minutes later is better than nothing, they say, and so is reducing screen time in the hour before bed.
+Reporter [m-ca]: The school will keep the new timetable, and three other schools in the area are planning to try it from September.
+--
+vocab: body clock = биологические часы | puberty = период полового созревания | hormone = гормон | striking = поразительный | absence = отсутствие, пропуск | childcare = присмотр за детьми
+gist: What did the school find? | *Starting later improved sleep, attendance and results | Students slept less | Parents all supported the change
+mcq: Why do teenagers fall asleep later? | *A sleep hormone is released later in the evening | They use phones too much | They drink too much coffee  #2
+gap: Students slept on average [[forty-three|43|forty three]] minutes more per night.  #4
+mcq: What did the head teacher notice? | *Students were much more active in the first lesson | Students were late more often | Teachers were tired  #5
+mcq: What was one disadvantage for families? | *Childcare for younger children was harder | Lunch was more expensive | Buses were full  #6
+tf: Three other schools will try the new timetable. | T  #8
+dict: 3, 8
+===
+id: n04
+level: B2
+area: business
+format: news
+title: Business news: A factory returns home
+ru: Деловые новости: завод возвращается домой
+setting: A business report on a company moving production back from abroad.
+--
+Newsreader [m-uk]: A clothing company that moved its factory to Asia fifteen years ago is bringing production back to the north of England. Lucy Grant reports.
+Reporter [f-uk]: In two thousand and ten, Northbrook Outdoor closed its factory here in Bradfield and moved production to Asia, losing three hundred local jobs. This week, the company announced it is coming back.
+Reporter [f-uk]: The new factory will open next spring and employ around one hundred and eighty people. So why the change? I asked the company's chief executive, Michael Ward.
+CEO [m-uk]: Three reasons. First, shipping costs and delivery times became unpredictable. In the past few years, some of our orders took four months to arrive instead of six weeks. Second, our customers increasingly want to know where and how their clothes are made. And third, automation means we can now produce here at a competitive cost.
+Reporter [f-uk]: That last point is important. The new factory will use machines for cutting fabric, which used to be done by hand. So while the factory will produce more than the old one, it will need fewer workers.
+Reporter [f-uk]: The company will also be able to react faster to fashion trends. Instead of ordering huge quantities months ahead, it plans to make smaller batches and reorder what sells well.
+Reporter [f-uk]: The local council has welcomed the news, and a nearby college is designing a training course for machine operators. Not everyone is celebrating, though. Some former employees told me they doubt the jobs will be well paid.
+Reporter [f-uk]: Economists say this is part of a wider trend called "reshoring", but they warn it's still small. For most cheap clothing, producing abroad remains far cheaper.
+--
+vocab: production = производство | unpredictable = непредсказуемый | automation = автоматизация | competitive = конкурентоспособный | batch = партия | reshoring = возврат производства в страну
+gist: What is the report about? | *A company moving its factory back home and why | A factory closing down | A new fashion trend
+gap: The new factory will employ around [[one hundred and eighty|180|a hundred and eighty]] people.  #3
+mcq: What happened with shipping? | *Some orders took four months to arrive | Shipping became free | Ships stopped carrying clothes  #4
+mcq: Why will the new factory need fewer workers? | *Machines will cut the fabric | It will be smaller | It will only work part-time  #5
+mcq: How will the company react to fashion trends? | *Make smaller batches and reorder what sells | Hire designers | Copy competitors  #6
+tf: Economists say reshoring is now a major trend for all cheap clothing. | F  #8
+dict: 1, 8
+===
+id: n05
+level: B2
+area: general
+format: news
+title: News: Floods close a railway line
+ru: Новости: наводнение закрыло железную дорогу
+setting: A morning news update about flooding and travel disruption.
+--
+Newsreader [f-us]: Good morning. Heavy rain overnight has caused flooding across the region, and the main railway line between Easton and Carlford is closed. Here's our travel reporter, James.
+Reporter [m-au]: Thanks, Sarah. More than sixty millimetres of rain fell in some areas in just twelve hours — that's about a month's rain in one night.
+Reporter [m-au]: The biggest problem is near Millbridge, where the river has flooded the railway tracks. Engineers say the line will stay closed until at least Thursday, while they check that the bridge is safe.
+Reporter [m-au]: Replacement buses are running between Easton and Carlford, but journeys are taking around two and a half hours, compared with fifty minutes by train. The rail company is advising people to work from home if they can.
+Reporter [m-au]: Tickets for today and tomorrow can be used on any train later in the week, or you can get a full refund online.
+Reporter [m-au]: On the roads, the A twelve is closed in both directions near Millbridge, and police are warning drivers not to try to drive through flood water. Just thirty centimetres of moving water can be enough to float a car.
+Reporter [m-au]: Eleven schools are closed today. You can check the full list on our website.
+Reporter [m-au]: The good news: the rain is expected to stop by lunchtime, and the forecast for the rest of the week is dry. But river levels will stay high for at least another day, so flood warnings remain in place.
+--
+vocab: flooding = наводнение | tracks = рельсы, пути | replacement bus = автобус взамен поезда | refund = возврат денег | float = поплыть, всплыть | flood warning = предупреждение о наводнении
+gist: What is the main news? | *Floods have closed a railway line and roads | A new railway line has opened | Schools will close for a week
+mcq: How much rain fell in some areas? | *About a month's rain in one night | A week's rain in one hour | Very little  #2
+mcq: Until when will the railway stay closed? | *At least Thursday | Tomorrow morning | Next month  #3
+gap: Journeys by bus take around two and a [[half]] hours.  #4
+mcq: Why should drivers avoid flood water? | *Even shallow moving water can float a car | It damages the road | It's illegal  #6
+tf: Flood warnings will end as soon as the rain stops. | F  #8
+dict: 2, 7
+===
+id: n06
+level: B2
+area: business
+format: news
+title: Tech news: Delivery robots on the pavement
+ru: Технологии: роботы-курьеры
+setting: A technology report on delivery robots being tested in a town.
+--
+Newsreader [m-ca]: Small six-wheeled robots are now delivering shopping to homes in the town of Wexley. Our technology correspondent has been following one.
+Reporter [f-sg]: The robot I'm following is about the size of a small suitcase. It's carrying two bags of groceries and travels at walking speed — about six kilometres an hour — on the pavement.
+Reporter [f-sg]: Customers order through an app, and when the robot arrives, they unlock the lid with their phone. The service costs one pound fifty per delivery, much less than a delivery van.
+Reporter [f-sg]: Sixty robots are operating here at the moment. They use cameras and sensors to avoid people and obstacles, and if one gets stuck, a human operator in an office can take control remotely. One operator watches up to ten robots at the same time.
+Resident [f-uk]: I love it, honestly. I'm eighty-two and I don't drive any more. It's brought my shopping to my door every week since the spring.
+Reporter [f-sg]: But some residents have complained that the robots block narrow pavements, especially for people with prams or wheelchairs. And there have been a few cases of vandalism — robots tipped over by teenagers.
+Reporter [f-sg]: The company says the robots have completed over two hundred thousand deliveries here with no serious accidents. It wants to expand to five more towns next year, but it will need permission from each local council.
+--
+vocab: groceries = продукты | pavement = тротуар | obstacle = препятствие | remotely = дистанционно | pram = детская коляска | vandalism = вандализм
+gist: What is the report about? | *Delivery robots being used in a town | Robots replacing shop staff | A new supermarket app
+gap: The robot travels at about [[six|6]] kilometres an hour.  #2
+mcq: How much does a delivery cost? | *One pound fifty | Fifteen pounds | It's free  #3
+mcq: What happens if a robot gets stuck? | *A human operator controls it remotely | It returns to the shop | The customer must collect it  #4
+mcq: What is one complaint? | *Robots block narrow pavements | They are too slow | They are too expensive  #6
+tf: The company can expand to new towns without permission. | F  #7
+dict: 3, 5
+===
+id: n07
+level: B2
+area: general
+format: news
+title: Culture news: A museum without walls
+ru: Культура: музей без стен
+setting: A cultural report about a museum lending art to people's homes.
+--
+Newsreader [f-uk]: A city museum is lending paintings from its collection to ordinary people's homes. Our arts correspondent explains how it works.
+Correspondent [m-us]: Most museums show only a tiny part of what they own. The Westgate Gallery has around twelve thousand works, but fewer than five percent are ever on display. The rest are kept in storage.
+Correspondent [m-us]: So last year the gallery started a lending scheme. Residents can borrow a print or a smaller original work for three months, a bit like borrowing a book from a library.
+Correspondent [m-us]: The works chosen are ones that aren't too valuable or fragile. Each one is insured, and borrowers must sign an agreement to keep it away from direct sunlight and damp.
+Correspondent [m-us]: Demand has been enormous. Six thousand people applied for the first four hundred places, so the gallery now chooses borrowers by lottery.
+Curator [f-in]: Museums can feel quite distant, especially for people who've never visited one. Having a painting on your kitchen wall changes your relationship with art. People start asking questions about it.
+Correspondent [m-us]: The gallery says visits have risen by eighteen percent since the scheme began — many from borrowers who come to see more work by the same artist.
+Correspondent [m-us]: And so far, the damage report is reassuringly short: one scratched frame and a painting returned with a small spot of tomato sauce.
+--
+vocab: collection = коллекция | on display = выставлен | storage = хранилище | fragile = хрупкий | damp = сырость | lottery = лотерея | reassuringly = успокаивающе
+gist: What is the scheme? | *A gallery lending art to people's homes | A new museum opening | Selling paintings to the public
+mcq: How much of the collection is usually on display? | *Fewer than five percent | About half | All of it  #2
+gap: Residents can borrow a work for [[three|3]] months.  #3
+mcq: How are borrowers chosen now? | *By lottery | By a test | The first to apply  #5
+gap: Visits to the gallery have risen by [[eighteen|18]] percent.  #7
+tf: Several valuable paintings have been badly damaged. | F  #8
+dict: 3, 6
+===
+id: n08
+level: B2
+area: business
+format: news
+title: Business news: The return of the high street
+ru: Деловые новости: торговые улицы оживают
+setting: A report on how small-town shopping streets are changing.
+--
+Newsreader [f-ca]: For years we've heard that online shopping is killing the high street. But in some towns, empty shops are filling up again. Our retail correspondent reports.
+Correspondent [m-za]: Five years ago, almost one in four shops on Castle Street in Ambury was empty. Today the figure is one in ten. But the new tenants aren't the big chain stores that left.
+Correspondent [m-za]: Instead, they're services and experiences: a climbing wall, a repair café, a yoga studio, two independent coffee roasters, and a shop where you can refill bottles of shampoo and detergent.
+Correspondent [m-za]: Part of the change is down to rents. When the chains left, landlords couldn't find new tenants at the old prices, so rents fell by around forty percent. That made it possible for small businesses to move in.
+Shop owner [f-uk]: I'd never have opened here ten years ago — it was far too expensive. Now my rent is less than my mortgage.
+Correspondent [m-za]: The council has also helped, offering six months rent-free to new businesses and turning part of the street into a pedestrian zone.
+Correspondent [m-za]: Experts say the high street of the future will look very different: fewer clothes shops, more places to meet, eat and learn. As one put it, "people won't come to town to buy things they can order on their phone, but they will come to do things they can't."
+Correspondent [m-za]: Not every town is recovering, though. Where people have less money to spend, empty shops remain a serious problem.
+--
+vocab: high street = главная торговая улица | tenant = арендатор | chain store = сетевой магазин | landlord = арендодатель | refill = наполнять повторно | pedestrian zone = пешеходная зона
+gist: What is the main point of the report? | *Some high streets are recovering with new kinds of businesses | Online shopping has ended | Chain stores are returning
+mcq: What proportion of shops are empty today? | *One in ten | One in four | Half  #2
+mcq: What kind of businesses are moving in? | *Services and experiences | Big clothing chains | Banks  #3
+gap: Rents fell by around [[forty|40]] percent.  #4
+mcq: What did the council offer? | *Six months without rent | Free advertising | Lower taxes for ten years  #6
+tf: The correspondent says all towns are recovering. | F  #8
+dict: 5, 8

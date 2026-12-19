@@ -1,0 +1,170 @@
+id: lc07
+level: B2
+area: general
+format: lecture
+title: Lecture: How memory works
+ru: Лекция: как работает память
+setting: A psychology lecturer introduces the three stages of memory.
+--
+Lecturer [f-uk]: Good morning, everyone. Today we're looking at memory — how information gets into our heads, how it stays there, and why so much of it disappears.
+Lecturer [f-uk]: Psychologists usually describe memory in three stages. The first is sensory memory. Everything you see and hear is held for a very short time — less than a second for images, about three seconds for sounds.
+Lecturer [f-uk]: Most of that is lost immediately. Only what we pay attention to moves into the second stage: short-term, or working memory.
+Lecturer [f-uk]: Working memory is surprisingly small. A famous paper from nineteen fifty-six suggested we can hold about seven items at once. More recent research says the real number is closer to four.
+Lecturer [f-uk]: That's why phone numbers are split into groups. "Seven, four, two, nine, one, eight" is hard, but "seven-four-two, nine-one-eight" is easy. We call this "chunking".
+Lecturer [f-uk]: Without repetition, information in working memory fades in around twenty seconds. To keep it, it needs to go to the third stage: long-term memory.
+Lecturer [f-uk]: Long-term memory has no known limit. The problem isn't storage — it's finding things again. Most "forgetting" is actually a failure to retrieve information that is still there.
+Lecturer [f-uk]: So how do we get information into long-term memory effectively? Two techniques have very strong evidence.
+Lecturer [f-uk]: The first is retrieval practice: testing yourself instead of re-reading. Every time you pull a memory out, you make it stronger.
+Lecturer [f-uk]: The second is spacing. Studying for one hour on three different days is far more effective than three hours the night before an exam.
+Lecturer [f-uk]: Unfortunately, students tend to do the opposite. Re-reading and last-minute cramming feel productive, but the knowledge disappears soon after the exam.
+Lecturer [f-uk]: For next week, please read chapter four, and — of course — test yourself on it rather than reading it twice.
+--
+vocab: sensory = сенсорный | pay attention = обращать внимание | chunking = группировка (информации) | fade = угасать | retrieve = извлекать | cramming = зубрёжка в последний момент
+gist: What is the lecture about? | *The stages of memory and how to remember better | Diseases of the brain | Why people dream
+mcq: How long are sounds held in sensory memory? | *About three seconds | Less than a second | About twenty seconds  #2
+gap: Recent research says working memory holds closer to [[four|4]] items.  #4
+mcq: What is "chunking"? | *Splitting information into groups | Repeating information | Writing information down  #5
+mcq: According to the lecturer, what is most forgetting? | *Failing to find information that is still stored | Losing information completely | A result of age  #7
+mcq: What is retrieval practice? | *Testing yourself | Re-reading notes | Highlighting text  #9
+tf: Studying three hours the night before is as effective as spacing. | F  #10
+dict: 3, 9, 10
+===
+id: lc08
+level: B2
+area: business
+format: lecture
+title: Presentation: Why projects fail
+ru: Презентация: почему проваливаются проекты
+setting: A project management consultant speaks at a business conference.
+--
+Speaker [m-us]: Thanks for having me. Let me start with a number: according to several large studies, only around a third of big projects finish on time and on budget. So today I want to talk about the four most common reasons projects fail.
+Speaker [m-us]: Reason one: unclear goals. If you ask five people on a project team what success looks like and get five different answers, you're in trouble already.
+Speaker [m-us]: I once worked with a bank building a new mobile app. The IT team thought success meant launching on time. Marketing thought it meant one million downloads. The board thought it meant reducing branch costs. Nobody had written it down.
+Speaker [m-us]: Reason two: scope creep. That's when small extra requests keep being added — "Can it also do this?" — until the project is twice as big but the deadline hasn't moved.
+Speaker [m-us]: The solution isn't to say no to everything. It's to make every change visible. Each new request should come with a clear question: what does this add to cost and time, and what are we removing in exchange?
+Speaker [m-us]: Reason three: optimism. Humans are terrible at estimating. Psychologists call it the "planning fallacy" — we imagine the best case and forget everything that might go wrong.
+Speaker [m-us]: A practical fix is to look at similar past projects. If your last three system upgrades all took fifty percent longer than planned, this one probably will too.
+Speaker [m-us]: Reason four, and probably the most important: people don't say when things are going wrong. Bad news travels slowly upwards in most organisations.
+Speaker [m-us]: If team members are afraid to report problems, the manager finds out when it's too late to fix them. The best project leaders I know actively reward people who raise problems early.
+Speaker [m-us]: So, to summarise: define success clearly, control changes, plan with real data, and make it safe to share bad news. Thank you — I'm happy to take some questions.
+--
+vocab: on budget = в рамках бюджета | scope creep = расползание объёма проекта | in exchange = взамен | estimate = оценивать | fallacy = заблуждение | reward = поощрять
+gist: What is the main topic of the talk? | *The common reasons projects fail and how to avoid them | How to build a banking app | How to become a manager
+mcq: What proportion of big projects finish on time and on budget? | *About a third | About half | Almost all  #1
+mcq: What was the problem in the bank example? | *Different groups had different ideas of success | The app had too many bugs | The budget was too small  #3
+mcq: What is "scope creep"? | *Extra requests making a project bigger | Projects moving too slowly | Teams getting smaller  #4
+mcq: How can teams fix over-optimism? | *Look at data from similar past projects | Work longer hours | Add more people  #7
+tf: According to the speaker, bad news usually reaches managers quickly. | F  #8
+mcq: What do the best project leaders do? | *Reward people who raise problems early | Avoid all changes | Punish mistakes  #9
+dict: 2, 8, 9
+===
+id: lc09
+level: B2
+area: general
+format: lecture
+title: Talk: The history of the coffee house
+ru: Лекция: история кофеен
+setting: A history lecture on how coffee houses shaped European cities.
+--
+Lecturer [m-ie]: When you sit in a café today with your laptop, you're actually continuing a tradition that is more than four hundred years old. Let me tell you how it started.
+Lecturer [m-ie]: Coffee drinking spread from Yemen through the Ottoman Empire in the fifteen hundreds. By the sixteen fifties, it reached Europe. England's first coffee house opened in Oxford in sixteen fifty, and London's two years later.
+Lecturer [m-ie]: They spread incredibly fast. Within fifty years, London had hundreds of them. Why were they so popular?
+Lecturer [m-ie]: Part of the answer is the drink itself. At the time, most people drank beer all day, because water was often unsafe. Coffee offered something new — a drink that made you more alert, not less.
+Lecturer [m-ie]: But the real attraction was conversation. For the price of a penny, anyone could come in, read the newspapers and join the discussion. That's why they were nicknamed "penny universities".
+Lecturer [m-ie]: Different coffee houses attracted different groups. Scientists met in some, writers in others, and merchants in others. Several important institutions actually began in coffee houses.
+Lecturer [m-ie]: One famous example is Lloyd's, which started as a coffee house where ship owners and merchants met. Because they shared information about ships and journeys, it became the place to buy insurance. Lloyd's is still a major insurance market today.
+Lecturer [m-ie]: Not everyone was happy, of course. In sixteen seventy-five, the king tried to close all coffee houses, because he believed people were criticising the government there. There was such public anger that the order was withdrawn after eleven days.
+Lecturer [m-ie]: So the next time you meet someone in a café to discuss an idea, remember — you're doing exactly what coffee houses were invented for.
+--
+vocab: spread = распространяться | alert = бодрый | attraction = притягательность | merchant = купец, торговец | institution = учреждение | withdraw = отменить, отозвать
+gist: What is the main idea of the lecture? | *Coffee houses were important places for sharing news and ideas | Coffee was first grown in England | Coffee houses were banned for many years
+gap: England's first coffee house opened in Oxford in sixteen [[fifty|50]].  #2
+mcq: Why was coffee different from what people usually drank? | *It made people more alert | It was cheaper than water | It was safer than milk  #4
+mcq: Why were coffee houses called "penny universities"? | *For a penny, anyone could read and join discussions | Students worked there | Classes were held there  #5
+mcq: What did Lloyd's become? | *An insurance market | A university | A newspaper  #7
+tf: The king's order to close coffee houses lasted for many years. | F  #8
+dict: 3, 5, 9
+===
+id: lc10
+level: B2
+area: business
+format: lecture
+title: Lecture: The basics of negotiation
+ru: Лекция: основы переговоров
+setting: A business school lecturer explains key ideas in negotiation.
+--
+Lecturer [f-ca]: Today's topic is negotiation, and I want to give you three ideas you can use the next time you buy a car, ask for a salary, or agree a contract.
+Lecturer [f-ca]: Idea one is called BATNA — the Best Alternative To a Negotiated Agreement. In simple terms: what will you do if this deal doesn't happen?
+Lecturer [f-ca]: Your BATNA is your real source of power. If you have another job offer, you can negotiate your salary with confidence. If you have nothing else, you're in a much weaker position, however good your arguments are.
+Lecturer [f-ca]: So before any negotiation, improve your alternatives. And try to work out the other side's alternatives too.
+Lecturer [f-ca]: Idea two is anchoring. The first number mentioned in a negotiation has a strong influence on the final result, even when people know it's unrealistic.
+Lecturer [f-ca]: In one experiment, experienced estate agents valued the same house. Those who were shown a high asking price valued it about ten percent higher than those shown a low one — and most of them denied that the price had influenced them.
+Lecturer [f-ca]: The lesson: if you have good information, consider making the first offer. If the other side makes an extreme first offer, don't respond to it — openly reject it and put your own number on the table.
+Lecturer [f-ca]: Idea three: separate positions from interests. A position is what someone says they want. An interest is why they want it.
+Lecturer [f-ca]: The classic example is two people arguing over one orange. Both want the orange — that's their position. But one wants the juice and the other wants the peel to bake a cake. Once you know the interests, both can get everything they need.
+Lecturer [f-ca]: In business, asking "why is that important to you?" is one of the most powerful questions you have.
+--
+vocab: alternative = альтернатива | source of power = источник силы | anchoring = эффект якоря | estate agent = риелтор | extreme = крайний | peel = кожура
+gist: What does the lecturer teach? | *Three key ideas for negotiating successfully | How to sell a house | Why negotiations always fail
+mcq: What is a BATNA? | *What you will do if the deal doesn't happen | Your first offer | The other side's interests  #2
+mcq: When can you negotiate a salary with confidence? | *When you have another job offer | When your arguments are good | When you ask first  #3
+gap: Agents shown a high price valued the house about [[ten|10]] percent higher.  #6
+mcq: What should you do if the other side makes an extreme first offer? | *Reject it and give your own number | Accept it quickly | Make a counter-offer close to it  #7
+mcq: What is the difference between a position and an interest? | *A position is what you want; an interest is why | They mean the same | An interest is the final price  #8
+tf: In the orange example, both people wanted the juice. | F  #9
+dict: 2, 8, 10
+===
+id: lc11
+level: B2
+area: general
+format: lecture
+title: Talk: Why cities are hotter
+ru: Лекция: почему в городах жарче
+setting: A geography lecturer explains the urban heat island effect.
+--
+Lecturer [m-au]: On a summer evening, the centre of a big city can be up to ten degrees warmer than the countryside around it. This is called the "urban heat island" effect, and today I'll explain why it happens and what cities are doing about it.
+Lecturer [m-au]: There are three main causes. First, materials. Concrete, asphalt and brick absorb heat during the day and release it slowly at night. That's why the difference is biggest after sunset.
+Lecturer [m-au]: Second, the lack of plants. Trees cool the air by providing shade and by releasing water through their leaves. A street with large trees can be several degrees cooler than a street without them.
+Lecturer [m-au]: Third, human activity. Cars, air conditioners and factories all produce heat. And there's an unfortunate cycle here: the hotter it gets, the more people use air conditioning, which pushes even more heat into the street.
+Lecturer [m-au]: This isn't just about comfort. During heatwaves, death rates rise sharply, especially among older people living alone in upper-floor flats.
+Lecturer [m-au]: So what are cities doing? One approach is simply planting trees. Several cities have set targets to cover forty percent of their area with tree canopy.
+Lecturer [m-au]: Another is changing colours. Dark roofs and roads absorb most of the sun's energy. Painting roofs white or light grey can lower their surface temperature by more than twenty degrees.
+Lecturer [m-au]: Some cities are also creating green roofs, opening up rivers that were covered over, and designing "cool corridors" — streets that let wind from the countryside flow into the centre.
+Lecturer [m-au]: None of these is a complete solution. But combined, they can make a real difference — and many of them also make cities more pleasant places to live.
+--
+vocab: urban = городской | absorb = поглощать | release = выделять | shade = тень | heatwave = аномальная жара | canopy = кроны деревьев
+gist: What does the lecture explain? | *Why cities are hotter than the countryside and possible solutions | How air conditioning works | Why heatwaves are increasing worldwide
+gap: City centres can be up to [[ten|10]] degrees warmer than the countryside.  #1
+mcq: When is the temperature difference biggest? | *After sunset | At midday | In the early morning  #2
+mcq: How do trees cool the air? | *Shade and releasing water through leaves | By blocking wind | By absorbing heat at night  #3
+mcq: Why is air conditioning part of a cycle? | *It pushes more heat into the street | It uses too much water | It is too expensive  #4
+gap: Painting roofs white can lower their temperature by more than [[twenty|20]] degrees.  #7
+tf: The lecturer says green roofs alone can solve the problem. | F  #9
+dict: 2, 5, 7
+===
+id: lc12
+level: B2
+area: business
+format: lecture
+title: Presentation: Understanding your customers
+ru: Презентация: как понять своих клиентов
+setting: A marketing manager presents customer research to her company.
+--
+Speaker [f-sg]: Good afternoon. Over the last three months, our team interviewed sixty customers and analysed over two thousand survey responses. I'd like to share what we learned — some of it was quite surprising.
+Speaker [f-sg]: First, who our customers are. We assumed our typical customer was a young professional in their twenties. In fact, almost forty percent are over forty-five, and they spend more per order than any other group.
+Speaker [f-sg]: Second, why they choose us. We always thought it was price. But when we asked people to rank the reasons, price came third. Number one was reliability — orders arriving when promised. Number two was our customer service.
+Speaker [f-sg]: That has big implications. We've been running discount campaigns for two years, and they may have been the wrong message.
+Speaker [f-sg]: Third, why people leave. We spoke to twelve former customers. The most common reason wasn't a competitor's price — it was one bad experience that wasn't fixed. Usually a late delivery followed by a slow response from us.
+Speaker [f-sg]: Here's the key figure: customers who had a problem that we solved quickly were actually more loyal than customers who never had a problem at all.
+Speaker [f-sg]: So, our recommendations. One: change our advertising to focus on reliability, not discounts. Two: create products and messages for older customers, who we've largely ignored.
+Speaker [f-sg]: Three, and most important: invest in fixing problems fast. We propose a target of responding to every complaint within two hours, and giving support staff the power to offer refunds without asking a manager.
+Speaker [f-sg]: I'll stop there. The full report is on the shared drive, and I'd welcome your questions.
+--
+vocab: survey response = ответ на опрос | assume = предполагать | rank = ранжировать | reliability = надёжность | implications = последствия | loyal = лояльный
+gist: What is the presentation about? | *Research findings about customers and recommendations | A new product launch | Last year's sales figures
+mcq: What surprised the team about the customers' age? | *Almost 40% are over 45 | Most are teenagers | Most are in their twenties  #2
+mcq: What was the number one reason people choose the company? | *Reliability | Price | Customer service  #3
+mcq: Why do customers usually leave? | *A bad experience that wasn't fixed | Lower prices elsewhere | Poor product quality  #5
+tf: Customers who never had a problem are the most loyal. | F  #6
+gap: The target is to respond to every complaint within [[two|2]] hours.  #8
+dict: 4, 7, 9

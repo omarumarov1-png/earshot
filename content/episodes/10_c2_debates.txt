@@ -1,0 +1,202 @@
+id: dd01
+level: C2
+area: general
+format: debate
+title: Debate: Should university be free?
+ru: Дебаты: должен ли университет быть бесплатным?
+setting: A radio debate between an economist and a student union leader, with a moderator.
+--
+Moderator [f-uk]: Tonight's question: should university tuition be free? Dr Hart, you're against. Make your case.
+Economist [m-uk]: I'll start with a point that tends to surprise people. Free tuition is, on the whole, a subsidy for the better-off. Graduates earn considerably more over their lifetimes, and they disproportionately come from wealthier families to begin with.
+Economist [m-uk]: So when you abolish fees, you're asking a care worker who never went to university to help pay for the education of a future lawyer. I struggle to see what's progressive about that.
+Student leader [f-in]: That argument only holds if you view education purely as a private benefit. It isn't. Society needs doctors, teachers and engineers, and we all benefit from them — including the care worker.
+Economist [m-uk]: I don't dispute that there are public benefits. But the private return is substantial, and it seems reasonable that those who gain most contribute something.
+Student leader [f-in]: And they do — through income tax, for the rest of their working lives. Higher earners already pay more. Why charge them twice?
+Moderator [f-uk]: What about the evidence on access? Do fees actually deter poorer students?
+Economist [m-uk]: Interestingly, the data is less clear-cut than you'd expect. In England, participation among disadvantaged students rose even after fees were tripled, largely because repayments depend on income. If you don't earn enough, you don't pay.
+Student leader [f-in]: Participation rose, granted. But look at who drops out, who chooses cheaper, shorter courses, who doesn't apply to postgraduate study at all. Debt of fifty thousand pounds shapes decisions, even if it's technically "income-contingent".
+Economist [m-uk]: That's a fair point about perception. People do fear debt, even when the terms are generous. Arguably that's a communication problem rather than a funding one.
+Student leader [f-in]: With respect, telling a seventeen-year-old from a family that's never had savings that fifty thousand pounds of debt "doesn't really count" is a hard sell.
+Moderator [f-uk]: Is there any common ground here?
+Economist [m-uk]: Possibly. I'd be far more sympathetic to generous maintenance grants for students from poorer backgrounds — money to live on — than to free tuition for everyone.
+Student leader [f-in]: I'd take that as a starting point. Though I'd note that it concedes the principle — that public money should support students, rather than leaving it all to the market.
+--
+vocab: tuition = плата за обучение | subsidy = субсидия | better-off = обеспеченные | disproportionately = непропорционально | deter = отпугивать | clear-cut = однозначный | income-contingent = зависящий от дохода | concede = признать, уступить
+gist: How does the debate end? | *They find partial agreement on grants for poorer students | The economist accepts free tuition | They completely fail to agree
+mcq: What is the economist's main argument against free tuition? | *It mainly benefits people who will earn more anyway | Universities would close | Students would study less  #2
+mcq: How does the student leader respond about graduates' contribution? | *They already pay more through income tax | They should pay double | They don't earn more  #6
+mcq: What happened in England after fees were tripled, according to the economist? | *Participation among disadvantaged students still rose | Fewer poor students applied | Universities lowered fees  #8
+mcq: What is the student leader's counter-argument? | *Debt still affects choices such as dropping out or course type | Participation actually fell | Fees were never tripled  #9
+mcq: What does the economist partly concede? | *Fear of debt is real, even with generous terms | Free tuition is fair | Graduates don't earn more  #10
+mcq: What point does the student leader make about the economist's proposal? | *It accepts that public money should support students | It is too expensive | It is the same as free tuition  #14
+dict: 10, 12, 13
+===
+id: dd02
+level: C2
+area: business
+format: debate
+title: Debate: Is remote work killing innovation?
+ru: Дебаты: убивает ли удалёнка инновации?
+setting: A business podcast hosts a debate between a CEO and an organisational researcher.
+--
+Host [m-us]: Our guests disagree sharply. Martin runs a tech company that has ordered everyone back to the office. Dr Okoro studies how teams collaborate. Martin, why the U-turn?
+CEO [m-uk]: Because our pipeline of new ideas dried up. Productivity on existing work was fine, I'll grant you that. But the unplanned conversations — the corridor chat that turns into a product — simply stopped happening.
+Researcher [f-za]: I'd be careful about romanticising the corridor. There's decent evidence that remote teams communicate less across team boundaries — that part is real. But "ideas dried up" is a much bigger claim. How are you measuring it?
+CEO [m-uk]: Number of new projects proposed internally. It fell by about a third over two years.
+Researcher [f-za]: Over the same two years in which interest rates rose and most companies cut back on experimental projects. I'm not saying you're wrong; I'm saying you can't untangle the two.
+CEO [m-uk]: Fair enough, I can't prove causation. But I've been in this business twenty-five years, and I know what a building full of people who bump into each other feels like.
+Researcher [f-za]: And that intuition deserves respect. But it's worth noting that "bumping into each other" works brilliantly for the people at the centre of the building — and rather less well for those who are less visible, or who have caring responsibilities.
+Host [m-us]: Is there research showing remote work helps innovation?
+Researcher [f-za]: There's research showing distributed teams can produce more diverse ideas, because they draw on a wider pool of people. Where they struggle is in turning early ideas into something concrete. That stage seems to benefit from being together.
+CEO [m-uk]: Which is precisely my point.
+Researcher [f-za]: It's half of your point. It suggests you need people together at specific moments — not five days a week. A full return may cost you talent, particularly experienced people who've organised their lives around flexibility.
+CEO [m-uk]: We've lost some, yes. Frankly, I'd rather have a smaller team that builds things together.
+Researcher [f-za]: That's a legitimate choice. I'd just be wary of presenting a preference as though it were a finding.
+Host [m-us]: Martin, anything you'd concede?
+CEO [m-uk]: That we probably overcorrected. If I were starting again, I'd bring teams together for intensive weeks around new projects rather than mandate every day. But I'd still want people in the room.
+--
+vocab: U-turn = резкий разворот | pipeline = поток (идей, проектов) | romanticise = идеализировать | untangle = распутать | causation = причинно-следственная связь | distributed team = распределённая команда | mandate = обязать, предписать
+gist: What does the CEO admit by the end? | *He may have overcorrected; occasional intensive weeks could work | Remote work is better for innovation | He was completely wrong
+mcq: What evidence does the CEO give? | *Internal project proposals fell by about a third | Profits fell | Staff surveys  #4
+mcq: Why does the researcher question that evidence? | *Rising interest rates happened at the same time | The number is too small | The CEO didn't count properly  #5
+mcq: What does the researcher say about "bumping into each other"? | *It works less well for less visible staff and carers | It never works | It only works in small companies  #7
+mcq: At which stage do distributed teams struggle? | *Turning early ideas into something concrete | Generating ideas | Hiring staff  #9
+mcq: What is the researcher's final criticism? | *The CEO presents a personal preference as a finding | The CEO lost too many staff | The CEO is ignoring costs  #13
+tf: The CEO would now require everyone in the office every day. | F  #15
+dict: 5, 8, 13
+===
+id: dd03
+level: C2
+area: general
+format: debate
+title: Debate: Should zoos exist?
+ru: Дебаты: нужны ли зоопарки?
+setting: A televised discussion between a conservation biologist and an animal rights campaigner.
+--
+Moderator [m-ca]: The question tonight is whether zoos still have a place in the twenty-first century. Dr Lindqvist, you work closely with zoos. Why do they matter?
+Biologist [f-uk]: For several species, they've been the difference between survival and extinction. The Arabian oryx, the California condor, Przewalski's horse — all were extinct or almost extinct in the wild and have been reintroduced from animals bred in zoos.
+Campaigner [m-au]: Those are genuine successes, and I wouldn't dream of dismissing them. But they're also the same handful of examples we hear every time. The overwhelming majority of animals in zoos aren't endangered and will never be released.
+Biologist [f-uk]: That's true, and I'd argue it's not the point. Not every animal in a zoo is there for breeding. Many are there to keep populations genetically healthy, or for education, or to fund the conservation work that happens elsewhere.
+Campaigner [m-au]: Education is the claim I find hardest to accept. Does watching an elephant pace up and down an enclosure teach a child anything true about elephants? If anything, it teaches them that animals exist for our entertainment.
+Biologist [f-uk]: I'd concede that bad zoos do exactly that. But you're describing the worst of the sector and treating it as typical. Modern accredited zoos look nothing like the concrete cages of the nineteen seventies.
+Campaigner [m-au]: Some species can't thrive in captivity however good the enclosure. Elephants and orcas travel enormous distances in the wild. No enclosure comes close.
+Biologist [f-uk]: On wide-ranging species, I largely agree with you, actually. Several leading zoos have stopped keeping elephants for precisely that reason, and I think that's right.
+Moderator [m-ca]: So what would you replace zoos with?
+Campaigner [m-au]: Sanctuaries for animals that can't be released, and the money redirected to protecting habitats. Saving a forest saves thousands of species at once. A zoo saves a few, slowly, at great expense.
+Biologist [f-uk]: Habitat protection is absolutely the priority, I don't disagree. But when a habitat is destroyed faster than anyone can protect it — and that's happening — a captive population is the insurance policy.
+Campaigner [m-au]: An insurance policy that a lot of animals pay for with their quality of life.
+Moderator [m-ca]: Is there a version of a zoo you would both accept?
+Biologist [f-uk]: Fewer species, kept for clear conservation reasons, with far more space. I'd sign up to that tomorrow.
+Campaigner [m-au]: I'd call that a sanctuary. But if we agree on what it does, I'm less bothered about the name.
+--
+vocab: extinction = вымирание | reintroduce = вернуть в природу | dismiss = отмахнуться | enclosure = вольер | accredited = аккредитованный | captivity = неволя | sanctuary = заповедник, приют для животных | habitat = среда обитания
+gist: Where do the speakers find common ground? | *A smaller number of species kept for conservation with more space | Closing all zoos immediately | Building more zoos for education
+mcq: What examples does the biologist give? | *Species reintroduced from zoo-bred animals | Popular zoo attractions | Famous zoos  #2
+mcq: What is the campaigner's response to those examples? | *They are real but represent a small minority | They are invented | They prove zoos are necessary  #3
+mcq: Why does the campaigner doubt the educational value of zoos? | *It may teach children that animals exist for entertainment | Children don't visit zoos | Teachers don't use zoos  #5
+mcq: On which point does the biologist largely agree? | *Wide-ranging species like elephants struggle in zoos | Zoos should close | Education is useless  #8
+mcq: How does the biologist describe captive populations? | *As an insurance policy when habitats are destroyed | As entertainment | As a temporary mistake  #11
+mcq: What is the campaigner's attitude to the final proposal? | *He accepts the idea even if he'd call it something else | He rejects it | He thinks it is too expensive  #15
+dict: 9, 10, 13
+===
+id: dd04
+level: C2
+area: business
+format: debate
+title: Debate: Should executive pay be capped?
+ru: Дебаты: ограничить ли зарплаты топ-менеджеров?
+setting: A business radio programme debates limits on chief executives' pay.
+--
+Presenter [f-us]: The average chief executive of a large company now earns well over a hundred times what their typical employee does. Should there be a cap? Helen, you think so.
+Campaigner [f-uk]: I think there should be a maximum ratio, yes. Forty years ago, the gap was perhaps twenty to one. Nobody seriously believes that executives have become five times more talented since then.
+Investor [m-us]: Nobody's claiming that. But companies have become vastly larger and more global. Running a company with three hundred thousand employees in sixty countries is a fundamentally different job.
+Campaigner [f-uk]: And yet executive pay has risen faster than company size, profits or share prices. If pay simply tracked performance, I'd have far less to say.
+Investor [m-us]: The market for top executives is small and international. Cap pay here, and the best candidates go elsewhere. You'd be handicapping your own companies.
+Campaigner [f-uk]: That argument is made constantly and the evidence for it is surprisingly thin. Most chief executives are promoted from within or hired from the same country. The global market for talent is far less global than it's made out to be.
+Presenter [f-us]: What about the argument that high pay links executives' interests to shareholders'?
+Investor [m-us]: That's the theory behind paying largely in shares — and I think it's broadly sound. If the share price rises, everyone benefits.
+Campaigner [f-uk]: Except that share prices rise and fall for all sorts of reasons that have nothing to do with the person in charge. Interest rates, oil prices, a general market boom. Executives are often rewarded for luck.
+Investor [m-us]: I'll grant you that. Badly designed incentives can reward luck. The answer is better design — measuring performance against competitors, for instance — rather than an arbitrary cap.
+Campaigner [f-uk]: Which shareholders have had decades to implement and mostly haven't. At some point, "we'll design it better" stops being convincing.
+Presenter [f-us]: Is a legal cap realistic, though?
+Campaigner [f-uk]: Perhaps not a strict cap. But mandatory publication of pay ratios, and employee representatives on pay committees, would change the conversation considerably.
+Investor [m-us]: Publishing ratios I could live with. It's transparency. Employees on pay committees — I'm more sceptical, but I accept it's worked reasonably well in Germany.
+Presenter [f-us]: So less distance between you than it first appeared.
+Campaigner [f-uk]: On the tools, perhaps. On how much is too much, I suspect we're still a long way apart.
+--
+vocab: cap = ограничение, потолок | ratio = соотношение | handicap = ставить в невыгодное положение | thin = слабый, неубедительный | incentive = стимул | arbitrary = произвольный | mandatory = обязательный | transparency = прозрачность
+gist: What is the outcome of the debate? | *Some agreement on transparency, but disagreement on how much pay is too much | The investor agrees to a strict cap | They agree on everything
+mcq: What was the pay gap forty years ago, according to the campaigner? | *About twenty to one | About a hundred to one | Five to one  #2
+mcq: How does the investor explain higher pay? | *Companies are much larger and more global | Executives work longer hours | Inflation  #3
+mcq: How does the campaigner respond to the "talent will leave" argument? | *Most CEOs are hired locally or from within | Talent should leave | Other countries have caps too  #6
+mcq: What problem with share-based pay does the campaigner identify? | *Executives are rewarded for luck | Shares are taxed | Shares fall too often  #9
+mcq: What does the investor propose instead of a cap? | *Better-designed incentives, measured against competitors | No changes at all | Lower bonuses  #10
+mcq: What is the investor's view of employees on pay committees? | *Sceptical, but he admits it has worked in Germany | Fully supportive | Completely opposed  #14
+dict: 5, 11, 12
+===
+id: dd05
+level: C2
+area: general
+format: debate
+title: Debate: Should we reintroduce wolves?
+ru: Дебаты: стоит ли возвращать волков?
+setting: A rural affairs programme debates bringing wolves back to a mountainous region.
+--
+Presenter [m-uk]: Plans to reintroduce wolves to the Highlands have divided opinion. With me are a rewilding ecologist and a sheep farmer. Dr Ross, why wolves?
+Ecologist [f-uk]: Because the landscape is badly out of balance. Without predators, deer numbers have exploded. They eat young trees before they can grow, which is why so much of the region looks like bare hillside rather than forest.
+Farmer [m-ie]: And the solution is to release a predator into an area where thousands of us keep sheep? With respect, that looks rather different from a hillside than it does from a university office.
+Ecologist [f-uk]: That's a fair challenge, and I wouldn't want to pretend the risk is zero. But experience elsewhere in Europe suggests losses can be kept low with the right measures — guard dogs, electric fencing at lambing time, and full compensation.
+Farmer [m-ie]: Compensation assumes you can prove a wolf did it. In practice, farmers in some countries spend months arguing with officials over a carcass. And compensation doesn't cover the stress — of the animals or of the farmer.
+Ecologist [f-uk]: I take that point. Compensation systems vary enormously, and the bad ones breed resentment. Any scheme here would need to pay quickly and give farmers the benefit of the doubt.
+Presenter [m-uk]: Couldn't you simply cull more deer instead?
+Ecologist [f-uk]: We could, and we do. But culling at the necessary scale is expensive and politically difficult, and it doesn't replicate what predators do. Wolves don't just reduce numbers; they change behaviour. Deer avoid lingering in valleys, and the vegetation there recovers.
+Farmer [m-ie]: That "changing behaviour" story is a lovely one, and it gets repeated a lot. But I've read that the scientists are less certain about it than the documentaries suggest.
+Ecologist [f-uk]: That's actually fair. The scale of those effects is genuinely debated. I'd still argue the overall direction is clear, but you're right that it's been oversold at times.
+Presenter [m-uk]: Is there any version of this you could accept?
+Farmer [m-ie]: A trial in a large fenced estate, away from working farms, with independent monitoring. Then show us the results rather than the promises.
+Ecologist [f-uk]: I could support that as a first step. It's slower than I'd like, but a project that local people hate won't last, however good the ecology.
+--
+vocab: rewilding = восстановление дикой природы | predator = хищник | lambing time = окот | carcass = туша | resentment = обида, недовольство | cull = отстреливать (для регулирования численности) | oversold = перехваленный
+gist: Where do the two speakers end up? | *A fenced trial with independent monitoring as a first step | Full reintroduction immediately | Rejecting wolves completely
+mcq: Why does the ecologist want wolves? | *Too many deer are preventing forests from growing | Wolves attract tourists | To control sheep numbers  #2
+mcq: What does the farmer imply about the ecologist? | *She doesn't experience the risks herself | She has never seen a wolf | She works for the government  #3
+mcq: What is the farmer's problem with compensation? | *Proving a wolf was responsible is slow and difficult | It is too generous | It doesn't exist  #5
+mcq: What do wolves do besides reducing deer numbers? | *Change deer behaviour | Eat young trees | Protect sheep  #8
+mcq: How does the ecologist respond to the farmer's doubt about the science? | *She admits it has sometimes been oversold | She says he's completely wrong | She changes the subject  #10
+mcq: Why does the ecologist accept a slower approach? | *Projects that local people hate won't last | The government demands it | It is cheaper  #13
+dict: 6, 7, 13
+===
+id: dd06
+level: C2
+area: business
+format: debate
+title: Debate: Will AI make translators obsolete?
+ru: Дебаты: сделает ли ИИ переводчиков ненужными?
+setting: A technology podcast debate between a startup founder and a professional interpreter.
+--
+Host [f-ca]: Our guests: Arjun, who runs a machine translation startup, and Claire, a conference interpreter with twenty years' experience. Arjun, will translators exist in ten years?
+Founder [m-in]: As a mass profession, I'd say they'll be largely transformed beyond recognition. For most everyday content — emails, product descriptions, support chats — machine output is already good enough, and it's essentially free.
+Interpreter [f-uk]: "Good enough" is doing a great deal of work in that sentence. Good enough for whom, and with what consequences when it isn't?
+Founder [m-in]: For a product description, the consequences of a slightly awkward sentence are trivial.
+Interpreter [f-uk]: Agreed. Nobody became a translator to render product descriptions for sofas. My concern is the creep: tools that are fine for sofas being used for medical consent forms, asylum interviews, contracts — because they're cheap, and nobody checks.
+Founder [m-in]: That's a governance problem, not a technology problem. You'd still need human oversight in high-risk settings.
+Interpreter [f-uk]: Which rather undermines "obsolete", doesn't it?
+Founder [m-in]: Touché. Let me rephrase: the job changes from producing translations to checking and editing them. Fewer people, doing more skilled work.
+Interpreter [f-uk]: Post-editing, yes, and many colleagues already do it. Though I'd point out that clients often pay far less for it, on the assumption that the machine did the hard part. In my experience, fixing a subtly wrong translation can take longer than doing it properly.
+Host [f-ca]: What about live interpreting? That seems harder to automate.
+Interpreter [f-uk]: Much harder. In a negotiation, a great deal is unspoken — what someone chooses not to say, irony, a pause before agreeing. Conveying that, and occasionally knowing when not to translate something literally, is the job.
+Founder [m-in]: For high-stakes diplomacy, I'd agree. Humans will be in the room for a long time. But for a tourist asking for directions, a phone in their pocket is fine.
+Interpreter [f-uk]: I'm not going to campaign for tourists' right to an interpreter, I promise.
+Host [f-ca]: So, obsolete or not?
+Founder [m-in]: Shrinking and changing, rather than disappearing — I'll accept that.
+Interpreter [f-uk]: And I'd accept that the comfortable middle of the profession is genuinely under threat. Which is precisely why we should be talking about standards now, before something goes badly wrong.
+--
+vocab: obsolete = устаревший, ненужный | transformed beyond recognition = изменённый до неузнаваемости | render = переводить, передавать | creep = постепенное расширение | governance = управление, регулирование | post-editing = редактирование машинного перевода | high-stakes = с высокими ставками
+gist: What do the two speakers end up agreeing? | *The profession will shrink and change rather than disappear | Translators will disappear completely | Machine translation is useless
+mcq: What does the interpreter mean by "good enough is doing a great deal of work"? | *The phrase hides important questions about quality and risk | Machines work very hard | Translation is easy  #3
+mcq: What is her concern about "creep"? | *Cheap tools being used for high-risk documents | Translators working too slowly | Clients paying too much  #5
+mcq: Why does the founder say "Touché"? | *He admits her point weakened his claim | He disagrees strongly | He wants to change topic  #8
+mcq: What does the interpreter say about post-editing? | *It's often paid less but can take longer than translating | It is always faster | Clients pay more for it  #9
+mcq: Why is live interpreting hard to automate? | *Much meaning is unspoken, such as irony and pauses | Machines are too slow | It is illegal  #11
+mcq: What does the interpreter want to happen now? | *Standards to be discussed before something goes wrong | Machine translation to be banned | More interpreters to be trained  #16
+dict: 4, 7, 10

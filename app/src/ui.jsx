@@ -4,6 +4,7 @@ export const IMG = {
   lecture: "img/lecture.webp", numbers: "img/numbers.webp", sound: "img/sound.webp", business: "img/business.webp",
   speak: "img/speak.webp", teach: "img/teach.webp", progress: "img/progress.webp", phone: "img/phone.webp",
   boardroom: "img/boardroom.webp", cowork: "img/cowork.webp",
+  podcast: "img/podcast.webp", news: "img/news.webp", debate: "img/debate.webp",
 };
 export function Mark({ live }) {
   return <span className={"mark" + (live ? " live" : "")} aria-hidden="true">{[0, 1, 2, 3, 4].map((i) => <i key={i} style={{ "--i": i }} />)}</span>;

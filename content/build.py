@@ -10,7 +10,7 @@ TIMINGS = ROOT / "content" / "timings.json"
 VOICES = {f"{g}-{a}" for g in "fm" for a in ("uk", "us", "au", "in", "ie", "za", "ca", "sg")} - {"f-ie"}
 ACCENT = {"uk": "британский", "us": "американский", "au": "австралийский", "in": "индийский", "ie": "ирландский",
           "za": "южноафриканский", "ca": "канадский", "sg": "сингапурский"}
-FORMATS = ("micro", "dialogue", "talk", "meeting", "lecture")
+FORMATS = ("micro", "dialogue", "talk", "podcast", "news", "meeting", "lecture", "debate")
 errors = []
 
 
@@ -31,8 +31,8 @@ def parse_episode(block, where):
         if not ep.get(k):
             err(where, f"missing {k}")
     where = ep.get("id", where)
-    if ep.get("level") not in ("A2", "B1", "B2"):
-        err(where, "level must be A2/B1/B2")
+    if ep.get("level") not in ("A2", "B1", "B2", "C1", "C2"):
+        err(where, "level must be A2/B1/B2/C1/C2")
     if ep.get("format") not in FORMATS:
         err(where, f"format must be one of {FORMATS}")
     if ep.get("area") not in ("business", "general"):

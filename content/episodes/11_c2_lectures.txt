@@ -1,0 +1,169 @@
+id: xl01
+level: C2
+area: general
+format: lecture
+title: Lecture: The paradox of choice, revisited
+ru: Лекция: парадокс выбора — пересмотр
+setting: A behavioural science lecturer critically re-examines a famous idea.
+--
+Lecturer [m-us]: Some of you will know the famous jam study. Shoppers who saw twenty-four varieties of jam were far less likely to buy any than shoppers who saw just six. It launched a thousand business books.
+Lecturer [m-us]: The conclusion seemed irresistible: too much choice paralyses us. We'd all be happier with fewer options. And it chimed with something people already felt, staring at forty brands of toothpaste.
+Lecturer [m-us]: Here's the awkward part. When researchers later pooled the results of dozens of attempts to replicate the effect, the average effect of more choice was — roughly — zero.
+Lecturer [m-us]: Now, "zero on average" doesn't mean the effect never happens. It means it happens in some situations, disappears in others, and occasionally reverses. Which is, frankly, a far more interesting finding.
+Lecturer [m-us]: So when does choice overload actually bite? The evidence points to a handful of conditions. When options are hard to compare. When people don't have clear preferences. When the decision feels consequential. And when they're under time pressure.
+Lecturer [m-us]: Conversely, experts tend to welcome more options. A serious coffee drinker isn't overwhelmed by twenty kinds of beans; she's delighted. The difficulty lies not in the number of options, but in the mismatch between complexity and knowledge.
+Lecturer [m-us]: This has practical implications that are subtler than "offer less". Good choice architecture often means structuring options rather than removing them — grouping, sensible defaults, or letting people filter by what they care about.
+Lecturer [m-us]: Pension schemes are the classic illustration. When employees face dozens of funds with no default, many simply don't enrol. Introduce a sensible default and automatic enrolment, and participation soars — while those who want to choose still can.
+Lecturer [m-us]: I'd add a broader methodological lesson. The jam study wasn't fraudulent; it was a single, small, striking experiment. The problem was the speed with which it hardened into received wisdom.
+Lecturer [m-us]: So when a finding tells a story you already believe, and tells it elegantly, that's precisely the moment to ask how many times it's been replicated.
+--
+vocab: paradox = парадокс | paralyse = парализовать | chime with = совпадать, перекликаться | pool = объединять (данные) | consequential = важный, имеющий последствия | default = вариант по умолчанию | received wisdom = общепринятое мнение
+gist: What is the lecturer's main point? | *Choice overload exists only under certain conditions, and famous findings need scrutiny | More choice always makes people unhappy | The jam study was fraudulent
+mcq: What did the original jam study find? | *More varieties led to fewer purchases | More varieties led to more purchases | Price mattered more than choice  #1
+mcq: What did the combined replication studies show? | *The average effect was roughly zero | The effect was even stronger | No studies were done  #3
+mcq: Which is NOT one of the conditions for choice overload? | *Having expert knowledge | Options being hard to compare | Time pressure  #5
+mcq: What is the real difficulty, according to the lecturer? | *A mismatch between complexity and knowledge | The number of options | The price of options  #6
+mcq: What does the pension example show? | *Sensible defaults increase participation while keeping choice | People prefer no choice | Pensions should have one fund  #8
+tf: The lecturer accuses the jam study's authors of fraud. | F  #9
+dict: 2, 3, 10
+===
+id: xl02
+level: C2
+area: business
+format: lecture
+title: Lecture: Goodhart's law and the tyranny of metrics
+ru: Лекция: закон Гудхарта и тирания показателей
+setting: A management lecturer warns about how targets distort behaviour.
+--
+Lecturer [f-uk]: There's a principle, usually attributed to the economist Charles Goodhart, that runs roughly as follows: when a measure becomes a target, it ceases to be a good measure. I'd like to spend today on why that is — and what, if anything, we can do about it.
+Lecturer [f-uk]: The logic is straightforward. A measure is useful because it correlates with something we care about. But the moment people are rewarded for hitting it, they find ways to move the number without moving the underlying reality.
+Lecturer [f-uk]: The examples are almost comically consistent. Hospitals judged on waiting times in emergency departments have been known to keep patients in ambulances outside, because the clock only started once they came through the door.
+Lecturer [f-uk]: Call centres measured on average call length have agents who hang up on complex problems. Police forces judged on crime figures have quietly reclassified offences as less serious ones.
+Lecturer [f-uk]: Now, it's tempting to conclude that the people involved are simply dishonest. Occasionally they are. More often, though, they're responding rationally to the system they've been placed in. If your bonus depends on a number, you will, consciously or not, pay attention to the number.
+Lecturer [f-uk]: The deeper problem is what gets crowded out. Anything that isn't measured — mentoring a junior colleague, fixing a problem before it becomes visible — becomes, in effect, a waste of time.
+Lecturer [f-uk]: So should we abandon metrics? No. That would be throwing the baby out with the bathwater. Organisations without any measurement tend to be run on hunches and favouritism, which is hardly an improvement.
+Lecturer [f-uk]: The more sophisticated response involves a few principles. Use several measures rather than one, so that gaming one shows up in another. Keep some measures diagnostic rather than tied to rewards. And rotate them occasionally, so that people can't optimise for them indefinitely.
+Lecturer [f-uk]: Above all, pair numbers with judgement. A metric should start a conversation — "why has this changed?" — not end one.
+Lecturer [f-uk]: For next week, I'd like each of you to identify a target in an organisation you know, and predict — honestly — how you would game it if your pay depended on it.
+--
+vocab: attributed to = приписываемый | cease = переставать | correlate with = коррелировать с | reclassify = переклассифицировать | crowd out = вытеснять | hunch = догадка, чутьё | game (a system) = обыгрывать систему
+gist: What does the lecture argue? | *Targets distort behaviour, so metrics should be used carefully with judgement | All metrics should be abolished | Employees are usually dishonest
+mcq: Why do targets stop being good measures? | *People find ways to move the number without changing reality | Numbers become too large | Managers stop reading them  #2
+mcq: What did some hospitals do to meet waiting-time targets? | *Kept patients in ambulances outside | Hired more doctors | Closed emergency departments  #3
+mcq: How does the lecturer mostly explain gaming? | *A rational response to the system | Personal dishonesty | Lack of training  #5
+mcq: What gets "crowded out" by targets? | *Valuable work that isn't measured | Unnecessary meetings | Bonuses  #6
+mcq: Why not abandon metrics altogether? | *Organisations would run on hunches and favouritism | It's illegal | Staff would leave  #7
+mcq: Which is one of the lecturer's recommendations? | *Use several measures rather than one | Use only one simple measure | Tie every measure to pay  #8
+dict: 4, 6, 9
+===
+id: xl03
+level: C2
+area: general
+format: lecture
+title: Talk: What we get wrong about genius
+ru: Лекция: что мы неправильно понимаем в гениальности
+setting: A historian of science gives a public talk on myths about creative breakthroughs.
+--
+Speaker [f-ca]: We love the story of the lone genius. Newton under the apple tree, Archimedes leaping out of the bath — the sudden flash in which a single extraordinary mind sees what nobody else could.
+Speaker [f-ca]: It's a wonderful story. It's also, in most cases, misleading — and, I'd argue, rather harmful.
+Speaker [f-ca]: Consider how often major discoveries happen more or less simultaneously. Calculus was developed independently by Newton and Leibniz. Natural selection was arrived at by both Darwin and Wallace. The telephone patent famously came down to a matter of hours.
+Speaker [f-ca]: Historians call this "multiple discovery", and it's far too common to be coincidence. It suggests that, once the necessary pieces exist — the tools, the data, the questions — a discovery is, in a sense, waiting to be made.
+Speaker [f-ca]: That's not to diminish Darwin. His twenty years of meticulous evidence-gathering is precisely why we remember him and not Wallace. But it reframes genius as the ability to assemble what's in the air, rather than to conjure ideas from nothing.
+Speaker [f-ca]: The flash of insight is real, too — but it rarely comes from nowhere. Insight tends to arrive after long immersion in a problem, frequently during a break, when the mind is no longer straining. The apple fell on a mind that had been thinking about gravity for years.
+Speaker [f-ca]: So why does the myth matter? Because it shapes how people see themselves. If you believe great work requires innate brilliance, then struggling feels like evidence that you lack it — and many people quietly give up.
+Speaker [f-ca]: It also shapes how we fund and reward research. We hand out prizes to individuals for achievements that, more and more, are produced by teams of hundreds.
+Speaker [f-ca]: None of this means everyone is equally talented. Of course not. But the useful lesson from history is less "be a genius" and more "be in the conversation" — read widely, work persistently, and put yourself where the pieces are coming together.
+--
+vocab: lone = одинокий | simultaneously = одновременно | meticulous = скрупулёзный | reframe = переосмыслить | conjure = создать как по волшебству | immersion = погружение | innate = врождённый
+gist: What is the speaker's main argument? | *Breakthroughs usually come from accumulated work and context, not lone flashes | Geniuses don't exist | Newton stole his ideas
+mcq: What is "multiple discovery"? | *Different people making the same discovery at about the same time | One person making many discoveries | Discovering something twice by accident  #4
+mcq: Why do we remember Darwin rather than Wallace, according to the speaker? | *His long and careful gathering of evidence | He published first by years | He was more famous  #5
+mcq: How does the speaker reframe genius? | *The ability to assemble ideas already in the air | Creating ideas from nothing | Pure luck  #5
+mcq: When does insight tend to arrive? | *After long immersion, often during a break | At the start of a project | Only at night  #6
+mcq: Why is the myth harmful? | *People who struggle may conclude they lack talent and give up | It makes people arrogant | It is boring  #7
+tf: The speaker claims everyone is equally talented. | F  #9
+dict: 2, 8
+===
+id: xl04
+level: C2
+area: business
+format: lecture
+title: Lecture: The hidden costs of efficiency
+ru: Лекция: скрытая цена эффективности
+setting: A supply-chain lecturer discusses the trade-off between efficiency and resilience.
+--
+Lecturer [m-uk]: For roughly forty years, the dominant philosophy in business operations could be summed up in one word: lean. Cut inventory, cut slack, cut anything that isn't directly creating value.
+Lecturer [m-uk]: And to be clear, it worked spectacularly well — in normal times. Just-in-time manufacturing freed up enormous amounts of capital that had been sitting in warehouses. Prices fell. Products got better.
+Lecturer [m-uk]: The problem is that efficiency and resilience pull in opposite directions. Spare stock, backup suppliers, a factory running below capacity — from an efficiency standpoint, those are waste. From a resilience standpoint, they're insurance.
+Lecturer [m-uk]: And insurance always looks like a waste of money until the day you need it.
+Lecturer [m-uk]: What recent shocks revealed was how much hidden fragility had accumulated. Companies discovered that their "diverse" supply chain relied, three or four levels down, on a single factory making one critical component. Nobody had mapped it, because nobody had needed to.
+Lecturer [m-uk]: There's a useful analogy with ecology. Monocultures — a single crop across a huge area — are extraordinarily productive, and extraordinarily vulnerable to a single disease. Diverse ecosystems are less productive, but far harder to wipe out.
+Lecturer [m-uk]: So the response we're now seeing is not a rejection of efficiency, but a rebalancing. Firms are mapping supply chains more deeply, holding more stock of critical parts, and accepting higher costs in exchange for options.
+Lecturer [m-uk]: The difficulty is that the costs are certain and immediate, while the benefits are uncertain and may never materialise. A chief executive who spends heavily on resilience and then faces no crisis looks wasteful. One who doesn't, and then faces one, looks negligent.
+Lecturer [m-uk]: That asymmetry, I'd suggest, explains why organisations repeatedly under-invest in resilience — and why memories of the last crisis fade so remarkably quickly once the shelves are full again.
+--
+vocab: lean = бережливый (подход) | slack = резерв, запас | inventory = товарные запасы | resilience = устойчивость | fragility = хрупкость | monoculture = монокультура | negligent = халатный | asymmetry = асимметрия
+gist: What is the lecture's central idea? | *Efficiency and resilience conflict, and firms tend to under-invest in resilience | Lean manufacturing has failed | Companies should stop holding stock
+mcq: What did just-in-time manufacturing achieve? | *It freed capital, lowered prices and improved products | It increased warehouse sizes | It ended global trade  #2
+mcq: How does the lecturer describe spare stock from a resilience standpoint? | *As insurance | As waste | As profit  #3
+mcq: What did recent shocks reveal about supply chains? | *Hidden dependence on single critical suppliers | They were too diverse | They were already well mapped  #5
+mcq: What does the monoculture analogy illustrate? | *High productivity can come with high vulnerability | Farms are inefficient | Ecology is unrelated to business  #6
+mcq: Why do organisations under-invest in resilience? | *Costs are certain now, benefits uncertain later | Shareholders forbid it | It's illegal to hold stock  #9
+dict: 1, 4, 9
+===
+id: xl05
+level: C2
+area: general
+format: lecture
+title: Lecture: Why we misjudge risk
+ru: Лекция: почему мы неверно оцениваем риск
+setting: A psychology lecturer explains systematic errors in how people perceive danger.
+--
+Lecturer [f-us]: Ask people what they're afraid of, and you'll hear plane crashes, shark attacks, terrorism. Ask what actually kills people, and you'll hear heart disease, car accidents, falls at home. The mismatch is enormous, and it's not random.
+Lecturer [f-us]: The first culprit is what psychologists call the availability heuristic. We judge how likely something is by how easily examples come to mind. And vivid, dramatic events are far more memorable — and far more reported — than mundane ones.
+Lecturer [f-us]: A single plane crash dominates the news for a week. The thousands who die in car accidents in the same week are barely mentioned, because there's nothing new to say about them.
+Lecturer [f-us]: The second factor is control. We systematically underestimate risks we feel we control — driving, for instance — and overestimate risks imposed on us. Most drivers, famously, believe themselves to be above average.
+Lecturer [f-us]: Third, dread. Risks that are catastrophic, unfamiliar or invisible — radiation, say — provoke far more fear than familiar risks that kill many more people, one at a time.
+Lecturer [f-us]: There's a striking illustration of the consequences. After a major terrorist attack involving aircraft, many people chose to drive long distances rather than fly. Researchers estimate that the additional road deaths in the following year exceeded the number of people killed on the planes themselves.
+Lecturer [f-us]: Now, I want to resist the conclusion that people are simply irrational. These shortcuts evolved for a reason, and in many environments they serve us perfectly well. Paying attention to the dramatic and the unfamiliar was, for most of human history, a sensible strategy.
+Lecturer [f-us]: The problem is that we now live in a media environment that systematically amplifies the rare and the dramatic. Our intuitions are being fed a deeply distorted sample.
+Lecturer [f-us]: What helps? Presenting risks as natural frequencies — "three in ten thousand" rather than "zero point zero three percent". And comparing a risk with familiar ones, so people have something to anchor it to.
+Lecturer [f-us]: But perhaps the most useful habit is simply asking, whenever something frightens you: compared to what?
+--
+vocab: mismatch = несоответствие | culprit = виновник | availability heuristic = эвристика доступности | mundane = обыденный | dread = ужас, страх | amplify = усиливать | natural frequencies = естественные частоты
+gist: What does the lecture explain? | *The psychological reasons people misjudge risks and how to communicate risk better | Which jobs are the most dangerous | Why flying is more dangerous than driving
+mcq: What is the availability heuristic? | *Judging likelihood by how easily examples come to mind | Avoiding all risks | Trusting experts  #2
+mcq: Why are car accidents rarely reported? | *There's nothing new to say about them | They are secret | They are very rare  #3
+mcq: Which risks do people underestimate? | *Risks they feel they control | Risks imposed on them | Unfamiliar risks  #4
+mcq: What happened after the terrorist attack involving aircraft? | *More people drove, and road deaths rose | Fewer people travelled at all | Flights became cheaper  #6
+mcq: What is the lecturer's view of these mental shortcuts? | *They evolved for good reasons but are now fed distorted information | They are completely irrational | They are always reliable  #7
+mcq: How should risks be presented? | *As natural frequencies, compared with familiar risks | As percentages only | Without numbers  #9
+dict: 5, 8, 10
+===
+id: xl06
+level: C2
+area: business
+format: lecture
+title: Lecture: Trust as an economic asset
+ru: Лекция: доверие как экономический актив
+setting: An economist explains why trust matters for prosperity.
+--
+Lecturer [m-ie]: Imagine two countries with identical resources, identical education and identical laws on paper. In one, people generally trust strangers; in the other, they don't. Which is richer? Almost certainly the first — and the gap can be enormous.
+Lecturer [m-ie]: Economists have increasingly recognised trust as a kind of invisible infrastructure. Survey measures of trust correlate strongly with income across countries — although, as always, the direction of causation is fiercely debated.
+Lecturer [m-ie]: The mechanism is fairly intuitive. Trust reduces what we call transaction costs. If I can't trust you, every deal requires lawyers, guarantees, inspections and enforcement. Where trust is high, a handshake or an email does the same job at a fraction of the cost.
+Lecturer [m-ie]: Low trust also shrinks the circle of people you'll do business with. In low-trust societies, firms tend to remain family businesses, because family members are the only people the owner can rely on. And family businesses, for obvious reasons, struggle to grow beyond a certain size.
+Lecturer [m-ie]: There's a well-known experiment that illustrates this. Researchers left wallets containing money in cities around the world and counted how many were returned. The variation between countries was striking — and it lined up rather neatly with other measures of institutional quality.
+Lecturer [m-ie]: Interestingly, wallets with more money were more likely to be returned, not less. People, it seems, dislike seeing themselves as someone who keeps a large sum.
+Lecturer [m-ie]: The difficult part is that trust is slow to build and quick to destroy. A single high-profile scandal can undo years of reputation, and once people expect others to cheat, they protect themselves — which makes cheating more rational for everyone else.
+Lecturer [m-ie]: That's the trap: low trust can be self-reinforcing. Breaking out of it usually requires institutions that reliably punish dishonesty — courts that work, contracts that are enforced — so that trusting becomes a reasonable bet rather than a naïve one.
+Lecturer [m-ie]: For businesses, the lesson is similar on a smaller scale. Every promise kept is an investment; every promise broken is a withdrawal. And the account, unfortunately, is not symmetrical.
+--
+vocab: infrastructure = инфраструктура | causation = причинность | transaction costs = транзакционные издержки | enforcement = принуждение к исполнению | institutional quality = качество институтов | self-reinforcing = самоусиливающийся | withdrawal = снятие (со счёта)
+gist: What is the main argument of the lecture? | *Trust lowers costs and enables growth, but is slow to build and easy to lose | Rich countries are always honest | Family businesses are the most efficient
+mcq: What does the lecturer say about causation between trust and income? | *It is fiercely debated | Trust definitely causes wealth | Wealth definitely causes trust  #2
+mcq: How does trust reduce costs? | *Deals need fewer lawyers, guarantees and inspections | Taxes are lower | Workers are paid less  #3
+mcq: Why do firms in low-trust societies stay small? | *Owners only rely on family members | Laws forbid growth | There are no customers  #4
+mcq: What was surprising in the wallet experiment? | *Wallets with more money were returned more often | No wallets were returned | Only empty wallets were returned  #6
+mcq: How can a society escape the low-trust trap? | *Institutions that reliably punish dishonesty | Teaching children manners | Reducing taxes  #8
+tf: According to the lecturer, broken promises and kept promises have equal effects. | F  #9
+dict: 2, 6, 9

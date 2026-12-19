@@ -70,7 +70,7 @@ function Home({ data }) {
         <img src={IMG.hero} alt="" fetchpriority="high" />
         <div className="brand"><Mark />Earshot</div>
         <h1>Понимать английский с первого раза</h1>
-        <p>Аудирование A2 → B2: от коротких фраз до совещаний и лекций. Прогноз, разбор по фразам, интервальные повторы.</p>
+        <p>Аудирование A2 → C2: от коротких фраз до новостей, дебатов и лекций. Прогноз, разбор по фразам, интервальные повторы.</p>
         <div className="stats"><span><b>{Object.keys(st.eps).length}</b> из {data.eps.length} эпизодов</span><span><b>{s}</b> {s === 1 ? "день" : s >= 2 && s <= 4 ? "дня" : "дней"} подряд</span><span><b>{Math.round(st.secs / 60)}</b> мин слушания</span></div>
         {nextEp && <button className="cta" onClick={() => go("ep/" + nextEp.id)}><span>{Object.keys(st.eps).length ? "Продолжить" : "Начать"}</span><b>{nextEp.title}</b><i>{nextEp.level} · {FORMAT_RU[nextEp.format]}</i></button>}
       </header>
@@ -121,7 +121,7 @@ function Today({ data, st, nextEp }) {
 
 function Progress({ data }) {
   const st = useStore();
-  const byLevel = ["A2", "B1", "B2"].map((l) => {
+  const byLevel = ["A2", "B1", "B2", "C1", "C2"].map((l) => {
     const eps = data.eps.filter((e) => e.level === l), done = eps.filter((e) => st.eps[e.id]);
     const avg = done.length ? Math.round(done.reduce((a, e) => a + st.eps[e.id].best, 0) / done.length) : null;
     return { l, n: eps.length, d: done.length, avg };

@@ -1,0 +1,288 @@
+id: d13
+level: B1
+area: business
+format: dialogue
+title: A new colleague's first question
+ru: Первый вопрос нового коллеги
+setting: A new team member asks a colleague how things work in the office.
+--
+Tom [m-uk]: Sorry to bother you, Priya. Have you got a minute?
+Priya [f-in]: Sure, Tom. How's your first week going?
+Tom [m-uk]: Pretty well, thanks, but I'm a bit confused about the expenses system.
+Priya [f-in]: Oh, everyone is at the beginning. What do you need to claim?
+Tom [m-uk]: I took a taxi to the client's office on Tuesday. It was about thirty pounds.
+Priya [f-in]: Right. You need to take a photo of the receipt and upload it in the app.
+Tom [m-uk]: Which app? I've got about six new apps on my laptop.
+Priya [f-in]: The green one, called Spendly. Then choose "travel" as the category.
+Tom [m-uk]: And who approves it?
+Priya [f-in]: Your manager. Usually it takes two or three days, and the money comes with your salary.
+Tom [m-uk]: What if I've lost the receipt?
+Priya [f-in]: Then you have to fill in a form explaining why. Honestly, it's easier to keep the receipt.
+--
+vocab: expenses = служебные расходы | claim = требовать возмещения | receipt = чек | approve = одобрить | fill in a form = заполнить форму
+gist: What does Tom need help with? | *Claiming money back for a work taxi | Booking a taxi for a client | Installing a new laptop
+gap: The taxi cost about [[thirty|30]] pounds.  #5
+mcq: How should Tom send the receipt? | *Upload a photo of it in an app | Email it to his manager | Give it to Priya  #6
+mcq: When does the money usually arrive? | *With his salary | The next day | After a month  #10
+tf: Without a receipt, Tom cannot claim the money at all. | F  #12
+dict: 6, 10
+===
+id: d14
+level: B1
+area: general
+format: dialogue
+title: Choosing a gym membership
+ru: Выбор абонемента в спортзал
+setting: A man asks about memberships at a gym reception.
+--
+Receptionist [f-au]: Hi there, welcome to FitZone. Are you interested in joining?
+Customer [m-ca]: Yes, I'd like to know about the different memberships.
+Receptionist [f-au]: We have three. The basic one is twenty-five dollars a month and gives you the gym only.
+Customer [m-ca]: And the others?
+Receptionist [f-au]: The standard is forty dollars and includes all group classes, like yoga and spinning. The premium is sixty, and you also get the pool and the sauna.
+Customer [m-ca]: I mainly want to swim, actually.
+Receptionist [f-au]: Then you'd need the premium, I'm afraid. But there's an offer this month — your first month is half price.
+Customer [m-ca]: That's nice. Is there a minimum contract?
+Receptionist [f-au]: Six months for all memberships. After that, you can cancel with thirty days' notice.
+Customer [m-ca]: And what are the opening hours?
+Receptionist [f-au]: Six in the morning to ten at night on weekdays, and eight till eight at weekends. The pool closes an hour earlier.
+Customer [m-ca]: Great. Can I have a look around before I decide?
+Receptionist [f-au]: Of course. I'll show you the pool first.
+--
+vocab: membership = членство, абонемент | include = включать | half price = за полцены | minimum contract = минимальный срок договора | notice = уведомление
+gist: What does the customer decide to do at the end? | *Look around the gym first | Sign up for the basic membership | Come back next month
+mcq: Which membership includes the pool? | *Premium | Standard | Basic  #5
+gap: The first month costs [[half price|half|50%]] this month.  #7
+mcq: How long is the minimum contract? | *Six months | Three months | One year  #9
+tf: The pool is open until ten at night on weekdays. | F  #11
+dict: 3, 9
+===
+id: d15
+level: B1
+area: business
+format: dialogue
+title: Planning a team lunch
+ru: Планируем обед с командой
+setting: Two colleagues organise a lunch to celebrate the end of a project.
+--
+Grace [f-us]: So, the project's finished. We should take the team out to celebrate.
+Daniel [m-za]: Good idea. How many people would that be?
+Grace [f-us]: Twelve, including us. Maybe fourteen if the designers from Berlin are still here.
+Daniel [m-za]: They fly home on Thursday, so if we go on Wednesday, they can come.
+Grace [f-us]: Wednesday works for me. What about the restaurant?
+Daniel [m-za]: There's a new Lebanese place near the station. I've heard it's very good.
+Grace [f-us]: Hmm, Mark doesn't eat meat, and Sophie is allergic to nuts.
+Daniel [m-za]: Lebanese food is great for vegetarians. And I'll ask them about the nuts when I book.
+Grace [f-us]: What's our budget? Did finance say anything?
+Daniel [m-za]: We can spend up to thirty-five pounds per person, drinks included.
+Grace [f-us]: That should be enough for lunch. Can you book a table for one o'clock?
+Daniel [m-za]: Sure. I'll send everyone a calendar invitation this afternoon.
+--
+vocab: celebrate = отпраздновать | including = включая | allergic to = с аллергией на | budget = бюджет | per person = на человека
+gist: Why are they organising the lunch? | *To celebrate the end of a project | To welcome a new colleague | To meet a client from Berlin
+mcq: Why is Wednesday better than Friday? | *The designers leave on Thursday | The restaurant is closed on Friday | Grace is away on Friday  #4
+mcq: What is the problem with Sophie? | *She is allergic to nuts | She doesn't eat meat | She can't come  #7
+gap: The budget is up to [[thirty-five|35|thirty five]] pounds per person.  #10
+tf: Daniel will send the invitations tomorrow. | F  #12
+dict: 4, 10
+===
+id: d16
+level: B1
+area: general
+format: dialogue
+title: A lost suitcase
+ru: Потерянный чемодан
+setting: A passenger reports a missing suitcase at the airport baggage desk.
+--
+Agent [m-sg]: Good evening. How can I help?
+Passenger [f-uk]: My suitcase didn't arrive. I was on the flight from Madrid.
+Agent [m-sg]: I'm sorry about that. Can I see your boarding pass and the baggage tag?
+Passenger [f-uk]: Here you are. The tag was stuck on the back of my ticket.
+Agent [m-sg]: Thank you. Let me check. It looks like your bag is still in Madrid. It missed the connection.
+Passenger [f-uk]: Oh no. When will I get it?
+Agent [m-sg]: It should arrive on tomorrow's first flight, at around nine in the morning. We can deliver it to your hotel.
+Passenger [f-uk]: That would be great. I'm staying at the Harbour Hotel until Sunday.
+Agent [m-sg]: Could you describe the bag, please?
+Passenger [f-uk]: It's a large dark blue suitcase with a red ribbon on the handle.
+Agent [m-sg]: Perfect. If you need to buy toiletries tonight, keep the receipts. We'll pay back up to fifty euros.
+Passenger [f-uk]: Thank you. At least I've got my laptop with me.
+--
+vocab: baggage tag = багажная бирка | connection = стыковочный рейс | deliver = доставить | handle = ручка | toiletries = туалетные принадлежности
+gist: What will happen to the suitcase? | *It will be delivered to her hotel tomorrow | She must collect it in Madrid | It has been lost forever
+mcq: Why is the bag still in Madrid? | *It missed the connection | It was too heavy | It had the wrong tag  #5
+gap: The bag should arrive at around [[nine|9]] in the morning.  #7
+mcq: What does the bag look like? | *Dark blue with a red ribbon | Red with a blue handle | Black with a red tag  #10
+tf: The airline will pay for toiletries up to fifty euros. | T  #11
+dict: 5, 10
+===
+id: d17
+level: B1
+area: business
+format: dialogue
+title: A printer order gone wrong
+ru: Ошибка в заказе печати
+setting: An office manager calls a printing company about a wrong order.
+--
+Office manager [f-ca]: Hello, this is Laura from Brightside Marketing. I'm calling about order 4471.
+Printer [m-uk]: Hi Laura. That was the business cards, wasn't it?
+Office manager [f-ca]: Yes. They arrived this morning, but there's a problem. The phone number on them is wrong.
+Printer [m-uk]: Oh dear. Let me look at the file you sent us.
+Office manager [f-ca]: It should end in four-two, but on the cards it ends in two-four.
+Printer [m-uk]: I see the file here. You're right — it says four-two. So the mistake was ours.
+Office manager [f-ca]: We need them for a conference next Tuesday. Can you print them again in time?
+Printer [m-uk]: Yes, I'll put them at the top of the list. You'll have them by Friday at the latest.
+Office manager [f-ca]: Thank you. And what about the cost?
+Printer [m-uk]: There's no charge, of course. And you can keep the wrong ones or recycle them.
+Office manager [f-ca]: Great. Could you send me a proof by email before you print, just to be safe?
+Printer [m-uk]: Certainly. I'll send it within the hour.
+--
+vocab: business card = визитка | file = файл (макет) | in time = вовремя | at the latest = самое позднее | proof = пробный оттиск, макет на проверку
+gist: What is the result of the call? | *The cards will be reprinted for free | Laura will pay for new cards | The conference is cancelled
+mcq: What was wrong with the cards? | *Two numbers were the wrong way round | The name was spelled wrong | The colour was wrong  #5
+mcq: Whose mistake was it? | *The printing company's | Laura's | The designer's  #6
+gap: The new cards will arrive by [[Friday]] at the latest.  #8
+tf: Laura wants to check a proof before printing. | T  #11
+dict: 7, 8
+===
+id: d18
+level: B1
+area: general
+format: dialogue
+title: Neighbours and a noisy party
+ru: Соседи и шумная вечеринка
+setting: A woman knocks on her neighbour's door about noise.
+--
+Hannah [f-uk]: Hi, sorry, I'm Hannah from the flat upstairs.
+Neighbour [m-au]: Oh, hi. Is everything OK?
+Hannah [f-uk]: I'm sorry to complain, but the music is really loud, and it's nearly midnight.
+Neighbour [m-au]: Ah, I'm so sorry. It's my sister's birthday. I didn't realise you could hear it so clearly.
+Hannah [f-uk]: It's fine on a Saturday, but I have to get up at five tomorrow. I'm working an early shift at the hospital.
+Neighbour [m-au]: Of course. I'll turn it down right now.
+Hannah [f-uk]: Thanks. Maybe you could move the speaker away from the ceiling? The sound goes straight through.
+Neighbour [m-au]: Good idea. And we'll finish by one o'clock at the latest, I promise.
+Hannah [f-uk]: That's really kind. Have a nice party.
+Neighbour [m-au]: Thanks. And next time we have a party, I'll let you know in advance. You're welcome to join us.
+--
+vocab: complain = жаловаться | realise = осознавать | early shift = ранняя смена | turn down = сделать тише | in advance = заранее
+gist: How does the neighbour react? | *He apologises and agrees to be quieter | He refuses to turn the music down | He invites her to the party now
+mcq: Why is there a party? | *It's his sister's birthday | He's moving out | It's New Year  #4
+gap: Hannah has to get up at [[five|5]] tomorrow.  #5
+mcq: What does Hannah suggest? | *Moving the speaker away from the ceiling | Closing the windows | Going to a bar  #7
+tf: The party will end at midnight. | F  #8
+dict: 5, 10
+===
+id: d19
+level: B1
+area: business
+format: dialogue
+title: Asking for feedback on a presentation
+ru: Просим обратную связь по презентации
+setting: An employee asks her manager for comments after a presentation.
+--
+Mei [f-sg]: Did you have time to watch my presentation this morning?
+Manager [m-us]: I did. Overall, I thought it went really well.
+Mei [f-sg]: Thanks. Is there anything I could improve?
+Manager [m-us]: Well, the content was strong. The customer survey results were very clear.
+Mei [f-sg]: But?
+Manager [m-us]: But it was a little long. You had twenty minutes, and you spoke for almost thirty.
+Mei [f-sg]: Yes, I noticed people looking at the clock at the end.
+Manager [m-us]: Next time, I'd cut some of the slides with lots of numbers. Put them in an appendix instead.
+Mei [f-sg]: That makes sense. Anything else?
+Manager [m-us]: Try to look at the audience more. You read from your notes quite a lot.
+Mei [f-sg]: I was nervous. I'll practise more next time.
+Manager [m-us]: You'll be fine. And the questions at the end — you answered them brilliantly.
+--
+vocab: overall = в целом | improve = улучшить | survey = опрос | appendix = приложение | audience = аудитория
+gist: What is the manager's general opinion? | *Good, but it could be shorter | Very poor | Perfect, nothing to change
+gap: Mei had [[twenty|20]] minutes for the presentation.  #6
+mcq: What should Mei do with the number-heavy slides? | *Put them in an appendix | Delete the data completely | Make them bigger  #8
+mcq: What else should she do? | *Look at the audience more | Speak more slowly | Use more pictures  #10
+tf: The manager liked how she answered questions. | T  #12
+dict: 6, 8
+===
+id: d20
+level: B1
+area: general
+format: dialogue
+title: At the pharmacy
+ru: В аптеке
+setting: A customer asks a pharmacist for something for a cough.
+--
+Pharmacist [f-za]: Good afternoon. What can I do for you?
+Customer [m-in]: Hi. I've had a bad cough for about four days. Can you recommend something?
+Pharmacist [f-za]: Is it a dry cough, or are you coughing up anything?
+Customer [m-in]: It's dry, mostly. It's worse at night.
+Pharmacist [f-za]: Do you have a temperature?
+Customer [m-in]: No, I don't think so. Just a sore throat.
+Pharmacist [f-za]: Are you taking any other medicine at the moment?
+Customer [m-in]: Only something for my blood pressure.
+Pharmacist [f-za]: OK, then I'd recommend this syrup. It's fine with blood pressure tablets. Take ten millilitres three times a day.
+Customer [m-in]: Will it make me sleepy? I have to drive.
+Pharmacist [f-za]: No, this one won't. But if the cough lasts longer than two weeks, please see your doctor.
+Customer [m-in]: I will. Thanks for your help.
+--
+vocab: cough = кашель | recommend = посоветовать | temperature = температура | sore throat = боль в горле | syrup = сироп | blood pressure = давление
+gist: What does the pharmacist give him? | *A cough syrup that won't make him sleepy | Antibiotics | Something for his blood pressure
+mcq: When is the cough worse? | *At night | In the morning | After eating  #4
+mcq: What other medicine does he take? | *Something for blood pressure | Painkillers | Nothing  #8
+gap: He should take [[ten|10]] millilitres three times a day.  #9
+tf: He should see a doctor if the cough lasts more than a week. | F  #11
+dict: 2, 11
+===
+id: d21
+level: B1
+area: business
+format: dialogue
+title: Working from home on Fridays
+ru: Удалёнка по пятницам
+setting: An employee asks his manager if he can work from home one day a week.
+--
+Lucas [m-us]: Have you got a moment to talk about something?
+Manager [f-uk]: Of course, Lucas. Sit down.
+Lucas [m-us]: I wanted to ask if I could work from home on Fridays.
+Manager [f-uk]: OK. Can I ask why?
+Lucas [m-us]: Since we moved, my journey takes an hour and a half each way. On Fridays I could use that time to work.
+Manager [f-uk]: I understand. Fridays are usually quiet, but we have the weekly sales meeting at ten.
+Lucas [m-us]: I could join that online. Most of the team in Leeds join online anyway.
+Manager [f-uk]: True. Let's try it for one month, and then we'll see how it goes.
+Lucas [m-us]: That sounds fair.
+Manager [f-uk]: But I'd like you to be available on the phone from nine to five, and if a client needs a visit, you come in.
+Lucas [m-us]: No problem at all. Thank you.
+Manager [f-uk]: I'll tell HR. You can start next Friday.
+--
+vocab: journey = дорога (до работы) | each way = в одну сторону | available = на связи, доступен | trial = пробный период | fair = справедливо
+gist: What does the manager decide? | *Lucas can try working from home on Fridays for a month | Lucas must move closer to the office | Lucas can work from home every day
+mcq: Why does Lucas want to work from home? | *His journey to work is very long | He has young children | The office is too noisy  #5
+mcq: What happens on Fridays at ten? | *The weekly sales meeting | A client visit | Training  #6
+gap: He must be available on the phone from nine to [[five|5]].  #10
+tf: Lucas can start working from home tomorrow. | F  #12
+dict: 5, 8
+===
+id: d22
+level: B1
+area: general
+format: dialogue
+title: Booking a weekend trip
+ru: Бронируем поездку на выходные
+setting: A couple plans a short trip and compares two options.
+--
+Anna [f-ca]: So, where shall we go for the long weekend? The coast or the mountains?
+Ben [m-ie]: I'd love to go hiking, but the weather forecast for the mountains isn't great. Rain on Saturday and Sunday.
+Anna [f-ca]: And the coast?
+Ben [m-ie]: Sunny, about twenty-two degrees. Perfect for walking on the beach.
+Anna [f-ca]: How long does it take to get there?
+Ben [m-ie]: About three hours by train. The mountains are closer, two hours by car.
+Anna [f-ca]: I don't mind a longer journey if the weather's good. What about hotels?
+Ben [m-ie]: There's a small guesthouse by the harbour. A hundred and twenty a night, breakfast included.
+Anna [f-ca]: That's a bit expensive. Is there anything cheaper?
+Ben [m-ie]: An apartment ten minutes from the beach for ninety, but no breakfast.
+Anna [f-ca]: Let's take the apartment. We can buy breakfast at a café and spend the money on a nice dinner.
+Ben [m-ie]: Deal. I'll book the train tickets tonight before they get more expensive.
+--
+vocab: forecast = прогноз | coast = побережье | guesthouse = гостевой дом | harbour = гавань | deal = договорились
+gist: Where are they going and where will they stay? | *The coast, in an apartment | The mountains, in a guesthouse | The coast, in a guesthouse
+mcq: What is the weather forecast for the mountains? | *Rain | Snow | Sunny and hot  #2
+gap: It takes about [[three|3]] hours by train to the coast.  #6
+mcq: Why don't they choose the guesthouse? | *It's too expensive | It's too far from the beach | It has no breakfast  #9
+tf: The apartment includes breakfast. | F  #10
+dict: 2, 11

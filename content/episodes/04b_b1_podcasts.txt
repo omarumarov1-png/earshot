@@ -1,0 +1,253 @@
+id: p01
+level: B1
+area: general
+format: podcast
+title: Podcast: Learning a language at 60
+ru: Подкаст: учить язык в 60 лет
+setting: A radio host interviews a retired teacher who started learning Spanish.
+--
+Host [f-uk]: My guest today is Robert, who started learning Spanish at the age of sixty-one. Welcome, Robert.
+Robert [m-uk]: Thank you. It's nice to be here.
+Host [f-uk]: So why Spanish, and why then?
+Robert [m-uk]: My daughter married a man from Valencia, and when my first grandson was born, I realised I couldn't talk to half of my family.
+Host [f-uk]: That's a strong reason. How did you start?
+Robert [m-uk]: With an app, like everyone. Ten minutes a day on the bus. But after three months I could read a menu and that was all.
+Host [f-uk]: So what changed?
+Robert [m-uk]: I joined a conversation group at the library. Every Thursday evening, eight of us, all different ages. That's when I started speaking.
+Host [f-uk]: Many older learners say their memory is the problem. Was that true for you?
+Robert [m-uk]: Partly. I forget new words quickly. But I have something young people don't have — time and patience. I write every new word on a card and review the cards every morning with my coffee.
+Host [f-uk]: And how is your Spanish now, after three years?
+Robert [m-uk]: Last summer I spent two weeks in Valencia, and I didn't need my daughter to translate once. My grandson laughs at my accent, but he understands me.
+Host [f-uk]: What would you say to someone who thinks they're too old?
+Robert [m-uk]: Start small, find people to talk to, and don't worry about mistakes. Nobody is checking your grammar at the dinner table.
+--
+vocab: retired = на пенсии | realise = понять, осознать | conversation group = разговорный клуб | patience = терпение | review = повторять | translate = переводить
+gist: What is the main message of the interview? | *It is possible to learn a language later in life | Apps are the best way to learn | Older people cannot remember new words
+gap: Robert started learning Spanish at the age of [[sixty-one|61|sixty one]].  #1
+mcq: Why did he start learning? | *To talk to his daughter's new family | For a job in Spain | Because he moved to Valencia  #4
+mcq: What happened after three months with an app? | *He could only read a menu | He could have simple conversations | He stopped learning  #6
+mcq: When does the conversation group meet? | *Thursday evenings | Saturday mornings | Every day  #8
+tf: Robert reviews his word cards in the evening. | F  #10
+tf: In Valencia, his daughter didn't have to translate for him. | T  #12
+dict: 6, 8, 14
+===
+id: p02
+level: B1
+area: business
+format: podcast
+title: Podcast: Starting a food truck
+ru: Подкаст: как открыть фудтрак
+setting: A small-business podcast talks to the owner of a food truck.
+--
+Host [m-us]: Welcome back to Small Business Stories. Today I'm talking to Kemi, who runs a West African food truck. Kemi, how did it all begin?
+Kemi [f-za]: I worked in an office for eight years, and every weekend I cooked for friends. They kept saying, "You should sell this." So one day I did.
+Host [m-us]: Why a truck and not a restaurant?
+Kemi [f-za]: Money, mainly. A restaurant needs a big loan, a long lease, staff. A second-hand truck cost me eighteen thousand dollars, and I can move it to where the customers are.
+Host [m-us]: Where are the customers?
+Kemi [f-za]: At lunchtime, near office buildings. In the evenings and at weekends, at markets and festivals. Festivals are the best — I can sell four hundred meals in one day.
+Host [m-us]: What was harder than you expected?
+Kemi [f-za]: The paperwork. You need a licence from the city, a food hygiene certificate, insurance, and permission for every location. It took me four months before I sold a single meal.
+Host [m-us]: And the weather, I imagine.
+Kemi [f-za]: Oh, the weather is everything. On a rainy Tuesday I might sell thirty meals. So I check the forecast every night and plan how much food to prepare.
+Host [m-us]: How do people find you?
+Kemi [f-za]: Social media. Every morning I post a photo of the day's special and the location. About half of my customers come because they saw that post.
+Host [m-us]: Any plans for the future?
+Kemi [f-za]: A second truck next spring, and maybe, one day, that restaurant.
+--
+vocab: run = управлять (бизнесом) | loan = кредит | lease = аренда | second-hand = подержанный | licence = лицензия | hygiene certificate = санитарный сертификат
+gist: What is the interview mainly about? | *How Kemi built her food truck business | How to open a restaurant | The best West African recipes
+mcq: Why did Kemi choose a truck? | *It was cheaper and she can move it | She couldn't find a building | Her friends had a truck  #4
+gap: The truck cost [[eighteen thousand|18,000|18000]] dollars.  #4
+mcq: Where does she sell the most meals? | *At festivals | Near offices | At markets  #6
+mcq: What was harder than she expected? | *Getting all the documents | Cooking for many people | Finding staff  #8
+tf: About half of her customers find her through social media. | T  #12
+tf: She plans to open a restaurant next spring. | F  #14
+dict: 4, 8, 12
+===
+id: p03
+level: B1
+area: general
+format: podcast
+title: Podcast: Why we should walk more
+ru: Подкаст: почему стоит больше ходить
+setting: A health podcast host talks to a doctor about walking.
+--
+Host [f-au]: Today on Healthy Habits, we're talking about walking with Dr Sam Patel. Sam, is walking really enough exercise?
+Doctor [m-in]: For most people, yes. You don't need a gym. A brisk walk of thirty minutes a day reduces the risk of heart disease by around a third.
+Host [f-au]: What does "brisk" mean exactly?
+Doctor [m-in]: Fast enough that you can talk, but not sing. If you can sing comfortably, you're walking too slowly.
+Host [f-au]: I like that test. What about the famous ten thousand steps?
+Doctor [m-in]: Interestingly, that number came from an advertisement for a step counter in Japan in the sixties. Recent studies show that the benefits start much earlier — at about seven thousand steps.
+Host [f-au]: That's good news for busy people.
+Doctor [m-in]: Exactly. And it doesn't have to be all at once. Three ten-minute walks are almost as good as one walk of thirty minutes.
+Host [f-au]: Are there benefits for the mind too?
+Doctor [m-in]: Definitely. Walking outside, especially in green areas, improves mood and helps people sleep. Some of my patients say their best ideas come on a walk.
+Host [f-au]: Any practical tips?
+Doctor [m-in]: Get off the bus one stop early, take the stairs, and have walking meetings. If you need to talk to a colleague, go for a walk together instead of sitting in a meeting room.
+--
+vocab: brisk = быстрый, энергичный | reduce = снижать | risk = риск | advertisement = реклама | benefit = польза | mood = настроение
+gist: What is the doctor's main point? | *Regular walking is enough exercise for most people | Everyone needs ten thousand steps | Walking is only good for the mind
+gap: A brisk walk of [[thirty|30]] minutes a day reduces the risk of heart disease.  #2
+mcq: How can you test if you are walking fast enough? | *You can talk but not sing | You can't talk at all | You start to sweat  #4
+mcq: Where did the ten thousand steps idea come from? | *An advertisement in Japan | A university study | A doctor in India  #6
+gap: The benefits start at about [[seven thousand|7,000|7000]] steps.  #6
+tf: Three short walks are much worse than one long walk. | F  #8
+mcq: What is a "walking meeting"? | *Talking with a colleague while walking | A meeting about health | A meeting outside the office building  #12
+dict: 4, 8, 10
+===
+id: p04
+level: B1
+area: business
+format: podcast
+title: Interview: A day in the life of a pilot
+ru: Интервью: один день из жизни пилота
+setting: A careers podcast interviews an airline pilot.
+--
+Host [m-uk]: This week on Career Talk, I'm with Claire, a captain with a European airline. Claire, what does a typical day look like?
+Claire [f-ca]: There's no typical day, honestly, but let's take yesterday. I woke up at four, because my first flight was at six forty.
+Host [m-uk]: Four o'clock! When do you arrive at the airport?
+Claire [f-ca]: An hour before departure. The first thing is a briefing with my co-pilot. We check the weather, the fuel, the passenger numbers and any technical issues.
+Host [m-uk]: Who decides how much fuel to take?
+Claire [f-ca]: The captain has the final decision. The computer suggests a number, but if there are storms on the route, I might add extra.
+Host [m-uk]: How many flights did you do yesterday?
+Claire [f-ca]: Four short ones — Paris, back home, then Milan and back. That's a normal day for short routes.
+Host [m-uk]: Is there a limit on working hours?
+Claire [f-ca]: Very strict ones. Usually no more than thirteen hours on duty a day, and we must have at least twelve hours of rest before the next shift.
+Host [m-uk]: What's the hardest part of the job?
+Claire [f-ca]: Missing family events. I've missed three Christmases in ten years. But I get days off in the middle of the week, which is nice for shopping.
+Host [m-uk]: And the best part?
+Claire [f-ca]: Sunrise above the clouds. After fifteen years, it still makes me smile every time.
+--
+vocab: captain = командир экипажа | departure = вылет | briefing = инструктаж, предполётное совещание | fuel = топливо | on duty = на дежурстве, на смене | rest = отдых
+gist: What is the interview about? | *A pilot's working day and job | How to become a pilot | Problems with airlines
+gap: Her first flight yesterday was at six [[forty|40]].  #2
+mcq: What do the pilots check in the briefing? | *Weather, fuel, passengers and technical issues | Only the weather | The menu for passengers  #4
+mcq: Who makes the final decision about fuel? | *The captain | The computer | The co-pilot  #6
+mcq: How many flights did she do yesterday? | *Four | Two | Six  #8
+gap: Pilots need at least [[twelve|12]] hours of rest before the next shift.  #10
+tf: She has never missed Christmas with her family. | F  #12
+dict: 4, 10, 14
+===
+id: p05
+level: B1
+area: general
+format: podcast
+title: Podcast: The secret life of supermarkets
+ru: Подкаст: тайная жизнь супермаркетов
+setting: Two podcast hosts discuss how supermarkets make people spend more.
+--
+Ella [f-us]: Welcome to Everyday Science. Today, Jack and I are talking about supermarkets and how they influence what we buy.
+Jack [m-au]: Let's start at the entrance. Ella, what's the first thing you see in most supermarkets?
+Ella [f-us]: Fruit and vegetables. Flowers sometimes.
+Jack [m-au]: Exactly. Bright colours and fresh smells put you in a good mood, and people in a good mood spend more.
+Ella [f-us]: And then you have to walk all the way to the back for the milk and bread.
+Jack [m-au]: That's on purpose. Everybody needs basics, so the shop puts them far from the door. You pass hundreds of other products on the way.
+Ella [f-us]: I always notice that the expensive brands are at eye level.
+Jack [m-au]: Yes, "eye level is buy level", as they say. The cheaper products are usually on the bottom shelf. And products for children are lower down, at a child's eye level.
+Ella [f-us]: What about music?
+Jack [m-au]: One study found that with slow music, shoppers walked more slowly and spent about thirty-eight percent more.
+Ella [f-us]: That's a lot! So how can listeners protect themselves?
+Jack [m-au]: Write a list and stick to it, don't shop when you're hungry, and look at the top and bottom shelves, not just the middle.
+Ella [f-us]: Simple, but useful. Thanks, Jack.
+--
+vocab: influence = влиять | entrance = вход | on purpose = нарочно | basics = товары первой необходимости | brand = марка, бренд | shelf = полка
+gist: What is the main topic? | *How supermarkets encourage people to spend more | How to cook cheap food | The history of supermarkets
+mcq: Why are fruit and flowers near the entrance? | *They put people in a good mood | They are the most expensive products | They need cold air  #4
+mcq: Why are milk and bread at the back? | *So people walk past many other products | Because they need fridges | Because they're cheap  #6
+tf: Expensive brands are usually on the bottom shelf. | F  #8
+gap: With slow music, shoppers spent about [[thirty-eight|38|thirty eight]] percent more.  #10
+mcq: What is NOT one of Jack's tips? | *Shop with children | Write a list | Don't shop when hungry  #12
+dict: 6, 8, 12
+===
+id: p06
+level: B1
+area: business
+format: podcast
+title: Podcast: How to ask for a pay rise
+ru: Подкаст: как попросить повышение зарплаты
+setting: A careers coach gives advice on a workplace podcast.
+--
+Host [f-sg]: Joining me today is career coach Marcus Bell. Marcus, many listeners asked about this — how do you ask for a pay rise?
+Marcus [m-us]: First, timing. Don't ask on a Monday morning or the day the company announces bad results. The best time is after a success, or a few weeks before the annual review.
+Host [f-sg]: Why before the review and not during it?
+Marcus [m-us]: Because by the review, the budget is often already decided. You want to be in the plan.
+Host [f-sg]: What should people prepare?
+Marcus [m-us]: Facts. Make a list of what you've achieved this year, with numbers if possible. "I brought in three new clients" is much stronger than "I worked very hard".
+Host [f-sg]: And how do you know how much to ask for?
+Marcus [m-us]: Research. Look at job adverts and salary websites for similar roles in your city. Then ask for a specific figure, slightly above what you expect.
+Host [f-sg]: What if the manager says no?
+Marcus [m-us]: Don't argue and don't threaten to leave unless you mean it. Ask, "What would I need to do to get there?" and agree on a time to talk again — say, in six months.
+Host [f-sg]: And if money really isn't possible?
+Marcus [m-us]: Think about other things — extra holiday, training, flexible hours, a better job title. Sometimes those are easier to give.
+--
+vocab: pay rise = повышение зарплаты | annual review = ежегодная аттестация | achieve = достигнуть | figure = сумма, цифра | threaten = угрожать | flexible hours = гибкий график
+gist: What does the coach explain? | *How to prepare for and ask for a pay rise | How to find a new job | How managers decide budgets
+mcq: When is the best time to ask? | *After a success or before the annual review | On Monday morning | During the annual review  #2
+mcq: Why is "I brought in three new clients" better? | *It is a specific fact with numbers | It is more polite | It is shorter  #6
+mcq: How should you decide how much to ask for? | *Research salaries for similar jobs | Ask colleagues their salary | Ask for double  #8
+tf: If the manager says no, you should say you will leave. | F  #10
+mcq: What else can you ask for if money isn't possible? | *Extra holiday or training | A company car only | Nothing  #12
+dict: 2, 6, 8
+===
+id: p07
+level: B1
+area: general
+format: podcast
+title: Podcast: Living without a car
+ru: Подкаст: жизнь без машины
+setting: A listener explains why her family sold their car.
+--
+Host [m-ca]: On today's show, listener stories. Our guest is Ingrid, who sold her family's car two years ago. Ingrid, what made you decide?
+Ingrid [f-uk]: Honestly, it started with money. We added up everything — insurance, petrol, parking, repairs — and the car cost us about four thousand pounds a year.
+Host [m-ca]: That's a lot. And how often were you using it?
+Ingrid [f-uk]: That was the shock. When we checked, it was parked about ninety-five percent of the time. Mostly for the supermarket and visiting my parents.
+Host [m-ca]: So how do you manage those things now?
+Ingrid [f-uk]: We order the big shopping online once a week and it's delivered. For my parents, we take the train, and they pick us up at the station.
+Host [m-ca]: And with two children?
+Ingrid [f-uk]: The kids cycle to school now. They're nine and twelve. At first I was worried, but there's a good cycle path, and they love the independence.
+Host [m-ca]: Are there times when you really miss the car?
+Ingrid [f-uk]: Holidays and IKEA. For those, we use a car-sharing club. You book a car on your phone, and it costs about eight pounds an hour.
+Host [m-ca]: Would you ever buy a car again?
+Ingrid [f-uk]: Maybe if we moved to the countryside. But in the city, no. We're fitter, we save money, and I don't miss looking for parking at all.
+--
+vocab: insurance = страховка | petrol = бензин | repairs = ремонт | deliver = доставлять | cycle path = велодорожка | independence = самостоятельность
+gist: How does Ingrid feel about living without a car? | *Positive — she wouldn't go back in the city | She regrets it | She plans to buy a new car soon
+gap: The car cost them about [[four thousand|4,000|4000]] pounds a year.  #2
+mcq: What surprised them? | *The car was parked most of the time | Petrol was cheap | Parking was free  #4
+mcq: How do they visit her parents? | *By train | By bus | With a car-sharing club  #6
+tf: The children are driven to school by their grandparents. | F  #8
+gap: The car-sharing club costs about [[eight|8]] pounds an hour.  #10
+dict: 2, 6, 12
+===
+id: p08
+level: B1
+area: business
+format: podcast
+title: Interview: Running a family hotel
+ru: Интервью: семейный отель
+setting: A travel podcast interviews the owner of a small hotel in Scotland.
+--
+Host [f-us]: I'm on the west coast of Scotland, talking to Hamish, whose family has run this hotel for three generations. Hamish, how did it start?
+Hamish [m-uk]: My grandmother bought the house in nineteen fifty-two. She had six rooms and cooked every breakfast herself.
+Host [f-us]: And today?
+Hamish [m-uk]: Today we have twenty-two rooms, a restaurant and eleven staff. But my mother still makes the scones.
+Host [f-us]: What's the biggest change you've seen?
+Hamish [m-uk]: Online reviews. Before, people found us in a guidebook. Now, guests read reviews before they book, and one bad review can cost us a lot of business.
+Host [f-us]: How do you deal with bad reviews?
+Hamish [m-uk]: I always answer them, politely, within a day. If we made a mistake, I say so. Other guests read the answers, so it's a chance to show we care.
+Host [f-us]: Is it hard to find staff out here?
+Hamish [m-uk]: Very. We're forty minutes from the nearest town. So we offer free accommodation, and many of our staff are young people from abroad who want to improve their English.
+Host [f-us]: When is your busiest season?
+Hamish [m-uk]: From May to September we're nearly always full. In winter we close for six weeks, in January and February, to repair and repaint.
+Host [f-us]: Will your children take over one day?
+Hamish [m-uk]: My daughter is studying hotel management now, so maybe. But she says she'll need a better website first.
+--
+vocab: generation = поколение | review = отзыв | deal with = справляться с | accommodation = жильё | abroad = за границей | take over = перенять (дело)
+gist: What is the interview about? | *The history and daily life of a family hotel | How to write hotel reviews | Tourism in Scotland in general
+gap: His grandmother bought the house in nineteen fifty-[[two|2]].  #2
+mcq: How many rooms does the hotel have now? | *Twenty-two | Six | Eleven  #4
+mcq: How does Hamish respond to bad reviews? | *He answers politely within a day | He ignores them | He asks guests to delete them  #8
+mcq: What does the hotel offer staff? | *Free accommodation | English lessons | A company car  #10
+tf: The hotel is closed in January and February. | T  #12
+tf: His daughter has already taken over the hotel. | F  #14
+dict: 4, 8, 12

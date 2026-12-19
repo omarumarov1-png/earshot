@@ -1,0 +1,173 @@
+id: cl01
+level: C1
+area: general
+format: lecture
+title: Lecture: Why we believe false news
+ru: Лекция: почему мы верим ложным новостям
+setting: A media studies lecturer discusses the psychology of misinformation.
+--
+Lecturer [f-us]: Let's begin with an uncomfortable finding. In one large study of social media, false stories spread further, faster and more widely than true ones — and not because of automated accounts. People did most of the spreading.
+Lecturer [f-us]: Why? The researchers' best explanation was novelty. False stories tend to be more surprising, and surprising information is more likely to be shared. The truth is often, frankly, a bit dull.
+Lecturer [f-us]: A second factor is emotion. Content that triggers anger or fear travels particularly well. Anger, in particular, motivates people to act — and sharing is the easiest action available.
+Lecturer [f-us]: Now, the popular explanation for all this is that people are blinded by their political views — that we believe whatever suits our side. There's some truth in it, but the evidence is more nuanced than that.
+Lecturer [f-us]: Several experiments suggest the bigger problem is not bias but inattention. When people are asked to stop and judge whether a headline is accurate, they're actually reasonably good at it — even for headlines that favour their own politics.
+Lecturer [f-us]: The trouble is that on social media, accuracy isn't what's on our minds. We're thinking about whether something is interesting, funny or likely to get a reaction.
+Lecturer [f-us]: This has an encouraging implication. In some studies, simply asking users to rate the accuracy of one unrelated headline made them noticeably more careful about what they shared afterwards.
+Lecturer [f-us]: Another approach is sometimes called "prebunking". Rather than correcting falsehoods after they spread, you expose people in advance to the techniques of manipulation — fake experts, emotional language, false choices.
+Lecturer [f-us]: The analogy is a vaccine: a weakened dose of the tactic helps people recognise it later. Short videos explaining these techniques have improved people's ability to spot manipulation, although the effect fades over time.
+Lecturer [f-us]: What does not work particularly well is simply telling people they're wrong. Corrections help a little, but a false belief, once it's settled in, tends to linger — especially if it's repeated.
+Lecturer [f-us]: So, for your seminar, I'd like you to find one false story that went viral and analyse it using today's framework: novelty, emotion, and the role of attention.
+--
+vocab: misinformation = дезинформация | novelty = новизна | trigger = вызывать | nuanced = неоднозначный, с нюансами | inattention = невнимательность | prebunking = превентивное разоблачение | linger = сохраняться
+gist: What is the lecturer's main argument? | *False news spreads mainly through novelty, emotion and inattention, and can be reduced | People believe false news only because of politics | Social media companies cause all false news
+mcq: Who did most of the spreading of false stories? | *People | Automated accounts | Journalists  #1
+mcq: What was the main explanation for why false stories spread? | *They are more surprising | They are shorter | They have pictures  #2
+mcq: What does the lecturer think about the "political bias" explanation? | *It is partly true but too simple | It is completely correct | It has no truth at all  #4
+mcq: What happens when people are asked to judge accuracy? | *They are reasonably good at it | They always choose their side | They refuse to answer  #5
+mcq: What is "prebunking"? | *Teaching manipulation techniques before people meet false stories | Deleting false stories | Fact-checking after publication  #8
+tf: According to the lecturer, corrections are the most effective tool. | F  #10
+dict: 2, 6, 11
+===
+id: cl02
+level: C1
+area: business
+format: lecture
+title: Lecture: The economics of free
+ru: Лекция: экономика бесплатного
+setting: An economics lecturer explains why so many digital services are free.
+--
+Lecturer [m-uk]: Most of you used at least five services this morning that you didn't pay for. Email, maps, search, social media, perhaps a news site. Today's question is simple: how is that possible, and what does it cost us?
+Lecturer [m-uk]: The first answer is marginal cost. Once software exists, serving one more user costs almost nothing. That's fundamentally different from a physical product, where every extra unit requires materials and labour.
+Lecturer [m-uk]: So companies can afford to give the product away — but they still need revenue. Broadly, there are three models.
+Lecturer [m-uk]: The first is advertising. You aren't the customer; the advertiser is. Your attention, and the data about your behaviour, is what's being sold. Hence the familiar phrase: if you're not paying, you're the product.
+Lecturer [m-uk]: The second is "freemium". The basic version is free, and a small proportion of users pay for extra features. Typically, it's somewhere between two and five percent. The free users aren't a loss — they're marketing. They spread the word and make the paid version more attractive.
+Lecturer [m-uk]: The third is cross-subsidy. One product is free because another one pays for it. A phone operating system might be free because it brings customers to an app store, where the company takes a commission.
+Lecturer [m-uk]: Now, there's a psychological dimension too. Research shows that the word "free" has a disproportionate effect. In one experiment, people were offered a luxury chocolate for fifteen cents or an ordinary one for one cent. Most chose the luxury one.
+Lecturer [m-uk]: When both prices were reduced by one cent — so the luxury one cost fourteen and the ordinary one was free — the preference flipped. Most people took the free one, even though the price difference hadn't changed.
+Lecturer [m-uk]: Zero isn't just another price. It removes the sense of risk, and that's precisely what makes it so powerful — and, some would argue, so problematic.
+Lecturer [m-uk]: Because "free" hides the real exchange. We pay with attention, with data, and sometimes with our time. Whether that's a good deal is a question I'd like you to debate in your seminar groups this week.
+--
+vocab: marginal cost = предельные издержки | revenue = доход | freemium = фримиум (базовая версия бесплатно) | proportion = доля | cross-subsidy = перекрёстное субсидирование | commission = комиссия | disproportionate = непропорциональный
+gist: What does the lecture explain? | *How free digital services make money and why "free" is psychologically powerful | Why chocolate is expensive | How to start a software company
+mcq: Why can software companies give products away? | *Serving one more user costs almost nothing | Governments pay them | Programmers work for free  #2
+mcq: In the advertising model, who is the customer? | *The advertiser | The user | The government  #4
+gap: Typically, between two and [[five|5]] percent of freemium users pay.  #5
+mcq: Why are free users valuable in freemium? | *They act as marketing | They pay later | They test bugs  #5
+mcq: What is an example of cross-subsidy? | *A free operating system supported by an app store | Free trial periods | Discounts for students  #6
+mcq: What happened when the chocolate prices dropped by one cent? | *Most people chose the free ordinary chocolate | Most still chose the luxury one | Nobody chose any  #8
+dict: 3, 9
+===
+id: cl03
+level: C1
+area: general
+format: lecture
+title: Lecture: The surprising history of the weekend
+ru: Лекция: неожиданная история выходных
+setting: A social history lecturer traces how the two-day weekend came about.
+--
+Lecturer [f-uk]: The weekend feels like a law of nature. It isn't. For most of history, working people had, at best, one day off — usually Sunday, for religious reasons.
+Lecturer [f-uk]: In nineteenth-century England, factory hours were brutal — often twelve hours a day, six days a week. Yet many workers created an unofficial extra day off. It was nicknamed "Saint Monday".
+Lecturer [f-uk]: Workers, especially skilled craftsmen who were paid by the piece rather than by the hour, simply didn't turn up on Monday. They recovered from Sunday, went to the pub, played sport — and then worked frantically later in the week to make up the output.
+Lecturer [f-uk]: Employers, unsurprisingly, hated it. Their solution was a compromise: a half-day on Saturday in exchange for reliable attendance on Monday. By the eighteen-seventies, the Saturday half-holiday had spread widely in Britain.
+Lecturer [f-uk]: And this half-day had a remarkable cultural effect. Saturday afternoons were suddenly free for the masses, which is a major reason why professional football grew so quickly. Matches were scheduled for Saturday afternoons, and many still are.
+Lecturer [f-uk]: The full two-day weekend came later, and much of the credit goes to the United States. In nineteen twenty-six, Henry Ford introduced a five-day week in his factories, without reducing pay.
+Lecturer [f-uk]: Ford's motives were not purely generous. He argued that workers with free time would travel, shop and consume — including buying cars. Leisure, in other words, was good for business.
+Lecturer [f-uk]: Another factor in the US was religious diversity. Jewish workers observed the Sabbath on Saturday, Christians on Sunday, and giving both days off solved a practical problem.
+Lecturer [f-uk]: The Great Depression accelerated the change. Shorter working weeks were seen as a way to spread scarce work among more people. By nineteen forty, the forty-hour, five-day week was law in the United States.
+Lecturer [f-uk]: The point I'd like you to take away is that the weekend was negotiated, fought for and argued over. Which raises an obvious question for our next session: is it now due for another renegotiation?
+--
+vocab: brutal = жестокий, изнурительный | craftsman = ремесленник | paid by the piece = сдельная оплата | frantically = лихорадочно | compromise = компромисс | consume = потреблять | accelerate = ускорить
+gist: What is the main idea of the lecture? | *The weekend developed gradually through negotiation and economic factors | The weekend has always existed | Henry Ford invented Sunday
+mcq: What was "Saint Monday"? | *An unofficial day off taken by workers | A religious holiday | A day for football  #2
+mcq: Why could craftsmen skip Monday? | *They were paid for what they produced, not hours | Their bosses allowed it | They worked from home  #3
+mcq: What did employers offer in exchange for Monday attendance? | *A Saturday half-day | Higher pay | Longer lunch breaks  #4
+mcq: What cultural effect did the Saturday half-day have? | *It helped professional football grow | It closed the pubs | It reduced church attendance  #5
+mcq: Why did Ford introduce the five-day week, according to the lecturer? | *Workers with leisure would buy more, including cars | He was forced by law | His workers went on strike  #7
+gap: By nineteen [[forty|40]], the five-day week was law in the US.  #9
+dict: 4, 7, 8
+===
+id: cl04
+level: C1
+area: business
+format: lecture
+title: Lecture: Why mergers disappoint
+ru: Лекция: почему слияния разочаровывают
+setting: A business school lecturer explains why many company mergers fail to deliver.
+--
+Lecturer [m-us]: Every year, companies spend trillions of dollars buying other companies. And yet, depending on how you measure it, somewhere between half and two-thirds of mergers fail to create the value that was promised. Today, I want to explore why.
+Lecturer [m-us]: The first reason is overpayment. Acquisitions often involve competitive bidding, and in an auction, the winner is frequently the one who overestimated the asset most. Economists call it the "winner's curse".
+Lecturer [m-us]: Add to that the psychology of the people involved. A chief executive who's spent months pursuing a deal finds it extremely hard to walk away. The sunk cost — time, reputation, advisers' fees — creates enormous pressure to close.
+Lecturer [m-us]: The second reason is that the promised savings, the so-called "synergies", are systematically overestimated. Cost synergies — closing duplicate offices, combining IT systems — are usually achieved, though more slowly than planned.
+Lecturer [m-us]: Revenue synergies are a different matter. The idea that we'll sell their products to our customers, and ours to theirs, sounds compelling in a presentation. In practice, it rarely materialises on the scale predicted.
+Lecturer [m-us]: The third reason, and in my view the most underestimated, is culture. When a fast-moving tech firm is bought by a large, process-heavy corporation, the clash can be severe.
+Lecturer [m-us]: The best people at the acquired company are often the first to leave, precisely because they have the most options. And in many deals, those people were what you were paying for.
+Lecturer [m-us]: So, what distinguishes successful acquirers? Research points to a few things. They make many small acquisitions rather than one enormous one, so they build expertise in integrating companies.
+Lecturer [m-us]: They decide in advance what they'll leave alone. Not everything needs to be integrated; sometimes the best thing you can do with an acquired business is to protect it from your own bureaucracy.
+Lecturer [m-us]: And critically, they're willing to walk away from a deal at the last minute if the price gets too high. Which, as we've seen, is psychologically much harder than it sounds.
+--
+vocab: merger = слияние | acquisition = поглощение | overestimate = переоценивать | winner's curse = проклятие победителя | sunk cost = невозвратные затраты | synergies = синергия | materialise = осуществиться
+gist: What does the lecture examine? | *The reasons mergers often fail and what successful buyers do differently | How to value a company | The history of famous companies
+mcq: What is the "winner's curse"? | *The winning bidder often overestimated the value most | The winner pays too little | The winner loses employees  #2
+mcq: Why is it hard for a CEO to walk away from a deal? | *They have already invested time, reputation and fees | The law forbids it | Shareholders demand it  #3
+mcq: Which synergies are usually achieved? | *Cost synergies, though slowly | Revenue synergies | Neither  #4
+mcq: Why do the best employees often leave after an acquisition? | *They have the most options | They are fired | They get large bonuses  #7
+mcq: What do successful acquirers tend to do? | *Make many small acquisitions | Make one huge acquisition | Avoid integration completely  #8
+tf: The lecturer says everything in an acquired company should be integrated. | F  #9
+dict: 4, 7, 10
+===
+id: cl05
+level: C1
+area: general
+format: lecture
+title: Lecture: How languages change
+ru: Лекция: как меняются языки
+setting: A linguistics lecturer discusses language change and attitudes to it.
+--
+Lecturer [f-ca]: Every generation believes that the language is being ruined by the generation after it. Complaints about young people's English go back centuries, and the language has somehow survived all of them.
+Lecturer [f-ca]: So let's start with a basic principle of linguistics: all living languages change, constantly. The only languages that don't change are the ones nobody speaks.
+Lecturer [f-ca]: Change happens at every level. Sounds shift. Words change meaning. Grammar simplifies in some places and becomes more complex in others.
+Lecturer [f-ca]: Take meaning. The word "nice" once meant foolish or ignorant. Over several centuries it went through "fussy", "precise", and eventually arrived at "pleasant". Nobody decided this; it happened through millions of small choices.
+Lecturer [f-ca]: Or the word "literally", which many people now use as an intensifier — "I literally died laughing". This annoys a great many people. But words for "truly" often weaken this way. "Very" itself originally meant "truly", from the same root as "verify".
+Lecturer [f-ca]: Grammar changes too. English once had different forms of "you" for one person and several people — "thou" and "you". It lost that distinction. Interestingly, many speakers are now rebuilding it: "you guys", "y'all", "youse".
+Lecturer [f-ca]: So who drives change? Research consistently points to young people, and particularly to young women, who tend to lead many sound changes by a generation.
+Lecturer [f-ca]: Contact with other languages is another driver. English has borrowed vocabulary from hundreds of languages — "shampoo" from Hindi, "algebra" from Arabic, "robot" from Czech.
+Lecturer [f-ca]: Does this mean anything goes? Not quite. Linguists describe language rather than prescribe it, but we fully accept that some forms are appropriate in some contexts and not in others. A job application isn't a text message.
+Lecturer [f-ca]: The useful skill, then, is not clinging to a fixed "correct" English, but being aware of variation — knowing which form fits which situation.
+--
+vocab: ruin = испортить | intensifier = усилитель (слово) | distinction = различие | drive = двигать, вызывать | borrow = заимствовать | prescribe = предписывать | cling to = цепляться за
+gist: What is the lecturer's view of language change? | *It is natural and constant, and awareness of variation matters more than fixed rules | It is ruining English | Only grammar changes
+mcq: Which languages don't change, according to the lecturer? | *Ones nobody speaks | Languages with dictionaries | English  #2
+mcq: What did "nice" originally mean? | *Foolish or ignorant | Pleasant | Precise  #4
+mcq: What does the lecturer say about "literally"? | *Words meaning "truly" often weaken in this way | It is always wrong | It is a new word  #5
+mcq: What distinction are speakers rebuilding? | *Singular and plural "you" | Past and present tense | Formal and informal greetings  #6
+mcq: Which group tends to lead sound changes? | *Young women | Older men | Teachers  #7
+tf: The lecturer believes that any form of language is appropriate anywhere. | F  #9
+dict: 3, 7, 10
+===
+id: cl06
+level: C1
+area: business
+format: lecture
+title: Lecture: Pricing psychology
+ru: Лекция: психология цен
+setting: A marketing lecturer explains how prices influence customers' decisions.
+--
+Lecturer [m-au]: A price isn't just a number. It's a message, and customers read it in ways that are often far from rational. Let's look at four effects that marketers use constantly.
+Lecturer [m-au]: First, charm pricing — prices ending in nine or ninety-nine. It seems absurd that nine pounds ninety-nine should feel cheaper than ten pounds. But we read prices from left to right, and the first digit anchors our judgement. In several studies, prices ending in nine increased sales noticeably compared with a round number.
+Lecturer [m-au]: Interestingly, the opposite applies to luxury goods. A round price — five hundred rather than four ninety-nine — signals quality and confidence. Discount endings can actually cheapen a premium brand.
+Lecturer [m-au]: Second, the decoy effect. Imagine popcorn at a cinema: a small for three pounds and a large for seven. Many people choose the small. Now add a medium at six fifty. Suddenly the large looks like great value, and sales of the large rise.
+Lecturer [m-au]: The medium isn't really meant to be sold. Its job is to make the large look attractive by comparison.
+Lecturer [m-au]: Third, the pain of paying. Psychologists have found that paying with cash genuinely feels more painful than paying by card. This is why casinos use chips, and why subscription services prefer automatic monthly payments. The less you notice the payment, the less it hurts.
+Lecturer [m-au]: Fourth, partitioning. A price split into parts — say, one hundred pounds plus twenty for delivery — often feels cheaper than one hundred and twenty in total, because customers focus on the main figure. Though this backfires when the extra charges feel unfair or hidden.
+Lecturer [m-au]: Now, a word on ethics. There's a line between using psychology to present prices clearly and using it to mislead. Hidden fees revealed only at the final checkout step are increasingly being restricted by regulators.
+Lecturer [m-au]: And customers are not as naïve as some marketers assume. Tricks that feel manipulative tend to damage trust — and in the long run, trust is worth considerably more than any single sale.
+--
+vocab: charm pricing = «очаровывающие» цены (на 9) | anchor = задавать точку отсчёта | decoy = приманка | by comparison = по сравнению | partitioning = разбиение цены на части | backfire = давать обратный эффект | naïve = наивный
+gist: What does the lecture explain? | *Psychological effects of pricing and the ethical limits | How to calculate a fair price | Why cinemas sell popcorn
+mcq: Why do prices ending in nine feel cheaper? | *The first digit anchors our judgement | They are always discounted | Customers like odd numbers  #2
+mcq: Why do luxury brands use round prices? | *They signal quality and confidence | They are easier to calculate | Customers can't afford them  #3
+mcq: What is the purpose of the medium popcorn? | *To make the large look like better value | To sell more medium sizes | To reduce waste  #5
+mcq: Why do casinos use chips? | *It reduces the pain of paying | They are safer than cash | It's required by law  #6
+mcq: When does partitioning backfire? | *When extra charges feel unfair or hidden | When prices are round | When customers pay by card  #7
+tf: The lecturer recommends hiding fees until the final checkout. | F  #8
+dict: 1, 3, 5

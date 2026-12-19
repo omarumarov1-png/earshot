@@ -1,0 +1,260 @@
+id: cp01
+level: C1
+area: general
+format: podcast
+title: Podcast: Is boredom good for us?
+ru: Подкаст: полезна ли скука?
+setting: Two hosts of a psychology podcast discuss research on boredom.
+--
+Nina [f-uk]: Welcome back to Mind Matters. Today's topic is one we've all been avoiding, quite literally — boredom.
+Theo [m-us]: Which is ironic, because I suspect half our listeners are tuning in precisely so they don't have to be bored on the bus.
+Nina [f-uk]: Guilty. So, let's start with the research that got everyone talking. Participants were left alone in an empty room for fifteen minutes with nothing to do but think.
+Theo [m-us]: The only thing in the room was a button that gave them a mild electric shock. And a remarkable number of people pressed it.
+Nina [f-uk]: Two-thirds of the men and about a quarter of the women. Some of them more than once. They'd rather hurt themselves than sit with their own thoughts.
+Theo [m-us]: Now, I'd push back slightly on how that's usually reported. It wasn't necessarily that they hated thinking. A lot of them were simply curious — "what does this button actually do?"
+Nina [f-uk]: Fair enough. But the broader point stands: we've become remarkably intolerant of empty moments. The phone comes out the second there's a gap.
+Theo [m-us]: And that's where it gets interesting, because there's a growing body of evidence that boredom has a function. It's a signal, essentially — your brain telling you that what you're doing isn't meaningful enough.
+Nina [f-uk]: Right, and if you always silence that signal with a quick scroll, you never get to the next step, which is doing something about it.
+Theo [m-us]: There's also the creativity angle. In one study, people who'd done a deadly dull task — copying numbers from a phone book — came up with more original ideas afterwards than a control group.
+Nina [f-uk]: Although I'd add a caveat: those effects tend to be modest, and some haven't been replicated. I wouldn't tell anyone to deliberately bore themselves into genius.
+Theo [m-us]: No, but maybe leave the headphones off on the occasional walk. Ironically, not while listening to us.
+Nina [f-uk]: Let's say listen to this episode, then go for a walk in silence. Best of both worlds.
+--
+vocab: tune in = включать (передачу) | mild = слабый, лёгкий | push back on = возразить против | intolerant of = нетерпимый к | caveat = оговорка | replicate = воспроизвести (исследование)
+gist: What is the hosts' overall view of boredom? | *It may have a useful function, though the evidence has limits | It is always harmful | It makes everyone more creative
+gap: People were left alone in the room for [[fifteen|15]] minutes.  #3
+mcq: What does Theo say about how the shock study is usually reported? | *Many people may have pressed the button out of curiosity | The results were invented | The room was too small  #6
+mcq: According to Theo, what is boredom a signal of? | *That what you're doing isn't meaningful enough | That you need sleep | That you are hungry  #8
+mcq: What did the people in the creativity study have to do first? | *Copy numbers from a phone book | Sit in silence | Read a novel  #10
+mcq: What is Nina's attitude to the creativity findings? | *Cautious — the effects are modest and not always replicated | Very enthusiastic | Completely dismissive  #11
+tf: Theo suggests listeners stop listening to podcasts entirely. | F  #12
+dict: 4, 9, 11
+===
+id: cp02
+level: C1
+area: business
+format: podcast
+title: Interview: The founder who said no to investors
+ru: Интервью: основательница, отказавшая инвесторам
+setting: A business podcast interviews a founder who grew her company without outside investment.
+--
+Host [m-uk]: My guest today runs a software company with ninety staff and, unusually, has never taken a penny from investors. Leah, why not?
+Leah [f-us]: Honestly, it wasn't some grand philosophy at first. In the early days we approached a couple of funds, and the terms they offered made my stomach turn.
+Host [m-uk]: In what sense?
+Leah [f-us]: They wanted us to grow tenfold in three years. To hit that, we'd have had to hire aggressively, burn through cash and essentially bet the company on one big push. That's not a business plan, that's a lottery ticket.
+Host [m-uk]: But plenty of companies take that bet and win.
+Leah [f-us]: Sure, and you hear about those. You don't hear about the nine out of ten that quietly fold. Survivorship bias is alive and well in the startup world.
+Host [m-uk]: So what did growing without investment actually look like, day to day?
+Leah [f-us]: Painfully slow, at times. For the first two years, I didn't pay myself a salary. We only hired when revenue justified it, and every new feature had to be something a customer was willing to pay for.
+Host [m-uk]: Do you think that discipline made you a better company?
+Leah [f-us]: I'd like to think so. When you can't paper over problems with someone else's money, you have to fix them. We've been profitable for six years running.
+Host [m-uk]: What's the downside? There must be one.
+Leah [f-us]: Speed, definitely. A competitor raised forty million and overtook us in one market almost overnight. That stung. And you carry all the risk personally, which doesn't do wonders for your sleep.
+Host [m-uk]: Would you ever reconsider?
+Leah [f-us]: Never say never. If we found an investor whose timeline matched ours — someone patient — I'd listen. But I'm not holding my breath.
+--
+vocab: make one's stomach turn = вызывать отвращение | burn through cash = быстро тратить деньги | fold = закрыться, разориться | survivorship bias = ошибка выжившего | paper over = замазать, скрыть | sting = больно задеть
+gist: What is Leah's view of taking investment? | *She avoided it because investors' expectations seemed too risky | She regrets never taking investment | She thinks investors are always dishonest
+mcq: Why did Leah dislike the investors' terms? | *They required extremely fast growth | They wanted her to leave | They offered too little money  #4
+mcq: What does Leah mean by "survivorship bias" here? | *We only hear about the startups that succeed | Most startups survive | Investors only fund survivors  #6
+mcq: What did Leah do in the first two years? | *She didn't pay herself a salary | She worked part-time | She borrowed from her family  #8
+gap: The company has been profitable for [[six|6]] years running.  #10
+mcq: What is the main downside she mentions? | *Slower growth than funded competitors | Lower quality | Unhappy staff  #12
+mcq: How likely is she to take investment in the future? | *Possible, but she doesn't expect it | Very likely | She has already agreed to it  #14
+dict: 10, 11, 14
+===
+id: cp03
+level: C1
+area: general
+format: podcast
+title: Podcast: The case for fixing things
+ru: Подкаст: в защиту ремонта вещей
+setting: A sustainability podcast talks to the organiser of community repair events.
+--
+Host [f-au]: Joining me is Gareth, who runs repair cafés across the city. Gareth, for anyone who hasn't been to one, paint us a picture.
+Gareth [m-uk]: Imagine a church hall on a Saturday morning, full of tables. On each table there's a volunteer — an electrician, a seamstress, someone who's handy with bikes — and people turn up with whatever's broken. A toaster, a lamp, a jacket with a broken zip.
+Host [f-au]: And they fix it for free?
+Gareth [m-uk]: They fix it with you. That's the crucial bit. The idea isn't a free repair service; it's that you leave knowing a bit more than when you came in.
+Host [f-au]: What's your success rate?
+Gareth [m-uk]: Roughly two-thirds of items leave working. Clothes and bikes are the easy wins. Electronics are trickier, partly because so many are designed not to be opened.
+Host [f-au]: Designed not to be opened — say more about that.
+Gareth [m-uk]: Glued-in batteries, unusual screws that need a special tool, no spare parts available. Manufacturers will tell you it's about safety or making devices thinner. Some of that's true. But it's hard to escape the conclusion that it's also about selling you a new one.
+Host [f-au]: There's been legislation on this recently, hasn't there?
+Gareth [m-uk]: Some progress, yes. Several countries now require manufacturers to make spare parts available for a number of years for things like washing machines and fridges. It's a start, though phones and laptops are still a battleground.
+Host [f-au]: Is this really about the environment, or is it nostalgia?
+Gareth [m-uk]: Bit of both, if I'm honest. The environmental case is strong — most of a gadget's carbon footprint comes from making it, not using it. But there's also something deeply satisfying about bringing an object back to life. People leave grinning.
+--
+vocab: paint a picture = обрисовать | handy with = умеющий обращаться с | crucial = ключевой | spare parts = запчасти | legislation = законодательство | battleground = поле битвы | carbon footprint = углеродный след
+gist: What is the conversation about? | *Community repair events and the wider problem of products that are hard to fix | How to start a repair business | The history of electronics
+mcq: What is the main idea of a repair café, according to Gareth? | *People learn while their items are fixed | Volunteers fix things for free while you wait | It sells second-hand items  #4
+gap: Roughly [[two-thirds|two thirds|2/3]] of items leave working.  #6
+mcq: Why are electronics harder to repair? | *Many are designed not to be opened | Volunteers are not trained | Customers don't bring them  #6
+mcq: What does Gareth suspect about manufacturers' design choices? | *They are partly intended to make people buy new devices | They are only about safety | They are accidental  #8
+mcq: Where is the new legislation still weak, in his view? | *Phones and laptops | Washing machines | Fridges  #10
+mcq: Why does Gareth say repair is good for the environment? | *Most of a gadget's carbon footprint comes from manufacturing | Repairs use solar power | Broken gadgets pollute water  #12
+dict: 3, 4, 6
+===
+id: cp04
+level: C1
+area: business
+format: podcast
+title: Podcast: The myth of multitasking
+ru: Подкаст: миф о многозадачности
+setting: A productivity podcast with a cognitive scientist.
+--
+Host [m-ca]: Let's start with a confession. How many tabs do you have open right now?
+Guest [f-uk]: Thirty-one. I counted before we started, as a sort of penance.
+Host [m-ca]: Well, that's reassuring, coming from a cognitive scientist. So, is multitasking a myth?
+Guest [f-uk]: For anything that requires attention, essentially yes. What we call multitasking is really task-switching — moving our attention back and forth very rapidly. And each switch has a cost.
+Host [m-ca]: How big a cost?
+Guest [f-uk]: It varies with the task, but for complex work, frequent switching can cut productivity by as much as forty percent. And people consistently underestimate the effect, because each individual switch feels instant.
+Host [m-ca]: There's also that idea of "attention residue".
+Guest [f-uk]: Yes, and I think it's one of the most useful concepts here. When you move from task A to task B, part of your mind stays stuck on A — especially if A is unfinished. So you start B with only part of your attention.
+Host [m-ca]: Which describes about ninety percent of my working day, glancing at email between meetings.
+Guest [f-uk]: Most people's. And the irony is that heavy multitaskers often believe they're good at it. In studies, they tend to perform worse at filtering out irrelevant information than people who rarely multitask.
+Host [m-ca]: Are there any exceptions?
+Guest [f-uk]: If one task is genuinely automatic — walking, folding laundry — you can combine it with something else fairly well. That's why listening to a podcast while washing up works, and why it doesn't work while writing a report.
+Host [m-ca]: So, practical advice?
+Guest [f-uk]: Batch similar tasks, check email at set times rather than constantly, and when you stop a task, jot down exactly where you were. It's surprisingly effective at reducing that residue.
+Host [m-ca]: And close some tabs.
+Guest [f-uk]: I'll go first. Maybe.
+--
+vocab: confession = признание | penance = покаяние | task-switching = переключение между задачами | underestimate = недооценивать | residue = остаток | batch = группировать | jot down = записать коротко
+gist: What is the guest's main argument? | *True multitasking is mostly an illusion and switching has costs | Multitasking makes people more productive | Only scientists can multitask
+gap: The guest has [[thirty-one|31|thirty one]] tabs open.  #2
+mcq: What do we really do when we "multitask"? | *Switch attention rapidly between tasks | Use two parts of the brain equally | Work more slowly but better  #4
+mcq: Why do people underestimate the cost of switching? | *Each switch feels instant | They don't switch often | They are too tired to notice  #6
+mcq: What is "attention residue"? | *Part of your mind staying on the previous task | Notes from a meeting | Tiredness after work  #8
+tf: Heavy multitaskers are better at ignoring irrelevant information. | F  #10
+mcq: When can you combine two tasks well? | *When one of them is automatic | When both are difficult | Never  #12
+dict: 4, 7, 14
+===
+id: cp05
+level: C1
+area: general
+format: podcast
+title: Interview: Translating novels
+ru: Интервью: переводить романы
+setting: A literature podcast interviews a literary translator.
+--
+Host [f-us]: My guest translates novels from Spanish and Portuguese into English. Marta, people often say a good translation should be invisible. Do you agree?
+Marta [f-ca]: Up to a point. I don't want readers stumbling over awkward sentences and thinking, "Ah, this is a translation." But "invisible" can also mean erasing everything foreign about the book, and I'm wary of that.
+Host [f-us]: Can you give an example?
+Marta [f-ca]: Food is a classic one. If a character eats a particular dish from northern Brazil, do I explain it, replace it with something English readers know, or just leave it? Replacing it with, say, a sandwich would be absurd. It strips the novel of its place.
+Host [f-us]: So you leave it?
+Marta [f-ca]: Usually. Context does a lot of the work. Readers are smarter than publishers sometimes assume.
+Host [f-us]: What's the hardest thing to translate?
+Marta [f-ca]: Humour, without a doubt. Especially wordplay. A pun works because two meanings share one sound, and that coincidence almost never exists in another language. So you have to invent a new joke that does the same job in roughly the same place.
+Host [f-us]: Which means, in a sense, you're writing parts of the book yourself.
+Marta [f-ca]: In a sense, yes, and that's the uncomfortable truth of the job. Every page involves hundreds of tiny decisions, and none of them is neutral.
+Host [f-us]: Do authors get involved?
+Marta [f-ca]: It depends entirely on the author. Some send me lists of questions to ask; others say, "It's your book now, do what you like." The best relationship is somewhere in between — an author who answers questions but trusts me.
+Host [f-us]: And machine translation? Is your job under threat?
+Marta [f-ca]: For instruction manuals, certainly. For literature, it produces something that's grammatically fine and artistically dead. Though I'd be lying if I said I never feel a slight chill when I read about the latest improvements.
+--
+vocab: stumble over = спотыкаться о | wary of = настороженно относиться к | strip of = лишить | pun = каламбур | coincidence = совпадение | neutral = нейтральный | chill = холодок (тревоги)
+gist: What is the interview mainly about? | *The decisions and difficulties involved in literary translation | How to learn Spanish | Why machine translation is perfect
+mcq: Why is Marta wary of "invisible" translation? | *It can erase everything foreign about a book | It's too expensive | Readers don't like it  #2
+mcq: What does Marta usually do with unfamiliar dishes? | *Leave them and let context explain | Replace them with English food | Add a long footnote  #6
+mcq: Why is wordplay so hard to translate? | *The coincidence of two meanings in one sound rarely exists in another language | Jokes are always offensive | Authors forbid changes  #8
+mcq: What kind of author relationship does she prefer? | *One who answers questions but trusts her | One who checks every page | One who never answers  #12
+mcq: How does Marta feel about machine translation? | *Confident for literature, but slightly uneasy | Not worried at all | Sure it will replace her soon  #14
+dict: 6, 7, 10
+===
+id: cp06
+level: C1
+area: business
+format: podcast
+title: Podcast: Why meetings go wrong
+ru: Подкаст: почему совещания не работают
+setting: Two colleagues on a workplace podcast discuss how to run better meetings.
+--
+Priya [f-in]: Today we're tackling the meeting. The thing that ate your week. Sam, what's your worst meeting story?
+Sam [m-uk]: A ninety-minute call with twenty-two people to decide the colour of a button. And at the end we agreed to schedule a follow-up.
+Priya [f-in]: That's almost poetic. So, where do we start?
+Sam [m-uk]: With the invite list. There's research suggesting that once a decision-making meeting goes beyond about seven people, every extra person makes a good decision less likely.
+Priya [f-in]: Because?
+Sam [m-uk]: More people means more opinions to manage and, oddly, less responsibility. Everyone assumes someone else will speak up or take the action.
+Priya [f-in]: Which ties into my pet hate — meetings with no clear purpose. If the invitation just says "Catch-up", that's a red flag.
+Sam [m-uk]: Agreed. I've started asking, quite bluntly, "What decision will we have made by the end of this?" If nobody can answer, the meeting probably shouldn't exist.
+Priya [f-in]: Do people find that irritating?
+Sam [m-uk]: At first. Then a few meetings quietly disappear from the calendar, and they're secretly grateful.
+Priya [f-in]: One thing I've seen work brilliantly is the silent start. Amazon was known for it — everyone reads a written memo for the first fifteen minutes before anyone speaks.
+Sam [m-uk]: It sounds bizarre, but it means people actually arrive at the same starting point, rather than half of them nodding along pretending they've read the document.
+Priya [f-in]: And the end of the meeting matters just as much. Who's doing what, by when. Written down, before anyone leaves.
+Sam [m-uk]: Otherwise you get the classic: everyone walks out thinking someone else is sending the summary.
+Priya [f-in]: And then you need a follow-up meeting.
+Sam [m-uk]: About the button.
+--
+vocab: tackle = браться за | follow-up = последующая встреча | pet hate = то, что особенно раздражает | red flag = тревожный знак | bluntly = прямо, без обиняков | nod along = кивать в знак согласия
+gist: What are the speakers discussing? | *Practical ways to make meetings more effective | Why meetings should be banned | How to choose colours for apps
+gap: Sam's worst meeting had [[twenty-two|22|twenty two]] people.  #2
+mcq: What happens when decision meetings have too many people? | *Good decisions become less likely | Decisions become faster | People prepare better  #4
+mcq: What question does Sam ask before meetings? | *What decision will we have made by the end? | Who is coming? | How long will it take?  #8
+mcq: What is the purpose of the "silent start"? | *Everyone reads the same document before discussing | To make people relax | To save time on introductions  #11
+mcq: What must happen at the end of a meeting? | *Agreeing who does what and by when | Scheduling the next meeting | Voting on the decision  #13
+tf: Sam says people are openly grateful when he questions meetings. | F  #10
+dict: 6, 8, 13
+===
+id: cp07
+level: C1
+area: general
+format: podcast
+title: Podcast: What makes a city walkable?
+ru: Подкаст: что делает город удобным для пешеходов
+setting: An urban planning podcast interviews a city designer.
+--
+Host [m-za]: My guest is an urban designer who's worked on street projects in a dozen cities. Hana, what does "walkable" actually mean?
+Hana [f-sg]: People tend to think it's about distance — whether shops are within ten minutes. That matters, but it's only half of it. A walk can be short and still miserable.
+Host [m-za]: Miserable how?
+Hana [f-sg]: Narrow pavements next to fast traffic, long blank walls, crossings where you wait two minutes for the green light. People subconsciously avoid streets like that, even when they're the quickest route.
+Host [m-za]: You've mentioned blank walls before. Why do they matter so much?
+Hana [f-sg]: Because our brains crave detail at walking speed. A street with doors, windows and small shops every few metres feels shorter than it is. A street alongside a car park feels endless. There's a Danish researcher who measured it — people slow down and look around in front of interesting ground floors, and speed up past dull ones.
+Host [m-za]: So it's partly about architecture, not just transport.
+Hana [f-sg]: Very much so. And it's about trees and benches, which sound trivial but aren't. If an eighty-year-old can't sit down every few hundred metres, she simply won't walk to the shops.
+Host [m-za]: Isn't this all a bit of a luxury compared with housing or jobs?
+Hana [f-sg]: I'd argue the opposite. Walkable areas tend to have more local businesses, fewer road injuries and better health outcomes. And it costs far less than building new roads.
+Host [m-za]: What's the single cheapest improvement a city can make?
+Hana [f-sg]: Honestly, re-timing traffic lights so pedestrians aren't kept waiting. It costs almost nothing, and people notice immediately.
+--
+vocab: miserable = тоскливый, жалкий | blank wall = глухая стена | subconsciously = подсознательно | crave = жаждать | trivial = пустяковый | outcome = результат
+gist: What is Hana's main point? | *Walkability depends on how pleasant streets are, not just distance | Cities should build more car parks | Walking is only for old people
+mcq: Why is distance "only half" of walkability? | *A short walk can still be unpleasant | Most people drive anyway | Shops move often  #2
+mcq: Why do streets with doors and windows feel shorter? | *Our brains enjoy detail at walking speed | They have more traffic lights | They are actually shorter  #6
+mcq: Why are benches important? | *Older people need places to rest | They make streets look nicer | They slow down cyclists  #8
+mcq: How does Hana respond to the "luxury" question? | *She disagrees and lists benefits | She agrees it's a luxury | She avoids the question  #10
+mcq: What is the cheapest improvement, according to Hana? | *Re-timing traffic lights for pedestrians | Planting trees | Building new pavements  #12
+dict: 4, 8, 12
+===
+id: cp08
+level: C1
+area: business
+format: podcast
+title: Interview: Leading a remote team across time zones
+ru: Интервью: руководить командой в разных часовых поясах
+setting: A leadership podcast interviews a manager whose team spans three continents.
+--
+Host [f-uk]: My guest leads a team of fourteen engineers spread across São Paulo, Lisbon and Singapore. Diego, how do you even schedule a meeting?
+Diego [m-us]: Badly, at first. For the first six months, someone was always on a call at eleven at night. It was quietly wearing people down.
+Host [f-uk]: What changed?
+Diego [m-us]: We made a conscious decision to rely far less on meetings. Most of our work now happens in writing — detailed documents, recorded video updates, written decisions. Real-time calls are reserved for things that genuinely need them.
+Host [f-uk]: Which are?
+Diego [m-us]: Conflict, mostly. And anything emotionally delicate — feedback, someone struggling. Those conversations go badly in writing.
+Host [f-uk]: Writing everything down sounds slow.
+Diego [m-us]: It's slower in the moment and faster overall. When decisions are written down with the reasoning, nobody has to ask "why did we do this?" three months later. And new people can get up to speed by reading rather than chasing colleagues.
+Host [f-uk]: What about the social side? Remote teams often say they feel isolated.
+Diego [m-us]: That's the part I underestimated. Work-related communication doesn't build trust on its own. So we have a rotating "coffee roulette" — two random people chat for half an hour, no work allowed. And once a year we all meet in person, which is expensive but worth every cent.
+Host [f-uk]: How do you know if someone's struggling when you can't see them?
+Diego [m-us]: You often don't, which is precisely the problem. I've learned to watch for changes — someone who used to write long messages going quiet, or cameras that used to be on staying off. And I ask directly in one-to-ones: "How are you actually doing?"
+Host [f-uk]: Any advice for managers starting out?
+Diego [m-us]: Assume good intentions. In writing, especially across cultures, a short message can easily read as rude. Ninety-nine times out of a hundred it's just someone in a hurry.
+--
+vocab: wear down = изматывать | conscious = осознанный | delicate = деликатный | get up to speed = войти в курс дела | isolated = изолированный | rotating = чередующийся | assume good intentions = исходить из добрых намерений
+gist: What is the interview about? | *How Diego manages a team spread across time zones | How to hire engineers | Why remote work doesn't work
+gap: Diego's team has [[fourteen|14]] engineers.  #1
+mcq: What was the early problem? | *Someone always had a late-night call | Nobody wrote documents | The team was too small  #2
+mcq: Which conversations still happen in real time? | *Conflict and emotionally delicate topics | Daily updates | All decisions  #6
+mcq: Why does writing make things faster overall? | *People don't need to ask why decisions were made later | People type quickly | There are fewer emails  #8
+mcq: What is "coffee roulette"? | *Random pairs chatting about non-work topics | A team meeting with coffee | A competition  #10
+mcq: What advice does Diego give about short messages? | *Assume the writer is just in a hurry | Reply immediately | Report them to HR  #14
+dict: 9, 13, 14

@@ -33,7 +33,7 @@ POOLS = {
     "f-ca": ["en-CA-ClaraNeural"], "m-ca": ["en-CA-LiamNeural"],
     "f-sg": ["en-SG-LunaNeural"], "m-sg": ["en-SG-WayneNeural"],
 }
-RATE = {"A2": "-12%", "B1": "-5%", "B2": "+0%"}
+RATE = {"A2": "-12%", "B1": "-5%", "B2": "+0%", "C1": "+4%", "C2": "+8%"}
 LEAD, TAIL, MAX_INNER_GAP = 0.12, 0.35, 1.5
 NUM = {str(i): w for i, w in enumerate(["oh", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"])}
 
@@ -182,14 +182,15 @@ def items():
 async def main():
     AUDIO.mkdir(parents=True, exist_ok=True)
     todo, text_hash = items()
-    only = set(sys.argv[1:])
+    force = "--force" in sys.argv
+    only = set(a for a in sys.argv[1:] if a != "--force")
     tm = json.loads(TIMINGS.read_text()) if TIMINGS.exists() else {}
     done = fail = 0
     for it in todo:
         h = text_hash(it)
         if only and it["id"] not in only:
             continue
-        if not only and tm.get(it["id"], {}).get("hash") == h and (AUDIO / f"{it['id']}.mp3").exists():
+        if not force and tm.get(it["id"], {}).get("hash") == h and (AUDIO / f"{it['id']}.mp3").exists():
             continue
         rate = it.get("rate") or RATE[it["level"]]
         try:

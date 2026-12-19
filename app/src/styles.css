@@ -53,7 +53,7 @@ input, textarea { font: inherit; color: inherit; }
 .stagehead em { margin-left: auto; font-style: normal; color: var(--soft); font-size: 14px; }
 .snum { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--navy2); color: var(--amber); display: grid; place-items: center; font-weight: 800; }
 .lvl { font-size: 12px; font-weight: 800; padding: 2px 7px; border-radius: 6px; color: #fff; background: var(--a2); letter-spacing: .02em; }
-.lvl.B1 { background: var(--b1); } .lvl.B2 { background: var(--b2); }
+.lvl.B1 { background: var(--b1); } .lvl.B2 { background: var(--b2); } .lvl.C1 { background: #d2365f; } .lvl.C2 { background: #0c1424; box-shadow: inset 0 0 0 1px #c6f35a; color: #c6f35a; }
 .eplist { list-style: none; margin: 0; padding: 0 0 0 16px; border-left: 2px dashed var(--line); margin-left: 16px; }
 .eplist button { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin: 6px 0; }
 .eplist button.next { border-color: var(--amber); box-shadow: 0 0 0 3px var(--amberbg); }
@@ -423,3 +423,4 @@ body { font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiase
 .steps li.past span { background: var(--good); color: #fff; }
 .steps li.now span { background: var(--navy2); color: #fff; } .steps li.now { border-color: var(--navy2); }
 @media (min-width: 640px) { .steps li em { display: inline; } }
+.stagehead.photo img[src*="debate"], .banner img[src*="debate"] { object-position: center 80%; }
