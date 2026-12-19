@@ -4,6 +4,7 @@ import Episode from "./Episode";
 import { DrillHub, DrillRun, Review } from "./Drills";
 import { REFL } from "./Episode";
 import { IMG, Mark, Banner } from "./ui";
+import { epImg } from "./spimg";
 import { SpeakHub, SpeakRun, Phrasebook } from "./Speak";
 import { Teach, TeachMix, EpTeach, BTeach } from "./Teach";
 import { STAGE_RU, FORMAT_RU, QTYPE_RU, DRILL_RU } from "./meta";
@@ -90,7 +91,7 @@ function Home({ data }) {
             <ul className="eplist">{list.map((e, ix) => {
               const p = st.eps[e.id];
               return <li key={e.id} style={{ "--i": ix }}><button onClick={() => go("ep/" + e.id)} className={p ? "done" : e === nextEp ? "next" : ""}>
-                <span className="dot">{p ? (p.best >= 85 ? "★" : "✓") : e.n}</span>
+                <span className="thumb"><img src={epImg(e.id)} alt="" loading="lazy" decoding="async" /><span className="dot">{p ? (p.best >= 85 ? "★" : "✓") : e.n}</span></span>
                 <span className="et"><b>{e.title}</b><i>{e.area === "business" ? "Бизнес" : "Общий"} · {e.lines.length} реплик{e.audio ? ` · ${Math.max(1, Math.round(e.audio.dur / 60 * 2) / 2)} мин` : ""}</i></span>
                 {p && <em className="best">{p.best}%</em>}
               </button></li>;

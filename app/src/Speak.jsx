@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useStore, update, markDay, shuffle, getState } from "./lib";
 import { IMG, Banner } from "./ui";
+import { spImg } from "./spimg";
 
 export const KIND_RU = {
   echo: ["Повтори", "учитель — класс повторяет"], chain: ["Наращивание", "длинная фраза с конца"], say: ["Скажи по-английски", "с русского"],
@@ -222,6 +223,7 @@ export function SpeakRun({ sp, uid, go }) {
     {dlg && <Dialogue d={unit.dialogue} onClose={() => setDlg(false)} />}
     {book && <Bank unit={unit} onClose={() => setBook(false)} />}
     {i === -1 && <div className="intro">
+      {!hardMode && <div className="epphoto introphoto"><img src={spImg(unit.id)} alt="" /></div>}
       <span className={"lvl " + unit.level}>{unit.level}</span>
       <h1 className="h1">{unit.title}</h1><p className="lead">{unit.ru}</p>
       <p>{unit.intro}</p>
@@ -327,7 +329,7 @@ export function SpeakHub({ sp, go }) {
         <em>{g.us.filter((u) => prog[u.id]).length}/{g.us.length}</em></div>
       <div className="ulist">{g.us.map((u) => { const p = prog[u.id]; const stars = p ? (p.pct >= 0.9 ? 3 : p.pct >= 0.7 ? 2 : 1) : 0;
         return <button key={u.id} className={"ucard" + (p ? " done" : "")} onClick={() => go("speak/" + u.id)}>
-          <span className="unum">{u.n + 1}</span><div><b>{u.title}</b><span>{u.ru}</span></div>
+          <span className="uthumb"><img src={spImg(u.id)} alt="" loading="lazy" decoding="async" /><span className="unum">{u.n + 1}</span></span><div><b>{u.title}</b><span>{u.ru}</span></div>
           <em>{p ? "★".repeat(stars) + "☆".repeat(3 - stars) : `${u.steps.length} заданий`}</em></button>; })}</div>
     </div>)}
   </div>;

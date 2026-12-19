@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useStore, update, shuffle, audio } from "./lib";
 import { IMG, Banner } from "./ui";
+import { epImg, spImg } from "./spimg";
 import { DRILL_RU, BUSINESS } from "./meta";
 
 const TABS = [["q", "Вопросы"], ["sit", "Ситуации"], ["role", "Ролевые"], ["games", "Игры"]];
@@ -131,7 +132,7 @@ export function Teach({ sp, uid, go }) {
       <button className="chip" onClick={() => update((s) => ({ spSet: { ...(s.spSet || {}), big: !big } }))} title="Крупный шрифт для проектора">Aa</button>
       <button className={"chip" + (bank ? " on" : "")} onClick={() => setBank(!bank)} title="Фразы урока">📖</button>
     </div>
-    <Banner img={IMG.teach} kicker="Для учителя" title={unit.title} sub={unit.ru} />
+    <Banner img={spImg(unit.id)} kicker="Для учителя" title={unit.title} sub={unit.ru} />
     <p className="lead">Живая практика: {tp.q.length} вопросов, {tp.sit.length} ситуаций, {tp.role.length} ролевые пары, {GAMES.length} игр</p>
     {bank && <BankMini unit={unit} />}
     <div className="filter tabs2">{TABS.map(([k, n]) => <button key={k} className={tab === k ? "on" : ""} onClick={() => setTab(k)}>{n}</button>)}</div>
@@ -200,7 +201,7 @@ export function EpTeach({ eps, id, go }) {
       <h1 className="h1" style={{ margin: 0, fontSize: "1.1rem" }}><span className={"lvl " + ep.level}>{ep.level}</span> {ep.title}</h1>
       <button className="chip" onClick={() => update((s) => ({ spSet: { ...(s.spSet || {}), big: !big } }))} title="Крупный шрифт для проектора">Aa</button>
     </div>
-    <Banner img={IMG[ep.format] || IMG.teach} kicker="Для учителя" title={ep.title} sub={ep.ru} />
+    <Banner img={epImg(ep.id)} kicker="Для учителя" title={ep.title} sub={ep.ru} />
     <p className="lead">Урок вокруг записи: {tp.pre.length} вопроса для разогрева, {tp.post.length} для обсуждения, {tp.lang.length} фразы в фокусе, {tp.task.length + tp.role.length} задания.</p>
     <div className="filter tabs2">{ETABS.map(([k, n]) => <button key={k} className={tab === k ? "on" : ""} onClick={() => setTab(k)}>{n}</button>)}</div>
     {tab === "pre" && <Carousel key="pre" items={tp.pre} label="Вопрос"

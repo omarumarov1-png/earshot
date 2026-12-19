@@ -5,3 +5,138 @@ progress — Alexander Holmes; phone, cowork — Vitaly Gariev; boardroom — S 
 podcast.webp — Austin Distel (unsplash.com/@austindistel)
 news.webp — Brad Weaver (unsplash.com/@bweaver)
 debate.webp — Headway (unsplash.com/@headwayio)
+
+Episode photos (img/ep/<id>.webp) — Unsplash License, https://unsplash.com:
+m01: Ocean Ng — https://unsplash.com/photos/L0xOtAnv94Y
+m02: Random Institute — https://unsplash.com/photos/FDcydLvV7Io
+m03: Louis Hansel — https://unsplash.com/photos/qbC9hh0aRiY
+m04: LinkedIn Sales Solutions — https://unsplash.com/photos/Z4BTpfQx_q4
+m05: Zarif Ali — https://unsplash.com/photos/MM92ZvKB8L0
+m06: Neon Wang — https://unsplash.com/photos/kfnWOD1Tbp8
+m07: Adhitya Sibikumar — https://unsplash.com/photos/8H42wml_ba8
+m08: Michael Fousert — https://unsplash.com/photos/RNsKphkdBTk
+m09: Gil Ribeiro — https://unsplash.com/photos/FhR46F3l9KQ
+m10: Blessing Ri — https://unsplash.com/photos/mBRtqyC_Iq0
+m11: Vitaly Gariev — https://unsplash.com/photos/8WYkI3cEZm8
+m12: Mahrous Houses — https://unsplash.com/photos/5AoOejjRUrA
+m13: Charles Forerunner — https://unsplash.com/photos/gapYVvUg1M8
+m14: Maurice Sardison — https://unsplash.com/photos/TTvedfJt08U
+m16: Luke Southern — https://unsplash.com/photos/9yCYGgPe5Kg
+m17: National Cancer Institute — https://unsplash.com/photos/BQPi8F_UON0
+m18: Thought Catalog — https://unsplash.com/photos/UK78i6vK3sc
+s03: Mike Tinnion — https://unsplash.com/photos/3ym6i13Y9LU
+m15: Tierra Mallorca — https://unsplash.com/photos/rgJ1J8SDEAY
+s02: Frames For Your Heart — https://unsplash.com/photos/zSG-kd-L6vw
+s04: Amanda Vick — https://unsplash.com/photos/ohWf6YuzOQk
+s05: Copernico — https://unsplash.com/photos/m8OEwd9bReA
+s06: Gabriella Clare Marino — https://unsplash.com/photos/O7ZMSQz6ink
+s07: Slaapwijsheid.nl — https://unsplash.com/photos/6qxUg4jTWdE
+s08: Edwin Petrus — https://unsplash.com/photos/5YRc3AHgogY
+s09: Caramel — https://unsplash.com/photos/3IHKG-iqAmc
+s10: Waldemar Brandt — https://unsplash.com/photos/6pRIXT8EcSI
+s12: Sven Mieke — https://unsplash.com/photos/MsCgmHuirDo
+d01: Homa Appliances — https://unsplash.com/photos/pWUyHVJgLhg
+d03: Mina Rad — https://unsplash.com/photos/qFSQFSmfZkA
+s01: Parabol — https://unsplash.com/photos/XklL9zyYa6Y
+s11: mk. s — https://unsplash.com/photos/tHHFiw6GNEU
+d02: Vitaly Gariev — https://unsplash.com/photos/egCFrNJ6Djw
+d04: Paper Textures — https://unsplash.com/photos/4SOWP1p8n0I
+d05: Mockaps — https://unsplash.com/photos/--202fwufNQ
+d06: Point3D Commercial Imaging Ltd. — https://unsplash.com/photos/nQlVMCHPysY
+d07: Deng Xiang — https://unsplash.com/photos/-WXQm_NTK0U
+d08: Reinhart Julian — https://unsplash.com/photos/WxM465oM4j4
+d09: Towfiqu barbhuiya — https://unsplash.com/photos/bwOAixLG0uc
+d11: Fausto Sandoval — https://unsplash.com/photos/w5m3PIGvkqI
+d13: Vitaly Gariev — https://unsplash.com/photos/pg2eJwNVpvY
+d14: Performance Medicine — https://unsplash.com/photos/BB13Zm9jWPU
+d16: Alexander Schimmeck — https://unsplash.com/photos/S0u5ugYRNFo
+d10: Eduardo Soares — https://unsplash.com/photos/utWyPB8_FU8
+d12: insung yoon — https://unsplash.com/photos/dRUqU4RpeOE
+d15: Redd Francisco — https://unsplash.com/photos/PTRzqc_h1r4
+d17: Mahrous Houses — https://unsplash.com/photos/5AoOejjRUrA
+d18: Sixties Photography — https://unsplash.com/photos/yKq5WSAXFrA
+d19: Campaign Creators — https://unsplash.com/photos/gMsnXqILjp4
+d20: Árpád Czapp — https://unsplash.com/photos/tvP6pCnq9iI
+d21: Mikey Harris — https://unsplash.com/photos/kw0z6RyvC0s
+d22: mana5280 — https://unsplash.com/photos/9xOOZr-ZQLU
+t01: Quino Al — https://unsplash.com/photos/8gWEAAXJjtI
+t02: Joseph Bobadilla — https://unsplash.com/photos/EmqjMxS7IsY
+t03: Frederick Shaw — https://unsplash.com/photos/eUM4Skbrcsc
+t04: Payam Moin Afshari — https://unsplash.com/photos/a8jOWyh7KPA
+t05: Hassan OUAJBIR — https://unsplash.com/photos/IYU_YmMRm7s
+t06: Musa Haef — https://unsplash.com/photos/toaX1dyZjcA
+t07: Dylan Gillis — https://unsplash.com/photos/KdeqA3aTnBY
+t08: Boxed Water Is Better — https://unsplash.com/photos/7H1hDt694s8
+p01: Vitaly Gariev — https://unsplash.com/photos/IihDS3WZGlY
+p02: Ryan Waring — https://unsplash.com/photos/geeZzrAXyMQ
+p03: Anatoly Ramonov — https://unsplash.com/photos/l0lYUHMjRWA
+p04: Andrés Dallimonti — https://unsplash.com/photos/kjqTlMHLci4
+p05: Franki Chamaki — https://unsplash.com/photos/ivfp_yxZuYQ
+p06: Amina Atar — https://unsplash.com/photos/4mEyvORkbN0
+p07: Maico Amorim — https://unsplash.com/photos/SJWPKMb9u-k
+p08: Zoshua Colah — https://unsplash.com/photos/wOkEwfChQqM
+bm01: Austin Distel — https://unsplash.com/photos/wD1LRb9OeEo
+bm02: Aaron Lefler — https://unsplash.com/photos/Vs6ip7fsld8
+bm03: CHUTTERSNAP — https://unsplash.com/photos/BNBA1h-NgdY
+bm04: BaljkanN4 — https://unsplash.com/photos/wnpf3Q5pkXA
+bm05: Bernd Dittrich — https://unsplash.com/photos/pYlBAu3de0w
+bm06: Patrick Perkins — https://unsplash.com/photos/ETRPjvb0KM0
+bm07: Rodeo Project Management Software — https://unsplash.com/photos/ONe-snuCaqQ
+bm08: Florian Olivo — https://unsplash.com/photos/4hbJ-eymZ1o
+bm09: Andrea De Santis — https://unsplash.com/photos/q8fe785r5nU
+bm10: Resume Genius — https://unsplash.com/photos/9si2noVCVH8
+bm11: Julian Hochgesang — https://unsplash.com/photos/Dkn8-zPIbwo
+bm12: Jim Luo — https://unsplash.com/photos/27To-SUJKGY
+bm13: Roberto Nickson — https://unsplash.com/photos/v41a6J4Zrs4
+n01: K8 — https://unsplash.com/photos/-mzUbWhU7Ak
+n02: Denny Müller — https://unsplash.com/photos/mGP8gyGb8zY
+n03: Greg Pappas — https://unsplash.com/photos/rUc9hVE-L-E
+n04: TruckRun — https://unsplash.com/photos/XBWF6_TEsFM
+n05: Barthelemy de Mazenod — https://unsplash.com/photos/b0fp8yJP6Co
+n06: Jorge Escobedo — https://unsplash.com/photos/ZwycSb9bu2s
+n07: Trac Vu — https://unsplash.com/photos/onP1AArU6A0
+n08: Charlie Green — https://unsplash.com/photos/yAMPbrx-vQE
+lc01: Tom Caillarec — https://unsplash.com/photos/HkKMS9hCC1g
+lc02: Luke Chesser — https://unsplash.com/photos/JKUTrJ4vK00
+lc03: Milad Fakurian — https://unsplash.com/photos/58Z17lnVS4U
+lc04: Rodeo Project Management Software — https://unsplash.com/photos/ONe-snuCaqQ
+lc05: paws and prints — https://unsplash.com/photos/y7t1xsahSaE
+lc06: Andrew Neel — https://unsplash.com/photos/cckf4TsHAuw
+lc07: Jon Tyson — https://unsplash.com/photos/P2aOvMMUJnY
+lc08: Vitaly Gariev — https://unsplash.com/photos/bl7h_R-PKpU
+lc09: Darin Wicentowich — https://unsplash.com/photos/8BLLugGWnVA
+lc10: Dylan Gillis — https://unsplash.com/photos/KdeqA3aTnBY
+lc11: Richard Vanlerberghe — https://unsplash.com/photos/JImWptnMXBo
+lc12: Vitaly Gariev — https://unsplash.com/photos/ThfLY5z8IRw
+cp01: abdullah ali — https://unsplash.com/photos/rJ5xWkt0eDQ
+cp02: Vitaly Gariev — https://unsplash.com/photos/grbDcbyo9nU
+cp03: Elmer Cañas — https://unsplash.com/photos/1UimDTf69ho
+cp04: Chu CHU — https://unsplash.com/photos/P0Q1V-7wqrQ
+cp05: Tom Hermans — https://unsplash.com/photos/9BoqXzEeQqM
+cp06: Memento Media — https://unsplash.com/photos/2pPw5Glro5I
+cp07: Fons Heijnsbroek — https://unsplash.com/photos/DsTc7fKqUOs
+cp08: Bluestonex — https://unsplash.com/photos/a8coCLg6O-U
+cm01: FlyD — https://unsplash.com/photos/mT7lXZPjk7U
+cm02: Jezael Melgoza — https://unsplash.com/photos/alY6_OpdwRQ
+cm03: Vitaly Gariev — https://unsplash.com/photos/qVmH0x-jfPY
+cm04: Theme Photos — https://unsplash.com/photos/CGpifH3FjOA
+cm05: AbsolutVision — https://unsplash.com/photos/WYd_PkCa1BY
+cm06: Danny Howe — https://unsplash.com/photos/bn-D2bCvpik
+cl01: dole777 — https://unsplash.com/photos/EQSPI11rf68
+cl02: Don Agnello — https://unsplash.com/photos/RVtnDX3Vmo4
+cl03: Jarritos Mexican Soda — https://unsplash.com/photos/OXerfDPf6mk
+cl04: Jakub Żerdzicki — https://unsplash.com/photos/ioLsFzVUb1Y
+cl05: Mark Rasmuson — https://unsplash.com/photos/yri82tuk2TQ
+cl06: Tamanna Rumee — https://unsplash.com/photos/Wt33T42JNCM
+dd01: Pang Yuhao — https://unsplash.com/photos/_kd5cxwZOK4
+dd02: Luca Bravo — https://unsplash.com/photos/9l_326FISzk
+dd03: David Clode — https://unsplash.com/photos/SOkY5nNlesw
+dd04: Aakriti Raina — https://unsplash.com/photos/HRsi-QzS3zw
+dd05: Hans Veth — https://unsplash.com/photos/ltEraYc7QrU
+dd06: Gabriele Malaspina — https://unsplash.com/photos/CjWsslYVnPI
+xl01: Franki Chamaki — https://unsplash.com/photos/ivfp_yxZuYQ
+xl02: Luke Chesser — https://unsplash.com/photos/JKUTrJ4vK00
+xl03: Joel Timothy — https://unsplash.com/photos/WYiIkQFclA4
+xl04: Homa Appliances — https://unsplash.com/photos/pWUyHVJgLhg
+xl05: Markus Kammermann — https://unsplash.com/photos/afzMa6khAPY
+xl06: Radission US — https://unsplash.com/photos/_XeQ8XEWb4Q

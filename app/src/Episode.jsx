@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { IMG } from "./ui";
+import { epImg } from "./spimg";
 import { audio, useAudio, update, getState, markDay, tallyQ, checkAnswer, diffWords, gapIndexes, shuffle, say, deckAdd } from "./lib";
 import { Player, LineBtn } from "./Player";
 import { FORMAT_RU } from "./meta";
@@ -61,7 +62,7 @@ function Prep({ ep, all, onGo }) {
   const tog = (w) => setPred(pred.includes(w) ? pred.filter((x) => x !== w) : [...pred, w]);
   return (
     <section className="card">
-      <div className="epphoto"><img src={IMG[ep.format] || IMG.dialogue} alt="" /></div>
+      <div className="epphoto"><img src={epImg(ep.id)} alt="" onError={(x) => { x.currentTarget.src = IMG[ep.format] || IMG.dialogue; }} /></div>
       <p className="setting">{ep.setting}</p>
       <p className="who">{[...new Set(ep.lines.map((l) => l.who))].length === 1 ? "Говорит 1 человек" : `Говорят: ${[...new Set(ep.lines.map((l) => l.who))].join(", ")}`} · акцент: {ep.accents.join(", ")}</p>
       {ep.vocab.length > 0 && <>
