@@ -1,0 +1,360 @@
+=== m01
+pre: What time do you get up? What time do you go to bed?
+pre: Do you wear a watch or use your phone?
+post: What time is it in the dialogue?
+post: Say these times: 9:15, 10:30, 11:45, 7:00.
+post: What time is it now?
+post: What time does your English class start and finish?
+lang: Excuse me, what time is it? | Ask three classmates the time. They answer with a different time each.
+lang: a quarter past nine | Say five times with "quarter past" or "quarter to".
+task: The teacher shows clock times; students say them fast. The fastest student wins a point.
+task: Write your day: five things and their times.
+role: In the street | You need the time. You don't have a phone. | You have a watch. Tell the time.
+=== m02
+pre: Where do you go when you visit a new office?
+pre: What do you say at reception?
+post: Who is the visitor meeting? What time?
+post: What does the receptionist ask the visitor to do?
+post: Where do visitors wait in your school or office?
+post: How do you feel when you wait for a meeting?
+lang: Please take a seat | Invite a classmate to sit down politely.
+lang: She'll be down in a minute | Say someone is coming soon: "He'll be here in a minute."
+task: In pairs, practise arriving at reception for different meetings and times.
+task: Write a short dialogue at reception with three lines.
+role: Reception | You're the receptionist. Ask for the name and the meeting. | You're a visitor. You have a meeting at eleven.
+=== m03
+pre: How much is a coffee in your city?
+pre: What do you usually buy in a café?
+post: What does the customer buy? How much is it?
+post: Say these prices: £3.50, £12.99, $4.20.
+post: Is coffee cheap or expensive where you live?
+post: What's your favourite drink?
+lang: How much is a large coffee? | Ask the price of five things in the classroom café.
+lang: one large coffee, please | Order three different things politely.
+task: Make a café menu with prices. In pairs, order and pay.
+task: Write a shopping list with prices and say the total.
+role: Café | You work in the café. Say the prices. | Order a drink and something to eat.
+=== m04
+pre: Do you call people at work or send messages?
+pre: What do you say when someone isn't there?
+post: Who does Sarah want to speak to?
+post: Where is Tom?
+post: What message does Sarah leave?
+post: Do you like talking on the phone? Why or why not?
+lang: Can I take a message? | Answer the phone and offer to take a message.
+lang: please ask him to call Sarah | Leave a message with your name.
+task: In pairs, practise phone calls: the person isn't there, so leave a message. Write it down.
+task: Write three phone messages for a colleague.
+role: Phone call | You answer the phone. The boss is busy. | Call and ask for the boss. Leave a message.
+=== m05
+pre: How do you find your way in a new city?
+pre: Do you ask people for directions?
+post: Where is the station?
+post: How long does it take?
+post: Give directions from your school to the nearest shop.
+post: Do you prefer maps or asking people?
+lang: turn left at the bank | Give directions in the classroom: turn left at the door, turn right at the window.
+lang: It's about five minutes | Say how far places are from your home.
+task: Draw a simple map. Your partner asks for directions to three places.
+task: Write directions from the station to your home.
+role: Tourist | You're a tourist. Ask for the station, a café and a bank. | You live here. Give directions.
+=== m06
+pre: Is your name easy or difficult to spell in English?
+pre: When do you need to spell your name?
+post: What is the man's name? How do you spell it?
+post: Spell your name and your street.
+post: Which letters are difficult in English?
+post: Where do people ask for your name?
+lang: Can I have your name, please? | Ask five classmates for their names and write them.
+lang: That's M-O-S-S | Spell your family name.
+task: Spelling race: the teacher spells words, the class writes them fast.
+task: Write the names of five classmates after they spell them.
+role: Hotel desk | Ask for the guest's name and spelling. | Spell your name and your city.
+=== m07
+pre: Do you book a table before you go to a restaurant?
+pre: Where do you like to sit in a restaurant?
+post: Do they have a reservation?
+post: How many people are there?
+post: Where is the table?
+post: What's your favourite restaurant? Why?
+lang: Do you have a reservation? | Ask guests at your "restaurant".
+lang: there's one by the window | Say where a free table or chair is.
+task: Make the classroom a restaurant. Guests arrive in groups and ask for tables.
+task: Write a phone call to book a table for Saturday.
+role: Restaurant | You're the waiter. Ask about the reservation. | You want a table for four, near the window.
+=== m08
+pre: Do you sometimes go to the wrong room?
+pre: What floor is your classroom on?
+post: Where is the meeting now?
+post: Which floor is Room 7 on?
+post: Say five ordinal numbers: first, second…
+post: Where are the important rooms in your school or office?
+lang: it moved to Room 7 | Tell a classmate that a class or meeting moved.
+lang: on the second floor | Say where five rooms are in your building.
+task: Draw a plan of your school or office with rooms and floors. Ask and answer.
+task: Write a short message: "The meeting moved to…".
+role: Wrong room | You're looking for a meeting in Room 4. | Tell your partner the meeting moved.
+=== m09
+pre: What's the weather like today?
+pre: What's your favourite weather?
+post: What's the weather like in the dialogue?
+post: What's the problem?
+post: Use "isn't it?" to talk about the weather today.
+post: What do you do when it rains?
+lang: It's cold today, isn't it? | Start small talk about the weather.
+lang: it's going to rain this afternoon | Say the weather for tomorrow.
+task: Small talk circle: students walk around and talk about the weather with three people.
+task: Write a weather forecast for your city for three days.
+role: Small talk | Start small talk about the weather. | Answer and continue the conversation.
+=== m10
+pre: Do you finish your work before the deadline?
+pre: What is a deadline?
+post: When is the report needed?
+post: What time on Friday?
+post: When is your next deadline?
+post: Do you like working with deadlines?
+lang: When do you need the report? | Ask your teacher or partner about a deadline.
+lang: By Friday, please | Give a deadline for three tasks.
+task: Make a list of your tasks this week with deadlines and tell your partner.
+task: Write a short message asking for a report by a deadline.
+role: Deadline | You're a manager. Give a deadline. | Ask if you can have more time.
+=== m11
+pre: When did you last go to the doctor?
+pre: What do you do when you have a headache?
+post: What's the problem?
+post: How long has the patient been ill?
+post: Name five health problems in English.
+post: What do you do when you have a cold?
+lang: I have a headache and a sore throat | Tell the doctor two health problems.
+lang: How long have you had them? | Ask how long someone has had a problem.
+task: Make cards with health problems. In pairs, act out doctor visits.
+task: Write a short note to your teacher: why you missed class.
+role: Doctor | You're the doctor. Ask questions. | You're ill. Explain the problem.
+=== m12
+pre: What machines in your school or office often don't work?
+pre: What do you do when the printer doesn't work?
+post: What's the problem with the printer?
+post: What's the solution?
+post: How does the person say thank you?
+post: What other things often break?
+lang: The printer isn't working again | Report a problem with something in the room.
+lang: Oh, you're right. Thanks! | Thank someone for helping.
+task: In pairs, act out problems with a computer, a phone and a coffee machine.
+task: Write three short problems and solutions.
+role: Office help | Your computer isn't working. | Ask a question to help.
+=== m13
+pre: Do you travel by train?
+pre: Do you buy tickets online or at the station?
+post: Where is the passenger going?
+post: How much is the ticket?
+post: When and where does the train leave?
+post: What's a return ticket?
+lang: A return ticket to Oxford, please | Buy tickets to three different places.
+lang: The next train leaves at 10:40 | Say when the next bus, train or class starts.
+task: Make a timetable for three trains. In pairs, buy tickets and ask about times.
+task: Write a dialogue at the ticket office.
+role: Ticket office | Sell tickets and give times and platforms. | Buy a ticket and ask about the next train.
+=== m14
+pre: Do you drink coffee at work or school?
+pre: How do you say no politely?
+post: What does the person want?
+post: How does the person say no politely?
+post: Offer your partner three things.
+post: What do you drink in a break?
+lang: No thanks, I'm fine | Say no politely to three offers.
+lang: Could you get me a glass of water? | Ask a classmate for something politely.
+task: Offering game: students offer things; partners accept or say no politely.
+task: Write five polite requests with "Could you…?".
+role: Coffee break | Offer drinks and snacks. | Say yes or no politely.
+=== m15
+pre: Do you often lose things?
+pre: Where do you put your keys at home?
+post: What is lost?
+post: Where are the keys?
+post: Describe where your phone is now.
+post: What do you lose most often?
+lang: Have you seen my keys? | Ask about three lost things.
+lang: next to your phone | Say where things are in the classroom.
+task: Hide objects in the classroom. Partners ask "Have you seen…?" and give directions.
+task: Draw your desk and write where five things are.
+role: Lost things | You can't find your bag and phone. | Tell your partner where they are.
+=== m16
+pre: How many email addresses do you have?
+pre: How do you say "@" and "." in English?
+post: What's Anna's email address?
+post: Say your email address.
+post: What will the other person send?
+post: Do you use email or messages more?
+lang: What's your email address? | Ask three classmates for an email (invented).
+lang: I'll send you the details now | Promise to send something.
+task: Dictation: say invented email addresses; your partner writes them.
+task: Write a short email to send the details of a meeting.
+role: Contact details | Ask for a name, phone and email. | Give your details and spell them.
+=== m17
+pre: What do you usually do at the weekend?
+pre: Do you prefer busy or quiet weekends?
+post: What is the person doing on Saturday?
+post: What about Sunday?
+post: What are you doing this weekend?
+post: What's your perfect weekend?
+lang: What are you doing this weekend? | Ask three classmates about their plans.
+lang: I'm visiting my parents on Saturday | Talk about your plans with the present continuous.
+task: Find someone who…: walk around and find people with the same weekend plans.
+task: Write your plans for next weekend.
+role: Weekend plans | Ask about plans and invite your partner. | Talk about your plans and accept or refuse.
+=== m18
+pre: What time does your school or work start?
+pre: Do you have meetings on Mondays?
+post: What time do they usually start?
+post: Why do they start early on Mondays?
+post: What time do you start and finish?
+post: Do you prefer starting early or late?
+lang: Usually at half past eight | Say when you usually do five things.
+lang: on Mondays we start at eight | Talk about a different day in your week.
+task: Make a weekly timetable and compare it with your partner.
+task: Write five sentences with "usually".
+role: New colleague | You're new. Ask about times. | Explain the daily times.
+=== s01
+pre: How did you feel on your first day at school or work?
+pre: What do you need to know on your first day?
+post: Where is Tom's desk?
+post: Where's the kitchen? When is lunch?
+post: Who can help with computer problems?
+post: What do new students need to know in your school?
+lang: Let me show you around | Show a new student around the classroom.
+lang: They're very helpful | Describe helpful people in your school or office.
+task: Make a short tour of your school or office for a new person.
+task: Write a welcome note for a new classmate.
+role: First day | You're new. Ask three questions. | Welcome your new colleague and show them around.
+=== s02
+pre: What do you ask at a hotel?
+pre: Do you like hotels? Why or why not?
+post: What is the guest's name and room number?
+post: When and where is breakfast?
+post: Where is the Wi-Fi password?
+post: What's important for you in a hotel?
+lang: it's under the name Garcia | Check into a hotel with your name.
+lang: What time is breakfast? | Ask three questions at a hotel.
+task: In pairs, practise hotel check-in with different names and rooms.
+task: Write a hotel information card: breakfast, Wi-Fi, checkout.
+role: Hotel | You're the receptionist. | You're a guest. Ask about breakfast, Wi-Fi and the gym.
+=== s03
+pre: What things do offices or schools need to buy?
+pre: Do you order things online or by phone?
+post: What does the customer order?
+post: How much is it?
+post: When is the delivery?
+post: What's the address?
+lang: I'd like to order | Order three things politely.
+lang: We can deliver on Thursday | Say when you can deliver or finish something.
+task: In pairs, order supplies for your classroom: things, numbers, price, day.
+task: Write an order email.
+role: Ordering | You work at Office World. | Order paper, pens and coffee for your office.
+=== s04
+pre: Do you like shopping for clothes?
+pre: What size are you?
+post: What does the customer want?
+post: What's the problem with the medium?
+post: What colour and price is the large one?
+post: Is twenty percent off a good discount?
+lang: do you have this jacket in a medium? | Ask about sizes and colours.
+lang: it's twenty percent off today | Say a price with a discount.
+task: Classroom shop: sell and buy clothes with sizes, colours and prices.
+task: Describe your favourite clothes in four sentences.
+role: Clothes shop | You're a shop assistant. | You want a jumper in a different size.
+=== s05
+pre: Do you have meetings or group work?
+pre: What do you need for a meeting?
+post: How many people are coming?
+post: When is the room free?
+post: What do they need for the meeting?
+post: What do you need for a good meeting?
+lang: I need a room for a client meeting tomorrow | Ask for a room or a place.
+lang: I'll book it now | Promise to do something now.
+task: In pairs, book rooms for different meetings: people, time, things.
+task: Write a confirmation message.
+role: Room booking | You need a room for ten people. | You manage the rooms. Only a small room is free.
+=== s06
+pre: What do you do with friends on Saturdays?
+pre: How do you invite a friend?
+post: What does Mark do on Saturday morning?
+post: Where do they want to go?
+post: What time and where will they meet?
+post: Invite your partner to do something this weekend.
+lang: Do you want to go for lunch? | Invite your partner to three activities.
+lang: How about half past one? | Suggest a time.
+task: Plan a weekend with a classmate: day, place, time, meeting point.
+task: Write a text message inviting a friend.
+role: Invitation | Invite your friend for lunch. | You're busy at one time. Suggest another.
+=== s07
+pre: What do you do when you're ill and can't go to work or school?
+pre: Who do you call?
+post: What's wrong with Ben?
+post: What meeting did he have?
+post: Who will go instead?
+post: Was Sophie a good manager? Why?
+lang: I'm not well today | Call in sick with a reason.
+lang: I'll ask Paul to go instead | Find someone to do something instead.
+task: In pairs, practise calling in sick with different problems.
+task: Write a short email: you're ill and can't come.
+role: Calling in sick | You're ill. Call your manager. | You're the manager. Answer and make a plan.
+=== s08
+pre: What do you do at the airport before a flight?
+pre: How much luggage do you usually take?
+post: How many bags does the passenger have?
+post: Where is the gate? When does boarding start?
+post: How far is the gate?
+post: What's your favourite airport?
+lang: Do you have any bags to check in? | Ask questions at check-in.
+lang: boarding starts at 9:20 | Say a gate and a boarding time.
+task: Make boarding passes. In pairs, check in and ask about the gate and time.
+task: Write the steps at the airport in order.
+role: Check-in | You work at check-in. | You're a passenger with a big suitcase.
+=== s09
+pre: What do you eat for lunch?
+pre: Do you order food with colleagues or friends?
+post: What does the person order?
+post: What drink does he want?
+post: How much is it?
+post: What's your favourite lunch?
+lang: Without mayo | Order food with something you don't want.
+lang: How much do I owe you? | Ask how much you need to pay a friend.
+task: Make a lunch order for your group and calculate the total.
+task: Write a menu with five items and prices.
+role: Lunch order | You're ordering lunch for the team. | Order your lunch and a drink.
+=== s10
+pre: Do you ride a bike?
+pre: Where can you rent a bike in your city?
+post: How much is it for a day? For an hour?
+post: When does the bike come back?
+post: What's included?
+post: Would you like to rent a bike for a day? Where would you go?
+lang: I'd like to rent a bike for the day | Rent something: a car, a boat, a room.
+lang: Can I pay by card? | Ask about payment.
+task: In pairs, rent things: bikes, cars, boats. Ask about prices and times.
+task: Write an advert for a bike rental shop.
+role: Bike rental | You rent bikes. | You want a bike for two hours.
+=== s11
+pre: Have you ever received the wrong order?
+pre: What do you say when something is wrong?
+post: What did Helen order? What did she get?
+post: When will the right order come?
+post: What will happen to the milk?
+post: How do you complain politely?
+lang: Your driver brought the wrong order | Complain about a wrong order.
+lang: please take the milk back | Ask someone to take something back.
+task: In pairs, act out wrong orders: shoes, pizza, books.
+task: Write a short complaint email.
+role: Wrong order | You ordered pizza but you got pasta. | You work at the restaurant. Say sorry and fix it.
+=== s12
+pre: Do you go to a gym or a sports club?
+pre: What questions do you ask at a gym?
+post: How much is membership?
+post: What are the opening hours?
+post: Is there a swimming pool?
+post: Would you join this gym? Why or why not?
+lang: What are the opening hours? | Ask about opening hours of three places.
+lang: Classes are free for members | Say what's free in your school or city.
+task: Make a gym poster: prices, hours, classes. Ask and answer in pairs.
+task: Compare two gyms and choose one.
+role: Gym | You work at the gym. | You want to join. Ask about prices and the pool.
