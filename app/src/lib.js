@@ -3,7 +3,7 @@ import { useSyncExternalStore } from "react";
 
 /* ---------- store (localStorage) ---------- */
 const KEY = "earshot-v1";
-const blank = () => ({ eps: {}, drills: {}, days: {}, secs: 0, rate: 1, qtypes: {} });
+const blank = () => ({ eps: {}, drills: {}, days: {}, secs: 0, rate: 1, qtypes: {}, deck: {}, refl: {}, selfr: {}, relisten: {}, noise: 0 });
 let state = (() => { try { return { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch { return blank(); } })();
 const subs = new Set();
 export const getState = () => state;
@@ -47,18 +47,18 @@ function addSecsBuffered(s) { buf += s; if (buf > 10) { addSecs(Math.round(buf))
 if (el) {
   el.preload = "auto";
   el.addEventListener("play", () => { cur.playing = true; lastTick = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); emit(); });
-  el.addEventListener("pause", () => { cur.playing = false; emit(); });
-  el.addEventListener("ended", () => { cur.playing = false; stopAt = null; emit(); });
+  el.addEventListener("pause", () => { cur.playing = false; muteNoise(); emit(); });
+  el.addEventListener("ended", () => { cur.playing = false; stopAt = null; muteNoise(); emit(); });
   el.addEventListener("loadedmetadata", () => { cur.dur = el.duration; emit(); });
 }
 export const audio = {
   load(src) { if (cur.src !== src) { el.src = src; cur = { src, playing: false, t: 0, dur: 0 }; stopAt = null; emit(); } },
-  play() { stopAt = null; el.playbackRate = getState().rate || 1; return el.play().catch(() => {}); },
+  play() { stopAt = null; if (getState().noise) noise.set(getState().noise); el.playbackRate = getState().rate || 1; return el.play().catch(() => {}); },
   pause() { el.pause(); },
   toggle() { return el.paused ? this.play() : this.pause(); },
   seek(t) { el.currentTime = Math.max(0, t); cur.t = el.currentTime; emit(); },
   skip(d) { this.seek(el.currentTime + d); },
-  range(a, b, rate) { el.currentTime = Math.max(0, a); stopAt = b; el.playbackRate = rate || getState().rate || 1; return el.play().catch(() => {}); },
+  range(a, b, rate) { if (getState().noise) noise.set(getState().noise); el.currentTime = Math.max(0, a); stopAt = b; el.playbackRate = rate || getState().rate || 1; return el.play().catch(() => {}); },
   stop() { el.pause(); stopAt = null; },
   setRate(r) { el.playbackRate = r; update(() => ({ rate: r })); },
   sub(f) { listeners.add(f); f({ ...cur }); return () => listeners.delete(f); },
@@ -141,3 +141,66 @@ export const fmt = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).pa
 export function say(text, lang = "en-GB") {   // device voice for single vocabulary words
   try { const u = new SpeechSynthesisUtterance(text); u.lang = lang; u.rate = 0.9; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch { /* none */ }
 }
+
+/* ---------- spaced review deck (Leitner) ----------
+   Lines the learner could not catch (dictation < 85%, "needed the text" in line-by-line work)
+   and missed drill items come back after 1, 3, 7, 14, 30 days; a miss sends them back to box 0. */
+const BOX_DAYS = [1, 3, 7, 14, 30];
+const dayMs = 864e5;
+export function deckAdd(item) {   // item: {t:"line", ep, li} | {t:"drill", id}
+  const key = item.t === "line" ? `l:${item.ep}:${item.li}` : `d:${item.id}`;
+  update((s) => {
+    const old = s.deck[key];
+    return { deck: { ...s.deck, [key]: { ...item, box: 0, due: Date.now() + (old ? 0 : dayMs * 0.5), n: (old?.n || 0), miss: (old?.miss || 0) + 1 } } };
+  });
+}
+export function deckGrade(key, ok) {
+  update((s) => {
+    const it = s.deck[key]; if (!it) return {};
+    const box = ok ? it.box + 1 : 0;
+    const deck = { ...s.deck };
+    if (ok && box >= BOX_DAYS.length) delete deck[key];       // learned
+    else deck[key] = { ...it, box, n: it.n + 1, due: Date.now() + dayMs * (ok ? BOX_DAYS[box - 1] ?? 1 : 1) - 3600e3 * 4 };
+    return { deck, deckDone: (s.deckDone || 0) + (ok ? 1 : 0) };
+  });
+}
+export const deckDue = (deck) => Object.entries(deck).filter(([, v]) => v.due <= Date.now()).map(([k, v]) => ({ key: k, ...v }));
+
+/* ---------- spaced re-listening of finished episodes: day 1, 3, 7 ---------- */
+const RE_DAYS = [1, 3, 7];
+export function relistenDue(eps, st) {
+  const out = [];
+  for (const e of eps) {
+    const p = st.eps[e.id]; if (!p?.at) continue;
+    const stage = st.relisten[e.id] || 0; if (stage >= RE_DAYS.length) continue;
+    if (Date.now() - p.at >= RE_DAYS[stage] * dayMs - 3600e3 * 6) out.push({ ep: e, stage });
+  }
+  return out.sort((a, b) => st.eps[a.ep.id].at - st.eps[b.ep.id].at);
+}
+
+/* ---------- background noise (listening in realistic conditions) ---------- */
+let actx = null, ngain = null;
+function muteNoise() { try { if (ngain) ngain.gain.setTargetAtTime(0, actx.currentTime, 0.15); } catch { /* */ } }
+export const noise = {
+  set(level) {   // 0 off, 1 quiet office, 2 busy café
+    update(() => ({ noise: level }));
+    try {
+      if (!actx) {
+        actx = new (window.AudioContext || window.webkitAudioContext)();
+        const len = actx.sampleRate * 4, buf = actx.createBuffer(1, len, actx.sampleRate), d = buf.getChannelData(0);
+        let b0 = 0, b1 = 0, b2 = 0;                 // pink-ish noise with slow "babble" swells
+        for (let i = 0; i < len; i++) {
+          const w = Math.random() * 2 - 1;
+          b0 = 0.997 * b0 + w * 0.029; b1 = 0.985 * b1 + w * 0.032; b2 = 0.95 * b2 + w * 0.048;
+          d[i] = (b0 + b1 + b2) * (0.75 + 0.25 * Math.sin(i / actx.sampleRate * 2.3) * Math.sin(i / actx.sampleRate * 0.7));
+        }
+        const src = actx.createBufferSource(); src.buffer = buf; src.loop = true;
+        const lp = actx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 2400;
+        ngain = actx.createGain(); ngain.gain.value = 0;
+        src.connect(lp).connect(ngain).connect(actx.destination); src.start();
+      }
+      actx.resume();
+      ngain.gain.setTargetAtTime([0, 0.18, 0.4][level] || 0, actx.currentTime, 0.2);
+    } catch { /* no WebAudio */ }
+  },
+};

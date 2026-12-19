@@ -121,6 +121,8 @@ def cast(item_id, lines):
     for l in lines:
         if l["who"] in voices:
             continue
+        if l.get("voice"):
+            voices[l["who"]] = l["voice"]; used.add(l["voice"]); continue
         pool = POOLS[l["v"]][:]
         rng.shuffle(pool)
         v = next((x for x in pool if x not in used), pool[0])
@@ -172,7 +174,7 @@ def items():
     dj = ROOT / "content" / "drills.json"
     if dj.exists():
         for d in json.loads(dj.read_text()):
-            out.append({"id": d["id"], "level": d.get("level", "B1"), "lines": [{"who": "x", "v": d["v"], "t": d["say"]}],
+            out.append({"id": d["id"], "level": d.get("level", "B1"), "lines": [{"who": "x", "v": d["v"], "t": d["say"], **({"voice": d["voice"]} if d.get("voice") else {})}],
                         "rate": d.get("rate")})
     return out, B.text_hash
 

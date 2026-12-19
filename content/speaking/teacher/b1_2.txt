@@ -1,0 +1,168 @@
+=== u45
+q: Can you explain how to make tea the way you like it?
+q: How do you explain to someone how to use your phone?
+q: What's the first thing a new employee should do in your company?
+q: How do you make your favourite dish? Step by step.
+q: Explain how to get a visa or a passport in your country.
+q: What's the most important rule when you drive?
+q: Explain how to play a game you know.
+q: How do you check that someone understood your instructions?
+q: What's something you learned from a video tutorial?
+q: How do you explain directions to your home?
+q: What's something that's hard to explain?
+q: How do you set up a video call?
+sit: Explain how to print a document on the office printer.
+sit: Tell a new colleague to make sure they lock the door.
+sit: Check that your listener understood.
+sit: You didn't understand step three. Ask.
+sit: Explain the first step of booking a meeting room.
+sit: Warn someone: don't forget to save the file.
+role: Recipe | Explain how to make a simple dish. Use: First…, Then…, Make sure…, Once that's done… | Listen and ask questions. Repeat the steps back at the end.
+role: New colleague | Explain to a new colleague how to use the coffee machine and the printer. | Ask questions, check the steps, and say what you didn't get.
+=== u46
+q: Have you ever been on TV or the radio?
+q: Have you ever eaten something really strange?
+q: What's the best concert you've ever been to?
+q: Have you ever lost something important?
+q: What's the most beautiful place you've ever visited?
+q: Have you ever worked at night?
+q: What's the worst job you've ever had?
+q: Have you ever met someone online and then in real life?
+q: Have you ever broken a bone?
+q: What's the most exciting thing you've ever done?
+q: Have you ever done something you were really proud of?
+q: Have you ever been to a wedding in another country?
+sit: Ask your partner if they've ever been to London.
+sit: Say you've never tried sushi.
+sit: Someone asks about your best holiday. Give details.
+sit: Ask a follow-up question: When was that?
+sit: Talk about the worst meal you've ever had.
+sit: Say you've done something once, a long time ago.
+role: Find someone who | Ask your partner Have you ever…? questions until you get three Yes answers. Ask follow-up questions. | Answer honestly with details (When? Where? What was it like?).
+role: Best and worst | Ask about the best and worst: trip, film, meal, job. | Answer and explain why. Then ask back.
+=== u47
+q: What's the most annoying tech problem you've had?
+q: What do you do when your laptop freezes?
+q: Have you ever lost all your files?
+q: How do you explain a computer problem to IT?
+q: What's your best tech tip?
+q: Do you fix tech problems yourself or ask for help?
+q: What error messages do you see often?
+q: How often do you update your phone?
+q: What's the oldest device you still use?
+q: What app do you use the most?
+q: What do you do when the Wi-Fi stops working?
+q: Who's the tech expert in your family?
+sit: Call IT: your laptop won't turn on.
+sit: Explain the error message on your screen.
+sit: Tell IT when the problem started.
+sit: Suggest your colleague restarts the computer.
+sit: Say the problem is fixed now.
+sit: Your printer keeps saying "paper jam" but there's no paper.
+role: IT helpdesk | Call IT. Your email isn't working and you have an important meeting soon. | You're IT support. Ask questions (When did it start? Any error?) and give advice step by step.
+role: Grandma's phone | You're a grandparent. Your phone does something strange. Explain the problem. | Help: ask questions, suggest solutions, check the result.
+=== u48
+q: If you were me, would you learn Chinese or Spanish?
+q: What advice would you give to a new student?
+q: What's the best advice you've ever received?
+q: What advice would you give your younger self?
+q: What should someone do on their first day at work?
+q: Who do you ask for advice?
+q: What advice would you give to someone moving to your city?
+q: What's bad advice that people often give?
+q: How do you give advice without sounding bossy?
+q: What would you advise someone who can't sleep?
+q: Should you always follow your parents' advice?
+q: What advice would you give someone before a job interview?
+sit: Your friend can't decide between two jobs. Give advice.
+sit: Your colleague wants to quit without another job. Advise against it.
+sit: Ask your partner for advice about learning English.
+sit: Someone gives you good advice. Respond.
+sit: Give soft advice to a friend who's always late.
+sit: Your friend wants to buy an expensive car. Advise strongly.
+role: Problem page | Tell your partner a problem (noisy neighbours, no money, too much work). Ask for advice. | Give advice: one soft, one direct, and one "I wouldn't…".
+role: Career advice | You want to change careers but you're scared. Ask for advice. | Give advice and ask questions to understand the situation.
+=== u49
+q: What did you use to do as a child that you don't do now?
+q: How has your city changed in the last ten years?
+q: What did you use to eat that you don't eat now?
+q: How has technology changed your life?
+q: What was school like when you were a child?
+q: What's something you've got used to recently?
+q: Do you miss anything from the past?
+q: Did you use to have a nickname?
+q: How have you changed since you were a teenager?
+q: What was hard to get used to in your job?
+q: What did people use to do before smartphones?
+q: Is life better now or before? Why?
+sit: Talk about a game you used to play.
+sit: Say how your job has changed.
+sit: Say what you're getting used to now.
+sit: Say what you miss about the old days.
+sit: Compare your home town then and now.
+sit: Say you didn't use to like coffee.
+role: Then and now | Tell your partner about your life ten years ago: home, job, hobbies, friends. | Ask questions and compare with now: Do you still…? What changed?
+role: Moving abroad | You moved to a new country a year ago. Talk about what was hard to get used to. | Ask questions about the changes and what they miss.
+=== u50
+q: What's the best customer service you've ever had?
+q: What do you say when a customer is angry?
+q: Have you ever worked with customers? What was it like?
+q: How do you ask a customer to wait?
+q: What makes a good customer service person?
+q: How do you end a conversation with a customer?
+q: What's the worst thing a shop assistant can say?
+q: Do you prefer chat support or phone support?
+q: How do you deal with a difficult customer?
+q: What questions do you ask to understand the problem?
+q: Have you ever had to say no to a customer?
+q: How do you make a customer feel welcome?
+sit: Greet a customer who just came into your shop.
+sit: Ask the customer for the order number.
+sit: Put the customer on hold for a moment.
+sit: Offer a solution: a refund or a replacement.
+sit: End the call politely.
+sit: Ask the customer to explain the problem in more detail.
+role: Help desk | You're a customer. Your new phone doesn't charge. | You work at customer service. Greet, clarify, ask to wait, offer a solution, close the call.
+role: Hotel reception | You're a guest with a complaint: no hot water. | You're the receptionist. Use customer service phrases and solve the problem.
+=== u51
+q: Is it cheaper to cook at home or eat out?
+q: Which is better: a laptop or a tablet?
+q: What's the best city you've visited?
+q: Compare your first job and your current job.
+q: Is the train or the bus better in your city?
+q: What's the biggest difference between your country and Britain?
+q: Is learning English easier than learning your language?
+q: Which is more important: price or quality?
+q: Compare summer and winter in your city.
+q: What's the most useful app on your phone?
+q: Are people today as polite as before?
+q: Would you choose a big company or a small one? Why?
+sit: Compare two phones: one is cheaper, one is faster.
+sit: Say the best restaurant in your town.
+sit: Say two cities are about the same.
+sit: Explain the main difference between two jobs.
+sit: Choose between a flat in the centre and a house outside the city.
+sit: Say something isn't as good as it used to be.
+role: Two offers | You have two job offers (A: more money, far away; B: less money, near home). Compare them and ask for help. | Help your partner compare and choose. Ask questions.
+role: Holiday choice | Compare two holidays: a beach in Turkey or a city break in Rome. | Compare price, weather, food and activities. Decide together.
+=== u52
+q: What's a place you'd recommend in your city?
+q: Where should a tourist eat in your town?
+q: What's the best time to visit your country?
+q: What place should tourists avoid?
+q: What's a hidden gem you know?
+q: How do you get to your favourite café?
+q: What should someone try in your country's cuisine?
+q: Where would you take a visitor for one evening?
+q: What's the best park in your city?
+q: Which museum is worth visiting?
+q: What's the best place for a weekend trip near your city?
+q: Where do you go to relax?
+sit: Recommend a restaurant to a new colleague.
+sit: Tell a tourist to avoid a certain area at night.
+sit: Explain how to get to the old town.
+sit: Describe the atmosphere of your favourite café.
+sit: Say a dish they absolutely have to try.
+sit: Recommend the best time to visit a place.
+role: Visitor | You're visiting your partner's city for three days. Ask for recommendations: food, sights, places to avoid. | Recommend places, explain how to get there, and describe them.
+role: Weekend trip | Ask your partner for a weekend trip idea near their city. | Recommend a place and explain why, how to get there and what to see.

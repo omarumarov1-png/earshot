@@ -2,6 +2,7 @@
 // the teacher reveals the acceptable forms and marks the answer.
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useStore, update, markDay, shuffle, getState } from "./lib";
+import { IMG, Banner } from "./ui";
 
 export const KIND_RU = {
   echo: ["Повтори", "учитель — класс повторяет"], chain: ["Наращивание", "длинная фраза с конца"], say: ["Скажи по-английски", "с русского"],
@@ -216,6 +217,7 @@ export function SpeakRun({ sp, uid, go }) {
       <button className="chip" onClick={() => setSp("big", !(st.spSet && st.spSet.big))} title="Крупный шрифт для проектора">Aa</button>
       {unit.dialogue && <button className="chip" onClick={() => { setDlg(!dlg); setBook(false); }} title="Пример диалога">💬</button>}
       {unit.bank.length > 0 && <button className="chip" onClick={() => { setBook(!book); setDlg(false); }} title="Фразы урока">📖</button>}
+      {unit.teach && <button className="chip" onClick={() => go("teach/" + unit.id)} title="Материалы для учителя: вопросы, ролевые карточки, игры">🎓</button>}
     </div>
     {dlg && <Dialogue d={unit.dialogue} onClose={() => setDlg(false)} />}
     {book && <Bank unit={unit} onClose={() => setBook(false)} />}
@@ -226,6 +228,7 @@ export function SpeakRun({ sp, uid, go }) {
       <Dialogue d={unit.dialogue} />
       <Bank unit={unit} />
       <p className="muted small">Порядок: прочитайте диалог по ролям → проговорите фразы урока хором → задания.</p>
+      {unit.teach && <button className="dcard teachcta" onClick={() => go("teach/" + unit.id)}><b>🎓 Для учителя: живая практика</b><span>{unit.teach.q.length} вопросов · {unit.teach.sit.length} ситуаций · {unit.teach.role.length} ролевые карточки · 6 игр с фразами урока</span></button>}
       <button className="cta" onClick={() => setI(0)}><b>Начать · {n} заданий</b><span>{[...new Set(unit.steps.map((x) => KIND_RU[x.k][0]))].join(" · ")}</span></button>
     </div>}
     {s && <div className="stepcard" key={i}>
@@ -297,6 +300,7 @@ function Done({ unit, res, go, sp, hardMode }) {
       {missed.map((x, j) => <div key={j} className="form"><span>{sample(x.s)}</span></div>)}</div>}
     <div className="row2">
       <button className="btn ghost" onClick={() => go("speak")}>К урокам</button>
+      {unit.teach && <button className="btn ghost" onClick={() => go("teach/" + unit.id)}>🎓 Живая практика</button>}
       {nextU ? <button className="btn" onClick={() => go("speak/" + nextU.id)}>Следующий: {nextU.title}</button> : <button className="btn" onClick={() => go("speak")}>Готово</button>}
     </div>
   </div>;
@@ -310,12 +314,13 @@ export function SpeakHub({ sp, go }) {
   const groups = ["A2", "B1", "B2"].map((l) => ({ l, us: sp.units.filter((u) => u.level === l) }));
   const STAGE = { A2: ["Первые фразы", "короткие ответы, просьбы, small talk"], B1: ["Живой разговор", "мнения, истории, совещания, реакции"], B2: ["Деловая речь", "переговоры, дипломатия, презентации"] };
   return <div className="screen speak">
-    <h1 className="h1">Говорим</h1>
+    <Banner img={IMG.speak} tall kicker="С учителем" title="Говорим" />
     <p className="lead">{sp.units.length} уроков говорения для занятия с учителем: от первых фраз до переговоров. 10 видов упражнений — повторение, наращивание, перевод, быстрые ответы, «скажи лучше», выбор тона, блиц, монологи на время и ролевые игры.</p>
     {nextU && <button className="cta" onClick={() => go("speak/" + nextU.id)}><span>{Object.keys(prog).length ? "Продолжить" : "Начать"}</span><b>{nextU.title}</b><i>{nextU.ru}</i></button>}
     <div className="sprow">
       <button className="dcard" disabled={!hard} onClick={() => go("speak/hard")}><b>Трудные фразы</b><span>{hard ? `${hard} на повтор` : "пока пусто"}</span></button>
       <button className="dcard" onClick={() => go("phrasebook")}><b>Разговорник</b><span>все фразы уроков</span></button>
+      <button className="dcard" onClick={() => go("teach/mix")}><b>🎓 Банк вопросов</b><span>{sp.units.reduce((a, u) => a + (u.teach ? u.teach.q.length : 0), 0)} вопросов для разминки</span></button>
     </div>
     {groups.map((g) => <div key={g.l} className="stage">
       <div className="stagehead"><span className={"lvl " + g.l}>{g.l}</span><div><h2>{STAGE[g.l][0]}</h2><p>{STAGE[g.l][1]}</p></div>

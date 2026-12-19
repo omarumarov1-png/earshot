@@ -1,0 +1,252 @@
+=== u01
+q: How's it going today, honestly?
+q: How have you been since our last lesson?
+q: What's the best answer to "How are you?" when you're tired but don't want to complain?
+q: Who did you last say "Long time no see!" to? Where were you?
+q: How do people greet each other at work in your country? Is it different with friends?
+q: When was the last time you said "I've been better"? What happened?
+q: What do you usually say when you leave a party early?
+q: How has your week been so far? Give one detail.
+q: Do you ask strangers how they are? Why or why not?
+q: What's the strangest greeting you've ever heard?
+q: How do you end a conversation politely when you're in a hurry?
+q: Have you seen anyone recently you hadn't seen for ages? Tell the class.
+sit: You meet a colleague by the coffee machine on Monday morning.
+sit: You bump into an old school friend at the supermarket after five years.
+sit: Your neighbour asks how you are, but you had a terrible night.
+sit: Someone asks "How's it going?" and you want to ask them back.
+sit: You need to leave a conversation because your bus is coming.
+sit: A friend says "How have you been?" and you've been very busy.
+role: Old friends | You see an old friend in a café. You haven't met for two years. Greet them, say how you are and ask about their life. | You're in a café and an old friend comes in. You've been really busy (new job). Answer, ask a question back, and end the chat politely.
+role: Monday morning | It's Monday at work. Say hello to your colleague and ask about the weekend. You feel great. | Your colleague says hello. You're a bit tired. Be honest but friendly, ask back, then say you need to go to a meeting.
+=== u02
+q: So, what do you do?
+q: What do you actually do on a normal working day?
+q: How long have you been doing your job or your studies?
+q: Where are you from originally? Where do you live now?
+q: What's the most interesting job you know someone has?
+q: What did you want to be when you were a child?
+q: What's the hardest part of your job or studies?
+q: Do you like telling people what you do? Why?
+q: Which job would you never do?
+q: How would you explain your job to a ten-year-old?
+q: How long have you lived in your city?
+q: What do you do when you're not working?
+sit: At a party, someone asks what you do.
+sit: A new colleague asks how long you've been with the company.
+sit: Someone asks where you're from, and you were born in a different city.
+sit: Someone tells you about their job. Show interest and ask them a question back.
+sit: You're a student. Someone asks what you do.
+sit: A taxi driver asks if you've lived here long.
+role: Conference coffee break | You're at a conference. Introduce yourself to the person next to you, ask what they do and where they're from. | You're at a conference coffee break. Answer the questions about your job (you're a designer for three years). Ask the same questions back.
+role: First day | It's your first day at a new company. Ask your new colleague about their role and how long they've worked here. | A new person joined the team. Tell them what you do and how long you've been here. Ask what they did before.
+=== u03
+q: What's something you often ask your colleagues or classmates to do?
+q: Could you lend me a pen? — how would you answer if you didn't have one?
+q: When do you ask "Do you mind if I…?" Give an example.
+q: How do you say no politely to a friend who asks for money?
+q: What did you last borrow from someone?
+q: Is it easy for you to ask strangers for help? Why?
+q: What's a request you would never say yes to?
+q: How do you ask a teacher for more time?
+q: In your culture, is it rude to say no directly?
+q: Could you tell me about a time someone asked you for a strange favour?
+q: How would you ask to open a window in a meeting?
+q: Who in your life asks you for help most often?
+sit: You need to borrow a charger from the person next to you.
+sit: You want to open the window in a hot room with other people.
+sit: A colleague asks to use your laptop, but you're using it.
+sit: You want someone to send you the photos from yesterday.
+sit: Someone asks "Could you help me carry this?" — say yes.
+sit: You want to leave the lesson ten minutes early.
+role: In the office | You need a stapler, a pen and someone to check your email for mistakes. Ask your colleague politely. | Your colleague asks you for things. Say yes to two requests and say no politely to one.
+role: Train journey | You're on a train. Ask if you can sit here, if you can open the window, and if they could watch your bag for a minute. | You're on a train. Someone asks you things. Say yes to the seat and the bag, but say no to the window (you're cold).
+=== u04
+q: What do you usually order in a café?
+q: Do you prefer to eat in or take away? Why?
+q: What's your favourite coffee and how do you order it?
+q: Have you ever got the wrong order? What did you say?
+q: How do you ask what's in a dish?
+q: What's the best café in your town? What would you order there?
+q: Do you pay by card or cash? Why?
+q: What would you order for a friend who doesn't eat meat?
+q: What's something you never order? Why?
+q: How do you ask for the bill in English?
+q: Which food from your country would you recommend to a tourist?
+q: Do you tip in cafés? How much?
+sit: Order a large latte with oat milk to take away.
+sit: You want to know if the soup has meat in it.
+sit: The barista asks "Anything else?" and you're done.
+sit: You want to pay by card.
+sit: The waiter asks "Eat in or take away?"
+sit: Ask for a glass of water and the bill.
+role: Coffee shop | You're a customer. Order two drinks and something to eat. Ask one question about the menu. Pay by card. | You're the barista. Take the order, ask "Eat in or take away?", ask about size and milk, tell the price.
+role: Lunch for the team | Order lunch for three colleagues: one is vegetarian, one wants no sugar. Ask what's in the dishes. | You work at a sandwich shop. Answer questions about the food, suggest something, and take the payment.
+=== u05
+q: Do you fancy going for a walk after the lesson?
+q: How do you say no to an invitation without hurting someone?
+q: When was the last time you said "I'm not sure"? What about?
+q: Do you find it hard to say no? To whom?
+q: What do you say when you really don't care where you eat?
+q: What plan did you agree to recently and regret?
+q: How do you say "maybe" when you mean "no"?
+q: What's something you'd say yes to straight away?
+q: What do you say when a friend's plan sounds great?
+q: Are people in your country direct or indirect when they say no?
+q: Pizza or sushi tonight? Answer as if you don't mind.
+q: What would you say if your boss asked you to work on Saturday?
+sit: A friend suggests going to the cinema tonight, and you'd love to.
+sit: A colleague asks you to join a run at 6 a.m. You don't want to.
+sit: Your friend asks "Italian or Chinese?" and you don't mind.
+sit: Someone asks if you can come on Friday, but you're not sure yet.
+sit: Your manager suggests a meeting at four. That's fine.
+sit: A friend invites you to a karaoke night. You hate singing.
+role: Weekend plans | Suggest three plans for the weekend to your friend (hiking, a museum, a party). Try to agree on one. | Your friend suggests plans. Say a clear yes to one, a soft no to one, and "I'm not sure" to one.
+role: Team lunch | Ask your colleague where to have lunch. Give two options. | You don't really mind where you eat. Say so, but say a soft no to one place you don't like.
+=== u06
+q: Are you free on Thursday afternoon?
+q: How do you usually arrange meetings at work or university?
+q: What's the best time of day for you to meet? Why?
+q: How often do you have to reschedule plans?
+q: What do you say when a time doesn't work for you?
+q: Have you ever forgotten an appointment? What happened?
+q: Do you prefer meeting in the morning or after work?
+q: How far ahead do you plan your week?
+q: When are you free next week? Give two options.
+q: What's your polite way to move a meeting?
+q: Do you use a calendar app? Which one?
+q: Who is the hardest person to arrange a meeting with?
+sit: Ask a colleague if they're free for a quick call tomorrow.
+sit: Someone suggests Monday at nine. That works.
+sit: Someone suggests Friday at five. That doesn't work for you.
+sit: You need to move tomorrow's meeting to next week.
+sit: Suggest two times for a coffee with a friend.
+sit: The other person asks "What time suits you?"
+role: Find a time | Here is your week: Mon busy, Tue morning free, Wed busy, Thu afternoon free, Fri free. Find a time to meet your partner for one hour. | Here is your week: Mon free, Tue busy, Wed morning free, Thu afternoon free, Fri busy. Find a time to meet your partner for one hour.
+role: Reschedule | You have a meeting with your partner tomorrow at ten. Something came up. Call and move it. | Your partner wants to move tomorrow's meeting. Agree, but you're only free on Wednesday or Thursday afternoon.
+=== u07
+q: What do you say when you don't hear someone?
+q: What English word did you last ask the meaning of?
+q: When do you ask people to speak more slowly?
+q: Is it embarrassing to ask someone to repeat? Why?
+q: How do you check that someone understood you?
+q: Which accent of English is hardest for you to understand?
+q: What do you do when you don't understand a phone call?
+q: Have you ever pretended to understand? What happened?
+q: How do you ask what a word means in a meeting?
+q: When did you last misunderstand someone? Tell the story.
+q: What's the best way to check a phone number or email?
+q: How do you say "I didn't get the last part"?
+sit: Someone says a long phone number very fast.
+sit: Your colleague uses a word you don't know: "We need to streamline this."
+sit: You didn't hear the last part of the question.
+sit: Your partner speaks very quickly.
+sit: You want to check: "So the meeting is at three, right?"
+sit: You explained something and want to check they understood.
+role: Directions | Explain the way to the station quickly with lots of details. Then check if your partner understood. | Your partner explains the way to the station. Ask them to repeat, slow down, and explain one word. Repeat back to check.
+role: The order | You call a shop to order things: 3 blue chairs, item number 4172, delivery on the 14th. Speak a bit fast. | You work in a shop. Take the order on the phone. Ask the customer to repeat and spell. Check everything at the end.
+=== u08
+q: Who did you last say thank you to? What for?
+q: What do you say when someone thanks you for something small?
+q: What's the best way to apologise for being late?
+q: Have you ever apologised for something that wasn't your fault?
+q: Do people say "sorry" a lot in your country?
+q: What do you say when someone apologises for something small?
+q: What's the nicest thank-you you've ever received?
+q: How do you thank someone for a present you don't like?
+q: When was the last time you were late? How did you apologise?
+q: Which is harder for you: to say sorry or to say thank you?
+q: How do you thank a colleague who helped you a lot?
+q: What do you say when you bump into someone in the street?
+sit: A stranger holds the door for you.
+sit: You step on someone's foot on the bus.
+sit: Your colleague says sorry for forgetting to send a file. It's not a big problem.
+sit: You're fifteen minutes late for a meeting.
+sit: Someone says "Thanks so much for your help!"
+sit: A friend helped you move house all weekend.
+role: Late again | You're 20 minutes late for dinner with a friend. Apologise and explain. | Your friend is late for dinner. Say it's fine, but joke about it. Accept the apology.
+role: Thank you | Your colleague stayed late to help you finish a report. Thank them properly. | Your colleague thanks you. Answer naturally, say it was no problem, offer more help.
+=== u09
+q: Do you like talking on the phone in English? Why or why not?
+q: How do you answer the phone at work?
+q: What do you say when the person someone wants isn't there?
+q: What's the hardest thing about phone calls in English?
+q: When did you last leave a message for someone?
+q: How do you ask to speak to a certain person?
+q: Do you prefer calls or messages? Why?
+q: How do you end a phone call politely?
+q: Have you ever called the wrong number? What did you say?
+q: What information should a good phone message have?
+q: How do you introduce yourself on the phone?
+q: Who do you call most often?
+sit: You call a company and want to speak to Mr Lee.
+sit: Someone calls for your boss, who's in a meeting.
+sit: Answer the phone at work.
+sit: Leave a message: you'll be late for the 3 p.m. meeting.
+sit: The caller asks "Can I leave a message?"
+sit: You need to say who you are and why you're calling.
+role: Calling a client | Call the company and ask for Ms Brown. She isn't there, so leave a message with your name and number. | You work at reception. Ms Brown is out today. Take a message: name, number, reason. Read it back.
+role: Wrong time | Call your colleague about tomorrow's meeting. | Your colleague calls, but you're driving. Say you can't talk now and offer to call back in an hour.
+=== u10
+q: What did you last buy in a shop?
+q: What do you say when a shop assistant asks if you need help?
+q: Have you ever returned something? Why?
+q: What size are you in shoes? In T-shirts?
+q: Do you prefer shopping online or in shops?
+q: What do you do if something is too expensive?
+q: Have you ever bought something broken? What happened?
+q: How do you ask if they have something in another colour?
+q: What's the best shop in your city?
+q: What do you need to return something: a receipt, a box?
+q: Do you try clothes on before you buy them?
+q: What's the most expensive thing you've bought this year?
+sit: The assistant asks "Can I help you?" You're just looking.
+sit: You want this jacket in a medium.
+sit: You want to know the price of a lamp with no label.
+sit: You bought headphones yesterday and one side doesn't work.
+sit: You want to return a shirt. You have the receipt.
+sit: Ask if you can try on these shoes.
+role: Clothes shop | You're looking for a jacket. Ask about size, colour and price. Try it on. | You're the shop assistant. Help the customer, say what sizes and colours you have, and tell the price.
+role: Return | You bought a kettle last week. It doesn't work. You want your money back. | You work in a shop. Ask for the receipt and what's wrong. Offer a new kettle or a refund.
+=== u11
+q: How do you get from your home to this class?
+q: Can you explain how to get to the nearest café from here?
+q: Have you ever got lost in a city? What happened?
+q: Where's the nearest bus stop from your home?
+q: Do you ask strangers for directions or use your phone?
+q: Where are the toilets in this building?
+q: How far is your work from your home?
+q: What would you say if someone asked you for directions and you didn't know?
+q: Describe the way from the entrance to this room.
+q: What's the best landmark in your city for giving directions?
+q: Is your city easy to walk around?
+q: How do you explain directions inside a big office?
+sit: You're looking for the meeting room in a new office.
+sit: A tourist asks you where the station is. It's straight on, second left.
+sit: Someone asks for a street you don't know.
+sit: Ask if the museum is far from here.
+sit: Tell someone the lift is at the end of the corridor on the right.
+sit: You want to know if you can walk to the hotel.
+role: New office | You're a visitor. Ask where reception, the toilets and the kitchen are. | You work here. Give directions using: down the corridor, on your left, next to, at the end.
+role: Tourist | You're a tourist. Ask how to get to the old town and if it's far. | You live here. Explain the way (5 minutes on foot: straight on, turn right at the bank). Recommend a café on the way.
+=== u12
+q: What did you get up to at the weekend?
+q: What's your idea of a perfect weekend?
+q: Did you do anything special last weekend?
+q: Do you prefer quiet or busy weekends?
+q: What do you usually do on Sunday evenings?
+q: What's the best weekend you've had this year?
+q: What did you do last Saturday night?
+q: Do you work at weekends? How do you feel about it?
+q: What are you doing next weekend?
+q: Who do you usually spend your weekends with?
+q: What's the most boring thing you did last weekend?
+q: Do you plan your weekends or just relax?
+sit: Your colleague asks how your weekend was. It was very quiet.
+sit: You went hiking and it was amazing.
+sit: Ask your colleague about their weekend.
+sit: You did nothing all weekend and loved it.
+sit: Your friend tells you about their weekend. Ask a follow-up question.
+sit: Your weekend was not great: you were ill.
+role: Monday catch-up | Ask your partner about their weekend. Ask two follow-up questions. Then answer: you went to a wedding. | Your partner asks about your weekend. You stayed at home and watched a series. Answer, then ask about theirs.
+role: Best and worst | Tell your partner about the best part and the worst part of your last weekend. | Listen, react ("That sounds great!", "Oh no!") and ask questions. Then tell yours.

@@ -1,6 +1,7 @@
-import { audio, useAudio, useStore, fmt } from "./lib";
+import { audio, useAudio, useStore, fmt, noise } from "./lib";
 
-export const RATES = [0.75, 0.9, 1, 1.15];
+export const RATES = [0.75, 0.9, 1, 1.15, 1.25];
+const NOISE = ["Без шума", "Шум: офис", "Шум: кафе"];
 
 export function Player({ src, compact }) {
   const a = useAudio();
@@ -23,6 +24,8 @@ export function Player({ src, compact }) {
       </div>
       {!compact && <div className="rates" role="group" aria-label="Скорость">
         {RATES.map((r) => <button key={r} className={(st.rate || 1) === r ? "on" : ""} onClick={() => audio.setRate(r)}>{r}×</button>)}
+        <button className={"noisebtn" + (st.noise ? " on" : "")} title="Фоновый шум — тренировка в реальных условиях"
+          onClick={() => noise.set(((st.noise || 0) + 1) % 3)}>{NOISE[st.noise || 0]}</button>
       </div>}
     </div>
   );

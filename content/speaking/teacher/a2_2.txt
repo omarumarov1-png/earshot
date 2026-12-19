@@ -1,0 +1,168 @@
+=== u37
+q: What are you really into at the moment?
+q: What kind of music can't you stand?
+q: What food do you love that most people hate?
+q: Are you into sport? Which one?
+q: What's something that's just OK for you — not good, not bad?
+q: What do you like doing on a rainy day?
+q: Which TV series are you into right now?
+q: What did you love as a child but don't like now?
+q: Do you like cooking? What do you cook?
+q: What's one thing you'd never do again?
+q: What do you and your best friend both like?
+q: What do you think of social media?
+sit: A friend asks if you like jazz. You love it.
+sit: Someone offers you olives. You can't stand them.
+sit: Your colleague asks what you think of the new office. It's OK.
+sit: Ask your partner what kind of films they're into.
+sit: You're not a big fan of football, but you don't hate it.
+sit: Someone asks about your favourite food.
+role: Find three things | Find three things you and your partner both like and one thing you both hate. Ask about music, food, sport, films. | Answer honestly. Use: I'm really into…, I can't stand…, It's not really my thing.
+role: Flatmate interview | You need a flatmate. Ask your partner what they like and don't like (music, cooking, parties, pets). | You want to rent the room. Answer the questions and ask two questions back.
+=== u38
+q: Have you got any brothers or sisters?
+q: Who are you closest to in your family?
+q: What does everyone in your family do?
+q: Where did you grow up? What was it like?
+q: Do you look more like your mum or your dad?
+q: How often do you see your relatives?
+q: What's the best thing about your home town?
+q: What's the worst thing about your home town?
+q: Would you like to live in your home town in the future?
+q: Who's the funniest person in your family?
+q: Are big families common in your country?
+q: What's a family tradition you love?
+sit: A colleague asks if you have kids.
+sit: Someone asks where you grew up.
+sit: Describe your home town in two sentences.
+sit: Your friend asks what your sister does.
+sit: Someone asks if you get on well with your brother.
+sit: Ask your partner about their family.
+role: Family photo | Show your partner an imaginary family photo. Explain who everyone is and what they do. | Ask questions about the photo: Who's this? What does she do? Are you close?
+role: Home town | Tell your partner about your home town: where it is, what it's like, what's good and bad. | Ask questions and compare it with your own home town.
+=== u39
+q: Have you ever had a problem in a hotel? What happened?
+q: What do you need to give at check-in?
+q: What's the most important thing in a hotel room for you?
+q: Do you prefer hotels or rented flats? Why?
+q: What would you ask at reception on your first evening?
+q: What time is checkout usually?
+q: Have you ever asked for a different room? Why?
+q: What's the best hotel you've stayed in?
+q: Do you use the hotel breakfast?
+q: What would you do if the Wi-Fi didn't work?
+q: How do you ask for a late checkout?
+q: What's the worst hotel you've stayed in?
+sit: Check in: you have a reservation under your name for three nights.
+sit: Ask what time breakfast is.
+sit: The air conditioning in your room doesn't work.
+sit: Ask for a late checkout.
+sit: Ask for another towel and the Wi-Fi password.
+sit: You want to check out and pay.
+role: Check-in | You arrive at the hotel. You have a reservation for two nights. Ask about breakfast, Wi-Fi and parking. | You're the receptionist. Check in the guest: ask for the name and passport, give the room number, answer questions.
+role: Room problem | Call reception: your room is noisy and the shower is cold. Ask for a different room. | You're the receptionist. Apologise and offer a solution. There's one free room, but it's smaller.
+=== u40
+q: What do you do when you have a cold?
+q: When did you last feel ill? What was wrong?
+q: How do you tell your boss you can't come to work?
+q: What do you buy at the chemist's most often?
+q: Do you go to the doctor quickly or wait?
+q: What do people in your country do for a sore throat?
+q: How do you describe a headache in English?
+q: What do you say to a friend who is ill?
+q: Have you ever been ill on holiday?
+q: What's your best tip for staying healthy in winter?
+q: How do you ask for something for a cough at the pharmacy?
+q: What's the worst thing about being ill?
+sit: Call your manager: you have a fever and can't come in.
+sit: At the chemist's, ask for something for a headache.
+sit: Your friend says they feel sick. Answer.
+sit: Explain to the doctor that your back hurts.
+sit: Your colleague looks tired and pale. Ask if they're OK.
+sit: You want to leave work early because you feel awful.
+role: At the pharmacy | You have a sore throat and a cough. Explain and ask for something. Ask how often to take it. | You're the pharmacist. Ask questions (How long? Fever?), recommend something, explain how to take it.
+role: Calling in sick | Call your manager. You feel terrible and can't come to work today. | You're the manager. Ask what's wrong, say get well soon, ask about the urgent report.
+=== u41
+q: How do you usually travel to other cities?
+q: Have you ever missed a train or a flight?
+q: What's the most stressful thing about airports?
+q: Do you buy tickets online or at the station?
+q: What's the best way to get from the airport to the city centre in your city?
+q: How do you check if you're on the right train?
+q: Do you prefer window or aisle seats?
+q: What's the longest journey you've ever made?
+q: Do you use taxis often? Why?
+q: What would you do if your flight was delayed for five hours?
+q: How do you ask how long a journey takes?
+q: What's public transport like in your city?
+sit: Buy a return ticket to Manchester.
+sit: Ask a passenger if this train goes to the airport.
+sit: Ask what time the next bus leaves.
+sit: At check-in, ask for a window seat.
+sit: Tell the taxi driver where to go and ask how much it will be.
+sit: Your flight is delayed. Ask the staff what's happening.
+role: Ticket office | Buy a ticket to Oxford for tomorrow morning. Ask about the time, platform and price. | You work at the ticket office. Give options (single/return, times), tell the price and platform.
+role: Taxi | Take a taxi to the airport. Ask how long it takes and if you can pay by card. | You're the taxi driver. Answer questions and make small talk (Where are you flying to?).
+=== u42
+q: What do you do for fun?
+q: How long have you been doing your favourite hobby?
+q: How often do you do sport?
+q: Is there a hobby you'd like to start?
+q: Why do you like your hobby?
+q: What hobby did you give up? Why?
+q: Do you prefer active hobbies or relaxing ones?
+q: What do you do in the evenings after work?
+q: Have you ever tried an unusual hobby?
+q: Which hobby is popular in your country now?
+q: Do you have a hobby that costs a lot of money?
+q: Who got you into your hobby?
+sit: Someone asks what you do in your free time.
+sit: Your friend asks how long you've been playing the guitar.
+sit: Ask your colleague why they like running.
+sit: Explain how often you go to the gym.
+sit: Someone says they love painting. Ask a follow-up question.
+sit: You don't have much free time. Say so.
+role: Hobby interview | Interview your partner about their hobby: what, how often, how long, why. | Answer with details. Then interview your partner.
+role: New hobby | You want to start a new hobby. Ask your partner for ideas and ask about their hobbies. | Suggest a hobby and explain why you like it, how often you do it, and how much it costs.
+=== u43
+q: Describe something in your bag without saying its name.
+q: What does your best friend look like?
+q: What's your favourite thing in your home? Describe it.
+q: How would you describe yourself in three words?
+q: What's something you lost once? What did it look like?
+q: Describe a famous person — the class guesses who.
+q: What kind of person is a good boss?
+q: Describe your phone: size, colour, shape.
+q: Who do you look like in your family?
+q: Describe a strange object you've seen.
+q: What kind of people do you get on with?
+q: Describe your perfect home.
+sit: You lost your bag at the airport. Describe it.
+sit: You don't know the English word for a tool. Describe it.
+sit: A friend asks what your new boss is like.
+sit: Describe your partner's appearance so someone can find them.
+sit: Explain what a "samovar" is to someone who doesn't know.
+sit: Someone asks what your flat looks like.
+role: Lost property | You lost your bag on the train. Describe it in detail (colour, size, what's inside). | You work at lost property. Ask questions to find the right bag.
+role: Guess the word | Describe an object without saying its name: It's kind of…, It's used for…, It looks like… | Guess the object. Ask yes/no questions.
+=== u44
+q: Do you fancy going to the cinema this weekend?
+q: What was the last invitation you accepted?
+q: How do you say no to an invitation politely?
+q: What questions do you ask before you accept an invitation?
+q: Do you like parties? What kind?
+q: Who do you usually invite to your birthday?
+q: Have you ever accepted an invitation and then regretted it?
+q: What's the best event you've been invited to?
+q: How do you invite a new colleague for lunch?
+q: What do you say if you're not sure you can come?
+q: Do you prefer to invite people or be invited?
+q: What's an invitation you'd always say yes to?
+sit: Invite a colleague to lunch tomorrow.
+sit: A friend invites you to a concert. You'd love to go.
+sit: A colleague invites you to a party, but you have plans.
+sit: Someone invites you to dinner. Ask what time and where.
+sit: You might come to the party but you're not sure.
+sit: Invite your class to a picnic on Sunday.
+role: Birthday party | Invite your partner to your birthday party. Give the details (day, time, place). | You're invited. Ask questions about the party (Who's coming? Should I bring anything?) and accept.
+role: Busy week | Invite your partner to three things this week (a film, a run, dinner). | Accept one, refuse one politely with a reason, and say maybe to one.

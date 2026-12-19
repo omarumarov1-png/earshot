@@ -1,0 +1,205 @@
+# A2
+That sounds good to me. || agree
+Yes, I think you're right. || agree
+I agree with you. || agree
+Sorry, can you say that again? || clarify
+What do you mean by that? || clarify
+Sorry, I didn't catch that. || clarify
+Why don't we meet on Monday? || suggest
+How about a short break? || suggest
+Let's order lunch for everyone. || suggest
+I'm sorry, I can't make it on Friday. || decline
+Thanks, but I'm busy that day. || decline
+I'm really sorry for the delay. || apologise
+Sorry, that was my mistake. || apologise
+Can you send me the file, please? || request
+Could you call me back later? || request
+Would you like me to help? || offer
+I can do that for you. || offer
+Shall I book the room? || offer
+Thank you so much for your help. || thank
+Thanks for coming today. || thank
+So, see you at ten tomorrow. || confirm
+OK, so that's two coffees and a tea. || confirm
+I'm afraid the shop is closed today. || badnews
+I'm sorry, but we don't have any left. || badnews
+In my opinion, it's too expensive. || opinion
+I think the blue one is better. || opinion
+The room is too cold, and nobody has fixed it. || complain
+My order still hasn't arrived. || complain
+# B1
+I couldn't agree more. || agree
+That's exactly what I was thinking. || agree
+Fair enough, let's go with that. || agree
+You've got a point there. || agree
+I see what you mean, but I'm not sure. || disagree
+I'm not sure I agree with that. || disagree
+That's one way to look at it, but... || disagree
+I take your point, but the numbers say otherwise. || disagree
+Could you go over that last part again? || clarify
+When you say soon, do you mean this week? || clarify
+Sorry, are we talking about the old budget or the new one? || clarify
+Could you give me an example? || clarify
+What if we tried a different supplier? || suggest
+It might be worth asking the client first. || suggest
+I'd suggest we start with the smaller project. || suggest
+Have you thought about hiring a freelancer? || suggest
+I'd love to, but I've already got plans. || decline
+I'm afraid that won't be possible this time. || decline
+Thanks for the offer, but we'll manage on our own. || decline
+I don't think I can take that on right now. || decline
+Can we push the meeting back to Thursday? || postpone
+Let's put that on hold until next month. || postpone
+Would it be OK if I sent it tomorrow instead? || postpone
+Could we come back to this after lunch? || postpone
+I apologise for any inconvenience this has caused. || apologise
+I'm so sorry, I completely forgot about the call. || apologise
+Please accept our apologies for the mistake on your invoice. || apologise
+I'm afraid this is the third time the delivery has been late. || complain
+To be honest, we're not happy with the service. || complain
+I've been waiting for a reply for two weeks now. || complain
+Sorry to interrupt, but can I just add something? || interrupt
+Can I come in here for a second? || interrupt
+If I could just stop you there for a moment. || interrupt
+So, to sum up, we've agreed on the price. || summarise
+Let me just recap what we've decided. || summarise
+So the main points are cost, time and quality. || summarise
+Just to confirm, the delivery is on the fifth. || confirm
+So we're meeting at the hotel at nine, right? || confirm
+I'll put that in writing and send it to you. || confirm
+Would you mind checking these figures for me? || request
+I was wondering if you could help me with the report. || request
+Could you possibly let me know by Friday? || request
+Do you want me to take notes? || offer
+If you need anything, just let me know. || offer
+I'm happy to give you a lift to the station. || offer
+I really appreciate you staying late. || thank
+Thanks for getting back to me so quickly. || thank
+I'm sorry to tell you that we didn't get the contract. || badnews
+Unfortunately, the flight has been cancelled. || badnews
+I'm afraid I've got some bad news about the budget. || badnews
+Moving on to the next point. || topic
+Let's turn to the marketing plan now. || topic
+That brings me to my next question. || topic
+Anyway, let's talk about the dates. || topic
+If you ask me, we need more staff. || opinion
+As far as I'm concerned, the plan is fine. || opinion
+Personally, I'd prefer to meet in person. || opinion
+Does that make sense? || check
+Is everyone clear on what to do next? || check
+Are you with me so far? || check
+# B2
+Absolutely, I'm on board with that. || agree
+I'd go along with that. || agree
+That's a fair assessment. || agree
+I'm with you on that one. || agree
+I'd have to disagree with you there. || disagree
+I'm not entirely convinced that's the right approach. || disagree
+With respect, I don't think that's quite accurate. || disagree
+I can see the logic, but I have some reservations. || disagree
+I'm not sure I follow. Could you unpack that a bit? || clarify
+Just so I'm clear, are you saying we should cancel? || clarify
+Could you elaborate on what you mean by restructuring? || clarify
+What exactly would that involve? || clarify
+One option might be to outsource the logistics. || suggest
+Would it make sense to run a pilot first? || suggest
+I wonder if we should revisit the pricing. || suggest
+It could be worth looping in the legal team. || suggest
+I'm going to have to pass on this one. || decline
+Much as I'd like to, I'm stretched too thin at the moment. || decline
+I appreciate the offer, but it's not something we can commit to. || decline
+I'm afraid we're not in a position to accept those terms. || decline
+Can we table this until we have the full figures? || postpone
+I'd rather not rush this; let's revisit it next quarter. || postpone
+Could we park that for now and come back to it? || postpone
+Would you be OK with extending the deadline by a week? || postpone
+I owe you an apology for the way I handled that. || apologise
+We take full responsibility for the error. || apologise
+Sorry, that came out wrong. || apologise
+I have to say, the quality has really gone downhill. || complain
+Frankly, this level of service isn't acceptable. || complain
+We were promised a refund, and nothing has happened. || complain
+Sorry, can I just jump in? || interrupt
+Before you move on, could I ask a quick question? || interrupt
+Hang on, can I just pick up on that point? || interrupt
+So, in a nutshell, we need to cut costs by ten percent. || summarise
+Let me just pull together what we've said so far. || summarise
+To wrap up, there are three action points. || summarise
+So we're all agreed that Sarah will lead the project? || confirm
+Can I take it that the price is final? || confirm
+I'll send a follow-up email to confirm what we agreed. || confirm
+Would you be able to spare a few minutes this afternoon? || request
+I'd be grateful if you could look over the contract. || request
+Any chance you could cover for me on Monday? || request
+I'd be happy to take that off your hands. || offer
+If it helps, I can draft the proposal. || offer
+Let me know if there's anything I can do to support. || offer
+I can't thank you enough for your support. || thank
+Your input has been invaluable. || thank
+I regret to inform you that your application was unsuccessful. || badnews
+I'm sorry to say the launch will have to be delayed. || badnews
+This isn't the news we were hoping for, but sales are down. || badnews
+On a different note, how's the new office? || topic
+That's all on the budget. Now, staffing. || topic
+Let's shift gears and look at the timeline. || topic
+The way I see it, we're overspending on travel. || opinion
+I'd say the risks outweigh the benefits. || opinion
+My feeling is that we should wait. || opinion
+Does that answer your question? || check
+Have I explained that clearly? || check
+Is there anything you'd like me to go over again? || check
+# B1
+Great idea, let's do it. || agree
+Same here, that works for me. || agree
+Hmm, I'm not so sure about that. || disagree
+I don't really think that will work. || disagree
+Sorry, which document do you mean? || clarify
+Do you mean the meeting on Tuesday or Wednesday? || clarify
+Maybe we could split the work between us. || suggest
+Why not send them a reminder? || suggest
+I'd rather not, if that's OK. || decline
+I'm afraid I'll have to say no this time. || decline
+Is it OK if we move the call to next week? || postpone
+Let's leave that for another day. || postpone
+Sorry I'm late, the traffic was terrible. || apologise
+My apologies, I sent you the wrong file. || apologise
+The coffee machine has been broken for a week. || complain
+The invoice was wrong again this month. || complain
+Excuse me, can I say something here? || interrupt
+Sorry to cut in, but we're running out of time. || interrupt
+OK, so the plan is to launch in May. || summarise
+So, basically, we need more time and more money. || summarise
+So that's confirmed for the twelfth at two o'clock. || confirm
+Great, I'll see you at the airport then. || confirm
+Could you print ten copies for the meeting? || request
+Can you remind me to call the bank? || request
+Let me carry those boxes for you. || offer
+I can show you around the office if you like. || offer
+Thanks a lot, that's really kind of you. || thank
+Thank you for your patience. || thank
+I'm sorry, but the hotel is fully booked. || badnews
+Unfortunately, the price has gone up. || badnews
+By the way, have you seen the new schedule? || topic
+OK, next item on the agenda. || topic
+I think we should hire someone new. || opinion
+For me, the location is the most important thing. || opinion
+Do you know what I mean? || check
+Is that OK with everyone? || check
+# B2
+That makes perfect sense. || agree
+I couldn't have put it better myself. || agree
+I'm afraid I see it rather differently. || disagree
+That may be true, but it doesn't solve the main problem. || disagree
+Could you walk me through how you got that figure? || clarify
+Are we talking about gross or net profit here? || clarify
+How would you feel about a phased rollout? || suggest
+Perhaps we could explore a partnership instead. || suggest
+I'll have to decline, but thank you for thinking of me. || decline
+Let's hold off on that until the audit is done. || postpone
+We've fallen short of what you expected, and I'm sorry. || apologise
+It's not the first time we've raised this issue. || complain
+Sorry, could I just come back to what Tom said? || interrupt
+So the takeaway is that we need better data. || summarise
+Just to be on the safe side, can you confirm that in writing? || confirm
+Would you mind terribly if I left a bit early? || request
+I can take care of the arrangements, if you like. || offer

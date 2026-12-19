@@ -1,0 +1,252 @@
+=== u25
+q: What's the last thing you negotiated — at work or in a shop?
+q: Are you a good negotiator? What's your strategy?
+q: What's more important in a negotiation: being friendly or being firm?
+q: When do you walk away from a deal?
+q: Is it normal to bargain in shops in your country?
+q: How do you ask for a pay rise?
+q: What's a fair compromise you've made recently?
+q: How do you respond to a "take it or leave it" offer?
+q: What concessions are easy for you to make?
+q: Have you ever negotiated the price of a flat or car?
+q: What's the biggest mistake people make in negotiations?
+q: How do you close a deal politely?
+sit: State your position: you need delivery by the 10th.
+sit: Offer a discount only if they order 500 units.
+sit: Make a small concession on payment terms.
+sit: Refuse an offer firmly but politely.
+sit: Close the deal and confirm the next steps.
+sit: The other side asks for a 20% discount. Respond.
+role: Supplier deal | You're the buyer. You want a 15% discount and delivery in two weeks. | You're the supplier. You can give 5–8% if they order more, and delivery in three weeks. Find a deal.
+role: Salary | You're asking your manager for a 10% pay rise. Give reasons. | You're the manager. You can give 4% now and more after six months. Negotiate.
+=== u26
+q: How do you say "no" at work without saying "no"?
+q: How do you tell a colleague their idea isn't great?
+q: When is it better to be direct than diplomatic?
+q: How do you tell your boss there's a problem?
+q: Are people in your country direct or diplomatic?
+q: How would you tell a client their deadline is impossible?
+q: What phrases make criticism softer?
+q: Have you ever been too direct? What happened?
+q: How do you say someone made a mistake without blaming them?
+q: How do you disagree with a senior person?
+q: What's the most diplomatic person you know like?
+q: How would you say "this report is bad" diplomatically?
+sit: Say "That's impossible" diplomatically.
+sit: Tell a colleague "You're wrong" diplomatically.
+sit: Say "The presentation was bad" diplomatically.
+sit: Say "We can't do it" diplomatically.
+sit: Start a difficult sentence softly.
+sit: Say "This price is too high" diplomatically.
+role: Direct vs diplomatic | Read five very direct sentences (e.g. Your plan is bad). | Say each one again in a diplomatic way.
+role: Client call | You're the client. Ask for big changes by tomorrow. | You can't do it. Say so diplomatically and offer an alternative.
+=== u27
+q: How do you like to receive feedback?
+q: What's the most useful feedback you've ever got?
+q: How do you give feedback to a friend?
+q: Is it hard for you to praise people?
+q: How do you react to negative feedback?
+q: Should managers give feedback every week or once a year?
+q: What's the best way to start a feedback conversation?
+q: How do you make praise specific?
+q: Have you ever received unfair feedback?
+q: How do you give feedback to your boss?
+q: What's the difference between feedback and criticism?
+q: How do you support someone after hard feedback?
+sit: Start a feedback conversation with a colleague.
+sit: Praise a colleague's presentation specifically.
+sit: Tell a colleague their emails are too long.
+sit: Accept feedback gracefully.
+sit: Offer support after giving feedback.
+sit: Ask your manager for feedback on your work.
+role: Feedback meeting | You're the manager. Give feedback: great with clients, but often late with reports. | You're the employee. Accept the feedback, explain, and ask for support.
+role: Peer feedback | Your colleague gave a presentation. Give one piece of praise and one area to grow. | Accept the feedback, ask a question, and give them feedback too.
+=== u28
+q: What was the last presentation you gave or watched?
+q: How do you start a presentation?
+q: What makes a presentation boring?
+q: How do you deal with nerves before presenting?
+q: How do you present numbers clearly?
+q: What's the best way to end a presentation?
+q: Do you prefer slides with text or images?
+q: How long should a presentation be?
+q: What's the best presentation you've ever seen?
+q: How do you move from one point to the next?
+q: How do you highlight the most important point?
+q: Should you memorise a presentation?
+sit: Open a presentation about your company.
+sit: Move to the next section.
+sit: Highlight the key point.
+sit: Present a number: sales went up by 12%.
+sit: Close the presentation and invite questions.
+sit: Introduce the structure of your talk.
+role: Mini presentation | Give a two-minute presentation about your job or a project. Use opening, signposts, key point, close. | Listen and tick the signposting phrases you hear. Ask one question at the end.
+role: Product pitch | Present a new product (a smart umbrella) to your partner. | You're the investor. Listen and ask questions.
+=== u29
+q: What's a question you find hard to answer?
+q: What do you say when you don't know the answer?
+q: How do you deal with an off-topic question?
+q: How do you check you understood a question?
+q: Have you ever been asked a tough question in public?
+q: How do you answer a question that's too personal?
+q: What should you never do when you don't know the answer?
+q: How do you buy time with a hard question?
+q: How do you check the person is happy with your answer?
+q: What's a question you'd ask a speaker after a talk?
+q: How do you answer an aggressive question?
+q: What's the best answer you've heard to a tough question?
+sit: Welcome a question from the audience.
+sit: Ask them to clarify the question.
+sit: You don't know the answer. Say so professionally.
+sit: The question is off-topic. Deal with it.
+sit: Check the person is happy with your answer.
+sit: Someone asks about your salary in public.
+role: Press conference | You're a journalist. Ask the CEO three difficult questions. | You're the CEO. Accept, clarify, say "I don't know" once, and deal with one off-topic question.
+role: Q&A after a talk | Ask questions about your partner's presentation, including one unclear one. | Answer professionally. Clarify and check.
+=== u30
+q: What's something you'd recommend to everyone?
+q: How do you convince a friend to try something new?
+q: What's the best argument for learning a language?
+q: Have you ever been convinced to buy something you didn't need?
+q: How would you convince your boss to let you work from home?
+q: What's the best example you can use to persuade someone?
+q: How do you respond when someone is not convinced?
+q: Which is better: logic or emotion to persuade?
+q: How would you convince someone to visit your country?
+q: What's something you were persuaded to try and loved?
+q: How do you end a persuasive message?
+q: Who's the most persuasive person you know?
+sit: Recommend a book you love.
+sit: Give a strong argument for a gym membership.
+sit: Give an example to support your point.
+sit: Your friend says it's too expensive. Respond.
+sit: End with a call to action.
+sit: Convince your team to try a new tool.
+role: Sell it | Convince your partner to try a hobby you love. Use arguments, examples and a call to action. | You're not convinced. Give three doubts.
+role: Work from home | Convince your manager to let the team work from home on Fridays. | You're the manager. Raise doubts, then agree with conditions.
+=== u31
+q: How do you say no to extra work?
+q: Have you ever said yes and then regretted it?
+q: How do you push back on a deadline?
+q: What's the difference between pushing back and refusing?
+q: How do you offer an alternative?
+q: When is it important to be firm?
+q: Is it hard for you to say no to your boss?
+q: How do you explain why you can't do something?
+q: What happens if you never say no at work?
+q: How do you say no to a client?
+q: How do you protect your time?
+q: What's a polite but firm way to end a discussion?
+sit: Your manager gives you a new task. You're already overloaded.
+sit: A colleague asks you to cover for them again.
+sit: Push back on an unrealistic deadline.
+sit: Offer an alternative: you can do it next week.
+sit: Say no firmly for the second time.
+sit: Acknowledge the request before saying no.
+role: Overloaded | You're the manager. Ask your employee to take on another project. | You're overloaded. Acknowledge, explain, push back and offer an alternative.
+role: Weekend work | Ask your colleague to work this Saturday. | Say no politely but firmly. Offer another solution.
+=== u32
+q: Let's touch base: how's your week going?
+q: What's on your plate at the moment?
+q: When did you last go the extra mile?
+q: What's something that's a no-brainer for you?
+q: Who's the one who always gets the ball rolling in your team?
+q: What's a project that went back to the drawing board?
+q: Are you on the same page with your manager?
+q: What's a ballpark figure for your monthly expenses?
+q: What do you do when you're out of the loop?
+q: What's a task you keep putting on the back burner?
+q: What's the bottom line of your job?
+q: Which business idiom do you find most useful?
+sit: Say you'll contact your colleague next week (idiom).
+sit: Say everyone understands the same thing (idiom).
+sit: Give an approximate number (idiom).
+sit: Say you have too much work (idiom).
+sit: Summarise: the main point is… (idiom).
+sit: Say you need to start a project (idiom).
+role: Idiom meeting | Lead a short project meeting using five business idioms. | Respond using idioms too. Count the idioms you hear.
+role: Translate it | Say five plain English sentences (Let's start, I'm very busy…). | Say each one with a business idiom.
+=== u33
+q: What would you do if you won a million?
+q: If you could live anywhere, where would it be?
+q: What's something you wish you had done differently?
+q: If you'd known English as a child, how would your life be different?
+q: What would you do if you lost your job tomorrow?
+q: Do you have any regrets about your studies?
+q: If you could meet anyone, who would it be?
+q: What would you change if you were the mayor of your city?
+q: What's a lucky escape you've had?
+q: If you could go back in time, what would you tell yourself?
+q: What's your dream job?
+q: What would you do if you had more free time?
+sit: Say what you'd do with a year off.
+sit: Give advice with "If I were you…"
+sit: Say you regret not studying harder.
+sit: Talk about a dream: "I wish I could…"
+sit: Express relief: "Thank goodness I didn't…"
+sit: Say what would have happened if you'd missed the flight.
+role: What if? | Ask your partner five What would you do if…? questions. | Answer with details and ask one back each time.
+role: Regrets | Tell your partner about a decision you regret (small or big). | Ask questions and respond with: If you had…, At least…, Thank goodness…
+=== u34
+q: How do you start a conversation with a stranger at an event?
+q: What do you talk about at a networking event?
+q: How do you leave a conversation politely?
+q: Do you enjoy networking? Why?
+q: How do you find things in common with someone?
+q: How do you ask for someone's contact details?
+q: What's the best networking event you've been to?
+q: How do you follow up after meeting someone?
+q: What topics should you avoid when networking?
+q: How do you introduce yourself in one sentence?
+q: Do you use LinkedIn? How?
+q: How do you remember people's names?
+sit: Start a conversation at a conference coffee break.
+sit: Keep the conversation going with a question.
+sit: Find something in common.
+sit: Leave the conversation politely.
+sit: Ask for someone's contact details.
+sit: Someone asks how you know the host.
+role: Networking event | You're at an event. Start a conversation, find something in common, exchange contacts, leave politely. | You're at the same event. Respond, ask questions, and suggest meeting again.
+role: Mingle | Talk to three people (move around the class). Learn one interesting fact about each. | Answer, ask back, and end each chat politely.
+=== u35
+q: What's a big decision you've made this year?
+q: How do you make important decisions?
+q: Do you make lists of pros and cons?
+q: What's a problem at work you solved recently?
+q: Who do you ask before making a decision?
+q: Do you decide quickly or slowly?
+q: What's the worst decision you've ever made?
+q: How do you choose between two good options?
+q: What's a problem in your city? How would you solve it?
+q: Do you trust your gut feeling?
+q: How do you decide the next step after a meeting?
+q: What decision would you make differently now?
+sit: Describe the problem: sales have fallen.
+sit: Suggest two options.
+sit: Weigh up the pros and cons.
+sit: Make a decision.
+sit: Agree the next step.
+sit: Your team can't decide. Help them.
+role: Office problem | Your office is too small. Present the problem and options (move, remote work, rent more space). | Weigh up the options and help decide. Agree the next step.
+role: Personal choice | You can't decide: stay in your job or start a business. Ask for help. | Help weigh up the options with questions.
+=== u36
+q: What tasks do you need to follow up on this week?
+q: What do you usually put off?
+q: Have you ever come up with a great idea? What was it?
+q: Who do you get on well with at work?
+q: How do you deal with people who let you down?
+q: What do you need to sort out before the holidays?
+q: What's a project you had to call off?
+q: How do you catch up when you're behind?
+q: Who do you look up to at work?
+q: What should your company cut down on?
+q: How do you set up a new project?
+q: What do you do when you run out of time?
+sit: Say you'll check on the email later (phrasal verb).
+sit: Say the meeting is cancelled (phrasal verb).
+sit: Say you invented a new plan (phrasal verb).
+sit: Say you have a good relationship with your boss (phrasal verb).
+sit: Say you need to finish the project (phrasal verb).
+sit: Say you postponed the meeting (phrasal verb).
+role: Phrasal update | Give a project update using six phrasal verbs. | Ask questions using phrasal verbs too.
+role: Plain to phrasal | Say five formal sentences (We cancelled the event…). | Say each with a phrasal verb.

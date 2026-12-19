@@ -1,0 +1,158 @@
+# A2
+Hi, it's Anna. I can't come today. Can we meet on Thursday instead? || When does Anna want to meet? || Thursday || Today || Tuesday
+This is Mark from IT. Your new laptop is ready. You can collect it from room 12. || Where is the laptop? || In room 12 || In room 20 || At reception
+Hello, the meeting is now at three, not at two. Please tell the others. || What time is the meeting now? || At three || At two || At one
+The printer on the second floor is broken. Please use the one in the kitchen. || Which printer should people use? || The one in the kitchen || The one on the second floor || The one in reception
+Hi, it's Ben. I'm stuck in traffic. I'll be twenty minutes late. || How late will Ben be? || Twenty minutes || Ten minutes || Two hours
+Please send me the photos by Friday. I need them for the website. || What does the speaker need? || Photos || Prices || A contract
+Our office is closed on Monday. We open again on Tuesday at nine. || When does the office open again? || Tuesday at nine || Monday at nine || Tuesday at ten
+Hi Sam, can you buy milk and coffee for the office? The money is in my desk. || Where is the money? || In the desk || In the kitchen || In Sam's bag
+The visitors arrive at ten. Lisa will meet them at reception. || Who will meet the visitors? || Lisa || The manager || Sam
+Can you call the hotel and book two rooms for next week? || What should the listener book? || Two hotel rooms || Two flights || A meeting room
+Your order is ready. You can pick it up after four o'clock. || When can they collect the order? || After four || Before four || At two
+Hi, it's Tom. I left my keys in the meeting room. Can you check, please? || What did Tom lose? || His keys || His phone || His wallet
+The training is on the fifth floor, room 503. It starts at half past nine. || Where is the training? || Room 503 || Room 305 || The third floor
+Please don't park in front of the building. Use the car park behind it. || Where should people park? || Behind the building || In front of the building || On the street
+I'm working from home today. Call my mobile if you need me. || How can people contact the speaker? || Call the mobile || Send a letter || Come to the office
+Lunch for the team is at one. I've booked a table at the Italian place. || What has the speaker booked? || A table at a restaurant || A taxi || A meeting room
+Can you send the invoice to Mr Green, not to me? || Who should get the invoice? || Mr Green || The speaker || The accountant
+The new manager starts next Monday. Her name is Julia. || When does Julia start? || Next Monday || Today || Next month
+There's no coffee in the kitchen. I'll buy some this afternoon. || What will the speaker do this afternoon? || Buy coffee || Clean the kitchen || Have a meeting
+Hi, it's Maria from the bank. Please call me back on 0207 555 0183. || What should the listener do? || Call Maria back || Go to the bank || Send an email
+Our flight is at seven in the morning, so let's meet at the airport at five. || What time will they meet? || At five || At seven || At six
+The cleaners come on Wednesday, so please clear your desks on Tuesday evening. || When should people clear their desks? || Tuesday evening || Wednesday morning || Monday evening
+Can you bring your passport tomorrow? We need a copy for the visa. || Why do they need the passport? || For the visa || For the hotel || For the bank
+The shop opens at eight on weekdays and at ten on Saturday. || When does the shop open on Saturday? || At ten || At eight || At nine
+I can't find the file. Can you send it again, please? || What does the speaker want? || The file again || A new computer || A meeting
+# B1
+OK, so Peter will prepare the slides, and I'll talk to the client about the date. || What will Peter do? || Prepare the slides || Talk to the client || Book the room
+Just a reminder that expense claims need to be in by the twenty-fifth, otherwise they'll be paid next month. || What happens if a claim is late? || It's paid next month || It isn't paid || It's paid twice
+Hi Kate, the client wants to change the delivery address. Could you update the order before it goes out tomorrow? || What should Kate update? || The delivery address || The price || The delivery date
+We've decided to postpone the launch until June, mainly because the packaging isn't ready. || Why is the launch postponed? || The packaging isn't ready || The price is too high || The staff are on holiday
+Can everyone please fill in the survey by Friday? It only takes five minutes, and it's anonymous. || How long does the survey take? || Five minutes || Fifteen minutes || An hour
+Right, Sara's going to look into cheaper suppliers, and we'll meet again in two weeks to compare. || When will they meet again? || In two weeks || Next week || In two months
+I've spoken to the landlord. He'll fix the heating on Monday, so we can stay in the office. || Who will fix the heating? || The landlord || The speaker || A colleague
+The conference fee includes lunch, but you'll need to pay for your own hotel. || What do people pay for themselves? || The hotel || Lunch || The conference fee
+I'm away from Wednesday to Friday. If it's urgent, please contact Daniel in the sales team. || Who should people contact if it's urgent? || Daniel || The speaker || Sales manager Kate
+We need to cut costs, so from next month all travel has to be approved by your manager first. || What changes next month? || Travel needs a manager's approval || All travel is cancelled || Managers travel more
+The interview is at ten fifteen. Please arrive a bit early and bring a copy of your CV. || What should the candidate bring? || A copy of the CV || A passport || References
+Thanks for the proposal. It looks good, but the price is too high. Can you come back with a better offer? || What does the speaker want? || A better price || A new design || More time
+Just to let you know, the parcel was sent yesterday, so you should get it by Thursday. || When should the parcel arrive? || By Thursday || Today || Yesterday
+We're moving to the new office on the fourteenth. Please pack your things by the twelfth. || When should people pack? || By the twelfth || By the fourteenth || By the twentieth
+I'll email you the contract tonight. If you're happy with it, sign it and send it back by Monday. || When should the contract be returned? || By Monday || Tonight || By Friday
+The system will be down for maintenance on Sunday from midnight to six a.m. || When is the system down? || Sunday, midnight to six || Saturday all day || Sunday afternoon
+Mike's off sick today, so I'll run the meeting instead. Nothing else changes. || Who will run the meeting? || The speaker || Mike || The client
+The client loved the design but wants it in blue rather than green. || What does the client want to change? || The colour || The size || The price
+Our sales were up eight percent this quarter, mostly thanks to the new online shop. || Why did sales go up? || The new online shop || Lower prices || More staff
+Can you check whether the venue has parking? About thirty people will be driving. || What should the listener check? || Whether there's parking || The price of the venue || The menu
+We had a few complaints about late deliveries, so we've changed courier. || Why did they change courier? || Deliveries were late || The courier was expensive || The courier closed
+I need two volunteers to help at the trade fair on Saturday. You'll get a day off in return. || What will the volunteers get? || A day off || Extra pay || A free lunch
+Please don't reply to that email. It's a scam, and IT is dealing with it. || What should staff do about the email? || Not reply to it || Forward it to clients || Reply quickly
+Laura has agreed to lead the project, and she'll report to the board every month. || How often will Laura report? || Every month || Every week || Every year
+The quote is valid for thirty days. After that, prices may change. || How long is the price fixed? || Thirty days || Thirteen days || Three months
+I've booked the meeting room for two hours, but we should finish in ninety minutes. || How long should the meeting last? || Ninety minutes || Two hours || Thirty minutes
+We'll pay half now and the other half when the work is finished. || When is the second payment? || When the work is finished || Now || Next year
+Unfortunately, the item you ordered is out of stock. We can offer a refund or a similar model. || What are the options? || A refund or a similar model || A discount or free delivery || Waiting a week
+Jack will collect the guests from the station, and I'll take them to dinner. || Who will take the guests to dinner? || The speaker || Jack || The guests' manager
+Our new opening hours are eight to six, Monday to Friday. We're closed at weekends. || When is the business closed? || At weekends || On Mondays || In the evenings after eight
+The workshop is full, but I've put your name on the waiting list. || What has the speaker done? || Put the name on a waiting list || Booked a seat || Cancelled the workshop
+Before you leave, please switch off your computers and lock the windows. || What should staff do before leaving? || Switch off computers and lock windows || Clean their desks || Sign out at reception
+The budget meeting has moved from Tuesday morning to Wednesday afternoon. || When is the budget meeting now? || Wednesday afternoon || Tuesday morning || Tuesday afternoon
+I'll take the train to Leeds and get a taxi from the station to the factory. || How will the speaker get from the station to the factory? || By taxi || By bus || On foot
+Can you ask Jenny to send the figures directly to the accountant? || Who should receive the figures? || The accountant || Jenny || The speaker
+The supplier has raised prices by five percent, so we'll need to update our price list. || What needs updating? || The price list || The website design || The contract
+# B2
+So, action points: Raj will draft the press release, Emma will contact the journalists, and I'll sign off on the final version. || Who will contact journalists? || Emma || Raj || The speaker
+We're putting the hiring freeze on hold. That means we can fill the two open positions in marketing, but nothing else. || What can they do now? || Fill two marketing positions || Hire anyone they need || Hire no one
+I've had a word with legal. They're fine with the contract, apart from clause seven, which they want rewritten. || What does legal want? || Clause seven rewritten || The contract cancelled || A lower price
+The pilot went well in Manchester, so the plan is to roll it out to the other branches in the autumn. || What will happen in the autumn? || The project expands to other branches || The pilot starts in Manchester || The project ends
+Just a heads-up: the CEO might drop in on Thursday's meeting, so make sure the figures are up to date. || Why should figures be up to date? || The CEO may attend || There is an audit || The client asked
+We've agreed to extend the deadline by a week, but only on condition that we get daily progress updates. || What is the condition? || Daily progress updates || A lower price || A new team
+I'm handing over the account to Priya from next month, so please copy her into all emails from now on. || What should people do from now on? || Copy Priya into emails || Email only the speaker || Stop emailing the client
+The figures don't add up. Could you go back through the spreadsheet and find where the discrepancy is? || What is the listener asked to do? || Find an error in the spreadsheet || Make a new spreadsheet || Present the figures
+We'll go with the cheaper option for now and review it at the end of the year. || When will they review the decision? || At the end of the year || Next month || Never
+The investors are happy in principle, but they want to see a detailed business plan before they commit. || What do the investors want first? || A detailed business plan || A meeting with staff || A lower valuation
+Given the feedback, we're scrapping the loyalty card and putting the money into the app instead. || What will happen to the loyalty card? || It will be dropped || It will be improved || It will be moved into the app
+Could you chase up the invoices that are more than sixty days overdue? Some of them are quite large. || Which invoices should be chased? || Over sixty days overdue || All unpaid invoices || The largest invoices only
+I'm not authorised to approve that discount, but I'll put it to my director and let you know by tomorrow. || Who will decide on the discount? || The director || The speaker || The customer
+We're short-staffed this week, so customer emails might take up to forty-eight hours to answer. || How long may replies take? || Up to forty-eight hours || Twenty-four hours || A week
+The merger's been approved by the regulator, so the two companies will officially become one on the first of March. || What happens on the first of March? || The companies merge || The regulator meets || The merger is announced
+Rather than renting a new warehouse, we'll use the empty space at the Bristol site. || Where will they store goods? || At the Bristol site || In a new warehouse || In the office
+Customer satisfaction dropped slightly, mainly because of longer waiting times on the phone. || Why did satisfaction drop? || Longer phone waiting times || Higher prices || Product quality
+Let's split the budget sixty-forty, with the larger share going to digital marketing. || What gets the larger share? || Digital marketing || Print advertising || Events
+Tom's leaving at the end of the month, so we'll need someone to take over his clients in the meantime. || What is needed? || Someone to take over Tom's clients || A leaving party || A new office
+The quote came in well over budget, so we're going to put the project out to tender again. || What will they do? || Ask for new bids || Accept the quote || Cancel the project
+All staff must complete the data protection training by the end of the quarter. It's mandatory. || Is the training optional? || No, it's mandatory || Yes, it's optional || Only for managers
+We've had to revise our forecast down from twelve to nine percent growth. || What is the new growth forecast? || Nine percent || Twelve percent || Nineteen percent
+I'd like you to shadow Ana for the first two weeks before you take on your own projects. || What will the new person do first? || Work alongside Ana || Lead a project || Take a course
+The client has signed off on phase one, so we can invoice them for the first instalment. || What can they do now? || Send the first invoice || Start phase three || Cancel the contract
+We're relocating the call centre to Lisbon. Current staff will be offered either a transfer or a redundancy package. || What will staff be offered? || A transfer or redundancy package || A pay rise || Remote work
+Could you put together a one-page summary for the board? They won't have time to read the full report. || What is the listener asked to write? || A one-page summary || A full report || A presentation
+The launch event is going ahead, but we've cut the guest list from two hundred to a hundred and twenty. || How many guests now? || A hundred and twenty || Two hundred || Twelve
+I've flagged the issue with the supplier. They've promised a replacement batch by the end of next week. || What has the supplier promised? || A replacement batch || A full refund || A discount
+We're trialling a four-day week in the design team for three months, then we'll assess the results. || How long is the trial? || Three months || Four months || Three weeks
+Sales are fine, but margins are too thin, so we need to look at our costs rather than our prices. || What do they need to look at? || Costs || Prices || Sales staff
+# A2
+Hello, this is the dentist. Your appointment is on Friday at eleven, not Thursday. || When is the appointment? || Friday at eleven || Thursday at eleven || Friday at seven
+Please leave your coats in the room next to reception. || Where should people leave coats? || Next to reception || In the meeting room || In the car
+The bus to the factory leaves at eight fifteen from the main gate. || Where does the bus leave from? || The main gate || The car park || The station
+I'll be in Berlin until Wednesday. Let's talk when I'm back. || When will they talk? || After Wednesday || Today || On Monday
+Can you water the plants while I'm on holiday? || What should the listener do? || Water the plants || Feed the cat || Answer the phone
+The lift isn't working, so please use the stairs. || What should people use? || The stairs || The lift || The back door
+Your new ID card is ready. Please bring a photo to collect it. || What should they bring? || A photo || Money || A passport
+We need ten more chairs for the meeting. Can you get them from room four? || Where are the chairs? || Room four || Room ten || The kitchen
+The delivery is coming between two and four, so someone needs to be here. || When is the delivery? || Between two and four || At four || Before two
+Hi, it's Jane. My train is cancelled. I'll take the next one at six. || When is Jane's next train? || At six || At seven || At five
+Please write your name on your food in the fridge. || What should people do? || Write their name on their food || Clean the fridge || Eat lunch outside
+The meeting is in English because our guests are from Japan. || Why is the meeting in English? || The guests are from Japan || The boss likes English || It's a lesson
+Can you change the password on the computer? The old one is too easy. || What should be changed? || The password || The computer || The keyboard
+The restaurant is full tonight, so I booked for tomorrow at eight. || When is the booking? || Tomorrow at eight || Tonight at eight || Tomorrow at six
+Please sign the card for Paul. It's his birthday on Friday. || Why should people sign the card? || It's Paul's birthday || Paul is leaving || Paul is ill
+# B1
+The client has asked for a call on Monday, so could you move my nine o'clock to the afternoon? || What should be moved? || The nine o'clock meeting || The client call || Monday's lunch
+We've run out of business cards. I've ordered more, but they won't arrive until next week. || When will the new cards arrive? || Next week || Tomorrow || Today
+I spoke to the hotel. They can give us a discount if we book more than ten rooms. || How can they get a discount? || Book more than ten rooms || Pay in cash || Book early
+The price includes installation but not training, which costs an extra two hundred pounds. || What costs extra? || Training || Installation || Delivery
+Could you go through the CVs and pick the best five for interview? || How many candidates should be chosen? || Five || Fifteen || Two
+I'll be late for the meeting because my flight lands at ten. Please start without me. || What should they do? || Start without the speaker || Wait for the speaker || Cancel the meeting
+We've had to change the menu for the dinner because two guests are vegetarian. || Why was the menu changed? || Two guests are vegetarian || The chef is ill || It was too expensive
+The new software will be installed on Friday night, so please save your work before you go home. || What should people do on Friday? || Save their work || Stay late || Install the software themselves
+I'm meeting the bank on Tuesday about the loan. I'll let you know what they say. || What is the meeting about? || A loan || New staff || A new office
+The trade fair is in Milan this year, not Paris. We fly out on the ninth. || Where is the trade fair? || Milan || Paris || Madrid
+Please could you put the meeting notes on the shared drive, so everyone can see them? || Where should the notes go? || On the shared drive || In an email || On the noticeboard
+We're offering free delivery this month for orders over fifty pounds. || When is delivery free? || For orders over fifty pounds || For all orders || For orders over fifteen pounds
+Ella will take over reception while Kim is on maternity leave. || Who will work at reception? || Ella || Kim || The manager
+The car park is being repaired, so you can use the one at the supermarket next door. || Where can people park? || At the supermarket || In the street || In the company car park
+I've checked the contract, and there's no penalty if we cancel before the end of May. || When can they cancel without a penalty? || Before the end of May || After May || Never
+Could you send the agenda to everyone a day before the meeting? || When should the agenda be sent? || A day before || A week before || After the meeting
+Our helpline is now open until ten p.m., so customers can call after work. || Why is the helpline open later? || So customers can call after work || Because staff asked || Because of complaints
+We'll need your bank details to pay your salary. Please give them to HR by Friday. || Who needs the bank details? || HR || The bank || The manager
+The workshop has been cancelled because the trainer is ill. We'll find a new date soon. || Why is the workshop cancelled? || The trainer is ill || Not enough people || The room is booked
+Can you ask the designer to make the logo a bit bigger on the poster? || What change is needed? || A bigger logo || A different colour || A new photo
+# B2
+Procurement have flagged that we're overpaying for cloud storage, so I'd like you to renegotiate before the contract renews in June. || What should be renegotiated? || The cloud storage contract || Staff salaries || The office lease
+We're going to stagger the start times so the office isn't so crowded in the mornings. || Why will start times change? || To reduce crowding || To save money || To serve more clients
+The audit didn't find anything serious, just a few gaps in how we document expenses. || What did the audit find? || Minor gaps in expense records || Serious fraud || Nothing at all
+I'd rather we didn't announce the price rise until after the trade show. || When should the price rise be announced? || After the trade show || Before the trade show || Never
+Let's give the new supplier a three-month trial and keep the old one as a backup. || What will happen to the old supplier? || Kept as a backup || Dropped immediately || Given a trial
+The rebrand is on track, but the website won't be ready until a fortnight after the launch. || When will the website be ready? || Two weeks after the launch || At the launch || Before the launch
+We've agreed in principle, but nothing's final until both boards have signed the agreement. || What is still needed? || Both boards' signatures || A new price || A press release
+Can you pull together the figures on staff turnover? I suspect it's higher than last year. || What does the speaker suspect? || Turnover has increased || Profits fell || Salaries are too low
+They want exclusivity in their region, which we can offer, but only for two years. || How long is exclusivity offered? || Two years || Five years || Permanently
+We're consolidating the two teams into one, and Marta will head it up. || Who will lead the new team? || Marta || The speaker || Both managers
+Please route all media enquiries through the communications team rather than answering them yourselves. || What should staff do with media enquiries? || Pass them to communications || Answer them || Ignore them
+The prototype failed the safety test, so we'll need to redesign the casing before resubmitting it. || What needs redesigning? || The casing || The whole product || The packaging
+I've asked finance to fast-track your payment, so it should clear within three working days. || When should the payment clear? || Within three working days || Today || In a month
+Feedback from the focus group was mixed: they liked the taste but found the packaging confusing. || What did people dislike? || The packaging || The taste || The price
+Rather than a pay rise this year, the company is offering everyone two extra days of annual leave. || What is the company offering? || Two extra days of leave || A pay rise || A bonus
+We'll keep the London office open but close the one in Leeds by the end of the year. || Which office will close? || Leeds || London || Both
+The contract's up for renewal, and they've hinted they might take their business elsewhere. || What might the client do? || Go to another supplier || Sign for longer || Increase the order
+I'd like a breakdown of costs by department, not just the total. || What does the speaker want? || Costs by department || The total cost only || A list of staff
+We overran on the last project, so this time we're building in a two-week buffer. || What are they adding? || A two-week buffer || More staff || A bigger budget
+The board has signed off on the expansion, provided we can secure funding by the spring. || What is the condition? || Funding by spring || A new CEO || Profit by summer
+Could you liaise with the venue about catering numbers? We're expecting around eighty. || How many guests are expected? || About eighty || About eighteen || About two hundred
+The shipment's held up at customs, so we're looking at a delay of at least a week. || Why is the shipment delayed? || It's held at customs || Bad weather || A strike
+We'll match our competitor's price, but only for customers who sign a twelve-month contract. || Who gets the matched price? || Customers on a twelve-month contract || All customers || New customers only
+Going forward, all client meetings need to be logged in the CRM within twenty-four hours. || What must be done within twenty-four hours? || Log meetings in the CRM || Send an invoice || Call the client
+The survey suggests remote staff feel left out, so we're introducing monthly team days in the office. || What will be introduced? || Monthly office team days || Remote work for all || A new survey
+Let's not commit to a launch date publicly until manufacturing confirms capacity. || What must happen first? || Manufacturing confirms capacity || Marketing approves || The CEO announces it

@@ -1,0 +1,252 @@
+=== u13
+q: If you ask me, what's the best age to start working?
+q: What do you think about working from home?
+q: Is it better to live in a big city or a small town?
+q: Should children have smartphones? At what age?
+q: What's your honest opinion of online lessons?
+q: Do you think people work too much nowadays?
+q: Is it a good idea to have a four-day working week?
+q: What do you think of tipping?
+q: Should university be free?
+q: Is social media good or bad for friendships?
+q: Which is more important: salary or interesting work?
+q: Is it OK to use AI to write emails?
+sit: Your boss asks what you think of the new logo. You don't like it much.
+sit: Ask your colleague's opinion about the new schedule.
+sit: You're absolutely sure the train is faster than the bus.
+sit: You're not sure, but you think the price is too high.
+sit: Give an honest opinion about a film your friend loved.
+sit: Someone asks "What do you think?" in a meeting.
+role: Office debate | Your company wants to remove all private offices. Give your opinion and ask your partner's. Be confident. | You're not sure about the idea. Give a careful opinion, ask questions, then say what you honestly think.
+role: Holiday choice | You think a beach holiday is best. Explain why and ask your partner what they think. | You think a city break is better. Give your opinion politely and try to agree.
+=== u14
+q: Do you agree that money can't buy happiness?
+q: Fair enough, but is a degree still necessary?
+q: Do you agree that English is easy to learn?
+q: Do you agree that the customer is always right?
+q: Should everyone learn to cook? Do you agree?
+q: When do you find it hard to disagree with someone?
+q: Do you agree with your parents about most things?
+q: Is it OK to disagree with your boss in a meeting?
+q: Do you agree that it's better to rent than to buy a home?
+q: Is it rude to disagree with a friend in public?
+q: "Breakfast is the most important meal." Agree or disagree?
+q: "Remote workers are less productive." Agree or disagree?
+sit: Your colleague says the meeting was a waste of time. You totally agree.
+sit: A friend says all fast food is bad. You partly agree.
+sit: Your boss says the deadline is realistic. You don't think so.
+sit: Your best friend says your favourite band is terrible.
+sit: Someone makes a good point that changes your mind.
+sit: A colleague says "We should cancel the project." You disagree politely.
+role: Agree to disagree | Say three strong statements (e.g. Cats are better than dogs). Defend them. | Agree with one, partly agree with one, disagree politely with one. Admit a good point.
+role: Team decision | You think the team should buy new laptops. Give reasons. | You think the money should go to training. Disagree politely and find a compromise.
+=== u15
+q: Why don't we have the next lesson outside?
+q: What would you suggest to someone who wants to learn English fast?
+q: What do you suggest for a team-building day?
+q: How do you suggest an idea when you're not sure people will like it?
+q: What's a good way to say no to a friend's suggestion?
+q: How about a class trip? Where should we go?
+q: What do you suggest we do to save money at work?
+q: What do you suggest for a first date?
+q: If your friend is bored, what would you suggest?
+q: What would you suggest for a tourist in your city with one day?
+q: How do you suggest an alternative without sounding rude?
+q: What was the last suggestion you agreed to?
+sit: Suggest getting a pizza tonight.
+sit: Your colleague suggests working on Saturday. You don't like the idea.
+sit: Your friend suggests the cinema. You suggest bowling instead.
+sit: Suggest softly that the team takes a break.
+sit: Someone suggests a picnic. Accept enthusiastically.
+sit: Suggest a different restaurant because the first one is expensive.
+role: Office party | You're planning the office party. Suggest three ideas. | Accept one idea, reject one politely, and suggest an alternative.
+role: Saving money | Your company needs to save money. Suggest ideas (less travel, no printing…). | React to each suggestion and add your own.
+=== u16
+q: What was the last thing you complained about?
+q: Do you complain in restaurants or just leave?
+q: What's the best way to complain about a neighbour?
+q: Have you ever complained and got something for free?
+q: What do you say when someone complains to you?
+q: What problems do people often have with online shopping?
+q: How do you complain without getting angry?
+q: What do you want when you complain: an apology or money?
+q: Have you ever had to complain at work?
+q: What's the worst service you've ever had?
+q: Do people in your country complain a lot?
+q: How should a company deal with complaints?
+sit: Your soup is cold.
+sit: The parcel you ordered arrived broken.
+sit: Your hotel room hasn't been cleaned.
+sit: A customer complains to you that the order is late.
+sit: Explain what you want: a replacement, not a refund.
+sit: Your internet hasn't worked for three days. Call the company.
+role: Restaurant | You're a customer. Your food is cold and you waited 40 minutes. Complain politely and say what you want. | You're the manager. Apologise, ask questions, and offer a solution.
+role: Online order | You ordered a blue sofa and got a green one. Call the shop. | You work at customer service. Accept the complaint, check the order, offer two solutions.
+=== u17
+q: How do you interrupt politely in a meeting?
+q: What do you do when someone keeps interrupting you?
+q: How do you bring a meeting back to the topic?
+q: Who talks the most in your meetings?
+q: How do you invite a quiet person to speak?
+q: Are meetings in your company too long? Why?
+q: How do you summarise a meeting at the end?
+q: What's the most annoying thing people do in meetings?
+q: Is it rude to interrupt in your culture?
+q: How do you stop someone talking for too long?
+q: What makes a meeting useful?
+q: Do you prefer online or face-to-face meetings?
+sit: You want to add something while your colleague is talking.
+sit: Someone interrupts you. Continue your point.
+sit: Ask Maria, who hasn't spoken, for her opinion.
+sit: The discussion has moved to holidays. Bring it back.
+sit: Sum up what was agreed at the end.
+sit: You need to ask a quick question during someone's report.
+role: Meeting (3 people) | You're the chair. The topic is the summer schedule. Give everyone a turn, bring the talk back, and summarise. | You keep talking about other topics and interrupting. Then let others finish when asked.
+role: Don't let me in | Talk for one minute about your project. Don't let your partner interrupt — politely keep going. | Try to jump in politely three times. When you get the floor, make your point.
+=== u18
+q: Let me think… what was the best day of your life?
+q: What do you do when you forget a word in English?
+q: How do you buy time when someone asks a difficult question?
+q: What's a question that's hard to answer quickly?
+q: What filler words do you use in your language?
+q: How do you explain a word you don't know?
+q: Where would you like to live in ten years?
+q: What's the most important thing you've learned this year?
+q: If you could change one thing about your job, what would it be?
+q: Who was the most important teacher in your life?
+q: What would you do with a free year?
+q: How do you feel when there's a silence in a conversation?
+sit: Your boss asks a difficult question in a meeting. Buy some time.
+sit: You forgot the word for "screwdriver". Describe the tool without that word.
+sit: Someone asks your plans for next year. You're not sure.
+sit: You need a second to find the right word.
+sit: The interviewer asks your biggest weakness.
+sit: Connect two ideas: you like the job but the salary is low.
+role: Hard questions | Ask your partner five difficult questions (What's your biggest regret? etc.). | Answer each one. Use fillers to buy time, never stay silent.
+role: Word gap | Explain five objects without knowing their names: a tool, a kitchen thing, a part of a car… | Help your partner find the word: Do you mean…? Is it the thing that…?
+=== u19
+q: What's the funniest thing that happened to you last year?
+q: Tell us about a time you got lost.
+q: Tell us about your worst travel story.
+q: Have you ever met someone famous? What happened?
+q: What's the most embarrassing thing that happened to you at work?
+q: Tell us about a lucky day.
+q: Tell us about a time something went completely wrong.
+q: What's a story your family always tells about you?
+q: Tell us about a strange coincidence.
+q: What's the best surprise you've ever had?
+q: Tell us about a time you were really scared.
+q: Tell us about your first day at a new job or school.
+sit: Start a story about your holiday.
+sit: Add a twist: "But then…"
+sit: Finish your story.
+sit: Your friend is telling a story. Show you're listening.
+sit: React to a surprising part of a story.
+sit: Ask "What happened next?" in a natural way.
+role: Story swap | Tell a story about a travel problem (lost bag, missed flight). Use: So basically…, Anyway…, In the end… | Listen and react all the time (No way! Then what?). Then tell your own.
+role: Chain story | Start a story with one sentence. Then your partner adds one. Use linkers. | Continue the story with linkers: Then…, Suddenly…, But then…, In the end…
+=== u20
+q: What's the best news you've heard recently?
+q: What makes you really annoyed?
+q: When were you last really surprised?
+q: How do you react when a friend has bad news?
+q: What's something that drives you crazy at work?
+q: When did you last feel relieved?
+q: How do you show you're happy for someone?
+q: What's the most annoying habit someone can have?
+q: How do people in your country show emotions?
+q: What news would make you jump with joy?
+q: How do you say something is brilliant in your language?
+q: How do you cheer up a friend?
+sit: Your friend got the job she wanted.
+sit: Your colleague's cat died.
+sit: You find out your old classmate is now a millionaire.
+sit: The train is late again.
+sit: The exam was cancelled — you weren't ready!
+sit: Your friend lost his wallet.
+role: News | Tell your partner five pieces of news (good, bad, surprising). | React to each piece of news naturally and ask a follow-up question.
+role: Bad day | Tell your partner about a terrible day: late, rain, lost keys. | Show sympathy, react, and try to cheer them up.
+=== u21
+q: Who do you ask for help most often?
+q: What's the last thing you helped someone with?
+q: How do you offer help without sounding pushy?
+q: How do you say no when you're too busy to help?
+q: Is it easy for you to accept help?
+q: Have you ever helped a stranger?
+q: What would you never ask a colleague to help with?
+q: How do you ask for help with a big favour?
+q: What do you say when someone offers help you don't need?
+q: Who helped you most when you started your job?
+q: Do people in your city help strangers?
+q: How do you thank someone for big help?
+sit: Ask a colleague to help you with a heavy box.
+sit: Your neighbour has lots of shopping bags.
+sit: Someone offers to help, but you're fine.
+sit: A colleague asks for help, but you have a deadline.
+sit: Ask a friend to help you move house next Saturday.
+sit: Accept an offer of help gratefully.
+role: Moving day | You're moving house on Saturday. Ask your partner to help. Offer pizza. | You'd like to help, but you can only come in the afternoon. Offer something else too.
+role: Busy office | Ask your colleague for help with three tasks. | Accept one, offer a different kind of help for one, say no politely to one.
+=== u22
+q: What are you doing this weekend?
+q: What are you thinking of doing next year?
+q: Do you think you'll live abroad one day?
+q: What will the world be like in fifty years?
+q: Are you going to learn another language?
+q: What's something you might do this summer?
+q: Do you make plans or are you spontaneous?
+q: Where do you see yourself in five years?
+q: What do you think will happen in your industry next year?
+q: Are you going to change anything in your life soon?
+q: Do you think robots will take our jobs?
+q: What's a plan you've had for years but never done?
+sit: Your friend asks your plans for tonight. They're fixed.
+sit: Talk about a holiday you might take — not sure yet.
+sit: Predict the weather for tomorrow.
+sit: You're probably going to change jobs.
+sit: Ask your colleague about their plans for the summer.
+sit: You're definitely not going to the party.
+role: Plans | Ask your partner about plans: tonight, this weekend, next year, in five years. | Answer: some plans are fixed, some are uncertain. Then ask back.
+role: Future predictions | Make five predictions about the future (cars, work, school…). | Agree or disagree and say how sure you are.
+=== u23
+q: Tell me about yourself.
+q: What are your strengths?
+q: What's your biggest weakness?
+q: Why do you want this job?
+q: Why should we hire you?
+q: Where do you see yourself in five years?
+q: Tell me about a challenge you dealt with.
+q: Why are you leaving your current job?
+q: What do you know about our company?
+q: What do you do in your free time?
+q: How do you deal with stress?
+q: Do you have any questions for us?
+sit: The interviewer says "Tell me about yourself."
+sit: Talk about a strength with an example.
+sit: Talk about a weakness and how you're improving.
+sit: The interviewer asks why you want to work for them.
+sit: At the end, ask the interviewer a question.
+sit: Explain a gap in your CV.
+role: Job interview | You're the interviewer for a hotel manager job. Ask 6 questions. | You're the candidate. Answer with examples. Ask one question at the end.
+role: Internship | You're interviewing a student for an internship. Ask about studies, strengths and why they want it. | You're the student. Answer confidently and ask about the team.
+=== u24
+q: What are you gonna do after class?
+q: What do you wanna do this weekend?
+q: What have you gotta do tomorrow?
+q: Are you kinda tired today?
+q: What's something you sorta like but not really?
+q: What d'you usually have for breakfast?
+q: Whaddaya think of the weather today?
+q: Have you gotta work this weekend?
+q: Do you wanna go out tonight?
+q: What're you gonna cook for dinner?
+q: Where didja go on holiday last year?
+q: Are you gonna watch the football?
+sit: Say naturally: "I am going to call him."
+sit: Say naturally: "Do you want to come?"
+sit: Say naturally: "I have got to go."
+sit: Say naturally: "It is kind of expensive."
+sit: Give a short answer: "Are you coming?" — Yes.
+sit: Say naturally: "What do you want to do?"
+role: Casual chat | Ask your partner five casual questions using gonna, wanna, gotta. | Answer casually with short answers and contractions.
+role: Text to speech | Read a formal sentence (I am going to…, I want to…). | Say it back the casual way.

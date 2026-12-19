@@ -1,0 +1,150 @@
+# A2
+Can I help you? || Yes, I'm looking for the sales office. || Yes, you can't. || No, I'm fine, thank you very much for helping.
+Would you like a coffee? || Yes, please. Black, no sugar. || Yes, I like. || No, I'm a coffee.
+How was your weekend? || Great, thanks. I went to the coast. || It's on Saturday. || Yes, it was.
+Nice to meet you. || Nice to meet you too. || Yes, I meet you. || Me too meet.
+Where's the meeting room? || It's on the second floor, on the left. || At three o'clock. || Yes, it is.
+How much is it? || It's twelve pounds fifty. || It's very much. || Yes, it's much.
+Can you spell your name, please? || Sure, it's S-M-I-T-H. || Yes, I can spell. || My name is good.
+What time does the train leave? || At ten past nine. || From platform two. || It's a fast train.
+Is this seat free? || Yes, go ahead. || Yes, it's no money. || I'm free today.
+Thanks for your help. || You're welcome. || Yes, it was help. || No problem, you're helping.
+Do you have a reservation? || Yes, it's under the name Lopez. || Yes, I reserve. || No, I have a room.
+How do you get to work? || I usually take the bus. || I work in an office. || At nine o'clock.
+Can I speak to Mr Jones, please? || I'm sorry, he's not in today. || Yes, you speak. || Mr Jones is a man.
+What do you do? || I'm an accountant. || I'm doing fine. || I do it every day.
+See you tomorrow. || See you. Have a nice evening. || Yes, tomorrow is Tuesday. || I see you.
+Sorry I'm late. || That's OK, we've just started. || Yes, you are late. || Me too.
+Could you open the window? || Of course. It's quite warm in here. || Yes, it's a window. || No, I can open.
+Where are you from? || I'm from Poland, from Krakow. || I'm from the office. || From nine to five.
+How long is the meeting? || About an hour. || It's in room five. || It's a long table.
+Can I pay by card? || Yes, of course. || Yes, a card is good. || No, it's a card.
+What's your email address? || It's tom dot hill at gmail dot com. || I have email. || Yes, I send it.
+Is it far from here? || No, it's about five minutes on foot. || Yes, it's here. || It's a big building.
+Are you ready to order? || Yes, I'll have the chicken, please. || Yes, I'm ready to go home. || No, I ordered.
+Do you need a receipt? || Yes, please. It's for work. || Yes, I need a recipe. || No, I'm need.
+Have a good trip! || Thanks, I'll see you next week. || Yes, it's a trip. || You too have.
+# B1
+Could you send me the report by Friday? || Sure, I'll have it to you by Thursday. || Yes, I sent it last year. || Friday is a good day.
+I'm afraid Mr Brown is in a meeting. || OK, could you ask him to call me back? || Is he afraid? || Then I'll wait in the meeting.
+Do you mind if I sit here? || No, not at all. Go ahead. || Yes, sit, please. || I don't mind sitting.
+How's the project going? || Pretty well, we're a bit ahead of schedule. || It's going to Berlin. || The project is a project.
+Shall we say three o'clock? || Three is fine for me. || Yes, say it. || Three o'clock is said.
+I'm really sorry, I've lost the file. || Don't worry, I've got a copy. || Yes, you lost it. || Sorry for you.
+Can I leave a message? || Of course. Let me get a pen. || Yes, you leave. || No, it's a message.
+What do you think of the new design? || I like it, but the font is a bit small. || I think yes. || It's new.
+Would you like to join us for lunch? || I'd love to, thanks. || Yes, I'd like lunch you. || No, I'm lunch.
+The printer's not working again. || I'll call IT and ask them to look at it. || Yes, it's a printer. || It's working again.
+Have you got a minute? || Sure, what's up? || Yes, I have a watch. || I've got sixty seconds.
+Congratulations on your promotion! || Thank you, I'm really pleased. || Yes, I promoted. || You too.
+I'm calling about my order. || Certainly. Could I have the order number? || What order do you like? || Yes, it's an order.
+Could you give me a hand with these boxes? || Of course, where do they go? || My hand is busy. || Yes, here's my hand.
+I'm not feeling very well. || Why don't you go home early? || Yes, it's not well. || Me neither feeling.
+We need to cut costs this year. || Maybe we could start with travel. || Cutting is dangerous. || Yes, costs are a year.
+Can we reschedule our meeting? || Of course. When suits you? || Yes, it's scheduled. || The meeting is new.
+The client wasn't happy with the price. || Did they say how much they want to pay? || Price is happy. || The client is a person.
+How long have you worked here? || About three years now. || I work here every day. || Since nine o'clock today morning.
+Is there anything else I can help you with? || No, that's everything. Thanks a lot. || Yes, you can't help. || Nothing helps.
+Did you get my email? || Yes, I'll reply this afternoon. || Yes, I got a computer. || I sent emails.
+I think we should hire more staff. || I agree, but do we have the budget? || Staff is hired. || Yes, you think.
+Sorry, could you speak a bit louder? || Of course. Is this better? || I'm speaking. || Loud is good.
+When can you start? || I could start at the beginning of next month. || I started yesterday. || I start the car.
+Would you mind waiting a few minutes? || No problem, I'm not in a hurry. || Yes, I mind. || Minutes are waiting.
+The meeting has been cancelled. || Oh, has it been moved to another day? || Good, I like meetings. || Cancelled is a word.
+Could I have a copy of the agenda? || Here you are. || Yes, I have it. || The agenda is copied.
+I've just finished the presentation. || Great, can I have a look? || Presentation is finish. || I've just started.
+What would you recommend? || The fish is very good today. || I recommend you. || Yes, I'd recommend.
+Thanks for waiting. || No problem. || Yes, I waited long. || You're welcome for waiting.
+I'm afraid there's a problem with your booking. || Oh no, what's wrong? || I'm not afraid. || Booking is a problem.
+Can you recommend a good hotel near the office? || The Park Hotel is nice, and it's only five minutes away. || Hotels are good. || Yes, I can recommend.
+Do you want me to book a taxi? || Yes, please, for six o'clock. || I want a taxi me. || No, a taxi is booked tomorrow before.
+We're running late. || Let's skip the last item then. || Late is running. || Yes, we run.
+The figures look much better this month. || Yes, the new campaign really helped. || Figures are better. || I'm better, thanks.
+Would it be possible to get a discount? || I can offer you five percent. || It's possible yes. || Discounts are possible.
+Could you introduce yourself? || Sure, I'm Leo, I head the design team. || Yes, I could. || I'm introduced.
+I've got some bad news. || Oh dear, what's happened? || Good. || Me too, I have news.
+Can I call you back in ten minutes? || Sure, I'll be at my desk. || Ten minutes is short. || Call back is good.
+Shall I close the door? || Yes, please, it's a bit noisy. || Close is good. || The door is closed shall.
+# B2
+I'm afraid we can't meet that deadline. || What would be a realistic date, then? || Then the deadline is afraid. || Good, we don't need it.
+Could you walk me through the figures? || Sure. Let's start with revenue. || I walk every day. || The figures walked.
+I'm not sure I agree with your proposal. || Fair enough. Which part concerns you? || Then you're wrong. || I'm not sure too.
+We'd like to put the project on hold. || I understand. Is there anything we can do to keep it going? || Great, we'll start tomorrow. || Hold is a good word.
+Your proposal is very interesting, but the price is too high. || We could look at reducing the scope to bring the cost down. || The price is very interesting. || Thank you, it's expensive.
+Can we take this offline? || Sure, let's grab a coffee after the meeting. || I'll switch off the Wi-Fi. || Offline is better online.
+I think we've covered everything. || Great. I'll send round the minutes this afternoon. || Everything is covered with paper. || I think too.
+Would you be willing to compromise on the delivery date? || We could move it by a week, but no more. || Compromise is a word. || Yes, delivery is willing.
+I'm sorry, but that's not what we agreed. || Let me check my notes. I thought we said Friday. || You're welcome. || Agreed is past tense.
+How would you handle an unhappy client? || I'd listen first, then try to find a solution together. || I'd handle them carefully with gloves. || Unhappy clients are unhappy.
+Are you free for a quick call this afternoon? || I've got a window around three, if that works. || I'm free of charge. || Calls are quick.
+I'd like to raise a concern about the timeline. || Of course. What's worrying you? || Raise it higher. || The timeline is concerned.
+We're thinking of switching suppliers. || Is it the price or the quality you're unhappy with? || Switch it off then. || Suppliers are thinking.
+Can you give me a ballpark figure? || Roughly fifty thousand, but I'll confirm next week. || A ball is round. || Exactly 51,327 pounds and 14 pence, final.
+I'll need to run this by my manager. || Of course. When do you think you'll have an answer? || Run fast. || Your manager runs?
+We've decided to go with another company. || I'm sorry to hear that. May I ask why? || Great, thank you! || Go then.
+Let's touch base next week. || Sounds good. I'll send you an invite. || Base is touched. || I'll touch it now.
+The board wants to see results by the end of the quarter. || Then we'd better prioritise the quick wins. || Boards can't see. || Results are quarters.
+What are your salary expectations? || Somewhere in the region of forty-five thousand, depending on the package. || I expect a salary. || Yes, I have expectations.
+I'm not entirely happy with the draft. || What would you like me to change? || Draft is happy. || Me neither, I'm happy.
+Could you elaborate on that? || Sure. What I mean is that we need more data before deciding. || Yes, I could. || Elaborate is a long word.
+I'm sorry for the misunderstanding. || No worries, it happens. Let's just clarify the next steps. || Yes, you misunderstood everything always. || Understanding is good.
+We're over budget by about ten percent. || Where exactly did we overspend? || Budget is ten. || Good, more money.
+Do you have any questions for us? || Yes, how would you describe the team culture? || No, I know everything. || Questions are for you.
+I think we should postpone the launch. || What's the main risk if we go ahead as planned? || Launch is lunch. || I think too postpone.
+Can I just jump in here? || Of course, go ahead. || Jump higher. || Yes, it's in here.
+The client is asking for a refund. || What's the reason for the complaint? || Refund them twice. || Clients ask.
+We need to talk about your performance. || Of course. Is there something specific you're concerned about? || Performance is a show. || I performed well yesterday on stage.
+I'm going to have to say no to that request. || I understand. Is there any flexibility at all? || Say yes then. || Requests are said.
+Let's agree on the next steps. || OK, I'll draft the proposal and you'll check the budget. || Steps are next. || Agree.
+I'm a bit concerned about the quality. || Could you give me an example of what you've noticed? || Quality is concerned. || Me too, I'm a bit.
+Our competitors have just cut their prices. || Should we respond, or focus on our service instead? || Cut is sharp. || Competitors are cutting paper.
+How did the negotiation go? || Better than expected. They accepted most of our terms. || It went to London. || Negotiation is going.
+We'd like to extend the contract. || That's great news. For how long? || Contract is long. || Extend is a verb.
+I didn't quite catch the last figure. || It was two point four million. || Catch it next time. || Figures are fast.
+Could you keep me in the loop? || Of course, I'll copy you into the emails. || A loop is a circle. || I'll keep you inside.
+I'm afraid the system is down. || Do you know when it'll be back up? || Down is good. || The system is afraid.
+Would Tuesday at ten work for you? || Tuesday's tricky. Could we do Wednesday instead? || Tuesday works hard. || Ten is a number.
+The presentation went really well. || Glad to hear it. What was the feedback? || Presentation went home. || It's well.
+I'd like to make a complaint. || I'm sorry to hear that. What seems to be the problem? || Complaints are made. || Great, thank you.
+Shall we wrap things up? || Yes, I think we've done enough for today. || Wrap the gifts. || Things are wrapped up.
+Can we revisit the pricing? || Sure, which part would you like to look at again? || Visit again the price shop. || Pricing is visited.
+Is there any room for negotiation? || There's a little flexibility on payment terms. || The room is small. || Yes, there's a negotiation room.
+I'll get back to you by the end of the day. || Great, thanks. I'll look out for your email. || Get back to the end. || The day ends.
+We're short-staffed this week. || Do you want me to help cover the phones? || Staff are short. || I'm tall.
+# B1
+Could you tell me where the toilets are? || Down the corridor, second door on the right. || I'm sorry, I don't have time today. || Yes, they're very clean.
+Do you know when the manager will be back? || She should be back around two. || She's been a manager for years. || Yes, she went back.
+I'd like to book a table for four. || Certainly. For what time? || Four is a good number. || Sorry, we only have tables.
+Is the price negotiable? || We might be able to do something if you order more. || Yes, the price is a price. || It's very cheap, thank you.
+Who's in charge of the project? || Martin is. I'll introduce you. || It's a big project. || It's in charge.
+Could you repeat the last number? || Sure, it was 0-7-4-5. || Yes, I can count. || The last number was good.
+Can you finish it today? || I'll try, but it might be tomorrow morning. || I finished yesterday's lunch. || Yes, today is Monday.
+Why did you choose our company? || I really like your focus on sustainability. || Because I was choosing. || It's a company.
+How was the conference? || Really useful. I made some good contacts. || It's next week in Rome. || I was at the conference room.
+What's the best way to contact you? || Email is best; I don't always answer my phone. || I'm contacting now. || The best way is fine.
+Can I bring a colleague to the meeting? || Of course, the more the merrier. || Colleagues are people. || Bring me a colleague.
+The coffee machine is broken. || Again? I'll report it to facilities. || Coffee is broken. || I don't drink machines.
+When is the deadline? || End of next week, on Friday. || It's very dead. || The line is long.
+Could I borrow your charger? || Sure, here you go. Just give it back later. || I'm charging you. || Borrowing is a verb.
+How many people work here? || About two hundred, including the factory. || Many people. || They work very hard here.
+# B2
+I'm not sure we can justify the cost. || What if we presented the long-term savings? || The cost is not sure. || Then let's buy two.
+We've had some complaints about response times. || Have they been mainly by phone or by email? || Responses are timed. || Good, people are talking.
+Can we push the launch back a week? || It's possible, but marketing has already booked the ads. || Push it harder. || The launch is lunch next week.
+I'd appreciate your honest opinion. || Honestly, I think it needs more work. || You're welcome to appreciate. || My opinion is honest, thank you.
+Do you think they'll accept our offer? || I think so, as long as we're flexible on delivery. || The offer is accepted by me. || They think.
+I feel we're going round in circles. || You're right. Let's take a vote. || Circles are round. || Me too, I'm dizzy from walking.
+How soon can you deliver? || Within ten working days of the order. || I deliver soon. || Deliveries are soon.
+I'd like to follow up on our conversation last week. || Of course. Have you had a chance to look at the figures? || Follow me, please. || The conversation was last week.
+That's not quite what I had in mind. || Could you tell me what you were expecting? || Your mind is quiet. || That's fine then.
+Our main competitor has launched a similar product. || How does their pricing compare to ours? || Competitors are main. || Great, let's buy it.
+I'm afraid I've double-booked myself. || No problem, shall we find another time? || Double is two. || You're afraid of books?
+Could you clarify the payment terms? || Thirty days from the date of invoice. || Payment is clear. || Terms are long words.
+We're looking for someone with more experience. || I understand, but I'm a fast learner. || Experience is looking. || Thanks, I'm someone.
+Can we split the cost? || That seems fair. Fifty-fifty? || Cost is split. || Splitting is breaking.
+I don't think the client will go for it. || Then let's prepare a plan B. || The client goes. || Think again, it's fine.
+The deadline is non-negotiable. || Understood. Then we'll need extra people on it. || Negotiate it then. || Deadlines are dead.
+I've got a meeting in five minutes. || Then let's continue this later. || Five minutes is short time. || Meetings are in minutes.
+Would you consider working part-time? || Possibly, depending on the hours. || Part of time is short. || I consider work.
+Let's go round the table for updates. || OK, I'll start. The website is nearly finished. || The table is round. || Updates are going round.
+What's the current status of the order? || It left the warehouse this morning. || The order is current. || The status is quo.

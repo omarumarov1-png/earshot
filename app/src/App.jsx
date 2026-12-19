@@ -1,8 +1,11 @@
 import { useEffect, useState } from "react";
-import { useStore, streak } from "./lib";
+import { useStore, streak, deckDue, relistenDue } from "./lib";
 import Episode from "./Episode";
-import { DrillHub, DrillRun } from "./Drills";
+import { DrillHub, DrillRun, Review } from "./Drills";
+import { REFL } from "./Episode";
+import { IMG, Mark, Banner } from "./ui";
 import { SpeakHub, SpeakRun, Phrasebook } from "./Speak";
+import { Teach, TeachMix } from "./Teach";
 import { STAGE_RU, FORMAT_RU, QTYPE_RU, DRILL_RU } from "./meta";
 
 const route = () => decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("?")[0];
@@ -22,19 +25,22 @@ export default function App() {
   let body;
   if (p0 === "ep") {
     const i = data.eps.findIndex((e) => e.id === p1);
-    body = i < 0 ? <Home data={data} /> : <Episode key={p1 + location.hash} ep={data.eps[i]} next={data.eps[i + 1]} go={go} />;
+    body = i < 0 ? <Home data={data} /> : <Episode key={p1 + location.hash} ep={data.eps[i]} next={data.eps[i + 1]} go={go} all={data.eps} relisten={location.hash.includes("?re")} />;
   } else if (p0 === "drills") body = <DrillHub drills={data.drills} go={go} />;
   else if (p0 === "drill") body = <DrillRun key={location.hash} drills={data.drills} kind={p1} go={go} />;
   else if (p0 === "speak" && p1) body = <SpeakRun key={p1} sp={data.sp} uid={p1} go={go} />;
   else if (p0 === "speak") body = <SpeakHub sp={data.sp} go={go} />;
+  else if (p0 === "teach" && p1 === "mix") body = <TeachMix sp={data.sp} go={go} />;
+  else if (p0 === "teach" && p1) body = <Teach key={p1} sp={data.sp} uid={p1} go={go} />;
   else if (p0 === "phrasebook") body = <Phrasebook sp={data.sp} go={go} />;
+  else if (p0 === "review") body = <Review data={data} go={go} />;
   else if (p0 === "progress") body = <Progress data={data} />;
   else body = <Home data={data} />;
-  const tab = p0 === "drills" || p0 === "drill" ? "drills" : p0 === "speak" || p0 === "phrasebook" ? "speak" : p0 === "progress" ? "progress" : "";
+  const tab = p0 === "drills" || p0 === "drill" ? "drills" : p0 === "speak" || p0 === "phrasebook" || p0 === "teach" ? "speak" : p0 === "progress" ? "progress" : "";
   return (
     <div className="app">
       {body}
-      {p0 !== "ep" && p0 !== "drill" && !(p0 === "speak" && p1) && <nav className="tabs">
+      {p0 !== "ep" && p0 !== "drill" && p0 !== "review" && !(p0 === "speak" && p1) && !(p0 === "teach" && p1 !== "mix") && <nav className="tabs">
         {[["", "Маршрут", "M4 6h16M4 12h10M4 18h6"], ["drills", "Тренажёры", "M5 9v6M9 6v12M13 9v6M17 4v16M21 10v4"], ["speak", "Говорим", "M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3"], ["progress", "Прогресс", "M4 20V10M10 20V4M16 20v-8M22 20H2"]].map(([k, n, d]) =>
           <button key={k} className={tab === k ? "on" : ""} onClick={() => go(k)}><svg viewBox="0 0 24 24"><path d={d} /></svg>{n}</button>)}
       </nav>}
@@ -61,11 +67,14 @@ function Home({ data }) {
   return (
     <div className="screen">
       <header className="hero">
-        <div className="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round"><path d="M18 22v20M28 14v36M38 24v16M48 18v28" /></g></svg>Earshot</div>
-        <p>Аудирование A2 → B2: от коротких фраз до совещаний и лекций</p>
+        <img src={IMG.hero} alt="" fetchpriority="high" />
+        <div className="brand"><Mark />Earshot</div>
+        <h1>Понимать английский с первого раза</h1>
+        <p>Аудирование A2 → B2: от коротких фраз до совещаний и лекций. Прогноз, разбор по фразам, интервальные повторы.</p>
         <div className="stats"><span><b>{Object.keys(st.eps).length}</b> из {data.eps.length} эпизодов</span><span><b>{s}</b> {s === 1 ? "день" : s >= 2 && s <= 4 ? "дня" : "дней"} подряд</span><span><b>{Math.round(st.secs / 60)}</b> мин слушания</span></div>
         {nextEp && <button className="cta" onClick={() => go("ep/" + nextEp.id)}><span>{Object.keys(st.eps).length ? "Продолжить" : "Начать"}</span><b>{nextEp.title}</b><i>{nextEp.level} · {FORMAT_RU[nextEp.format]}</i></button>}
       </header>
+      <Today data={data} st={st} nextEp={nextEp} />
       {data.err && <p className="warn">Не удалось загрузить материалы. Проверьте интернет и обновите страницу.</p>}
       <div className="filter" role="group" aria-label="Тема">{[["all", "Всё"], ["business", "Бизнес"], ["general", "Общий английский"]].map(([k, n]) =>
         <button key={k} className={area === k ? "on" : ""} onClick={() => setArea(k)}>{n}</button>)}</div>
@@ -75,10 +84,10 @@ function Home({ data }) {
         const done = sg.eps.filter((e) => st.eps[e.id]).length;
         return (
           <section key={si} className="stage">
-            <div className="stagehead"><span className="snum">{si + 1}</span><div><h2>{STAGE_RU[sg.format][0]} <span className={"lvl " + sg.level}>{sg.level}</span></h2><p>{STAGE_RU[sg.format][1]}</p></div><em>{done}/{sg.eps.length}</em></div>
-            <ul className="eplist">{list.map((e) => {
+            <div className="stagehead photo"><img src={IMG[sg.format]} alt="" loading="lazy" decoding="async" /><span className="snum">{si + 1}</span><div><h2>{STAGE_RU[sg.format][0]} <span className={"lvl " + sg.level}>{sg.level}</span></h2><p>{STAGE_RU[sg.format][1]}</p></div><em>{done}/{sg.eps.length}</em></div>
+            <ul className="eplist">{list.map((e, ix) => {
               const p = st.eps[e.id];
-              return <li key={e.id}><button onClick={() => go("ep/" + e.id)} className={p ? "done" : e === nextEp ? "next" : ""}>
+              return <li key={e.id} style={{ "--i": ix }}><button onClick={() => go("ep/" + e.id)} className={p ? "done" : e === nextEp ? "next" : ""}>
                 <span className="dot">{p ? (p.best >= 85 ? "★" : "✓") : e.n}</span>
                 <span className="et"><b>{e.title}</b><i>{e.area === "business" ? "Бизнес" : "Общий"} · {e.lines.length} реплик{e.audio ? ` · ${Math.max(1, Math.round(e.audio.dur / 60 * 2) / 2)} мин` : ""}</i></span>
                 {p && <em className="best">{p.best}%</em>}
@@ -89,6 +98,25 @@ function Home({ data }) {
       })}
     </div>
   );
+}
+
+// "Today" plan: spaced review of missed lines, spaced re-listening of finished episodes, the next new episode,
+// and one drill aimed at the learner's most frequent difficulty.
+const REFL_DRILL = { speed: "fast", link: "link", accent: "pair", nums: "mix" };
+function Today({ data, st, nextEp }) {
+  const due = deckDue(st.deck || {}).length;
+  const re = relistenDue(data.eps, st)[0];
+  const top = Object.entries(st.refl || {}).filter(([k]) => REFL_DRILL[k]).sort((a, b) => b[1] - a[1])[0];
+  const drill = top ? REFL_DRILL[top[0]] : "pair";
+  const items = [
+    due > 0 && ["review", "Трудные фразы", `${due} на повторение — 3–5 минут`],
+    re && ["ep/" + re.ep.id + "?re", "Переслушать: " + re.ep.title, ["через день", "через 3 дня", "через неделю"][re.stage] + " — без текста, целиком"],
+    nextEp && ["ep/" + nextEp.id, "Новый эпизод: " + nextEp.title, `${nextEp.level} · ${FORMAT_RU[nextEp.format]}`],
+    ["drill/" + drill, "Тренажёр: " + (drill === "mix" ? "цифры и имена" : DRILL_RU[drill][0]), top ? "по вашей главной трудности" : "звуки, которые чаще всего путают"],
+  ].filter(Boolean);
+  return <section className="card today"><h3>Сегодня</h3>
+    <ol>{items.map(([r, t, sub]) => <li key={r}><button onClick={() => go(r)}><b>{t}</b><span>{sub}</span></button></li>)}</ol>
+  </section>;
 }
 
 function Progress({ data }) {
@@ -102,7 +130,7 @@ function Progress({ data }) {
   const weakest = q.length ? q.map(([k, v]) => [k, v.c / v.t]).sort((a, b) => a[1] - b[1])[0] : null;
   return (
     <div className="screen">
-      <h1 className="h1">Прогресс</h1>
+      <Banner img={IMG.progress} kicker="Ваш путь" title="Прогресс" sub="Сколько вы слушаете, что понимаете лучше и что пока мешает." />
       <div className="kpis"><div><b>{streak(st.days)}</b><span>дней подряд</span></div><div><b>{Math.round(st.secs / 60)}</b><span>минут слушания</span></div><div><b>{Object.keys(st.eps).length}</b><span>эпизодов пройдено</span></div></div>
       <section className="card"><h3>По уровням</h3>
         {byLevel.map((x) => <div key={x.l} className="lvrow"><span className={"lvl " + x.l}>{x.l}</span><div className="bar"><i style={{ width: (x.d / Math.max(1, x.n)) * 100 + "%" }} /></div><span>{x.d}/{x.n}{x.avg !== null && ` · ${x.avg}%`}</span></div>)}
@@ -112,10 +140,26 @@ function Progress({ data }) {
           : <p className="muted">Пройдите первый эпизод — здесь появится статистика.</p>}
         {weakest && weakest[1] < 0.8 && <p className="tip">Слабее всего: <b>{QTYPE_RU[weakest[0]]}</b>. {weakest[0] === "dict" ? "Попробуйте «Быструю речь» в тренажёрах." : weakest[0] === "gap" ? "Тренажёры с цифрами и именами помогут ловить детали." : "Слушайте сначала без текста, потом с текстом."}</p>}
       </section>
+      <Growth data={data} st={st} />
       <section className="card"><h3>Тренажёры</h3>
-        {Object.keys(st.drills).length ? Object.entries(st.drills).map(([k, v]) => <div key={k} className="lvrow"><span className="qlab">{DRILL_RU[k][0]}</span><div className="bar"><i style={{ width: (v.c / v.t) * 100 + "%" }} /></div><span>{Math.round((v.c / v.t) * 100)}%</span></div>)
+        {Object.keys(st.drills).length ? Object.entries(st.drills).map(([k, v]) => <div key={k} className="lvrow"><span className="qlab">{(DRILL_RU[k] || [k])[0]}</span><div className="bar"><i style={{ width: (v.c / v.t) * 100 + "%" }} /></div><span>{Math.round((v.c / v.t) * 100)}%</span></div>)
           : <p className="muted">Пока нет попыток.</p>}
       </section>
     </div>
   );
+}
+
+function Growth({ data, st }) {
+  const rated = Object.entries(st.selfr || {}).filter(([, v]) => v.first != null && v.final != null);
+  const avg = (k) => Math.round(rated.reduce((a, [, v]) => a + v[k], 0) / Math.max(1, rated.length));
+  const refl = Object.entries(st.refl || {}).filter(([k]) => k !== "none").sort((a, b) => b[1] - a[1]);
+  const maxR = refl.length ? refl[0][1] : 1;
+  const deck = Object.values(st.deck || {});
+  return <section className="card"><h3>Как растёт понимание</h3>
+    {rated.length ? <div className="growth"><div><span>Первое прослушивание</span><b>{avg("first")}%</b></div><span className="arrow">→</span><div><span>После разбора</span><b>{avg("final")}%</b></div>
+      <p className="muted">Среднее по {rated.length} эпизодам — ваша собственная оценка понимания.</p></div>
+      : <p className="muted">После эпизода здесь появится сравнение: сколько вы понимали с первого раза и после разбора.</p>}
+    {refl.length > 0 && <><h4>Что мешает чаще всего</h4>{refl.map(([k, n]) => <div key={k} className="lvrow"><span className="qlab">{(REFL.find((x) => x[0] === k) || [k, k])[1]}</span><div className="bar"><i style={{ width: (n / maxR) * 100 + "%" }} /></div><span>{n}</span></div>)}</>}
+    <p className="muted small">Трудные фразы: {deck.length} в колоде · выучено {st.deckDone || 0}</p>
+  </section>;
 }

@@ -206,6 +206,34 @@ def parse_dialogues():
     return out
 
 
+def parse_teacher():
+    """content/speaking/teacher/*.txt (see teacher/FORMAT.md) → {unit_id: {q:[], sit:[], role:[{t,a,b}]}}"""
+    out, cur = {}, None
+    for f in sorted(glob.glob(str(ROOT / "content" / "speaking" / "teacher" / "*.txt"))):
+        for ln in Path(f).read_text(encoding="utf-8").splitlines():
+            ln = ln.strip()
+            if not ln:
+                continue
+            if ln.startswith("=== "):
+                cur = out.setdefault(ln[4:].strip(), {"q": [], "sit": [], "role": []})
+                continue
+            k, _, v = ln.partition(":")
+            v = v.strip()
+            if re.search(r"[А-Яа-яЁё]", v):
+                errors.append(f"teacher {f}: Cyrillic in {v[:50]}")
+            if k == "role":
+                parts = [x.strip() for x in v.split(" | ")]
+                if len(parts) != 3:
+                    errors.append(f"teacher role needs Title | A | B: {v[:60]}")
+                    continue
+                cur["role"].append({"t": parts[0], "a": parts[1], "b": parts[2]})
+            elif k in ("q", "sit"):
+                cur[k].append(v)
+            else:
+                errors.append(f"teacher: unknown line {ln[:60]}")
+    return out
+
+
 def main():
     units = []
     for f in sorted(glob.glob(str(ROOT / "content" / "speaking" / "[0-9]*.txt"))):
@@ -220,6 +248,14 @@ def main():
             errors.append(f"{u['id']}: no example dialogue")
     for k in dlg:
         errors.append(f"dialogue for unknown unit {k}")
+    teach = parse_teacher()
+    for u in units:
+        if u["id"] in teach:
+            u["teach"] = teach.pop(u["id"])
+        else:
+            errors.append(f"{u['id']}: no teacher pack")
+    for k in teach:
+        errors.append(f"teacher pack for unknown unit {k}")
     ids = [u["id"] for u in units]
     if len(ids) != len(set(ids)):
         errors.append("duplicate unit ids")

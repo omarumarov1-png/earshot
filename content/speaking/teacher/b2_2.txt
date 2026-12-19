@@ -1,0 +1,168 @@
+=== u53
+q: How should a good meeting start?
+q: What's the ideal length of a meeting?
+q: How do you keep a meeting on time?
+q: How do you give everyone a chance to speak?
+q: Should every meeting have an agenda?
+q: What's the worst meeting you've been to?
+q: How do you close a meeting so people know what to do?
+q: Have you ever chaired a meeting?
+q: How do you deal with someone who talks too much?
+q: Are stand-up meetings a good idea?
+q: How do you move on when a topic takes too long?
+q: Should meetings have a no-phones rule?
+sit: Open the meeting and welcome everyone.
+sit: Go through the agenda.
+sit: Give the floor to Tom.
+sit: We're running out of time. Say so.
+sit: Close the meeting with action points.
+sit: Move on to the next item.
+role: Chair the meeting (3–4 people) | You're the chair. Agenda: office party, new printer, holidays. Keep it to 5 minutes. | You're a participant. One of you talks too much, one is quiet.
+role: Stand-up | Run a 3-minute stand-up: everyone says what they did, what they'll do, any problems. | Give your update and ask one question.
+=== u54
+q: How do you calm down an angry person?
+q: What causes conflict at work?
+q: How do you say how you feel without blaming?
+q: Have you ever had a conflict with a colleague? How did it end?
+q: How do you find common ground?
+q: When is it better to take a break in a discussion?
+q: How do you apologise in a conflict?
+q: Is conflict always bad?
+q: How do you deal with a friend who is upset with you?
+q: What's the worst thing to say in an argument?
+q: How do you stay calm?
+q: Who's the best person you know at solving conflicts?
+sit: Acknowledge your colleague's feelings.
+sit: Suggest a pause in a tense discussion.
+sit: Say how you feel: "I feel… when…"
+sit: Find common ground.
+sit: Apologise for your part.
+sit: A customer is shouting at you. Respond calmly.
+role: Shared office | Your colleague is always loud on the phone. You're frustrated. Talk to them. | You didn't know it was a problem. You feel a bit attacked. Find a solution together.
+role: Missed deadline | You're angry: your colleague missed a deadline and you had to stay late. | Acknowledge feelings, apologise, and find a way forward.
+=== u55
+q: What tasks do you delegate?
+q: Is it hard for you to delegate? Why?
+q: How do you explain why a task matters?
+q: How do you set a deadline clearly?
+q: How do you check progress without micromanaging?
+q: What's the best way to ask someone to take on a task?
+q: Have you ever delegated something and regretted it?
+q: How do you offer support?
+q: What should you never delegate?
+q: How do you choose the right person for a task?
+q: How do you react when a delegated task goes wrong?
+q: Do you like it when people delegate to you?
+sit: Ask a colleague to take on a new report.
+sit: Explain why the task is important.
+sit: Set a clear deadline.
+sit: Offer your support.
+sit: Agree how you'll check progress.
+sit: Delegate a task to someone who is already busy.
+role: Delegating | You're the team leader. Delegate preparing a client presentation by Thursday. | You're the employee. Ask questions, negotiate the deadline, ask for support.
+role: Check-in | Check progress on the task you delegated last week — without micromanaging. | Give an update. You've had a small problem.
+=== u56
+q: How have prices changed in your country this year?
+q: What's going up in your life? What's going down?
+q: How has your company grown?
+q: What trends do you see in your industry?
+q: How do you explain why sales fell?
+q: What do you predict for your city's population?
+q: What's levelled off in your life?
+q: How do you describe a sharp rise?
+q: What graph would describe your English level?
+q: How has the price of coffee changed?
+q: What's the reason for a trend you've noticed?
+q: What's your forecast for next year?
+sit: Sales rose sharply in March.
+sit: The number of customers fell slightly.
+sit: Profits levelled off.
+sit: Explain the reason for a drop.
+sit: Forecast next year's sales.
+sit: Describe a graph that went up and then down.
+role: Graph talk | Draw a simple graph (sales by month) and describe it to your partner. | Draw what you hear. Then compare and ask about reasons.
+role: Report | Report on your team's numbers: up, down, stable, reasons, forecast. | Ask questions about the reasons and the forecast.
+=== u57
+q: What's your one-sentence pitch for yourself?
+q: What makes a pitch memorable?
+q: What product would you pitch?
+q: How do you hook someone in the first ten seconds?
+q: What benefit is most convincing?
+q: How do you prove your idea works?
+q: What's a good call to action?
+q: Have you ever pitched an idea?
+q: What's the best advert you remember?
+q: How do you pitch to someone who's busy?
+q: Pitch your city to a tourist.
+q: Pitch this English course to a friend.
+sit: Hook: start your pitch with a question.
+sit: Give the core idea in one sentence.
+sit: Say the main benefit.
+sit: Give proof: a number or customer.
+sit: End with a call to action.
+sit: Pitch yourself in 30 seconds.
+role: Elevator pitch | Pitch a product idea in 60 seconds: hook, idea, benefit, proof, call to action. | You're the investor. Ask two tough questions and decide.
+role: Pitch battle | Pitch your product against your partner's. | Pitch yours. Then the class votes.
+=== u58
+q: What's a mistake you made at work and how did you fix it?
+q: How do you apologise to a client?
+q: Should you explain why a mistake happened?
+q: How do you stop the same mistake happening again?
+q: What's the best apology you've heard?
+q: Is it hard for you to admit mistakes?
+q: How should a company apologise in public?
+q: What's worse: making a mistake or hiding it?
+q: How do you rebuild trust after a mistake?
+q: Have you ever had to apologise for someone else?
+q: What's a mistake that taught you a lot?
+q: How do you react when someone admits a mistake?
+sit: Admit the mistake.
+sit: Apologise sincerely to the client.
+sit: Explain briefly what happened.
+sit: Say how you'll fix it.
+sit: Say how you'll prevent it.
+sit: You sent the wrong invoice to a client.
+role: Client apology | You sent a client the wrong order. Call them: admit, apologise, explain, fix, prevent. | You're the client. You're annoyed. Ask questions and decide if you're happy.
+role: Team mistake | Tell your manager the team missed an important deadline. | You're the manager. Ask questions and agree a plan.
+=== u59
+q: Granted, social media connects people, but does it make us happier?
+q: Is it better to work for a big company or a start-up? Argue.
+q: Should public transport be free?
+q: Should homework be banned?
+q: Is it better to be rich or happy?
+q: Should we pay people to recycle?
+q: Is travel good for the planet?
+q: Should cars be banned from city centres?
+q: Is it better to have a few close friends or many friends?
+q: Should everyone learn programming?
+q: Is it fair that footballers earn so much?
+q: Are exams a good way to test students?
+sit: Admit a point, then disagree.
+sit: Give a strong counter-argument.
+sit: Catch your opponent's weak point.
+sit: Sum up your side.
+sit: Your opponent says "Everyone hates exams." Respond.
+sit: Concede a small point but keep your position.
+role: Debate | Argue FOR: cars should be banned from city centres. Use Granted, but…, That doesn't mean… | Argue AGAINST. Concede one point, then counter.
+role: Devil's advocate | Say five strong opinions. | Argue against each one, even if you agree.
+=== u60
+q: Your colleague isn't here today. Why might that be?
+q: Look at someone's desk: what can you guess about them?
+q: Why might a shop suddenly close?
+q: Your friend didn't reply all day. What must have happened?
+q: The office is empty on Monday. Why?
+q: What can you guess about the person who lived in your flat before you?
+q: Why might a train be late?
+q: Your neighbour has lots of boxes outside. What's happening?
+q: The meeting was cancelled. Why might it be?
+q: Why might a famous person suddenly disappear from social media?
+q: Your boss looks very happy today. Why?
+q: The coffee machine is empty again. What can you deduce?
+sit: Your colleague is late. Make a deduction about the past.
+sit: The lights are off in the office. Say it can't be open.
+sit: Say maybe she's ill.
+sit: Say he's probably stuck in traffic.
+sit: Guess why the client hasn't called back.
+sit: Someone is wearing a suit on Friday. Make a guess.
+role: Mystery | Describe a strange situation (an empty office, a door open, coffee still warm). | Make deductions with must, might, can't have…
+role: Detective | You're the detective. Ask questions about what your partner did yesterday. | Answer vaguely. The detective deduces what you did.

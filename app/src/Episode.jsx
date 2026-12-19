@@ -1,13 +1,22 @@
 import { useEffect, useMemo, useState } from "react";
-import { audio, useAudio, update, getState, markDay, tallyQ, checkAnswer, diffWords, gapIndexes, shuffle, say } from "./lib";
+import { IMG } from "./ui";
+import { audio, useAudio, update, getState, markDay, tallyQ, checkAnswer, diffWords, gapIndexes, shuffle, say, deckAdd } from "./lib";
 import { Player, LineBtn } from "./Player";
 import { FORMAT_RU } from "./meta";
 
-const STEPS = [["prep", "Слова"], ["gist", "Смысл"], ["detail", "Детали"], ["dict", "Диктант"], ["script", "Текст"]];
+// Metacognitive cycle (Vandergrift & Goh): predict → listen for gist → listen for detail → decode (dictation,
+// line by line) → listen and read → final listen WITHOUT text → reflect on what made it hard.
+const STEPS = [["prep", "Прогноз"], ["gist", "Смысл"], ["detail", "Детали"], ["dict", "Диктант"], ["parse", "Разбор"], ["script", "Текст"], ["final", "Финал"]];
+const SELF = [[25, "Почти ничего"], [50, "Половину"], [75, "Большую часть"], [100, "Всё"]];
 
-export default function Episode({ ep, next, go }) {
-  const [step, setStep] = useState("prep");
-  const [res, setRes] = useState({ gist: null, detail: null, dict: [] });
+export function SelfRate({ value, onPick, label }) {
+  return <div className="card selfrate"><p className="qtext">{label}</p><div className="opts four">{SELF.map(([v, n]) =>
+    <button key={v} className={"opt " + (value === v ? "sel" : "")} onClick={() => onPick(v)}><b>{v}%</b><span>{n}</span></button>)}</div></div>;
+}
+
+export default function Episode({ ep, next, go, all, relisten }) {
+  const [step, setStep] = useState(relisten ? "final" : "prep");
+  const [res, setRes] = useState({ gist: null, detail: null, dict: [], self1: null, self2: null, parse: null });
   const src = `audio/${ep.id}.mp3`;
   useEffect(() => { audio.load(src); return () => audio.stop(); }, [src]);
   useEffect(() => { window.scrollTo(0, 0); }, [step]);
@@ -20,29 +29,51 @@ export default function Episode({ ep, next, go }) {
         <button className="iconbtn" onClick={() => go("")} aria-label="Назад">←</button>
         <div className="eptitle"><span className={"lvl " + ep.level}>{ep.level}</span><b>{ep.title}</b><i>{FORMAT_RU[ep.format]} · {ep.ru}</i></div>
       </header>
-      {step !== "done" && <ol className="steps">{STEPS.map(([k, n], i) => <li key={k} className={i < idx ? "past" : i === idx ? "now" : ""}><span>{i + 1}</span>{n}</li>)}</ol>}
+      {step !== "done" && !relisten && <ol className="steps">{STEPS.map(([k, n], i) => <li key={k} className={i < idx ? "past" : i === idx ? "now" : ""}><span>{i < idx ? "✓" : i + 1}</span><em>{n}</em></li>)}</ol>}
       {!ep.audio && <p className="warn">Аудио для этого эпизода ещё готовится.</p>}
-      {step === "prep" && <Prep ep={ep} onGo={advance} />}
-      {step === "gist" && <Gist ep={ep} src={src} onDone={(ok) => { setRes((r) => ({ ...r, gist: ok })); advance(); }} />}
+      {step === "prep" && <Prep ep={ep} all={all} onGo={(pred) => { setRes((r) => ({ ...r, pred })); advance(); }} />}
+      {step === "gist" && <Gist ep={ep} src={src} pred={res.pred} onDone={(ok, self1) => { setRes((r) => ({ ...r, gist: ok, self1 })); advance(); }} />}
       {step === "detail" && <Detail ep={ep} src={src} onDone={(sc) => { setRes((r) => ({ ...r, detail: sc })); advance(); }} />}
       {step === "dict" && <Dict ep={ep} src={src} onDone={(arr) => { setRes((r) => ({ ...r, dict: arr })); advance(); }} />}
+      {step === "parse" && <Parse ep={ep} src={src} onDone={(p) => { setRes((r) => ({ ...r, parse: p })); advance(); }} />}
       {step === "script" && <Script ep={ep} src={src} onDone={advance} />}
+      {step === "final" && <Final ep={ep} src={src} relisten={relisten} first={getState().selfr[ep.id]?.first ?? res.self1}
+        onDone={(self2) => { setRes((r) => ({ ...r, self2 })); if (relisten) { update((s) => ({ relisten: { ...s.relisten, [ep.id]: (s.relisten[ep.id] || 0) + 1 } })); markDay(); go(""); } else advance(); }} />}
       {step === "done" && <Done ep={ep} res={res} next={next} go={go} />}
     </div>
   );
 }
 
-function Prep({ ep, onGo }) {
+function epText(ep) { return " " + ep.lines.map((l) => l.t).join(" ").toLowerCase().replace(/[^a-z0-9' -]/g, " ") + " "; }
+function heardIn(ep, w) { const t = epText(ep), x = w.toLowerCase(); return t.includes(" " + x + " ") || t.includes(" " + x.split(" ")[0]); }
+// word spotting: the episode's key words + key words of other episodes that do NOT occur here
+function spotWords(ep, all) {
+  const own = ep.vocab.map((v) => v.w).filter((w) => heardIn(ep, w)).slice(0, 4);
+  const pool = shuffle((all || []).filter((e) => e.id !== ep.id && e.level === ep.level).flatMap((e) => e.vocab.map((v) => v.w)), ep.n / 97);
+  const other = [...new Set(pool)].filter((w) => !heardIn(ep, w) && !own.includes(w)).slice(0, Math.max(3, own.length));
+  return shuffle([...own, ...other], ep.n / 31);
+}
+
+function Prep({ ep, all, onGo }) {
+  const words = useMemo(() => spotWords(ep, all), [ep.id]);
+  const [pred, setPred] = useState([]);
+  const tog = (w) => setPred(pred.includes(w) ? pred.filter((x) => x !== w) : [...pred, w]);
   return (
     <section className="card">
+      <div className="epphoto"><img src={IMG[ep.format] || IMG.dialogue} alt="" /></div>
       <p className="setting">{ep.setting}</p>
       <p className="who">{[...new Set(ep.lines.map((l) => l.who))].length === 1 ? "Говорит 1 человек" : `Говорят: ${[...new Set(ep.lines.map((l) => l.who))].join(", ")}`} · акцент: {ep.accents.join(", ")}</p>
       {ep.vocab.length > 0 && <>
         <h3>Ключевые слова</h3>
         <ul className="vocab">{ep.vocab.map((v) => <li key={v.w}><button className="say" onClick={() => say(v.w)} aria-label={"Произнести " + v.w}>🔊</button><b>{v.w}</b><span>{v.r}</span></li>)}</ul>
       </>}
-      <p className="tip">Сначала слушаем целиком и понимаем общий смысл. Не переживайте, если не поняли каждое слово.</p>
-      <button className="btn primary" onClick={onGo}>Начать слушать</button>
+      {words.length > 2 && <>
+        <h3>Прогноз</h3>
+        <p className="muted">Как вы думаете, какие из этих слов прозвучат? Отметьте — после прослушивания проверим.</p>
+        <div className="chips">{words.map((w) => <button key={w} className={"chip " + (pred.includes(w) ? "on" : "")} onClick={() => tog(w)}>{w}</button>)}</div>
+      </>}
+      <p className="tip">Прогноз включает «ожидание» — так мозг легче узнаёт слова в потоке речи. В первый раз слушаем только ради общего смысла.</p>
+      <button className="btn primary" onClick={() => onGo({ words, pred })}>Начать слушать</button>
     </section>
   );
 }
@@ -56,20 +87,36 @@ function Options({ q, pick, setPick, shown, order }) {
   );
 }
 
-function Gist({ ep, src, onDone }) {
+function Gist({ ep, src, pred, onDone }) {
   const q = ep.q.find((x) => x.k === "gist");
   const order = useMemo(() => shuffle(q.o.map((_, i) => i)), [q]);
-  const [pick, setPick] = useState(null), [shown, setShown] = useState(false);
+  const [pick, setPick] = useState(null), [shown, setShown] = useState(false), [self, setSelf] = useState(null), [heard, setHeard] = useState([]);
   const ok = pick === q.a;
+  const words = pred?.words || [];
+  const tog = (w) => !shown && setHeard(heard.includes(w) ? heard.filter((x) => x !== w) : [...heard, w]);
+  const spotOk = words.filter((w) => heard.includes(w) === heardIn(ep, w)).length;
   return (
     <section>
-      <p className="instr">Прослушайте запись целиком и ответьте на вопрос.</p>
+      <p className="instr">Прослушайте запись целиком — один раз, не останавливая. Затем ответьте на вопрос.</p>
       <Player src={src} />
       <div className="card q"><p className="qtext">{q.q}</p><Options q={q} pick={pick} setPick={setPick} shown={shown} order={order} />
         {shown && <p className={"fb " + (ok ? "good" : "bad")}>{ok ? "Верно! Вы поняли главное." : "Не совсем. Главное здесь — выделенный вариант. Послушайте ещё раз на следующем шаге."}</p>}
       </div>
-      {!shown ? <button className="btn primary" disabled={pick === null} onClick={() => { setShown(true); tallyQ("gist", ok); }}>Проверить</button>
-        : <button className="btn primary" onClick={() => onDone(ok)}>Дальше: детали</button>}
+      {words.length > 2 && <div className="card q"><p className="qtext">Какие слова вы <b>услышали</b>?</p>
+        <div className="chips">{words.map((w) => {
+          const real = heardIn(ep, w), mine = heard.includes(w);
+          const cls = shown ? (real ? (mine ? "right" : "miss") : mine ? "wrong" : "") : mine ? "on" : "";
+          return <button key={w} className={"chip " + cls} onClick={() => tog(w)}>{w}{shown && real ? " ✓" : ""}{shown && pred.pred.includes(w) ? " ·прогноз" : ""}</button>;
+        })}</div>
+        {shown && <p className="muted">Узнано верно: {spotOk} из {words.length}. Слова с ✓ действительно звучали.</p>}
+      </div>}
+      {!shown && <SelfRate value={self} onPick={setSelf} label="Сколько вы поняли с первого раза?" />}
+      {!shown ? <button className="btn primary" disabled={pick === null || self === null} onClick={() => {
+        setShown(true); tallyQ("gist", ok);
+        if (words.length > 2) tallyQ("spot", spotOk / words.length >= 0.8);
+        update((s) => ({ selfr: { ...s.selfr, [ep.id]: { ...(s.selfr[ep.id] || {}), first: s.selfr[ep.id]?.first ?? self } } }));
+      }}>Проверить</button>
+        : <button className="btn primary" onClick={() => onDone(ok, self)}>Дальше: детали</button>}
     </section>
   );
 }
@@ -133,10 +180,12 @@ function Dict({ ep, src, onDone }) {
       const d = diffWords(txt, line.t); sc = d.score; setOut(d);
     }
     tallyQ("dict", sc >= 0.8);
+    if (sc < 0.85) deckAdd({ t: "line", ep: ep.id, li });
     setScores([...scores, sc]);
   };
   return (
     <section>
+      {out && scores[k] < 0.85 && <p className="muted small">Фраза добавлена в «Трудные фразы» — она вернётся для повторения.</p>}
       <p className="instr">{long ? "Прослушайте фрагмент и впишите пропущенные слова." : "Прослушайте фразу и запишите её полностью."} Фраза {k + 1} из {ep.dict.length}.</p>
       <div className="card">
         {tm && <div className="row">
@@ -159,7 +208,57 @@ function Dict({ ep, src, onDone }) {
       </div>
       {!out ? <button className="btn primary" onClick={check}>Проверить</button>
         : k < ep.dict.length - 1 ? <button className="btn primary" onClick={() => setK(k + 1)}>Следующая фраза</button>
-          : <button className="btn primary" onClick={() => onDone(scores)}>Дальше: транскрипт</button>}
+          : <button className="btn primary" onClick={() => onDone(scores)}>Дальше: разбор по фразам</button>}
+    </section>
+  );
+}
+
+// Intensive line-by-line decoding: hear a line, say honestly whether you caught it; if not, replay,
+// slow it down, and only then look at the text. Lines that needed the text go to the review deck.
+function Parse({ ep, src, onDone }) {
+  const tm = ep.audio;
+  const [k, setK] = useState(0), [st, setSt] = useState("listen"), [res, setRes] = useState([]), [plays, setPlays] = useState(1);
+  const n = ep.lines.length;
+  const play = (slow) => { if (tm) { audio.load(src); audio.range(tm.starts[k] - 0.1, tm.ends[k], slow ? 0.75 : undefined); setPlays((p) => p + 1); } };
+  useEffect(() => { setSt("listen"); setPlays(1); if (tm && k < n) setTimeout(() => { audio.load(src); audio.range(tm.starts[k] - 0.1, tm.ends[k]); }, 250); }, [k]);
+  if (!tm) return <section><p className="warn">Для разбора нужно аудио.</p><button className="btn primary" onClick={() => onDone(null)}>Дальше</button></section>;
+  const finish = (r) => { const all = [...res, r]; setRes(all); if (k < n - 1) setK(k + 1); else onDone(all.filter((x) => x === "ok").length / all.length); };
+  const l = ep.lines[k];
+  return (
+    <section>
+      <p className="instr">Пофразово: прослушайте реплику и честно отметьте, поняли ли вы её <b>без текста</b>. Реплика {k + 1} из {n}.</p>
+      <div className="bar"><i style={{ width: (k / n) * 100 + "%" }} /></div>
+      <div className="card parse">
+        <p className="who small">{l.who}</p>
+        <div className="row"><button className="linebtn big" onClick={() => play()}>▶ Ещё раз</button><button className="linebtn" onClick={() => play(true)}>🐢 Медленно</button><span className="muted small">прослушиваний: {plays}</span></div>
+        {st === "text" ? <p className="evline big">{l.t}</p> : <p className="masked">{l.t.split(/\s+/).map((w, i) => <span key={i}>{"•".repeat(Math.min(w.length, 9))} </span>)}</p>}
+        {st === "text" && <p className="muted small">Прослушайте ещё раз, глядя в текст, — а потом ещё раз без него.</p>}
+      </div>
+      {st === "listen" && <div className="row">
+        <button className="btn primary" onClick={() => finish(plays > 2 ? "replay" : "ok")}>✓ Понял(а)</button>
+        <button className="btn" onClick={() => setSt("text")}>Показать текст</button>
+      </div>}
+      {st === "text" && <button className="btn primary" onClick={() => { deckAdd({ t: "line", ep: ep.id, li: k }); finish("text"); }}>Дальше</button>}
+      {k < n - 1 && n > 8 && <button className="btn ghost" onClick={() => onDone(res.length ? res.filter((x) => x === "ok").length / res.length : null)}>Пропустить остальные реплики</button>}
+    </section>
+  );
+}
+
+// Final listen with the text hidden — the goal is to understand the audio alone, not to read.
+function Final({ ep, src, first, relisten, onDone }) {
+  const [self, setSelf] = useState(null), [shown, setShown] = useState(false);
+  useEffect(() => { audio.load(src); }, [src]);
+  return (
+    <section>
+      <p className="instr">{relisten ? "Переслушивание через несколько дней: слушайте целиком, без текста. Повторное прослушивание знакомого материала — один из самых надёжных способов развить восприятие на слух." : "Финальное прослушивание — без текста, целиком. Теперь, после разбора, вы должны понимать намного больше."}</p>
+      <Player src={src} />
+      <SelfRate value={self} onPick={(v) => { setSelf(v); setShown(true); }} label="Сколько вы поняли теперь?" />
+      {shown && first != null && <div className="card growth"><div><span>Первое прослушивание</span><b>{first}%</b></div><span className="arrow">→</span><div><span>Сейчас</span><b>{self}%</b></div>
+        <p className="muted">{self > first ? "Понимание выросло — именно так работает многократное слушание." : "Попробуйте переслушать ещё раз через день-два."}</p></div>}
+      <button className="btn primary" disabled={self === null} onClick={() => {
+        update((s) => ({ selfr: { ...s.selfr, [ep.id]: { ...(s.selfr[ep.id] || {}), first: s.selfr[ep.id]?.first ?? first, final: self } } }));
+        audio.stop(); onDone(self);
+      }}>{relisten ? "Готово" : "Завершить эпизод"}</button>
     </section>
   );
 }
@@ -190,18 +289,32 @@ function Script({ ep, src, onDone }) {
       <ol className={"script" + (hide ? " hidden" : "")}>{ep.lines.map((l, i) =>
         <li key={i} className={(i === active ? "on " : "") + (shadow === i ? "sh" : "")} onClick={() => { if (tm) { audio.load(src); audio.seek(tm.starts[i] - 0.1); audio.play(); } }}>
           <span className="who">{l.who}</span><span className="t">{l.t}</span></li>)}</ol>
-      <button className="btn primary" onClick={() => { audio.stop(); onDone(); }}>Завершить эпизод</button>
+      <button className="btn primary" onClick={() => { audio.stop(); onDone(); }}>Дальше: финал без текста</button>
     </section>
   );
 }
 
+export const REFL = [["speed", "Слишком быстро"], ["link", "Слова сливаются"], ["vocab", "Незнакомые слова"], ["accent", "Акцент"],
+  ["nums", "Цифры и имена"], ["lost", "Терял(а) нить"], ["none", "Ничего не мешало"]];
+export const REFL_TIP = {
+  speed: ["Скорость", "Слушайте на 0.9×, затем на 1×, затем на 1.15×: «лестница скорости» приучает к темпу.", "drill/fast"],
+  link: ["Связная речь", "Тренажёр «Связная речь» учит узнавать gonna, didja, tur-ni-toff.", "drill/link"],
+  vocab: ["Слова", "Перед прослушиванием учите ключевые слова и делайте прогноз.", ""],
+  accent: ["Акценты", "Тренажёр «Различение звуков» — одни и те же слова разными голосами.", "drill/pair"],
+  nums: ["Цифры", "Смешанная тренировка с цифрами, датами и именами.", "drill/mix"],
+  lost: ["Структура", "Во время слушания отмечайте для себя «сигналы»: first, however, so, finally.", ""],
+};
 function Done({ ep, res, next, go }) {
   const dictAvg = res.dict.length ? res.dict.reduce((a, b) => a + b, 0) / res.dict.length : 0;
   const score = Math.round(((res.gist ? 1 : 0) * 0.15 + (res.detail || 0) * 0.6 + dictAvg * 0.25) * 100);
+  const [refl, setRefl] = useState([]), [saved, setSaved] = useState(false);
   useEffect(() => {
     markDay();
-    update((s) => { const p = s.eps[ep.id] || {}; return { eps: { ...s.eps, [ep.id]: { best: Math.max(p.best || 0, score), last: score, n: (p.n || 0) + 1, at: Date.now() } } }; });
+    update((s) => { const p = s.eps[ep.id] || {}; return { eps: { ...s.eps, [ep.id]: { best: Math.max(p.best || 0, score), last: score, n: (p.n || 0) + 1, at: Date.now() } }, relisten: { ...s.relisten, [ep.id]: 0 } }; });
   }, []);
+  const tog = (k) => setRefl(refl.includes(k) ? refl.filter((x) => x !== k) : k === "none" ? ["none"] : [...refl.filter((x) => x !== "none"), k]);
+  const save = () => { setSaved(true); update((s) => { const r = { ...s.refl }; refl.forEach((k) => { r[k] = (r[k] || 0) + 1; }); return { refl: r }; }); };
+  const tips = refl.filter((k) => REFL_TIP[k]);
   return (
     <section className="card done">
       <div className="ring" style={{ "--v": score }}><b>{score}%</b></div>
@@ -210,8 +323,15 @@ function Done({ ep, res, next, go }) {
         <li><span>Общий смысл</span><b>{res.gist ? "✓" : "✗"}</b></li>
         <li><span>Детали</span><b>{Math.round((res.detail || 0) * 100)}%</b></li>
         <li><span>Диктант</span><b>{Math.round(dictAvg * 100)}%</b></li>
+        {res.parse != null && <li><span>Понято без текста (разбор)</span><b>{Math.round(res.parse * 100)}%</b></li>}
+        {res.self1 != null && res.self2 != null && <li><span>Понимание: первое → финальное</span><b>{res.self1}% → {res.self2}%</b></li>}
       </ul>
-      {score < 60 && <p className="tip">Совет: послушайте запись ещё раз с текстом, затем без текста — и пройдите эпизод снова завтра.</p>}
+      <div className="refl"><h3>Что мешало понимать?</h3>
+        <div className="chips">{REFL.map(([k, n]) => <button key={k} className={"chip " + (refl.includes(k) ? "on" : "")} disabled={saved} onClick={() => tog(k)}>{n}</button>)}</div>
+        {!saved ? <button className="btn" disabled={!refl.length} onClick={save}>Сохранить</button>
+          : tips.length > 0 && <ul className="tips">{tips.map((k) => <li key={k}><b>{REFL_TIP[k][0]}:</b> {REFL_TIP[k][1]} {REFL_TIP[k][2] && <button className="link" onClick={() => go(REFL_TIP[k][2])}>Открыть →</button>}</li>)}</ul>}
+      </div>
+      <p className="tip">Этот эпизод вернётся для переслушивания через 1, 3 и 7 дней — так закрепляется восприятие.</p>
       <div className="row">
         {next && <button className="btn primary" onClick={() => go("ep/" + next.id)}>Следующий: {next.title}</button>}
         <button className="btn" onClick={() => go("")}>К маршруту</button>
