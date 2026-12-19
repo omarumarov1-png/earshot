@@ -154,7 +154,7 @@ export function TeachMix({ sp, go }) {
     <div className="runhead"><button className="x" onClick={() => go("speak")}>←</button></div>
     <Banner img={IMG.teach} kicker="Разминка" title="Банк вопросов" />
     <p className="lead">Разминка и повторение: случайные вопросы из уроков. Ученик отвечает, используя фразы того урока, из которого вопрос.</p>
-    <div className="filter">{[["done", "Пройденные уроки"], ["A2", "A2"], ["B1", "B1"], ["B2", "B2"]].map(([k, n]) => <button key={k} className={lvl === k ? "on" : ""} onClick={() => setLvl(k)}>{n}</button>)}</div>
+    <div className="filter">{[["done", "Пройденные уроки"], ["A2", "A2"], ["B1", "B1"], ["B2", "B2"], ["C1", "C1"], ["C2", "C2"]].map(([k, n]) => <button key={k} className={lvl === k ? "on" : ""} onClick={() => setLvl(k)}>{n}</button>)}</div>
     {items.length ? <Carousel key={lvl} items={items} label="Вопрос" render={(x) => <>
       <p>{x.q}</p><button className="link small" onClick={() => go("teach/" + x.u.id)}>{x.u.level} · {x.u.title} — фразы →</button></>} />
       : <p className="muted">Пока нет пройденных уроков — выберите уровень.</p>}

@@ -5,7 +5,7 @@ import glob, hashlib, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RATE = {"A2": "-8%", "B1": "-3%", "B2": "+0%"}
+RATE = {"A2": "-8%", "B1": "-3%", "B2": "+0%", "C1": "+0%", "C2": "+0%"}
 VOICES = {"f-uk", "m-uk", "f-us", "m-us", "f-au", "m-au", "f-in", "m-in", "m-ie", "f-za", "m-za", "f-ca", "m-ca", "f-sg", "m-sg"}
 KINDS = {"echo", "chain", "say", "reply", "up", "tf", "pick", "blitz", "talk", "role"}
 clips = {}
@@ -261,7 +261,7 @@ def main():
         errors.append("duplicate unit ids")
     if errors:
         print("\n".join(errors)); sys.exit(1)
-    units.sort(key=lambda u: ["A2", "B1", "B2"].index(u["level"]))   # stable: file order within a level
+    units.sort(key=lambda u: ["A2", "B1", "B2", "C1", "C2"].index(u["level"]))   # stable: file order within a level
     for n, u in enumerate(units):
         u["n"] = n
     out = ROOT / "app" / "public" / "data" / "speaking.json"

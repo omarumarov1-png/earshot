@@ -1,0 +1,210 @@
+=== u71
+q: Does economic growth always improve people's lives?
+q: Is meritocracy a myth?
+q: Should rich countries open their borders more?
+q: Does technology make us more or less free?
+q: Is nuclear power the answer to climate change?
+q: Should art be publicly funded?
+q: Is privacy dead?
+q: Do sanctions work?
+q: Should the voting age be lowered to 16?
+q: Are standardised tests a fair measure of schools?
+q: Is it ethical to eat meat?
+q: Do celebrities have a responsibility to be role models?
+sit: Your opponent says "crime is rising". It's true but misleading. Concede and rebut.
+sit: Turn an opponent's argument into support for your own case.
+sit: Narrow a sweeping generalisation.
+sit: Bring a drifting debate back to the real question.
+sit: Concede a minor point without losing your position.
+sit: Point out that a conclusion doesn't follow from the evidence.
+role: Formal debate | Argue FOR: "Cities should ban private cars from their centres." Give three strong arguments. | Argue AGAINST. Concede at least two points, then rebut each one.
+role: Panel show | You're the host. Push both sides with provocative follow-up questions. | Defend a controversial view on a topic of your choice using concession and rebuttal.
+=== u72
+q: Do you think British understatement is polite or confusing?
+q: How do people in your culture show they disagree?
+q: Is irony dangerous in emails?
+q: Have you ever misunderstood someone's tone?
+q: Are some languages more direct than others?
+q: Is sarcasm a sign of intelligence?
+q: How do you know when someone is being ironic?
+q: Should you use humour in difficult situations?
+q: What does "not bad" really mean in your culture?
+q: Is reading between the lines a skill we can learn?
+q: When is it better to be direct?
+q: Can irony work across cultures?
+sit: Describe a terrible holiday in a very understated way.
+sit: A colleague says your idea is "brave". Interpret it.
+sit: React ironically to the coffee machine breaking on Monday morning.
+sit: Hint that you don't like a plan without saying it directly.
+sit: Check what someone really means.
+sit: Describe a chaotic meeting "mildly".
+role: The diplomatic report | You attended a disastrous event. Describe it only with understatement and hints. | Read between the lines and ask what really happened.
+role: Interpreting a client | You're a client who never says no directly. Give vague, polite feedback. | You're the account manager. Read between the lines and check what the client really means.
+=== u73
+q: Which English idioms do you find most useful?
+q: Are idioms necessary at C2 level?
+q: When is it a bad idea to use idioms?
+q: Has a client ever "moved the goalposts" on you?
+q: What's the steepest learning curve you've had?
+q: When did you last have to "bite the bullet"?
+q: Do idioms make communication less clear for international teams?
+q: Which idioms from your language are hard to translate?
+q: Do you like corporate jargon?
+q: What's a "no-brainer" decision in your life?
+q: How do you feel when you're "stretched thin"?
+q: Should business English avoid idioms?
+sit: Ask a colleague for an approximate cost.
+sit: Say the project has to start again from the beginning.
+sit: Suggest discussing a sensitive topic after the meeting.
+sit: Say a deadline is very difficult.
+sit: Promise to keep your manager informed.
+sit: Rephrase an idiom for a colleague who didn't understand it.
+role: Project crisis | You're the client. Keep adding new requirements. | You're the project manager. Use idioms naturally to describe the situation and negotiate.
+role: Explaining jargon | You're a new international colleague who doesn't understand idioms. Ask what they mean. | Explain five business idioms clearly with examples.
+=== u74
+q: What makes a good facilitator?
+q: How do you deal with people who dominate discussions?
+q: How do you encourage quiet people to speak?
+q: Is consensus always the goal?
+q: When should a leader just decide?
+q: How do you summarise a messy discussion?
+q: What's the difference between chairing and facilitating?
+q: Have you seen a discussion go badly wrong?
+q: How do you keep a group focused?
+q: Are online discussions harder to facilitate?
+q: Should facilitators share their own opinions?
+q: How do you end a discussion with no agreement?
+sit: Summarise two opposing views in one sentence.
+sit: Bring a discussion back on topic.
+sit: Invite a quiet participant to speak.
+sit: Identify the real tension in a debate.
+sit: Propose a solution everyone can live with.
+sit: Record a decision as an action point.
+role: Class discussion | Three students disagree about school uniforms; the teacher plays them all. | Facilitate: summarise positions, include everyone, and reach an agreement.
+role: Strategy workshop | You're two managers (play both) with opposite views on expanding abroad. | Facilitate the discussion and synthesise it into a decision.
+=== u75
+q: Why do politicians avoid direct answers?
+q: Is "no comment" ever a good answer?
+q: What's the difference between bridging and dodging?
+q: Should companies apologise quickly or wait for facts?
+q: Which interview have you seen that went badly?
+q: How should a spokesperson deal with rumours?
+q: Is it ethical to train people to handle the media?
+q: How much should companies admit in a crisis?
+q: What makes a public apology sincere?
+q: Should CEOs speak to the press personally?
+q: How do journalists trap interviewees?
+q: Can honesty damage a company?
+sit: A journalist asks about a rumour. Don't speculate.
+sit: Admit a mistake clearly.
+sit: Bridge from a hostile question to your key message.
+sit: Refuse to comment on an investigation without saying "no comment".
+sit: Make a clear commitment to the public.
+sit: State the facts firmly.
+role: Crisis interview | You're a tough radio journalist. A train company's trains have been late for months. Press hard. | You're the spokesperson. Acknowledge, bridge and commit.
+role: Product recall | You're a consumer journalist asking about a dangerous toy. | You're the toy company's head of safety. Answer honestly and professionally.
+=== u76
+q: Which speech has inspired you?
+q: What makes a speaker memorable?
+q: Is rhetoric manipulation?
+q: Do great speeches change history?
+q: Should business presentations be inspiring or just informative?
+q: What's the best way to open a speech?
+q: How long should a speech be?
+q: Do you prefer speakers who use notes or not?
+q: Can anyone learn to speak well in public?
+q: What makes a speech boring?
+q: Should a speech be funny?
+q: What's the best way to end a speech?
+sit: Open a speech with "Imagine if…".
+sit: Make a three-part list about your school or company.
+sit: Use contrast: "It's not about…, it's about…".
+sit: Ask and answer a rhetorical question.
+sit: Close a speech with one memorable thought.
+sit: Repeat a phrase for impact.
+role: Campaign speech | You're a voter. After the speech, ask one challenging question. | Give a 1-minute speech as a candidate for student council or city mayor using rhetorical devices.
+role: Toast | You're the host of a retirement party. Ask the guest to say a few words. | Give a short toast to a retiring colleague with a three-part list and a memorable ending.
+=== u77
+q: Will electric cars replace petrol cars by 2040?
+q: How likely is it that you'll change careers?
+q: Will cities become car-free?
+q: What are the chances of a four-day week becoming normal?
+q: Will AI write most books in the future?
+q: How likely is space tourism to become common?
+q: Will your country win the next World Cup?
+q: How sure are you about your plans for next year?
+q: Will people still learn foreign languages in 20 years?
+q: What's the probability that remote work will disappear?
+q: Will universities exist in their current form in 30 years?
+q: How likely are you to live abroad one day?
+sit: Your boss asks if you'll finish on time. Give a precise estimate.
+sit: Say something is almost certain.
+sit: Say the outcome could go either way.
+sit: Say something is very unlikely.
+sit: Base your prediction on evidence.
+sit: Correct someone who is too certain.
+role: Investment decision | You're an investor. Ask for exact probabilities before deciding. | You're a startup founder. Give honest, precise estimates of success.
+role: Weather briefing | You organise an outdoor wedding and need to decide about a tent. | You're a forecaster. Explain the probabilities precisely.
+=== u78
+q: Can you think of a problem that was solved by looking at it differently?
+q: Is creativity something we can train?
+q: Do companies solve the wrong problems?
+q: What's an everyday problem you'd like to reframe?
+q: Are constraints good for creativity?
+q: How do you test an idea cheaply?
+q: Do brainstorms actually work?
+q: Is failure a necessary part of innovation?
+q: What problem in your city needs a fresh look?
+q: Can a weakness become a strength?
+q: Who is the most creative problem-solver you know?
+q: Why do people resist unusual solutions?
+sit: Your team wants to hire more staff. Ask if that's the right problem.
+sit: Turn a small budget into an advantage.
+sit: Suggest a cheap test for a risky idea.
+sit: A competitor copies you. Find the opportunity.
+sit: Ask what would have to be true for a plan to work.
+sit: Reframe "students don't do homework".
+role: Innovation workshop | You're a café owner losing customers to a chain. Describe the problem. | Reframe the problem and propose two unusual, testable solutions.
+role: City council | You want to build a bigger car park because the centre is congested. | Question whether that's the right problem and propose another approach.
+=== u79
+q: Have you ever helped two people resolve a conflict?
+q: What causes most conflicts at work?
+q: Should managers always intervene in conflicts?
+q: Is it possible to be completely neutral?
+q: How do you calm down an angry person?
+q: What's the difference between positions and interests?
+q: Should conflicts be solved in public or private?
+q: Can conflict be healthy for a team?
+q: How do you rebuild trust after a conflict?
+q: Are some cultures better at resolving conflict?
+q: When should you call in a professional mediator?
+q: What's the worst thing a mediator can do?
+sit: Two colleagues both ask you to support them. Stay neutral.
+sit: Paraphrase an angry person's complaint calmly.
+sit: Find something both sides want.
+sit: Ask what a good outcome would look like.
+sit: Propose a trial agreement.
+sit: Calm down a heated exchange.
+role: Neighbour dispute | Play both neighbours: one plays loud music, the other complains about noise. | Mediate: stay neutral, paraphrase, find interests and agree on a next step.
+role: Team conflict | Play two team members: one always misses deadlines, the other is angry about it. | Mediate the conflict and agree a plan.
+=== u80
+q: Talk for one minute: is money the best motivator?
+q: Talk for one minute: the most important invention ever.
+q: Talk for one minute: should we work less?
+q: Talk for one minute: what makes a city great?
+q: Talk for one minute: the role of luck in success.
+q: Talk for one minute: is travel overrated?
+q: Talk for one minute: what will schools look like in 2050?
+q: Talk for one minute: the value of failure.
+q: Talk for one minute: are we too dependent on phones?
+q: Talk for one minute: the best advice you've ever received.
+q: Talk for one minute: should everyone learn to cook?
+q: Talk for one minute: what makes a good friend?
+sit: You're asked to say a few words at a colleague's birthday.
+sit: Buy yourself a few seconds when given a surprise topic.
+sit: Give a concrete example from your experience.
+sit: Link your second point to your first.
+sit: Sum up your talk in one sentence.
+sit: Speak for 30 seconds on a random object in the room.
+role: Just a minute | Give random topics and stop the speaker after exactly 60 seconds. | Speak for one minute on each topic without preparation, using a clear structure.
+role: Surprise speech | You're the boss at a team dinner. Suddenly ask the student to say a few words. | Give a short, structured impromptu speech.

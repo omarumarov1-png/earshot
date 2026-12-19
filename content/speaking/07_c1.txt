@@ -1,0 +1,379 @@
+=== u61
+level: C1
+title: I'd tend to think…
+ru: Смягчаем мнение (хеджирование)
+intro: На C1 мнение звучит взвешенно: вы осторожно оцениваете, допускаете исключения и не звучите категорично.
+
+bank: Осторожное мнение = I'd tend to think… ; I'm inclined to believe… ; My sense is that…
+bank: Не на 100% = To some extent… ; Up to a point. ; It depends to a large degree on…
+bank: Вероятность = It's quite likely that… ; There's a good chance that… ; I doubt whether…
+bank: Обобщение = By and large… ; On the whole… ; In most cases…
+bank: Оговорка = That said… ; Having said that… ; Admittedly…
+--
+echo: I'd tend to think it's a temporary problem. | Я склонен думать, что это временная проблема.
+echo: Having said that, there are exceptions. | При этом есть исключения.
+chain: My sense is / that most people / would agree with that. | Мне кажется, большинство с этим согласится.
+chain: By and large, / the results / were encouraging. | В целом результаты обнадёживают.
+say: Я склонен думать, что он прав. => I'd tend to think he's right. ; I'm inclined to believe he's right.
+say: До некоторой степени это правда. => To some extent, that's true. ; That's true up to a point.
+say: Вполне вероятно, что цены вырастут. => It's quite likely that prices will rise. ; There's a good chance prices will go up.
+say: Я сомневаюсь, что это сработает. => I doubt whether it'll work. ; I'm not convinced it'll work.
+reply: [m-uk] Remote work is just better, isn't it? => By and large, yes, though it depends to a large degree on the job. ; Up to a point — having said that, some teams struggle. ~ Согласитесь осторожно
+reply: [f-us] Will the new system save money? => There's a good chance it will, but I'd tend to wait for the first figures. ; It's quite likely, although I doubt whether we'll see it this year. ~ Оцените вероятность
+reply: [m-au] So you agree with the CEO? => To some extent. Admittedly, the plan has strengths, but… ; On the whole, yes. That said, I have a couple of concerns. ~ Частичное согласие
+up(hedged): This plan will fail. => I doubt whether this plan will work as it stands. ; I'd tend to think the plan has some serious risks. ~ Смягчите
+up(hedged): Everyone hates open-plan offices. => By and large, people seem to find open-plan offices quite distracting. ~ Обобщите осторожно
+tf(concession): The product is good. But it's expensive. => The product is good. Having said that, it's rather expensive.
+pick: Коллега спрашивает ваше мнение о спорном решении начальника на общем собрании => *I'd tend to think it was the right call on the whole, though I have a couple of reservations. | It's a stupid decision. (слишком резко публично) | I have no opinion. (уклончиво, звучит слабо)
+blitz: [f-uk] Will AI replace teachers? => I doubt whether it'll replace them entirely… ; To some extent… ; My sense is that…
+role: A cautious opinion | Осторожное мнение
+A [m-us]: I think we should move the whole team to the new office next month.
+B: I'd tend to agree on the whole. Having said that, next month seems a bit soon. ; Up to a point. My sense is that we need more time. ~ Согласитесь частично
+A: Why? The building's ready.
+B: It's quite likely that the IT setup won't be finished. ; There's a good chance the internet won't be ready in time. ~ Объясните риск
+A: So what do you suggest?
+B: By and large, a phased move tends to work better — one team at a time. ; I'd be inclined to move in two stages. ~ Предложите
+end
+talk: 90 | Выскажите взвешенное мнение: «Нужно ли запретить телефоны в школах?» => I'd tend to think ; to some extent ; having said that ; by and large ; I doubt whether
+
+=== u62
+level: C1
+title: I see where you're coming from, but…
+ru: Тактичное несогласие
+intro: Спорим, не обижая: признаём позицию собеседника, затем возражаем с аргументом.
+
+bank: Признать позицию = I see where you're coming from, but… ; I take your point, but… ; That's a fair point, however…
+bank: Мягко возразить = I'm not sure I'd go along with that. ; I'd see it slightly differently. ; I'm not entirely convinced.
+bank: Сильнее = I'm afraid I can't agree with that. ; With respect, I think that's wrong. ; I really have to disagree there.
+bank: Аргумент = The thing is… ; What concerns me is… ; If we look at the figures…
+bank: Найти общее = I think we agree on the main goal. ; Where we differ is… ; Perhaps there's a middle ground.
+--
+echo: I see where you're coming from, but… | Я понимаю вашу логику, но…
+echo: I'm not sure I'd go along with that. | Не уверен, что соглашусь с этим.
+chain: With respect, / I think / that's a mistake. | При всём уважении, по-моему, это ошибка.
+chain: Where we differ / is on / the timing. | Расходимся мы в сроках.
+say: Я понимаю вашу точку зрения, но цифры говорят другое. => I take your point, but the figures say otherwise. ; I see where you're coming from, but the numbers don't support it.
+say: Я бы посмотрел на это немного иначе. => I'd see it slightly differently. ; I'd look at it a bit differently.
+say: Меня беспокоит стоимость. => What concerns me is the cost. ; My concern is the cost.
+say: Может, есть компромисс? => Perhaps there's a middle ground. ; Maybe we can meet halfway.
+reply: [f-uk] We should cut the training budget completely. => I see where you're coming from, but what concerns me is staff turnover. ; I'm not entirely convinced — training keeps people. ~ Возразите тактично
+reply: [m-us] Clients don't care about design. => I'd see it slightly differently. If we look at the figures, the redesign doubled sign-ups. ; I'm afraid I can't agree — the data shows otherwise. ~ Аргумент с цифрами
+reply: [f-au] So we're never going to agree on this. => I think we agree on the main goal. Where we differ is how fast to get there. ; Perhaps there's a middle ground. ~ Найдите общее
+up(diplomatic): You're wrong. => I see where you're coming from, but I'd see it slightly differently. ~ Дипломатично
+up(diplomatic): That's a terrible idea. => I'm not entirely convinced that would work. What concerns me is… ~ Смягчите
+tf(acknowledge): Your idea won't work. => That's a fair point, however I'm not sure it would work in practice.
+pick: Старший коллега на совещании говорит явно неверную цифру => *I might be wrong, but I think the latest figure is slightly different — shall I check? | No, that's wrong. (резко) | (промолчать) (ошибка уйдёт в решение)
+blitz: [m-uk] Meetings are a waste of time. Agree? => I see where you're coming from, but… ; Up to a point… ; I'd see it differently…
+role: A friendly disagreement | Дружеский спор
+A [m-ca]: Honestly, I think we should drop the Asian market. It's too difficult.
+B: I take your point — it is difficult. But what concerns me is that our competitors are growing there. ; I see where you're coming from, but I'm not entirely convinced. ~ Признайте и возразите
+A: Growing, but losing money.
+B: If we look at the figures, they lost money for two years and then became profitable. ; That's true at first. The thing is, it takes time. ~ Аргумент
+A: We don't have that much time.
+B: I think we agree on the main goal — profit. Perhaps there's a middle ground: one country first? ; Where we differ is the timeline. Could we test one market? ~ Компромисс
+end
+talk: 90 | Не соглашайтесь тактично: «Университетское образование больше не нужно» => I see where you're coming from ; what concerns me is ; if we look at ; where we differ ; middle ground
+
+=== u63
+level: C1
+title: The key point here is…
+ru: Строим убедительный аргумент
+intro: Убеждаем: тезис, причины, пример, ответ на возражение и вывод.
+
+bank: Тезис = The key point here is… ; What I'd like to argue is… ; My main argument is that…
+bank: Причины = First and foremost… ; On top of that… ; Not to mention…
+bank: Пример = Take… for example. ; A case in point is… ; To give you an idea…
+bank: Возражение = Some might argue that… ; It could be said that… but… ; Granted… but…
+bank: Вывод = All things considered… ; That's why I firmly believe… ; The bottom line is…
+--
+echo: The bottom line is that it saves money. | Суть в том, что это экономит деньги.
+echo: A case in point is our Berlin office. | Яркий пример — наш берлинский офис.
+chain: Some might argue / that it's too expensive, / but in the long run it pays off. | Кто-то скажет, что это дорого, но в долгосрочной перспективе окупается.
+chain: All things considered, / it's the best option / we have. | С учётом всего это лучший вариант.
+say: Главное здесь — безопасность. => The key point here is safety. ; The main thing here is safety.
+say: Не говоря уже о стоимости. => Not to mention the cost. ; Not to mention how much it costs.
+say: Возьмём, например, Японию. => Take Japan, for example. ; A case in point is Japan.
+say: Поэтому я твёрдо уверен, что нам нужно это сделать. => That's why I firmly believe we need to do it. ; That's why I'm convinced we should do it.
+reply: [m-uk] Why should we invest in training? => First and foremost, it reduces mistakes. On top of that, people stay longer. ; The key point here is retention. Take our support team, for example. ~ Две причины + пример
+reply: [f-us] Isn't it too risky? => Granted, there's some risk, but the bottom line is that doing nothing is riskier. ; Some might argue that, but all things considered, the benefits outweigh it. ~ Ответьте на возражение
+reply: [m-in] Can you give me an example? => A case in point is our pilot in Leeds — sales went up by twenty percent. ; To give you an idea, one client saved ten hours a week. ~ Пример
+up(persuasive): Maybe we could try this. => What I'd like to argue is that this is our best option, and here's why. ~ Уверенно
+up(persuasive): It's good and cheap. => First and foremost, it works. On top of that, it costs half as much. ~ Структурируйте
+tf(conclusion): So we should do it. => All things considered, that's why I firmly believe we should do it.
+pick: Вы защищаете проект перед скептически настроенным советом директоров => *The key point here is the return: a case in point is the Leeds pilot, which paid for itself in six months. | Trust me, it's a great project. (нет аргументов) | Everyone else is doing it. (слабый довод)
+blitz: [f-uk] Convince me to learn a third language. => First and foremost… ; On top of that… ; The bottom line is…
+role: Pitch an idea | Защищаем идею
+A [f-ca]: So, why do you want a four-day week for the team?
+B: The key point here is productivity. First and foremost, people come back rested. ; What I'd like to argue is that we'd get more done. ~ Тезис
+A: That sounds nice, but is there any evidence?
+B: A case in point is the UK trial — most companies kept it afterwards. ; Take the UK trial, for example. ~ Пример
+A: Some clients will be unhappy, surely.
+B: Granted, but we can stagger days off. All things considered, the benefits outweigh it. ; Some might argue that, but clients won't notice if someone's always available. ~ Возражение и вывод
+end
+talk: 120 | Убедите аудиторию в одной идее на ваш выбор (2 минуты) => the key point here ; first and foremost ; a case in point ; some might argue ; all things considered
+
+=== u64
+level: C1
+title: One thing that would make it even stronger…
+ru: Конструктивная критика
+intro: Даём обратную связь так, чтобы человек захотел улучшить работу: конкретно, по делу, с уважением.
+
+bank: Начать = Can I give you some feedback? ; Have you got a minute to go through it? ; I've had a look at your report.
+bank: Сильное = What really worked was… ; I was impressed by… ; The strongest part was…
+bank: Улучшить = One thing that would make it even stronger is… ; It might be worth… ; I wonder if you could…
+bank: Конкретно = For instance, on page three… ; When you said…, people seemed… ; The part about… felt a bit long.
+bank: Проверить = How does that sound? ; Does that make sense? ; What's your take on it?
+--
+echo: One thing that would make it even stronger is a summary. | Сделать ещё сильнее можно, добавив резюме.
+echo: What really worked was the opening. | Что действительно сработало — начало.
+chain: It might be worth / cutting / the second section. | Возможно, стоит сократить второй раздел.
+chain: I wonder / if you could / add a few examples. | Может, получится добавить пару примеров?
+say: Меня впечатлил ваш анализ. => I was impressed by your analysis. ; Your analysis really impressed me.
+say: Часть про бюджет показалась немного длинной. => The part about the budget felt a bit long. ; The budget section felt slightly long.
+say: Может, стоит начать с вывода. => It might be worth starting with the conclusion. ; It could be worth opening with the conclusion.
+say: Как вам такое? => How does that sound? ; What's your take on it?
+reply: [m-us] So, what did you think of my presentation? => What really worked was the story at the start. One thing that would make it even stronger is fewer slides. ; I was impressed by the data. It might be worth slowing down a bit. ~ Плюс + улучшение
+reply: [f-uk] Was there anything you didn't like? => The part about costs felt a bit long. I wonder if you could put it in an appendix. ; For instance, slide eight had a lot of numbers. ~ Конкретно
+reply: [m-sg] I worked really hard on it. => It shows — the research is excellent. It just needs a sharper ending. ; Absolutely, and the strongest part was the analysis. ~ Признайте усилия
+up(constructive): The report is too long. => It might be worth cutting the report a bit — the key points would stand out more. ~ Конструктивно
+up(constructive): You talk too fast. => I wonder if you could slow down a little, especially on the numbers. ~ Мягко
+tf(question): Add a summary. => I wonder if you could add a short summary?
+pick: Подчинённый сдал отчёт с ошибками в данных, завтра его видит клиент => *Thanks for this — the structure is great. I've spotted a couple of figures that don't match; could we go through them today? | This is full of mistakes. (демотивирует) | (исправить самому молча) (человек не научится)
+blitz: [f-au] Give feedback on a colleague's slides. => What really worked was… ; One thing that would make it even stronger… ; How does that sound?
+role: A feedback conversation | Разговор об обратной связи
+A [m-in]: Hi, you wanted to talk about my report?
+B: Yes, have you got a minute to go through it? Overall, I was impressed by the research. ; Thanks for coming. The strongest part was the analysis. ~ Начните с сильного
+A: Thanks. Anything I should change?
+B: One thing that would make it even stronger is a one-page summary for the directors. ; It might be worth adding a short summary at the start. ~ Улучшение
+A: Oh, OK. Anything else?
+B: The part about suppliers felt a bit long. Could it go in an appendix? How does that sound? ; For instance, section four could be shorter. Does that make sense? ~ Конкретно + проверка
+end
+talk: 90 | Дайте обратную связь по чужой работе (презентация, эссе, проект) => what really worked ; one thing that would make it even stronger ; it might be worth ; for instance ; how does that sound
+
+=== u65
+level: C1
+title: That's a great question
+ru: Отвечаем на трудные вопросы после выступления
+intro: Сессия вопросов: выиграть время, уточнить, ответить честно и вернуться к своей мысли.
+
+bank: Выиграть время = That's a great question. ; Let me think about that for a second. ; That's an interesting point.
+bank: Уточнить = Just to make sure I understand, you're asking… ; Do you mean…? ; Could you say a bit more about…?
+bank: Не знаю = I don't have that figure to hand, but I'll get back to you. ; I'd rather not guess — let me check. ; That's outside my area, but…
+bank: Перенаправить = I think that's really a question of… ; What I can tell you is… ; The way I'd look at it is…
+bank: Закрыть = Does that answer your question? ; I hope that helps. ; Happy to talk more afterwards.
+--
+echo: Just to make sure I understand, you're asking about the cost? | Чтобы убедиться, что я понял: вы спрашиваете о стоимости?
+echo: I don't have that figure to hand, but I'll get back to you. | У меня нет этой цифры под рукой, но я вам сообщу.
+chain: I'd rather not guess / — let me check / and email you. | Не хочу гадать — проверю и напишу.
+chain: What I can tell you / is that / the trend is positive. | Что я могу сказать — тенденция позитивная.
+say: Хороший вопрос, дайте подумать секунду. => That's a great question — let me think about that for a second. ; Good question. Let me think for a moment.
+say: Вы имеете в виду этот год или следующий? => Do you mean this year or next year? ; Are you asking about this year or next?
+say: Это не моя область, но… => That's outside my area, but… ; It's not really my field, but…
+say: Ответил ли я на ваш вопрос? => Does that answer your question? ; I hope that answers it.
+reply: [m-uk] What was your exact profit margin in Q3? => I don't have that figure to hand, but I'll get back to you today. ; I'd rather not guess — let me check and email you. ~ Нет цифры
+reply: [f-us] Isn't this just a way to cut jobs? => That's an interesting point. What I can tell you is that no roles are being cut this year. ; I understand the concern. The way I'd look at it is… ~ Острый вопрос
+reply: [m-za] What about the, you know, the other thing? => Just to make sure I understand, do you mean the delay in Spain? ; Could you say a bit more about what you mean? ~ Уточните
+up(professional): I don't know. => I'd rather not guess — let me check and get back to you. ~ Профессионально
+up(professional): That's not my problem. => That's outside my area, but I'll put you in touch with the right person. ~ Вежливо
+tf(clarify): You're asking about prices. => Just to make sure I understand, you're asking about prices?
+pick: Из зала задают агрессивный вопрос, на который вы не знаете ответа => *That's a fair question. I don't have the figure to hand, but I'll get back to you by Friday. | That's a stupid question. (агрессия) | (придумать цифру) (подорвёт доверие)
+blitz: [f-uk] Why should we believe your forecast? => That's a great question… ; What I can tell you is… ; The way I'd look at it…
+role: Q&A after a presentation | Вопросы после выступления
+A [m-us]: Thanks for the talk. How much will the new system cost in total?
+B: That's a great question. What I can tell you is that the first phase is around two hundred thousand. ; Good question. The first phase is about two hundred thousand. ~ Ответьте
+A: And the second phase?
+B: I don't have that figure to hand, but I'll get back to you this week. ; I'd rather not guess — let me check and email you. ~ Нет цифры
+A: Isn't this all a bit risky?
+B: That's an interesting point. The way I'd look at it is that not upgrading is riskier. Does that answer your question? ; I understand. What I can tell you is we're testing it first. ~ Перенаправьте
+end
+talk: 90 | Ответьте на 3 трудных вопроса учителя о вашей работе/учёбе => that's a great question ; just to make sure I understand ; I don't have that to hand ; what I can tell you ; does that answer
+
+=== u66
+level: C1
+title: We'd be willing to…, provided that…
+ru: Уступки в переговорах (условия)
+intro: Уступка — только в обмен на что-то. Формулируем условно: «если вы…, мы могли бы…».
+
+bank: Условная уступка = We'd be willing to…, provided that… ; We could…, as long as… ; If you could…, we might be able to…
+bank: Обмен = In return, we'd need… ; What we'd want in exchange is… ; That would depend on…
+bank: Отказ = I'm afraid that's not something we can do. ; That's beyond what we can offer. ; That would be difficult for us.
+bank: Проверить = Where would that leave us on…? ; How flexible are you on…? ; Is that your final offer?
+bank: Закрыть = I think we have a deal. ; Let's put that in writing. ; Shall we shake on that?
+--
+echo: We'd be willing to lower the price, provided that you sign for two years. | Мы готовы снизить цену при условии, что вы подпишете на два года.
+echo: How flexible are you on delivery dates? | Насколько вы гибки по срокам поставки?
+chain: In return, / we'd need / payment within thirty days. | Взамен нам нужна оплата в течение тридцати дней.
+chain: That's beyond / what we can offer / at this stage. | Это больше, чем мы можем предложить на данном этапе.
+say: Мы могли бы доставить бесплатно, если вы закажете больше. => We could deliver for free, as long as you order more. ; If you could order more, we might be able to deliver for free.
+say: Боюсь, это мы сделать не можем. => I'm afraid that's not something we can do. ; I'm afraid we can't do that.
+say: Это зависело бы от объёма. => That would depend on the volume. ; It would depend on volume.
+say: Давайте зафиксируем это письменно. => Let's put that in writing. ; Let's get that in writing.
+reply: [m-uk] We need a fifteen percent discount. => That's beyond what we can offer. We'd be willing to go to eight, provided that you commit for two years. ; That would be difficult. If you could sign for longer, we might manage ten. ~ Условная уступка
+reply: [f-ca] Can you deliver next week? => We could, as long as the order is confirmed by tomorrow. ; That would depend on confirming today. ~ Условие
+reply: [m-in] OK, ten percent and two years. Deal? => I think we have a deal. Let's put that in writing. ; Shall we shake on that? I'll send the contract today. ~ Закройте
+up(conditional): We'll give a discount. => We'd be willing to offer a discount, provided that you increase the order. ~ Не даром
+up(conditional): No, we can't. => I'm afraid that's not something we can do, but we could look at the payment terms. ~ Отказ + альтернатива
+tf(conditional): Pay earlier and get a discount. => If you could pay earlier, we might be able to offer a discount.
+pick: Клиент требует скидку 20%, ваш максимум 10% => *Twenty is beyond what we can offer, but we could go to ten if you sign for two years. | OK, twenty. (без обмена) | No. Goodbye. (срыв переговоров)
+blitz: [f-us] Can you include free training? => We'd be willing to…, provided that… ; In return, we'd need… ; That would depend on…
+role: Negotiating a contract | Переговоры по контракту
+A [m-au]: We like your software, but the price is too high. We'd need twenty percent off.
+B: That's beyond what we can offer. We'd be willing to go to ten, provided that you sign for two years. ; I'm afraid twenty is difficult. We could offer ten as long as it's a two-year contract. ~ Встречное условие
+A: Two years is a long commitment. What about free training?
+B: We could include training, as long as payment is within thirty days. ; In return, we'd need payment within thirty days. ~ Обмен
+A: Thirty days is fine.
+B: Great, I think we have a deal. Let's put that in writing. ; Shall we shake on that? I'll send the revised terms today. ~ Закройте
+end
+talk: 90 | Проведите переговоры с учителем о цене услуги (вы продавец) => we'd be willing to ; provided that ; in return ; beyond what we can offer ; let's put that in writing
+
+=== u67
+level: C1
+title: You'll never guess what happened
+ru: Увлекательно рассказываем историю
+intro: История с крючком, напряжением и развязкой: заинтриговать, держать паузу, подвести итог.
+
+bank: Крючок = You'll never guess what happened. ; I've got to tell you about… ; The funniest thing happened…
+bank: Фон = So there I was… ; It was one of those days when… ; To set the scene…
+bank: Напряжение = All of a sudden… ; Out of nowhere… ; Just as I was about to…
+bank: Развязка = It turned out that… ; In the end… ; As it happens…
+bank: Итог = Looking back, … ; I'll never forget… ; Lesson learned: …
+--
+echo: You'll never guess what happened on Friday. | Ты не поверишь, что случилось в пятницу.
+echo: Just as I was about to leave, the phone rang. | Как раз когда я собирался уходить, зазвонил телефон.
+chain: So there I was, / standing in front of / two hundred people. | И вот я стою перед двумястами людьми.
+chain: It turned out / that he was / the new CEO. | Оказалось, что он новый директор.
+say: Это был один из тех дней, когда всё идёт не так. => It was one of those days when everything goes wrong. ; It was one of those days.
+say: Вдруг погас свет. => All of a sudden, the lights went out. ; Out of nowhere, the lights went out.
+say: В итоге всё закончилось хорошо. => In the end, it all worked out. ; In the end, everything turned out fine.
+say: Оглядываясь назад, это было смешно. => Looking back, it was hilarious. ; Looking back, it was really funny.
+reply: [f-uk] How was the conference? => You'll never guess what happened. Just as I was about to speak, my laptop died. ; The funniest thing happened — I got on stage and… ~ Крючок
+reply: [m-us] What happened next? => It turned out that the guy next to me was an engineer, and he fixed it in two minutes. ; In the end, I did it without slides. ~ Развязка
+reply: [f-sg] Would you do it again? => Looking back, it was the best talk I've given. Lesson learned: always bring a backup. ; I'll never forget it. ~ Итог
+up(vivid): I lost my passport, then found it. => You'll never guess what happened — I lost my passport, and just as I was about to call the embassy, it turned up in my sock. ~ Живо
+up(vivid): The meeting was bad. => It was one of those meetings when everything goes wrong. All of a sudden… ~ С напряжением
+tf(story): He was the director. => It turned out that he was the director.
+pick: Вы рассказываете забавную историю на неформальной встрече коллег => *You'll never guess what happened on my first day here… | On 3 March at 9:14 I entered building B. (протокол, не история) | Nothing interesting ever happens to me. (обрывает разговор)
+blitz: [m-uk] Tell me about a travel disaster. => So there I was… ; All of a sudden… ; In the end…
+role: Sharing a story | Делимся историей
+A [f-au]: You look like you've had quite a week!
+B: You'll never guess what happened. I flew to Madrid for a meeting, and my suitcase went to Rome. ; I've got to tell you about my trip to Madrid. ~ Крючок
+A: Oh no! What did you do?
+B: So there I was, in jeans, an hour before meeting the client. Just as I was about to cancel, I saw a shop. ; To set the scene: no suit, one hour left… ~ Напряжение
+A: And?
+B: It turned out the client was in jeans too! Looking back, it was hilarious. ; In the end, nobody cared. Lesson learned: pack a shirt in your hand luggage. ~ Развязка и итог
+end
+talk: 120 | Расскажите историю, которая с вами случилась (2 минуты, с напряжением и развязкой) => you'll never guess ; so there I was ; all of a sudden ; it turned out ; looking back
+
+=== u68
+level: C1
+title: They must have…
+ru: Предположения о прошлом и настоящем
+intro: Строим догадки: модальные must/might/can't + have done, и рассуждаем «что было бы, если…».
+
+bank: Почти уверен = They must have forgotten. ; He must be stuck in traffic. ; That must have been difficult.
+bank: Возможно = She might have missed the email. ; It could have been a mistake. ; They may well have changed their minds.
+bank: Не может быть = He can't have known. ; That can't be right. ; She couldn't have done it alone.
+bank: Гипотетическое прошлое = If we'd known, we would have… ; Had we acted sooner, … ; We'd be in a better position if…
+bank: Сожаление = We should have… ; In hindsight, … ; It would have been better to…
+--
+echo: They must have forgotten about the meeting. | Они, должно быть, забыли о встрече.
+echo: In hindsight, we should have tested it first. | Задним числом — надо было сначала протестировать.
+chain: If we'd known / about the delay, / we would have told the client. | Если бы мы знали о задержке, мы бы сказали клиенту.
+chain: She might have / missed / the email. | Возможно, она пропустила письмо.
+say: Он не мог этого знать. => He can't have known. ; He couldn't have known.
+say: Должно быть, это было непросто. => That must have been difficult. ; It must have been tough.
+say: Надо было заказать раньше. => We should have ordered earlier. ; It would have been better to order earlier.
+say: Будь мы быстрее, мы бы выиграли контракт. => Had we been quicker, we would have won the contract. ; If we'd been faster, we'd have won the contract.
+reply: [m-uk] Tom hasn't replied all week. => He must be on holiday. Or he might have missed the email. ; He may well have changed jobs! ~ Догадка
+reply: [f-us] The client says they never got the invoice. => That can't be right — I sent it on Monday. It might have gone to spam. ; It could have gone to the wrong address. ~ Не может быть + версия
+reply: [m-ca] We lost the contract. Why? => In hindsight, we should have lowered the price. If we'd known about the competitor, we would have. ; Had we followed up sooner, things might be different. ~ Ретроспектива
+up(speculative): Maybe the train was late. => The train must have been delayed. ~ Уверенная догадка
+up(speculative): I think she didn't see it. => She can't have seen it, otherwise she'd have replied. ~ С логикой
+tf(third conditional): We didn't know, so we didn't call. => If we'd known, we would have called.
+pick: Проект провалился, на разборе ищете причины без обвинений => *In hindsight, we should have tested earlier. Had we known about the bug, we would have delayed the launch. | It's Tom's fault. (обвинение) | Nothing could have been done. (без выводов)
+blitz: [f-uk] Why is the office empty today? => Everyone must… ; There might have been… ; It can't be…
+role: What went wrong? | Что пошло не так?
+A [m-in]: The order arrived three weeks late and the client is furious.
+B: That must have been a nightmare. It might have been stuck at customs. ; They must have had a problem at the warehouse. ~ Догадка
+A: The supplier says they shipped it on time.
+B: Then it can't have been their fault. The courier must have lost it somewhere. ; That can't be the whole story. It could have been the courier. ~ Логика
+A: What should we learn from this?
+B: In hindsight, we should have used tracking. If we'd had it, we would have known sooner. ; It would have been better to tell the client early. ~ Выводы
+end
+talk: 90 | Порассуждайте: «Как бы сложилась ваша жизнь, если бы вы выбрали другую профессию?» => if I'd ; I would have ; I might have ; in hindsight ; I'd probably be
+
+=== u69
+level: C1
+title: What brings you here?
+ru: Нетворкинг: от small talk к делу
+intro: Знакомимся на конференции: начать разговор, найти общее, перейти к делу и красиво закончить.
+
+bank: Начать = What brings you here? ; Mind if I join you? ; Have you been to one of these before?
+bank: Интерес = What does that involve? ; How did you get into that? ; That sounds fascinating — tell me more.
+bank: Общее = Funnily enough, we're working on something similar. ; That rings a bell. ; We've got that in common.
+bank: К делу = It'd be great to stay in touch. ; Could we grab a coffee sometime? ; I might be able to help with that.
+bank: Закончить = I won't keep you any longer. ; I'd better let you go and mingle. ; It's been a real pleasure.
+--
+echo: What brings you here? | Что привело вас сюда?
+echo: I won't keep you any longer. | Не буду вас больше задерживать.
+chain: Funnily enough, / we're working on / something similar. | Забавно, мы работаем над чем-то похожим.
+chain: It'd be great / to stay in touch / after the conference. | Было бы здорово оставаться на связи после конференции.
+say: Не возражаете, если я присоединюсь? => Mind if I join you? ; Do you mind if I join you?
+say: Как вы к этому пришли? => How did you get into that? ; How did you end up doing that?
+say: Может, выпьем кофе как-нибудь? => Could we grab a coffee sometime? ; Shall we grab a coffee sometime?
+say: Пойду, дам вам пообщаться с другими. => I'd better let you go and mingle. ; I'll let you mingle.
+reply: [f-uk] Hi, I'm Clara, I work in logistics. => Nice to meet you, Clara. What does that involve exactly? ; Logistics — how did you get into that? ~ Интерес
+reply: [m-us] We're trying to automate our warehouse. => Funnily enough, we're working on something similar. I might be able to help with that. ; That rings a bell — we did it last year. ~ Общее
+reply: [f-sg] Well, it's been great chatting. => It's been a real pleasure. It'd be great to stay in touch — here's my card. ; Likewise. Could we grab a coffee next month? ~ Закончите
+up(natural): Hello. What is your job? => Hi, mind if I join you? What brings you here? ~ Естественно
+up(natural): Goodbye, I go now. => I won't keep you any longer — it's been a real pleasure. ~ Изящно
+tf(question): Tell me about your job. => What does your job involve?
+pick: Вы долго говорите с человеком, пора переходить к другим => *I'd better let you go and mingle — it's been a real pleasure. Let's stay in touch. | OK bye. (резко) | (молча уйти) (невежливо)
+blitz: [m-au] So, what do you do? => I work in… ; How about you? ; What brings you here?
+role: At a conference | На конференции
+A [m-za]: Great talk this morning, wasn't it?
+B: Really interesting. Mind if I join you? What brings you here? ; Absolutely. Have you been to one of these before? ~ Начните
+A: I run a small software company — we're trying to break into the healthcare market.
+B: Funnily enough, we work with several hospitals. How did you get into healthcare? ; That sounds fascinating. I might be able to help with that. ~ Общее
+A: Really? That would be useful.
+B: It'd be great to stay in touch. Could we grab a coffee next week? Here's my card. ; Let's swap details. I won't keep you any longer — enjoy the conference. ~ К делу и прощание
+end
+talk: 60 | Представьтесь «на конференции» и заведите разговор с учителем => what brings you here ; how did you get into ; funnily enough ; stay in touch ; it's been a real pleasure
+
+=== u70
+level: C1
+title: I'm afraid I've got some bad news
+ru: Сообщаем плохие новости
+intro: Плохие новости — ясно, честно и с сочувствием: подготовить, сказать прямо, объяснить, предложить шаги.
+
+bank: Подготовить = I'm afraid I've got some bad news. ; There's something I need to tell you. ; I wish I had better news.
+bank: Прямо = Unfortunately, … ; I'm sorry to say that… ; The decision has been made to…
+bank: Объяснить = The reason is… ; This is due to… ; It's not a reflection on your work.
+bank: Сочувствие = I know this is hard to hear. ; I completely understand if you're disappointed. ; Take your time.
+bank: Дальше = What we can do is… ; Here's what happens next. ; I'll support you in any way I can.
+--
+echo: I'm afraid I've got some bad news. | Боюсь, у меня плохие новости.
+echo: It's not a reflection on your work. | Это никак не связано с качеством вашей работы.
+chain: Unfortunately, / the project / has been cancelled. | К сожалению, проект отменён.
+chain: What we can do / is move you / to the new team. | Что мы можем сделать — перевести вас в новую команду.
+say: Мне жаль, но ваша заявка не одобрена. => I'm sorry to say that your application hasn't been approved. ; Unfortunately, your application wasn't approved.
+say: Это связано с сокращением бюджета. => This is due to budget cuts. ; The reason is the budget cuts.
+say: Понимаю, что это тяжело слышать. => I know this is hard to hear. ; I realise this isn't easy to hear.
+say: Вот что будет дальше. => Here's what happens next. ; Let me explain what happens next.
+reply: [m-uk] You wanted to see me? => Yes, thanks for coming. I'm afraid I've got some bad news about the promotion. ; There's something I need to tell you. ~ Подготовьте
+reply: [f-us] But why? Did I do something wrong? => Not at all. It's not a reflection on your work — this is due to the restructuring. ; No. The reason is the budget, not you. ~ Объясните
+reply: [m-ca] So what happens to me now? => What we can do is move you to the new digital team, with the same salary. I'll support you in any way I can. ; Here's what happens next… ~ Шаги
+up(empathetic): Your project is cancelled. => I'm afraid I've got some bad news — unfortunately, the board has decided to cancel your project. ~ С подготовкой
+up(empathetic): Stop being upset. => I completely understand if you're disappointed. Take your time. ~ С сочувствием
+tf(softened): The client rejected the offer. => Unfortunately, the client has decided not to accept our offer.
+pick: Нужно сообщить клиенту о задержке поставки на месяц => *I'm afraid I've got some bad news: the delivery will be a month late due to a component shortage. What we can do is send half now. | Sorry, it's late. (без объяснений и шагов) | (не говорить, пока не спросят) (подрывает доверие)
+blitz: [f-uk] Tell a colleague the trip is cancelled. => I'm afraid… ; The reason is… ; What we can do is…
+role: Delivering bad news | Сообщаем плохую новость
+A [f-in]: Hi! Any news about the conference in Singapore?
+B: I'm afraid I've got some bad news. Unfortunately, the trip has been cancelled. ; I wish I had better news — the trip's been cancelled. ~ Прямо
+A: Oh no. I've been preparing for months!
+B: I know this is hard to hear. It's not a reflection on your work — it's due to travel budget cuts. ; I completely understand if you're disappointed. The reason is the budget. ~ Сочувствие и причина
+A: Is there anything I can do?
+B: What we can do is ask them to let you present online. I'll support you in any way I can. ; Here's what happens next: I'll talk to the organisers today. ~ Следующие шаги
+end
+talk: 90 | Сообщите плохую новость (на выбор: отказ клиенту, отмена проекта, задержка) => I'm afraid ; unfortunately ; the reason is ; I know this is hard ; what we can do

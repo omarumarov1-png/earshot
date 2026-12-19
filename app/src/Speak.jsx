@@ -311,11 +311,11 @@ export function SpeakHub({ sp, go }) {
   const st = useStore();
   const prog = st.sp || {}; const hard = Object.keys(st.spHard || {}).length;
   const nextU = sp.units.find((u) => !prog[u.id]);
-  const groups = ["A2", "B1", "B2"].map((l) => ({ l, us: sp.units.filter((u) => u.level === l) }));
-  const STAGE = { A2: ["Первые фразы", "короткие ответы, просьбы, small talk"], B1: ["Живой разговор", "мнения, истории, совещания, реакции"], B2: ["Деловая речь", "переговоры, дипломатия, презентации"] };
+  const groups = ["A2", "B1", "B2", "C1", "C2"].map((l) => ({ l, us: sp.units.filter((u) => u.level === l) })).filter((g) => g.us.length);
+  const STAGE = { A2: ["Первые фразы", "короткие ответы, просьбы, small talk"], B1: ["Живой разговор", "мнения, истории, совещания, реакции"], B2: ["Деловая речь", "переговоры, дипломатия, презентации"], C1: ["Убедительная речь", "аргументы, тактичное несогласие, трудные вопросы"], C2: ["Мастерство", "нюансы, ирония, медиация, речь без подготовки"] };
   return <div className="screen speak">
     <Banner img={IMG.speak} tall kicker="С учителем" title="Говорим" />
-    <p className="lead">{sp.units.length} уроков говорения для занятия с учителем: от первых фраз до переговоров. 10 видов упражнений — повторение, наращивание, перевод, быстрые ответы, «скажи лучше», выбор тона, блиц, монологи на время и ролевые игры.</p>
+    <p className="lead">{sp.units.length} уроков говорения для занятия с учителем: от первых фраз до дебатов и медиации. 10 видов упражнений — повторение, наращивание, перевод, быстрые ответы, «скажи лучше», выбор тона, блиц, монологи на время и ролевые игры.</p>
     {nextU && <button className="cta" onClick={() => go("speak/" + nextU.id)}><span>{Object.keys(prog).length ? "Продолжить" : "Начать"}</span><b>{nextU.title}</b><i>{nextU.ru}</i></button>}
     <div className="sprow">
       <button className="dcard" disabled={!hard} onClick={() => go("speak/hard")}><b>Трудные фразы</b><span>{hard ? `${hard} на повтор` : "пока пусто"}</span></button>

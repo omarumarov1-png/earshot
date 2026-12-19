@@ -1,0 +1,104 @@
+=== u71 | Should the city build a new stadium? | Нужен ли городу новый стадион?
+Councillor: A new stadium will create hundreds of jobs. That's a fact.
+Resident: [[Granted]], it will — during construction. [[But it doesn't follow that]] they'll last.
+Councillor: The stadium will host events all year round.
+Resident: [[That may be true in some cases]], [[but]] most stadiums sit empty three hundred days a year.
+Councillor: Then the city gets publicity. Tourists will come.
+Resident: [[If anything, it's the other way round]] — studies show visitors often avoid cities on match days.
+Councillor: [[Be that as it may]], people want it.
+Resident: [[There's some truth in that]]. [[Which brings us back to]] the real issue: [[the real question, then, is]] who pays — and it shouldn't be taxpayers alone.
+
+=== u72 | After the client visit | После визита клиента
+Emma: How did the visit go?
+Hugh: [[Let's just say]] [[it didn't go entirely to plan]].
+Emma: Oh dear. What happened?
+Hugh: The projector died, the CEO arrived an hour late, and the fire alarm went off during the demo.
+Emma: [[Well, that went well]].
+Hugh: [[It was a bit of a challenge]], [[to put it mildly]].
+Emma: And their reaction?
+Hugh: The CEO said our proposal was "very ambitious".
+Emma: [[Reading between the lines]], [[I take it that]] they're not signing?
+Hugh: [[I'll leave it at that]].
+
+=== u73 | A difficult client project | Трудный проект с клиентом
+Dev: How's the banking app going?
+Lena: [[It's a steep learning curve]], honestly. And [[they keep moving the goalposts]].
+Dev: Again? What now?
+Lena: They want a whole new payment flow. [[We're back to square one]] on half the screens.
+Dev: Can you still make March?
+Lena: [[It's a tall order]] — [[we're stretched thin]]. We may need to [[bite the bullet]] and push the tablet version.
+Dev: What would an extra developer cost?
+Lena: [[Off the top of my head]], [[a ballpark figure]] is twelve thousand. [[Can we take this offline]]? [[I'll keep you in the loop]].
+
+=== u74 | Should we open on Sundays? | Открываться ли по воскресеньям?
+Chair: [[I'm conscious of time]], so [[if I could pull a few threads together]].
+Chair: [[There seem to be two camps]]. Sales say Sundays will bring new customers, whereas staff are worried about weekends.
+Mark: Exactly. Nobody wants to lose their Sundays.
+Chair: [[The tension is between]] revenue [[and]] wellbeing. [[We haven't heard from]] Julia [[yet]].
+Julia: What about volunteers only, with extra pay?
+Chair: [[What seems to be emerging is]] a voluntary model. [[Does anyone see it differently]]?
+Mark: I could live with that.
+Chair: Good. [[Is there anything we can all live with]] for a trial? Three months, volunteers only, time and a half. [[Let's capture that as an action]].
+
+=== u75 | A radio interview after a data leak | Радиоинтервью после утечки
+Host: Your company leaked half a million customers' addresses. Why should anyone trust you?
+Spokesperson: [[That's a legitimate concern]], and [[I won't pretend otherwise]].
+Host: Did you know about the weakness before the attack?
+Spokesperson: [[It would be wrong of me to comment on]] an ongoing investigation. [[What I can confirm is]] that the system was patched within four hours.
+Host: Will customers be compensated?
+Spokesperson: [[What's important to remember here is]] that no passwords or payment data were taken.
+Host: That's not an answer.
+Spokesperson: [[Let me be absolutely clear]]: yes, every affected customer will get a year of free credit monitoring. [[We'll be publishing]] the full findings next month.
+
+=== u76 | Opening the company conference | Открытие корпоративной конференции
+CEO: Good morning, everyone. [[Imagine if]] every customer who left us last year came back.
+CEO: [[Why does this matter]]? Because we didn't lose them on price. We lost them on service.
+CEO: [[It's not about]] selling more; [[it's about]] keeping the customers we already have.
+CEO: So this year, [[we'll listen, we'll learn, and we'll act]].
+CEO: [[Not just]] in customer service, [[but]] in every team — sales, product, finance.
+CEO: [[Every day, every week, every month]], we'll ask one question: did we make life easier for a customer?
+CEO: [[We can do better. We must do better.]]
+CEO: [[Let me leave you with one thought]]: [[the choice is ours]].
+
+=== u77 | Will the merger happen? | Состоится ли слияние?
+Board member: Be honest — will the merger go through?
+Advisor: [[Judging by]] the regulators' first comments, [[I'd put it at about seventy percent]].
+Board member: Not higher?
+Advisor: [[It's more likely than not]], but the competition authority [[could go either way]] on the Spanish business.
+Board member: And if they block Spain?
+Advisor: Then [[in all likelihood]] we'd sell that part. [[I'd be very surprised if]] they blocked the whole deal.
+Board member: Could it close this year?
+Advisor: [[It's highly unlikely]]. [[I wouldn't bet on it]] before March. [[It's too early to say]] exactly.
+
+=== u78 | The empty office | Пустой офис
+Director: Nobody comes into the office anymore. I think we need to make Tuesdays and Thursdays compulsory.
+Kai: [[What if we looked at it differently]]? [[I wonder whether the real problem is]] that there's no reason to come.
+Director: What do you mean?
+Kai: People come in and spend the day on video calls. [[Are we solving the right problem]]?
+Director: So what would you do?
+Kai: [[Suppose we]] made one day a week a team day — no external calls, workshops, lunch together.
+Director: Sounds expensive.
+Kai: [[How could we test it cheaply]]? One team, one month. [[What's the worst that could happen]]?
+Director: Fine. And if it works?
+Kai: [[This could actually work in our favour]] — we might even need less office space.
+
+=== u79 | Mediating between two managers | Медиация между двумя руководителями
+Mediator: Thanks for coming, both of you. [[I'm not here to take sides]]. [[My role is to help you find a way forward]].
+Anna: Fine. The problem is that sales promise clients things we can't deliver.
+Mediator: [[So, for you, the main issue is]] unrealistic promises.
+Tom: And my problem is that production says no to everything.
+Mediator: [[If I've got this right, you feel]] your clients are let down. [[Let me make sure I've understood both sides]]: Anna needs realistic deadlines, and Tom needs flexibility for clients.
+Anna: That's fair.
+Mediator: [[It sounds as though you both want]] happy clients. [[What could each of you do differently]]?
+Tom: I could check with Anna before promising dates.
+Anna: And I could give Tom a weekly capacity update.
+Mediator: Great. [[Could we try that for a month]]? [[Let's agree on a next step]]: a review meeting on the twentieth.
+
+=== u80 | A surprise question at dinner | Неожиданный вопрос за ужином
+Host: You're a teacher — what's the most important thing about education? You've got one minute!
+Guest: [[That's a big question]], [[so let me start with]] what I see every day.
+Guest: [[There are really two sides to this]]: what we teach and how students feel.
+Guest: [[To make it concrete]], [[I'm reminded of]] a boy who hated maths until we started using football statistics.
+Guest: [[Which leads me to]] my point: curiosity matters more than the syllabus.
+Host: Ten seconds!
+Guest: [[So, in a nutshell]]: make them curious, and they'll learn the rest. [[And that's really the heart of it]].

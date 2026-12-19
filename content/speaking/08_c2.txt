@@ -1,0 +1,379 @@
+=== u71
+level: C2
+title: Granted, but that rather misses the point
+ru: Уступка и опровержение в споре
+intro: Признаём сильную сторону оппонента — и тут же показываем, почему главный вывод всё равно неверен.
+
+bank: Уступить = Granted, … ; I'll concede that… ; There's some truth in that.
+bank: Опровергнуть = …but that rather misses the point. ; …but it doesn't follow that… ; Be that as it may, …
+bank: Сузить = That may be true in some cases, but… ; As a general rule, perhaps, but… ; Only up to a point.
+bank: Перевернуть = If anything, it's the other way round. ; That actually strengthens my case. ; Quite the opposite.
+bank: Подытожить = So we're left with… ; Which brings us back to… ; The real question, then, is…
+--
+echo: Granted, it's expensive, but that rather misses the point. | Допустим, это дорого, но суть не в этом.
+echo: If anything, it's the other way round. | Скорее, наоборот.
+chain: I'll concede / that the data is limited, / but it doesn't follow that we should wait. | Признаю, данных мало, но из этого не следует, что нужно ждать.
+chain: Be that as it may, / the real question / is who pays. | Как бы то ни было, настоящий вопрос — кто платит.
+say: В этом есть доля правды. => There's some truth in that. ; There's an element of truth in that.
+say: Из этого не следует, что мы должны отказаться. => It doesn't follow that we should give up. ; That doesn't mean we should abandon it.
+say: Это на самом деле подкрепляет мою позицию. => That actually strengthens my case. ; If anything, that supports my argument.
+say: Что возвращает нас к вопросу о стоимости. => Which brings us back to the question of cost. ; And that brings us back to cost.
+reply: [m-uk] Electric cars still produce emissions when they're built. => Granted, but that rather misses the point — over their lifetime they produce far less. ; There's some truth in that, but it doesn't follow that they're no better. ~ Уступка + опровержение
+reply: [f-us] Most startups fail, so why bother? => That may be true as a general rule, but it doesn't follow that nobody should try. ; If anything, that's an argument for doing it carefully, not for not doing it. ~ Сузьте
+reply: [m-au] People don't read long reports anyway. => Quite the opposite — that actually strengthens my case for a one-page summary. ; Be that as it may, the board still needs the detail. ~ Переверните
+up(rebuttal): Yes, but no. => I'll concede the point about cost, but it doesn't follow that the plan is wrong. ~ Точнее
+up(rebuttal): You're wrong because of the data. => There's some truth in what you say, but if anything, the data points the other way. ~ Изящнее
+tf(concede-rebut): It's risky. We should still do it. => Granted, it's risky, but it doesn't follow that we shouldn't do it.
+pick: Оппонент в дебатах приводит верный, но второстепенный факт => *Granted, that's true — but it rather misses the point, which is long-term cost. | That's irrelevant. (пренебрежительно) | Hmm, good point, I give up. (сдаёте позицию зря)
+blitz: [f-uk] Social media has connected people. Agree? => Granted… ; but it doesn't follow that… ; The real question is…
+role: A debate rebuttal | Опровержение в дебатах
+A [m-us]: Tourism brings money to small towns. You can't argue with that.
+B: Granted, it brings money. But it doesn't follow that local people benefit — rents often rise. ; There's some truth in that, but that rather misses the point. ~ Уступка и опровержение
+A: Rents rise because the town becomes more attractive. That's progress.
+B: If anything, it's the other way round — when locals leave, the town loses what made it attractive. ; Quite the opposite. Be that as it may, residents are priced out. ~ Переверните
+A: So what's your solution?
+B: The real question, then, is how to share the benefits — perhaps a tourist tax that funds housing. ; Which brings us back to who pays: a tourist tax seems fair. ~ Подытожьте
+end
+talk: 120 | Дебаты: «Туризм приносит больше вреда, чем пользы» — уступите и опровергните 2 аргумента => granted ; it doesn't follow ; be that as it may ; if anything ; the real question
+
+=== u72
+level: C2
+title: It's not ideal, to put it mildly
+ru: Преуменьшение и ирония
+intro: Британская сдержанность: «не идеально» значит «катастрофа». Понимаем и используем преуменьшение, иронию и намёк.
+
+bank: Преуменьшение = It's not ideal. ; That didn't go entirely to plan. ; It was a bit of a challenge.
+bank: Смягчённая оценка = to put it mildly ; to say the least ; that's one way of putting it
+bank: Ирония = Well, that went well. ; Brilliant, just what we needed. ; Oh, great timing.
+bank: Намёк = I'm not saying…, but… ; Let's just say… ; I'll leave it at that.
+bank: Понимание = Reading between the lines… ; I take it that… ; So what you're really saying is…
+--
+echo: The launch didn't go entirely to plan, to put it mildly. | Запуск прошёл не совсем по плану, мягко говоря.
+echo: Let's just say he wasn't thrilled. | Скажем так, он был не в восторге.
+chain: Reading between the lines, / they're not going to / renew the contract. | Если читать между строк, контракт они не продлят.
+chain: I'm not saying / it's a bad idea, / but the timing is interesting. | Я не говорю, что идея плохая, но время выбрано любопытное.
+say: Это было, мягко говоря, непросто. => It was a bit of a challenge, to say the least. ; It was difficult, to put it mildly.
+say: Так понимаю, вы не довольны. => I take it that you're not happy. ; I take it you're not entirely pleased.
+say: Остановлюсь на этом. => I'll leave it at that. ; Let's leave it there.
+say: То есть на самом деле вы говорите «нет»? => So what you're really saying is no? ; So, in other words, it's a no?
+reply: [m-uk] The client said our proposal was "very brave". => Reading between the lines, they think it's far too risky. ; I take it that's not a compliment. ~ Расшифруйте
+reply: [f-uk] How was the board meeting? => Let's just say it didn't go entirely to plan. ; Not ideal, to put it mildly. ~ Преуменьшите
+reply: [m-us] The server crashed again, ten minutes before the demo. => Brilliant, just what we needed. ; Oh, great timing. Well, it's not ideal. ~ Ирония
+up(understated): It was a total disaster. => It didn't go entirely to plan. ~ По-британски
+up(understated): I hate this plan. => I'm not saying it's a bad plan, but I do have one or two reservations. ~ С намёком
+tf(mildly): The trip was terrible. => The trip was a bit of a challenge, to put it mildly.
+pick: Британский коллега говорит о вашем отчёте: «Interesting… with a few minor issues» => *Reading between the lines, it needs quite a lot of work — I'll ask which issues matter most. | Great, they love it! (не поняли намёк) | Why are you being rude? (неверно поняли тон)
+blitz: [f-uk] How was your holiday — the one where it rained every day? => Let's just say… ; It wasn't ideal… ; to put it mildly
+role: Reading between the lines | Читаем между строк
+A [m-uk]: So, the new manager's first week… it's been interesting.
+B: Interesting? I take it that it hasn't gone entirely to plan. ; Reading between the lines, it's been a bit of a challenge? ~ Расшифруйте
+A: Let's just say she's very keen on meetings. Seven yesterday.
+B: Seven! Well, that's one way of spending a Tuesday. ; Brilliant — just what we needed before the deadline. ~ Ирония
+A: I'm not saying she's wrong, but…
+B: So what you're really saying is it's driving everyone mad? I'll leave it at that. ; I take it you'd like fewer. Let's just say I agree. ~ Поймите намёк
+end
+talk: 90 | Расскажите о неудачном событии в британском стиле — только преуменьшением => not ideal ; to put it mildly ; didn't go entirely to plan ; let's just say ; a bit of a challenge
+
+=== u73
+level: C2
+title: They keep moving the goalposts
+ru: Деловые идиомы точно и к месту
+intro: Идиомы — приправа: в нужном месте они делают речь живой, не к месту — смешной.
+
+bank: Изменения = They keep moving the goalposts. ; We're back to square one. ; It's a whole new ball game.
+bank: Оценка = Can you give me a ballpark figure? ; off the top of my head ; a rough estimate
+bank: Сложность = It's a tall order. ; We're stretched thin. ; It's a steep learning curve.
+bank: Решение = Let's bite the bullet. ; It's a no-brainer. ; We need to get our ducks in a row.
+bank: Обсуждение = Let's touch base next week. ; Can we take this offline? ; I'll keep you in the loop.
+--
+echo: They keep moving the goalposts. | Они постоянно меняют правила игры.
+echo: Can you give me a ballpark figure? | Можете назвать примерную цифру?
+chain: We need / to get our ducks / in a row first. | Сначала нам нужно навести порядок.
+chain: Off the top of my head, / it's around / fifty thousand. | Навскидку, около пятидесяти тысяч.
+say: Мы вернулись к исходной точке. => We're back to square one. ; We're back where we started.
+say: Это очень трудная задача. => It's a tall order. ; That's a big ask.
+say: Давай обсудим это отдельно, не на встрече. => Can we take this offline? ; Let's discuss it separately.
+say: Буду держать тебя в курсе. => I'll keep you in the loop. ; I'll keep you posted.
+reply: [m-us] The client changed the requirements again. => They keep moving the goalposts. We'll need to get it in writing this time. ; So we're back to square one? ~ Идиома
+reply: [f-uk] Can we finish the whole thing by Friday? => That's a tall order — we're stretched thin as it is. ; It's possible, but we'd need to bite the bullet and drop something else. ~ Сложность
+reply: [m-in] How much would it cost, roughly? => Off the top of my head, a ballpark figure would be forty thousand. ; A rough estimate — around forty. I'll confirm. ~ Оценка
+up(idiomatic): We must accept the painful decision. => We need to bite the bullet. ~ Идиома
+up(idiomatic): This is an obvious choice. => Honestly, it's a no-brainer. ~ Короче
+tf(idiom): Let's talk about it later, privately. => Can we take this offline?
+pick: На встрече с новым иностранным партнёром, который плохо знает английский => *Could you give us an approximate figure? | Give us a ballpark, we'll touch base and get our ducks in a row. (непонятно для партнёра) | How much money? (грубовато)
+blitz: [f-us] How's the new project going? => It's a steep learning curve… ; We're stretched thin… ; I'll keep you in the loop.
+role: A project update | Апдейт по проекту
+A [m-uk]: How's the redesign going?
+B: Honestly, it's been a steep learning curve. And the client keeps moving the goalposts. ; We're nearly back to square one — they changed the brief again. ~ Идиомы
+A: Can you still hit the deadline?
+B: It's a tall order. We're stretched thin, so we may need to bite the bullet and drop the mobile version. ; We'd need to get our ducks in a row first. ~ Оцените
+A: OK. What would extra help cost?
+B: Off the top of my head, a ballpark figure is ten thousand. Can we take the details offline? I'll keep you in the loop. ; A rough estimate — ten thousand. Let's touch base tomorrow. ~ Цифра и следующий шаг
+end
+talk: 90 | Расскажите о трудном рабочем/учебном проекте, используя 5 идиом к месту => moving the goalposts ; a tall order ; bite the bullet ; a ballpark figure ; keep you in the loop
+
+=== u74
+level: C2
+title: If I could pull a few threads together…
+ru: Модерируем и синтезируем дискуссию
+intro: Вы ведёте сложную дискуссию: обобщаете разные позиции, выявляете главное и двигаете группу к решению.
+
+bank: Синтез = If I could pull a few threads together… ; What seems to be emerging is… ; There's a common thread here.
+bank: Разные позиции = On the one hand, Anna's point is… whereas Tom… ; There seem to be two camps. ; The tension is between… and…
+bank: Вернуть к теме = I'm conscious of time, so… ; Let's not lose sight of… ; Coming back to the main question…
+bank: Включить = We haven't heard from…yet. ; I'd be curious to know what… thinks. ; Does anyone see it differently?
+bank: К решению = Can we agree on…? ; Is there anything we can all live with? ; Let's capture that as an action.
+--
+echo: If I could pull a few threads together… | Если позволите, сведу воедино несколько мыслей…
+echo: Is there anything we can all live with? | Есть ли вариант, который устроит всех?
+chain: What seems to be emerging / is a preference / for a slower rollout. | Похоже, вырисовывается предпочтение более постепенного внедрения.
+chain: The tension / is between speed / and quality. | Противоречие — между скоростью и качеством.
+say: Похоже, есть два лагеря. => There seem to be two camps. ; It looks like there are two camps.
+say: Давайте не упускать из виду клиента. => Let's not lose sight of the client. ; Let's keep the client in mind.
+say: Мы ещё не слышали мнение Марии. => We haven't heard from Maria yet. ; I'd be curious to know what Maria thinks.
+say: Давайте запишем это как задачу. => Let's capture that as an action. ; Let's note that as an action point.
+reply: [m-uk] We've been going round in circles for twenty minutes. => I'm conscious of time, so if I could pull a few threads together: we all want lower costs; the question is how. ; Coming back to the main question… ~ Синтезируйте
+reply: [f-us] I just think marketing is wrong about this. => Let's not lose sight of the shared goal. On the one hand, marketing wants speed, whereas you want quality — can we find something we can all live with? ; There seem to be two camps. Does anyone see a middle way? ~ Разведите позиции
+reply: [m-sg] (silence) => We haven't heard from you yet, Wei — I'd be curious to know what you think. ; Does anyone see it differently? Wei? ~ Включите молчащего
+up(facilitating): Stop arguing. => I think there's a common thread here — can we focus on what we agree on? ~ Модерируйте
+up(facilitating): So, decide. => Is there anything we can all live with? Let's capture it as an action. ~ К решению
+tf(synthesis): Some want A, some want B. => There seem to be two camps: one favours A, the other B.
+pick: Два отдела спорят, время встречи заканчивается => *I'm conscious of time. What seems to be emerging is agreement on the goal; can we agree on a two-week trial and capture that as an action? | You're both wrong. (конфликт) | Let's meet again. (без результата)
+blitz: [f-uk] Summarise a discussion about moving offices. => If I could pull a few threads together… ; There seem to be two camps… ; Can we agree on…?
+role: Facilitating a discussion | Ведём дискуссию
+A [m-us]: Sales want to launch now, IT says it's not ready, and we've spent half an hour on it.
+B: If I could pull a few threads together: we all want a successful launch — the tension is between speed and stability. ; What seems to be emerging is a disagreement on timing, not on the goal. ~ Синтез
+A: And Priya hasn't said anything.
+B: Good point. Priya, I'd be curious to know what you think. ; We haven't heard from Priya yet — Priya? ~ Включите
+A: She suggests launching to ten percent of users first.
+B: Is that something we can all live with? Let's capture it as an action: a limited launch on Monday. ; Can we agree on that? Let's capture it. ~ К решению
+end
+talk: 120 | Подведите итог дискуссии в классе (или любой известной вам), выделив позиции и решение => if I could pull a few threads together ; there seem to be two camps ; the tension is between ; let's not lose sight of ; can we agree on
+
+=== u75
+level: C2
+title: What's important to remember here is…
+ru: Трудное интервью: техника «мостика»
+intro: Как отвечать журналисту или комиссии: признать вопрос, перекинуть «мостик» к главному сообщению, не уклоняясь грубо.
+
+bank: Признать = I understand why people are asking that. ; That's a legitimate concern. ; I won't pretend otherwise.
+bank: Мостик = What's important to remember here is… ; The bigger picture is… ; What I'd really like to focus on is…
+bank: Отказ от спекуляций = I'm not going to speculate on… ; It would be wrong of me to comment on… ; That's a matter for…
+bank: Факты = The facts are these: … ; Let me be absolutely clear: … ; What I can confirm is…
+bank: Обязательство = We'll be publishing… ; I'm committed to… ; We'll update you as soon as…
+--
+echo: That's a legitimate concern. | Это обоснованное беспокойство.
+echo: Let me be absolutely clear: no data was sold. | Скажу совершенно ясно: никакие данные не продавались.
+chain: I'm not going to speculate / on that, / but what I can confirm is this. | Не буду строить догадки, но вот что я могу подтвердить.
+chain: What's important to remember here / is that / nobody was hurt. | Важно помнить, что никто не пострадал.
+say: Не буду делать вид, что это не так. => I won't pretend otherwise. ; I'm not going to pretend otherwise.
+say: Это вопрос для суда. => That's a matter for the courts. ; That's for the courts to decide.
+say: Мы опубликуем результаты проверки. => We'll be publishing the results of the review. ; We'll publish the findings of the review.
+say: Мы сообщим, как только узнаем больше. => We'll update you as soon as we know more. ; We'll keep you updated as soon as we know more.
+reply: [m-uk] Is it true you knew about the problem for months? => I understand why people are asking that. What I can confirm is that we acted within a day of the report reaching us. ; The facts are these: … ~ Признать + факты
+reply: [f-us] Will the CEO resign? => I'm not going to speculate on that. What I'd really like to focus on is fixing the problem for customers. ; That's a matter for the board. The bigger picture is… ~ Не спекулировать + мостик
+reply: [m-ca] So the company failed its customers? => In this case, yes, and I won't pretend otherwise. I'm committed to making sure it doesn't happen again. ; That's a legitimate concern, and we take full responsibility. ~ Честно признать
+up(media-trained): No comment. => It would be wrong of me to comment on an ongoing investigation, but what I can confirm is… ~ Без «no comment»
+up(media-trained): It's not our fault. => What's important to remember here is that the fault was in a supplier's part — but we take responsibility for fixing it. ~ Без перекладывания
+tf(bridge): Don't ask about salaries; let's talk about jobs. => I understand the question, but the bigger picture is the number of jobs we've created.
+pick: Журналист спрашивает о слухах о закрытии завода, решения ещё нет => *I'm not going to speculate on rumours. What I can confirm is that no decision has been made, and we'll update staff first. | No comment. (звучит как подтверждение) | Yes, probably. (недопустимая утечка)
+blitz: [f-uk] Why did prices go up by twenty percent? => I understand why people are asking… ; What's important to remember… ; Let me be absolutely clear…
+role: A tough press interview | Трудное интервью
+A [m-us]: Your factory leaked chemicals into the river. Why should anyone trust you?
+B: That's a legitimate concern, and I won't pretend otherwise. What I can confirm is that the leak was stopped within two hours. ; I understand why people are asking that. The facts are these… ~ Признать и факты
+A: Will you be fined?
+B: That's a matter for the regulator. What I'd really like to focus on is the clean-up, which starts today. ; I'm not going to speculate on that. The bigger picture is… ~ Мостик
+A: And what about the people living nearby?
+B: Let me be absolutely clear: we'll pay for independent water testing, and we'll be publishing every result. ; I'm committed to full transparency — we'll update residents as soon as we know more. ~ Обязательство
+end
+talk: 120 | Вы — пресс-секретарь компании после сбоя сервиса. Ответьте на 3 жёстких вопроса учителя => that's a legitimate concern ; what I can confirm ; I'm not going to speculate ; what's important to remember ; let me be absolutely clear
+
+=== u76
+level: C2
+title: Not just cheaper — fairer, faster, simpler
+ru: Риторика: тройки, контраст, вопрос
+intro: Приёмы ораторов: правило трёх, контраст, риторический вопрос, повтор — чтобы речь запомнилась.
+
+bank: Тройка = It's faster, fairer and simpler. ; We'll listen, we'll learn and we'll act. ; for our customers, our staff and our community
+bank: Контраст = It's not about…, it's about… ; Not just…, but… ; Less…, more…
+bank: Вопрос = So what does this mean for us? ; Why does this matter? ; Imagine if…
+bank: Повтор = We can do better. We must do better. ; Every day, every week, every month…
+bank: Финал = Let me leave you with one thought. ; If you remember one thing today, … ; The choice is ours.
+--
+echo: It's not about cutting costs; it's about cutting waste. | Дело не в сокращении затрат, а в сокращении потерь.
+echo: Let me leave you with one thought. | Оставлю вам одну мысль.
+chain: We'll listen, / we'll learn, / and we'll act. | Мы выслушаем, сделаем выводы и будем действовать.
+chain: If you remember / one thing today, / remember this. | Если запомните сегодня одно — запомните это.
+say: Не просто дешевле, а лучше. => Not just cheaper, but better. ; It's not just cheaper — it's better.
+say: Почему это важно? => Why does this matter? ; So why does this matter?
+say: Представьте, если бы каждый сотрудник… => Imagine if every employee… ; Imagine if every single member of staff…
+say: Выбор за нами. => The choice is ours. ; The choice is in our hands.
+reply: [f-uk] Why should we change our process? => Because it's not about working harder; it's about working smarter. It's faster, fairer and simpler. ; Imagine if every report took half the time… ~ Контраст + тройка
+reply: [m-us] Give me one sentence for the end of your talk. => If you remember one thing today, remember this: we can do better, and we must do better. ; Let me leave you with one thought: the choice is ours. ~ Финал
+reply: [f-au] How will it help? => For our customers, our staff and our community — less waste, more value. ; Not just for us, but for everyone we serve. ~ Тройка
+up(rhetorical): The new plan is good. => The new plan isn't just good — it's faster, fairer and simpler. ~ Ораторски
+up(rhetorical): This is important. => So why does this matter? Because every day, every week, every month, we lose customers. ~ С вопросом и повтором
+tf(contrast): We want quality. We don't want quantity. => It's not about quantity; it's about quality.
+pick: Финал выступления перед всей компанией о новой стратегии => *If you remember one thing today, remember this: it's not about doing more — it's about doing what matters. | That's all, thanks, any questions? (вялый финал) | (зачитать 10 цифр) (не запомнится)
+blitz: [m-uk] Open a speech on climate in one sentence. => Imagine if… ; It's not about…, it's about… ; Why does this matter?
+role: A speech rehearsal | Репетиция речи
+A [f-ca]: Start your talk. You're launching a recycling programme at work.
+B: Imagine if everything we threw away this year came back to us as something useful. Why does this matter? ; Every day, every week, every month, we throw away tonnes. ~ Сильное начало
+A: Good. Now say what the programme is.
+B: It's not about rules; it's about habits. It's simple, it's free, and it starts on Monday. ; Not just recycling, but rethinking what we buy. ~ Контраст и тройка
+A: And the ending?
+B: Let me leave you with one thought: we can do better. We must do better. The choice is ours. ; If you remember one thing today, remember this… ~ Финал
+end
+talk: 120 | Произнесите вдохновляющую двухминутную речь на любую тему, используя 4 приёма => imagine if ; it's not about ; why does this matter ; three-part list ; let me leave you with
+
+=== u77
+level: C2
+title: I'd put it at about seventy percent
+ru: Точная степень уверенности
+intro: На C2 мы точно передаём, насколько уверены: от «почти наверняка» до «маловероятно», с оговорками и цифрами.
+
+bank: Почти наверняка = It's all but certain that… ; In all likelihood… ; I'd be very surprised if… didn't…
+bank: Вероятно = I'd put it at about seventy percent. ; The odds are that… ; It's more likely than not.
+bank: Неясно = It's anyone's guess. ; It could go either way. ; It's too early to say.
+bank: Маловероятно = It's highly unlikely that… ; I wouldn't bet on it. ; There's only a slim chance.
+bank: Источник = From what I've seen… ; Judging by… ; If the trend continues…
+--
+echo: In all likelihood, the deal will go through. | По всей вероятности, сделка состоится.
+echo: It could go either way. | Может обернуться как угодно.
+chain: Judging by / last quarter's figures, / I'd put it at about seventy percent. | Судя по цифрам прошлого квартала, я бы оценил это примерно в семьдесят процентов.
+chain: I'd be very surprised / if they didn't / accept the offer. | Я бы очень удивился, если бы они не приняли предложение.
+say: Это практически решено. => It's all but certain. ; It's practically certain.
+say: Шансы невелики. => There's only a slim chance. ; The chances are slim.
+say: Я бы на это не ставил. => I wouldn't bet on it. ; I wouldn't count on it.
+say: Слишком рано говорить. => It's too early to say. ; It's too soon to tell.
+reply: [m-uk] Will we get the contract? => Judging by their feedback, I'd put it at about seventy percent. ; The odds are that we will, but I wouldn't celebrate yet. ~ Оцените в цифрах
+reply: [f-us] Will the CEO stay? => It's anyone's guess, honestly. It could go either way. ; It's too early to say. ~ Неясно
+reply: [m-za] Will the shares double this year? => It's highly unlikely. I wouldn't bet on it. ; There's only a slim chance — maybe ten percent. ~ Маловероятно
+up(precise): Maybe it will rain. => The forecast says sixty percent, so it's more likely than not. ~ Точнее
+up(precise): They will definitely win. => In all likelihood they'll win, though I'd put it at about eighty percent rather than a hundred. ~ Не абсолютно
+tf(likelihood): I'm sure they'll agree. => I'd be very surprised if they didn't agree.
+pick: Директор спрашивает, успеете ли вы к сроку; риск реальный => *I'd put it at about sixty percent — the main risk is testing. I'll know more by Friday. | Definitely, no problem. (ложная уверенность) | No idea. (бесполезно для решения)
+blitz: [f-uk] Will people live on Mars in your lifetime? => I'd put it at… ; It's highly unlikely… ; It's anyone's guess…
+role: Forecasting | Прогноз
+A [m-in]: The board wants to know: will the new product hit its sales target?
+B: Judging by the first month, I'd put it at about sixty-five percent. It's more likely than not. ; The odds are that we will, if the trend continues. ~ Оцените
+A: What could stop it?
+B: A competitor is launching in May. If they cut prices, it could go either way. ; It's too early to say how customers will react. ~ Неопределённость
+A: Could we exceed the target?
+B: There's only a slim chance — I wouldn't bet on it. I'd be very surprised if we went above ten percent over. ; It's highly unlikely, but not impossible. ~ Маловероятно
+end
+talk: 90 | Сделайте три прогноза о вашей отрасли/городе на 10 лет с точной степенью уверенности => in all likelihood ; I'd put it at ; it could go either way ; highly unlikely ; judging by
+
+=== u78
+level: C2
+title: What if we looked at it differently?
+ru: Переформулировать проблему
+intro: Сильный ход в споре — сменить рамку: увидеть проблему иначе и предложить неожиданное решение.
+
+bank: Сменить рамку = What if we looked at it differently? ; Let's turn this on its head. ; Another way of seeing it is…
+bank: Настоящая проблема = I wonder whether the real problem is… ; Are we solving the right problem? ; Underneath all this is…
+bank: Предложить = What if we tried…? ; Suppose we… ; It might be worth exploring…
+bank: Возможность = This could actually work in our favour. ; Every cloud has a silver lining. ; There's an opportunity here.
+bank: Проверить = What would have to be true for that to work? ; What's the worst that could happen? ; How could we test it cheaply?
+--
+echo: What if we looked at it differently? | А что если взглянуть на это иначе?
+echo: Are we solving the right problem? | А ту ли проблему мы решаем?
+chain: I wonder / whether the real problem / is communication. | Может быть, настоящая проблема — в коммуникации?
+chain: What would have to be true / for that / to work? | Что должно быть верно, чтобы это сработало?
+say: Давайте перевернём ситуацию. => Let's turn this on its head. ; Let's flip it around.
+say: Это может сыграть нам на руку. => This could actually work in our favour. ; This might work to our advantage.
+say: Как это проверить дёшево? => How could we test it cheaply? ; Is there a cheap way to test it?
+say: Предположим, мы бы отменили все совещания. => Suppose we cancelled all meetings. ; What if we cancelled all meetings?
+reply: [m-us] Customers complain that our app is slow. => I wonder whether the real problem is that they wait without knowing why. What if we showed progress? ; Are we solving the right problem? Maybe speed isn't it. ~ Смените рамку
+reply: [f-uk] Our biggest competitor just copied our product. => This could actually work in our favour — it proves there's a market. Let's turn this on its head. ; There's an opportunity here: we can be the original. ~ Возможность
+reply: [m-au] Let's just hire five more people. => Before we do, what would have to be true for that to work? Are we solving the right problem? ; Suppose we removed some work instead? ~ Проверьте
+up(reframing): We have a problem. => There's an opportunity here, if we look at it differently. ~ Позитивно
+up(reframing): This idea is crazy. => It sounds unusual, but how could we test it cheaply? What's the worst that could happen? ~ Проверка вместо отказа
+tf(reframe): The budget is small. => Another way of seeing it is that a small budget forces us to focus.
+pick: Команда месяц спорит, нужен ли новый офис, люди не ходят в старый => *Are we solving the right problem? I wonder whether the real issue is why people don't come in. | Let's vote now. (без понимания проблемы) | Buy the bigger office. (решение не той проблемы)
+blitz: [f-us] Our town is losing young people. Ideas? => What if we looked at it differently… ; The real problem may be… ; What if we tried…
+role: A problem-solving session | Мозговой штурм
+A [m-ca]: Sales of our printed magazine fell by forty percent. I think we should close it.
+B: What if we looked at it differently? I wonder whether the real problem is the format, not the content. ; Are we solving the right problem? People still read our articles online. ~ Смените рамку
+A: Meaning?
+B: Suppose we turned the magazine into a quarterly premium edition. Fewer issues, higher price. ; Let's turn it on its head — fewer, better issues. ~ Предложите
+A: Sounds risky.
+B: How could we test it cheaply? We could do one special edition and see who buys it. What's the worst that could happen? ; It might be worth exploring with one issue first. ~ Проверка
+end
+talk: 120 | Возьмите проблему (своя или из новостей) и предложите 2 нестандартных взгляда на неё => what if we looked at it differently ; the real problem is ; suppose we ; this could work in our favour ; how could we test it
+
+=== u79
+level: C2
+title: Let me make sure I've understood both sides
+ru: Медиация конфликта
+intro: Вы посредник между двумя сторонами: нейтрально пересказать, найти интересы, договориться о следующем шаге.
+
+bank: Нейтральность = I'm not here to take sides. ; My role is to help you find a way forward. ; Let's keep this constructive.
+bank: Пересказ = Let me make sure I've understood both sides. ; So, for you, the main issue is… ; If I've got this right, you feel…
+bank: Интересы = What matters most to you here? ; What would a good outcome look like for you? ; What do you need from…?
+bank: Общее = You both seem to want… ; It sounds as though you agree on… ; Where there's overlap is…
+bank: Договорённость = What could each of you do differently? ; Could we try that for a month? ; Let's agree on a next step.
+--
+echo: I'm not here to take sides. | Я здесь не для того, чтобы встать на чью-то сторону.
+echo: What would a good outcome look like for you? | Как для вас выглядел бы хороший результат?
+chain: Let me make sure / I've understood / both sides. | Давайте я убежусь, что правильно понял обе стороны.
+chain: It sounds as though / you both / want the same thing. | Похоже, вы оба хотите одного и того же.
+say: Моя роль — помочь вам найти выход. => My role is to help you find a way forward. ; I'm here to help you find a way forward.
+say: Если я правильно понял, вы чувствуете, что вас не слушают. => If I've got this right, you feel you're not being listened to. ; So you feel unheard?
+say: Что для вас здесь важнее всего? => What matters most to you here? ; What's most important to you here?
+say: Давайте договоримся о следующем шаге. => Let's agree on a next step. ; Can we agree on the next step?
+reply: [m-uk] She never answers my emails! => So, for you, the main issue is response time. What do you need from her? ; If I've got this right, you feel blocked. What would help? ~ Пересказ + интерес
+reply: [f-us] He sends twenty emails a day, marked urgent! => It sounds as though you're both frustrated by the volume and the timing. Where there's overlap is wanting fewer delays. ; So for you, the issue is too many urgent requests. ~ Общее
+reply: [m-in] Whose fault is it, then? => I'm not here to take sides. Let's focus on what each of you could do differently. ; My role is to help you find a way forward, not to judge. ~ Нейтральность
+up(neutral): You are being unreasonable. => Let's keep this constructive. What would a good outcome look like for you? ~ Нейтрально
+up(neutral): OK, he is right. => I'm not here to take sides — let me make sure I've understood both of you. ~ Не принимая сторону
+tf(paraphrase): You think the deadline is unfair. => If I've got this right, you feel the deadline is unfair.
+pick: Два сотрудника спорят при вас, оба ждут, что вы поддержите их => *I'm not here to take sides. Let me make sure I've understood both of you, and then let's agree on a next step. | Tom is right. (вы потеряли нейтральность) | Sort it out yourselves. (конфликт останется)
+blitz: [f-uk] Two flatmates argue about cleaning. Mediate in 3 sentences. => I'm not here to take sides… ; You both seem to want… ; Could we try…?
+role: Mediating a conflict | Медиация
+A [m-us]: Honestly, the design team always delivers late, and we look bad in front of clients.
+B: Let me make sure I've understood. For you, the main issue is how it looks to clients. What would a good outcome look like? ; So the late deliveries affect your relationship with clients? ~ Пересказ
+A: Just getting files two days before the deadline, not on the day.
+B: That's helpful. And from design's side, if I've got this right, they get the briefs late too. You both seem to want more time. ; It sounds as though you agree on needing buffer time. ~ Общее
+A: I suppose that's true.
+B: Then what could each team do differently? Could we try briefs a week earlier and files two days earlier — for a month? ; Let's agree on a next step and review in a month. ~ Договорённость
+end
+talk: 120 | Проведите медиацию между двумя «сторонами», которых играет учитель => I'm not here to take sides ; let me make sure I've understood ; what matters most ; you both seem to want ; let's agree on a next step
+
+=== u80
+level: C2
+title: Off the cuff
+ru: Речь без подготовки
+intro: Импровизация: получить тему и сразу говорить связно — выиграть секунду, выбрать структуру, закончить чётко.
+
+bank: Выиграть время = That's a big question, so let me start with… ; Interesting — I'd approach it from two angles. ; Where to begin…
+bank: Структура = There are really two sides to this. ; Let me give you three quick reasons. ; Past, present and future: …
+bank: Пример = I'm reminded of… ; A good example from my own experience is… ; To make it concrete…
+bank: Связки = Which leads me to… ; On a related note… ; Building on that…
+bank: Финал = So, in a nutshell… ; If I had to sum it up in a sentence… ; And that's really the heart of it.
+--
+echo: That's a big question, so let me start with the basics. | Вопрос большой, начну с основ.
+echo: If I had to sum it up in a sentence… | Если подытожить одним предложением…
+chain: Interesting — / I'd approach it / from two angles. | Интересно — я бы подошёл к этому с двух сторон.
+chain: Which leads me / to my second point: / cost. | Что подводит меня ко второму пункту — стоимости.
+say: Здесь, по сути, две стороны. => There are really two sides to this. ; There are basically two sides to this.
+say: Мне вспоминается случай из моей практики. => I'm reminded of something from my own experience. ; A good example from my own experience is…
+say: Если коротко… => So, in a nutshell… ; In short…
+say: Развивая эту мысль… => Building on that… ; Taking that a step further…
+reply: [m-uk] Quick — what makes a good leader? => That's a big question, so let me give you three quick reasons… first, they listen. ; I'd approach it from two angles: what they do, and what they don't do. ~ Структура
+reply: [f-us] Can you give an example? => To make it concrete, I'm reminded of my first manager, who… ; A good example from my own experience is… ~ Пример
+reply: [m-au] Time's up — sum it up! => So, in a nutshell: good leaders listen more than they speak. ; If I had to sum it up in a sentence: trust. ~ Финал
+up(structured): Um, I don't know, maybe it's good, maybe bad. => There are really two sides to this. On the one hand… on the other… So, in a nutshell… ~ Со структурой
+up(structured): And also, and also… => Building on that… Which leads me to my final point… ~ Связки
+tf(summary): That's my answer. => And that's really the heart of it.
+pick: Вас неожиданно просят сказать пару слов на собрании команды => *Thank you — I'll keep it short. There are really two things I'd like to say… So, in a nutshell… | Oh no, I'm not prepared. (теряете аудиторию) | (говорить 10 минут без структуры) (утомляет)
+blitz: [f-uk] Talk for 30 seconds: Is money the best motivator? => There are really two sides… ; To make it concrete… ; In a nutshell…
+role: An impromptu talk | Импровизированная речь
+A [m-za]: You've got one minute, no preparation: is working from home good for young employees?
+B: That's a big question, so I'd approach it from two angles: learning and freedom. ; There are really two sides to this. ~ Начните со структуры
+A: Go on — learning first.
+B: To make it concrete, I'm reminded of my first job — I learned most by overhearing colleagues. Which leads me to freedom… ; A good example from my own experience is… ~ Пример и связка
+A: Ten seconds left!
+B: So, in a nutshell: great for freedom, risky for learning — so mix both. And that's really the heart of it. ; If I had to sum it up in a sentence: young people need some office time. ~ Чёткий финал
+end
+talk: 60 | Учитель называет тему, вы говорите минуту без подготовки (3 раунда) => that's a big question ; there are really two sides ; to make it concrete ; which leads me to ; in a nutshell

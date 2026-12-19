@@ -1,0 +1,210 @@
+=== u61
+q: Is social media doing more harm than good?
+q: Will most jobs be done from home in ten years?
+q: Is it better to rent or to buy a home?
+q: Are exams a fair way to measure ability?
+q: Should companies ban emails after 7 p.m.?
+q: Is it worth learning to code if AI can write code?
+q: Do people work harder when they're paid more?
+q: Is online learning as effective as classroom learning?
+q: Are big cities better places to live than small towns?
+q: Should public transport be free?
+q: Is it a good idea to change jobs every two or three years?
+q: Will cash disappear completely?
+sit: Your boss asks if the new software is better. You're mostly positive but not sure.
+sit: A friend says all politicians lie. Respond with a careful generalisation.
+sit: Someone asks if prices will go down next year. Give a hedged prediction.
+sit: Agree with a colleague, but add one reservation.
+sit: Give your opinion on a film you half liked.
+sit: A journalist asks if your company will grow. Be cautious.
+role: Hedged opinions | You strongly believe the office should go fully remote. Push your view. | You partly agree. Respond using cautious, hedged language and add reservations.
+role: Market forecast | You're a manager asking for clear predictions about next year's sales. | You're an analyst. Give honest, hedged predictions with probabilities.
+=== u62
+q: Should children have smartphones before age 14?
+q: Is it ever OK to lie at work?
+q: Should tourists pay a special tax in popular cities?
+q: Are four-day weeks realistic for most companies?
+q: Should university be free for everyone?
+q: Is it better to have one career or several?
+q: Should homework be banned in primary schools?
+q: Is fast fashion a serious problem?
+q: Should companies be allowed to read employees' emails?
+q: Is working long hours a sign of commitment?
+q: Should voting be compulsory?
+q: Are self-driving cars a good idea?
+sit: Your manager says the team should work every Saturday in December. Disagree politely.
+sit: A colleague says customers don't care about sustainability. Disagree with data.
+sit: A friend says learning languages is pointless now. Disagree diplomatically.
+sit: Find a middle ground in an argument about the office temperature.
+sit: Disagree strongly but respectfully with a senior manager's plan.
+sit: Acknowledge a good point from someone you disagree with.
+role: The budget debate | You want to cut the marketing budget by half. Be firm. | You disagree. Acknowledge his point, give a counter-argument and propose a middle ground.
+role: Flatmates | You think you should get a dog in the flat. | You disagree. Be diplomatic, give reasons, find a compromise.
+=== u63
+q: Convince me to try your favourite hobby.
+q: Why should companies offer flexible hours?
+q: Why should cities invest in cycling?
+q: Persuade me to read more books.
+q: Why should everyone learn first aid?
+q: Why is your city a great place to visit?
+q: Why should schools teach financial skills?
+q: Why should we eat less meat?
+q: Persuade your manager to send you to a conference.
+q: Why should people volunteer?
+q: Why is it worth learning English to C1?
+q: Persuade a friend to start running.
+sit: You have 30 seconds to convince your boss to buy new laptops.
+sit: Someone says your idea is too expensive. Answer the objection.
+sit: Give one strong example to support your argument.
+sit: Finish your argument with a powerful conclusion.
+sit: Persuade a client to choose your company over a cheaper one.
+sit: Convince a friend to join you on a trip.
+role: Project pitch | You're a director with a small budget. Ask hard questions about the student's idea. | Pitch a new idea for your company or school. Use a thesis, reasons, an example and answer objections.
+role: Choosing a holiday | You want a beach holiday. | Persuade your partner to go to the mountains instead.
+=== u64
+q: How do you prefer to receive feedback?
+q: What's the best feedback you've ever been given?
+q: Should managers give feedback in public or private?
+q: How often should employees get feedback?
+q: Is it OK to give feedback to your boss?
+q: What's the difference between criticism and feedback?
+q: How do you react to negative feedback?
+q: Should students give feedback to teachers?
+q: Are annual performance reviews useful?
+q: How can you give feedback without hurting someone?
+q: What makes feedback useless?
+q: Should feedback always start with something positive?
+sit: A colleague's presentation had too many slides. Give feedback.
+sit: Your friend's CV has spelling mistakes. Tell them nicely.
+sit: Praise a specific part of a colleague's report.
+sit: Suggest an improvement to a team member's email to a client.
+sit: Check that the person agrees with your feedback.
+sit: Give feedback to your manager about too many meetings.
+role: A feedback meeting | You wrote a report and are a little sensitive about it. React naturally. | You're the manager. Give balanced feedback: strengths first, then one or two specific improvements.
+role: Upward feedback | You're a manager who interrupts people in meetings. | Give your manager tactful feedback about this.
+=== u65
+q: How do you deal with questions you can't answer?
+q: Have you ever been asked a difficult question in public?
+q: Is it OK to say "I don't know" at work?
+q: How do politicians avoid answering questions?
+q: What's the hardest question in a job interview?
+q: How do you prepare for questions after a presentation?
+q: Should speakers repeat the question before answering?
+q: What do you do if someone asks a hostile question?
+q: How long should an answer to a question be?
+q: What makes a good Q&A session?
+q: Is it ever OK to refuse to answer?
+q: How do you ask a good question at a conference?
+sit: Someone asks for a figure you don't remember. Respond.
+sit: A question is unclear. Ask for clarification.
+sit: You get an aggressive question about job cuts. Stay calm.
+sit: A question is outside your area. Redirect it.
+sit: Buy yourself a few seconds before answering.
+sit: Check if your answer was satisfactory.
+role: Press conference | You're a journalist. Ask three tough questions about a company's new product, including one about price. | You're the product manager. Handle the questions professionally.
+role: Thesis defence | You're an examiner asking difficult questions. | Defend your project. Clarify, admit what you don't know, and redirect.
+=== u66
+q: What's the best deal you've ever made?
+q: Do you like bargaining in markets?
+q: Is it OK to negotiate your salary in your first job?
+q: What should you never give away in a negotiation?
+q: Are women and men treated differently in negotiations?
+q: Is it better to make the first offer or wait?
+q: How do you know when to walk away?
+q: Have you ever negotiated with a landlord?
+q: Are some cultures better at negotiating?
+q: What's more important: price or relationship?
+q: Should you always ask for more than you want?
+q: Is it possible for both sides to win?
+sit: A client wants a discount. Offer one with a condition.
+sit: The other side asks for something impossible. Refuse politely.
+sit: Ask how flexible they are on the delivery date.
+sit: Ask for something in return for your concession.
+sit: Close the deal.
+sit: Check if this is their final offer.
+role: Buying a car | You're selling a used car for 12,000. You can go down to 10,500. | You want to pay 9,500. Negotiate with conditions.
+role: A freelance contract | You're a client with a budget of 3,000 and a tight deadline. | You're a freelancer. You normally charge 4,500. Negotiate using conditional offers.
+=== u67
+q: What's the funniest thing that's happened to you at work or school?
+q: Tell me about a time you got lost.
+q: What's the most embarrassing moment you remember?
+q: Tell me about a lucky escape.
+q: What's the best surprise you've ever had?
+q: Tell me about a strange coincidence.
+q: Describe a day when everything went wrong.
+q: Tell me about meeting someone important.
+q: What's your best travel story?
+q: Tell me about a time you were really scared.
+q: What's a story your family always tells about you?
+q: Tell me about a time a plan completely changed.
+sit: Start a story so that people want to hear more.
+sit: Add tension to your story at the key moment.
+sit: Reveal a surprising twist.
+sit: End your story with a lesson.
+sit: Set the scene in one sentence.
+sit: Tell a 30-second story about your weekend.
+role: Story swap | Listen and react with interest; ask what happened next. | Tell a story about a travel disaster with a hook, tension and twist.
+role: Dinner party | You're a guest. Tell a short funny story, then ask the other person for theirs. | Respond to the story, then tell your own story.
+=== u68
+q: Why do you think the dinosaurs died out?
+q: What would you have done differently at school?
+q: Why might someone leave a well-paid job?
+q: How would your life be different if you'd been born 100 years ago?
+q: Why do you think some restaurants fail?
+q: What would have happened if the internet had never been invented?
+q: Why might a colleague suddenly become quiet?
+q: What should your city have done better in the last ten years?
+q: Why do you think some languages died out?
+q: If you'd studied something else, what would you be doing now?
+q: Why might a company suddenly change its logo?
+q: What decision do you regret, and what would you have done?
+sit: Your colleague hasn't replied for a week. Speculate why.
+sit: The office is closed today. Guess the reason.
+sit: Your team lost a big client. Say what you should have done.
+sit: Someone says they finished the marathon in two hours. Show you don't believe it.
+sit: Imagine you'd taken a different job five years ago.
+sit: Explain why a project probably failed.
+role: The mystery | A famous painting has disappeared from the museum. You are the detective; ask for theories. | Speculate about what must, might and can't have happened.
+role: Project review | You lead a review of a failed product launch. Ask what went wrong. | Explain what must have happened and what you should have done.
+=== u69
+q: Do you enjoy networking events?
+q: How do you start a conversation with a stranger?
+q: What's the best way to remember people's names?
+q: Is LinkedIn useful?
+q: How do you end a conversation politely?
+q: Have you ever got a job through contacts?
+q: What topics should you avoid at networking events?
+q: Is networking more important than skills?
+q: How do introverts network?
+q: How do you follow up after meeting someone?
+q: What makes someone a good conversationalist?
+q: Should you give business cards today?
+sit: Join a group at a conference coffee break.
+sit: Show interest in someone's unusual job.
+sit: Discover something you have in common.
+sit: Suggest meeting again.
+sit: Politely end a long conversation.
+sit: Offer help to someone you've just met.
+role: Conference coffee break | You're a marketing director looking for a new agency. | You run a small design agency. Start a conversation, find common ground and arrange to meet.
+role: Alumni event | You're a former student of the same university who now works abroad. | Start chatting, ask about their career and swap contacts.
+=== u70
+q: How do you prefer to hear bad news — directly or gently?
+q: Should bad news be given by email or in person?
+q: Have you ever had to give someone bad news?
+q: How do doctors deliver bad news?
+q: Should managers explain the reasons for decisions?
+q: Is it better to give bad news quickly or wait for the right moment?
+q: How do you react to bad news?
+q: What should you never say when giving bad news?
+q: How should companies announce job cuts?
+q: Is it OK to give bad news on a Friday?
+q: How can you support someone after bad news?
+q: Should teachers tell parents bad news directly?
+sit: Tell a client their order will be late.
+sit: Tell a candidate they didn't get the job.
+sit: Tell your team a project has been cancelled.
+sit: Explain the reason without blaming anyone.
+sit: Show empathy after someone hears bad news.
+sit: Offer a next step after bad news.
+role: Holiday request | You asked for two weeks' holiday in August and are excited about it. | You're the manager. Tell the employee the holiday can't be approved and offer an alternative.
+role: Tender result | You're a supplier waiting for the result of a tender. | Tell them they didn't win, explain why, and offer feedback.

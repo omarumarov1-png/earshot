@@ -1,0 +1,104 @@
+=== u61 | Is the new policy working? | Работает ли новая политика?
+Leo: So, has the hybrid policy been a success?
+Maya: [[By and large]], yes. [[I'd tend to think]] people are happier.
+Leo: And productivity?
+Maya: [[To some extent]], it's improved. [[Having said that]], it [[depends to a large degree on]] the team.
+Leo: Will we keep it next year?
+Maya: [[It's quite likely]]. [[I doubt whether]] anyone wants five days in the office again.
+Leo: Even the managers?
+Maya: [[Admittedly]], a few would prefer it. But [[my sense is that]] they're a small minority.
+
+=== u62 | Cutting the travel budget | Сокращаем командировки
+Finance: I think we should stop all client visits and do everything online.
+Sales: [[I see where you're coming from]] — it would save a lot. [[But what concerns me is]] our biggest accounts.
+Finance: Video calls work perfectly well.
+Sales: [[I'd see it slightly differently]]. [[If we look at the figures]], clients we visit renew far more often.
+Finance: That could be coincidence.
+Sales: [[That's a fair point]]. [[I think we agree on the main goal]] — lower costs without losing clients.
+Finance: True.
+Sales: So [[perhaps there's a middle ground]]: visits only for the top twenty clients.
+
+=== u63 | Why we need a mentoring scheme | Зачем нам наставничество
+Manager: Convince me. Why a mentoring scheme?
+Ana: [[The key point here is]] retention. [[First and foremost]], new staff who have a mentor stay longer.
+Manager: How much longer?
+Ana: [[A case in point is]] our IT team — they've had mentors for a year, and nobody has left. [[On top of that]], they learn faster.
+Manager: [[Some might argue that]] it takes senior people away from real work.
+Ana: [[Granted]], it takes an hour a week, [[but]] replacing one engineer costs months.
+Manager: Hmm.
+Ana: [[All things considered]], [[the bottom line is]] it saves money. [[That's why I firmly believe]] we should start in January.
+
+=== u64 | Feedback on a sales pitch | Обратная связь по питчу
+Rita: [[Have you got a minute to go through]] yesterday's pitch?
+Sam: Sure. Be honest.
+Rita: [[What really worked was]] the client story at the start — they were hooked.
+Sam: Thanks! And what could be better?
+Rita: [[One thing that would make it even stronger is]] a clearer price slide. [[For instance]], the discounts were a bit confusing.
+Sam: Yes, I noticed some puzzled faces.
+Rita: [[It might be worth]] showing just one price and putting the options in a handout.
+Sam: Good idea.
+Rita: [[How does that sound]]? Overall, [[I was impressed by]] how you handled the questions.
+
+=== u65 | Questions after the quarterly results | Вопросы после квартального отчёта
+Analyst: Why did costs in Asia rise so sharply?
+CFO: [[That's a great question]]. [[What I can tell you is]] that most of it was one-off — the new warehouse.
+Analyst: And the exact figure for the warehouse?
+CFO: [[I don't have that figure to hand, but I'll get back to you]] this afternoon.
+Analyst: Are you planning job cuts there?
+CFO: [[Just to make sure I understand, you're asking]] about the Singapore office?
+Analyst: Yes.
+CFO: [[The way I'd look at it is]] that we're growing there, not shrinking. [[Does that answer your question]]?
+
+=== u66 | Renting event space | Аренда площадки
+Client: We love the venue, but eight thousand is above our budget. Could you do six?
+Venue: Six [[would be difficult for us]]. [[We'd be willing to]] go to seven, [[provided that]] you book the date by Friday.
+Client: Friday is fine. Could you include the catering?
+Venue: [[We could]] include coffee and lunch, [[as long as]] the group is under a hundred.
+Client: We'll be ninety. What about the projector?
+Venue: [[In return, we'd need]] a fifty percent deposit now. Then the equipment is free.
+Client: [[Is that your final offer]]?
+Venue: It is, I'm afraid.
+Client: Then [[I think we have a deal]]. [[Let's put that in writing]].
+
+=== u67 | A disastrous first day | Катастрофический первый день
+Jake: [[You'll never guess what happened]] on my first day at the bank.
+Lina: Go on!
+Jake: [[So there I was]], in my new suit, ten minutes early, feeling great.
+Lina: Sounds promising.
+Jake: [[Just as I was about to]] walk in, a bus drove through a puddle and soaked me.
+Lina: No!
+Jake: I had to meet the director dripping wet. [[It turned out that]] the same thing had happened to him on his first day.
+Lina: That's brilliant.
+Jake: [[Looking back]], it was the best icebreaker ever. [[Lesson learned]]: always bring a spare shirt.
+
+=== u68 | The missing parcel | Пропавшая посылка
+Ella: The samples for the trade fair haven't arrived.
+Omar: They [[must have]] got stuck at customs. That happened last year too.
+Ella: The courier says they were delivered on Tuesday.
+Omar: Then they [[can't have]] gone far. Someone in reception [[might have]] signed for them.
+Ella: Reception says no.
+Omar: [[It could have been]] the warehouse next door — they share our address.
+Ella: Found them! They were there all along.
+Omar: [[In hindsight]], [[we should have]] put the office name on the label. [[If we'd done that]], [[we would have]] saved a day.
+
+=== u69 | Coffee break at a conference | Кофе-брейк на конференции
+Hugo: [[Mind if I join you]]? I saw your talk this morning.
+Sara: Of course! [[What brings you here]]?
+Hugo: I'm in renewable energy — wind farms mainly.
+Sara: Really? [[How did you get into that]]?
+Hugo: By accident, actually. I was an engineer on oil platforms.
+Sara: [[Funnily enough]], we're looking for wind data for a new project.
+Hugo: [[I might be able to help with that]].
+Sara: [[It'd be great to stay in touch]] — here's my card. [[Could we grab a coffee]] in Hamburg next month?
+Hugo: Definitely. [[I'd better let you go and mingle]]. [[It's been a real pleasure]].
+
+=== u70 | Telling a supplier we've chosen someone else | Сообщаем поставщику об отказе
+Buyer: Thanks for taking the call, Paolo. [[I'm afraid I've got some bad news]].
+Paolo: Oh dear. About the tender?
+Buyer: Yes. [[Unfortunately]], we've decided to go with another supplier.
+Paolo: That's disappointing. Can I ask why?
+Buyer: [[The reason is]] mainly price — their offer was twelve percent lower. [[It's not a reflection on]] your quality at all.
+Paolo: We could have lowered our price.
+Buyer: [[I completely understand if you're disappointed]]. The decision has been made at board level.
+Paolo: I see.
+Buyer: [[What we can do is]] keep you on our list for next year's tender, and I'll share detailed feedback.
