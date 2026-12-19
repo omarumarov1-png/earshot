@@ -30,8 +30,12 @@ export function tallyQ(kind, ok) {
 // One <audio> element for the whole app. playLine/playFrom stop exactly at a time using rAF.
 const el = typeof Audio !== "undefined" ? new Audio() : null;
 let stopAt = null, raf = 0, listeners = new Set(), cur = { src: "", playing: false, t: 0, dur: 0 };
-let lastTick = 0;
-const emit = () => listeners.forEach((f) => f({ ...cur }));
+let lastTick = 0, pendingSeek = null, unlocked = false, reqId = 0;
+const SILENT = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
+const emit = () => {
+  if (typeof document !== "undefined") document.body.toggleAttribute("data-blocked", !!cur.blocked);
+  listeners.forEach((f) => f({ ...cur }));
+};
 function tick() {
   if (!el) return;
   cur.t = el.currentTime;
@@ -49,16 +53,51 @@ if (el) {
   el.addEventListener("play", () => { cur.playing = true; lastTick = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); emit(); });
   el.addEventListener("pause", () => { cur.playing = false; muteNoise(); emit(); });
   el.addEventListener("ended", () => { cur.playing = false; stopAt = null; muteNoise(); emit(); });
-  el.addEventListener("loadedmetadata", () => { cur.dur = el.duration; emit(); });
+  el.addEventListener("loadedmetadata", () => {
+    cur.dur = el.duration;
+    if (pendingSeek !== null) { el.currentTime = pendingSeek; cur.t = pendingSeek; pendingSeek = null; }
+    el.muted = false; emit();
+  });
+  el.addEventListener("error", () => { pendingSeek = null; el.muted = false; });
+  el.addEventListener("play", () => { if (cur.blocked) { cur.blocked = false; emit(); } });
+  // iOS only lets an element play from code after it has played once inside a tap. If a tap didn't start audio itself,
+  // play the shared element muted for a moment (still inside that tap) so later automatic plays are allowed.
+  let downTok = -1;
+  window.addEventListener("pointerdown", () => { downTok = reqId; }, { capture: true, passive: true });
+  const unlock = () => {
+    if (unlocked) return;
+    if (reqId !== downTok || !el.paused) { unlocked = true; return; }   // this tap started playback: already unlocked
+    unlocked = true;
+    const tok = reqId, empty = !el.getAttribute("src");
+    if (empty) el.src = SILENT;
+    el.muted = true;
+    Promise.resolve(el.play()).then(() => {
+      if (reqId === tok) { el.pause(); if (empty) { el.removeAttribute("src"); el.load(); } }
+      el.muted = false;
+    }).catch(() => { el.muted = false; unlocked = false; });
+  };
+  window.addEventListener("click", unlock, { passive: true });
+  window.addEventListener("keydown", unlock, { passive: true });
+}
+// Seeking before the file's metadata has loaded is ignored by Safari (it then plays from 0), so remember the time and apply it on load.
+function setTime(t) {
+  t = Math.max(0, t);
+  if (el.readyState >= 1) { el.currentTime = t; pendingSeek = null; }
+  else { pendingSeek = t; if (t > 0.05) el.muted = true; }
+  cur.t = t;
+}
+function start() {
+  reqId++;
+  return el.play().catch((e) => { if (e && e.name === "NotAllowedError") { cur.blocked = true; emit(); } });
 }
 export const audio = {
-  load(src) { if (cur.src !== src) { el.src = src; cur = { src, playing: false, t: 0, dur: 0 }; stopAt = null; emit(); } },
-  play() { stopAt = null; if (getState().noise) noise.set(getState().noise); el.playbackRate = getState().rate || 1; return el.play().catch(() => {}); },
+  load(src) { if (cur.src !== src) { el.src = src; cur = { src, playing: false, t: 0, dur: 0 }; stopAt = null; pendingSeek = null; el.muted = false; emit(); } },
+  play() { stopAt = null; if (getState().noise) noise.set(getState().noise); el.playbackRate = getState().rate || 1; return start(); },
   pause() { el.pause(); },
   toggle() { return el.paused ? this.play() : this.pause(); },
-  seek(t) { el.currentTime = Math.max(0, t); cur.t = el.currentTime; emit(); },
-  skip(d) { this.seek(el.currentTime + d); },
-  range(a, b, rate) { if (getState().noise) noise.set(getState().noise); el.currentTime = Math.max(0, a); stopAt = b; el.playbackRate = rate || getState().rate || 1; return el.play().catch(() => {}); },
+  seek(t) { setTime(t); emit(); },
+  skip(d) { this.seek((pendingSeek ?? el.currentTime) + d); },
+  range(a, b, rate) { if (getState().noise) noise.set(getState().noise); setTime(a); stopAt = b; el.playbackRate = rate || getState().rate || 1; return start(); },
   stop() { el.pause(); stopAt = null; },
   setRate(r) { el.playbackRate = r; update(() => ({ rate: r })); },
   sub(f) { listeners.add(f); f({ ...cur }); return () => listeners.delete(f); },
@@ -67,7 +106,7 @@ export function useAudio() {
   return useSyncExternalStore((f) => audio.sub(f), () => snap(), () => snap());
 }
 let snapCache = null;
-function snap() { if (!snapCache || snapCache.t !== cur.t || snapCache.playing !== cur.playing || snapCache.dur !== cur.dur || snapCache.src !== cur.src) snapCache = { ...cur }; return snapCache; }
+function snap() { if (!snapCache || snapCache.t !== cur.t || snapCache.playing !== cur.playing || snapCache.dur !== cur.dur || snapCache.src !== cur.src || snapCache.blocked !== cur.blocked) snapCache = { ...cur }; return snapCache; }
 
 /* ---------- checking ---------- */
 const ORD = /\b(\d+)(st|nd|rd|th)\b/g;

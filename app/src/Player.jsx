@@ -22,6 +22,7 @@ export function Player({ src, compact }) {
           <button className="back5" onClick={() => { audio.load(src); audio.skip(-5); }}>↺ 5 с</button>
           <span>{dur ? fmt(dur) : "–:––"}</span></div>
       </div>
+      {mine && a.blocked && <p className="blockedhint">Браузер не дал включить звук сам — нажмите ▶</p>}
       {!compact && <div className="rates" role="group" aria-label="Скорость">
         {RATES.map((r) => <button key={r} className={(st.rate || 1) === r ? "on" : ""} onClick={() => audio.setRate(r)}>{r}×</button>)}
         <button className={"noisebtn" + (st.noise ? " on" : "")} title="Фоновый шум — тренировка в реальных условиях"
