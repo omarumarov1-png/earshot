@@ -424,3 +424,14 @@ body { font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiase
 .steps li.now span { background: var(--navy2); color: #fff; } .steps li.now { border-color: var(--navy2); }
 @media (min-width: 640px) { .steps li em { display: inline; } }
 .stagehead.photo img[src*="debate"], .banner img[src*="debate"] { object-position: center 80%; }
+.ephead .teachchip { margin-left: auto; flex: 0 0 auto; }
+.langfocus { display: grid; gap: 10px; }
+.lf { animation: rise .4s var(--ease) both; animation-delay: calc(var(--i, 0) * 60ms); }
+.lf h3 { font-family: var(--display); font-size: clamp(19px, 4.5vw, 26px); letter-spacing: -0.02em; margin: 0 0 8px; }
+.speak.bigtext .lf h3 { font-size: clamp(26px, 5.5vw, 40px); }
+.lfline { font-size: 17px; line-height: 1.55; animation: rise .3s var(--ease) both; }
+.lfline mark { background: var(--amber); color: var(--onacc); border-radius: 4px; padding: 0 3px; }
+.tasks { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 8px; counter-reset: tk; }
+.tasks li { counter-increment: tk; font-size: 17px; line-height: 1.5; display: grid; grid-template-columns: 30px 1fr; gap: 10px; }
+.tasks li::before { content: counter(tk); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--b2); color: #fff; font-weight: 800; font-size: 13px; }
+.speak.bigtext .tasks li { font-size: 22px; }

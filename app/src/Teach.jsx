@@ -1,7 +1,7 @@
 // Teacher pack for a speaking unit: discussion questions, quick situations, role-play cards and phrase games.
 // Everything is built to be shown on a projector; the teacher drives, students speak and use the unit's phrases.
 import { useEffect, useMemo, useState } from "react";
-import { useStore, update, shuffle } from "./lib";
+import { useStore, update, shuffle, audio } from "./lib";
 import { IMG, Banner } from "./ui";
 
 const TABS = [["q", "Вопросы"], ["sit", "Ситуации"], ["role", "Ролевые"], ["games", "Игры"]];
@@ -158,5 +158,58 @@ export function TeachMix({ sp, go }) {
     {items.length ? <Carousel key={lvl} items={items} label="Вопрос" render={(x) => <>
       <p>{x.q}</p><button className="link small" onClick={() => go("teach/" + x.u.id)}>{x.u.level} · {x.u.title} — фразы →</button></>} />
       : <p className="muted">Пока нет пройденных уроков — выберите уровень.</p>}
+  </div>;
+}
+
+// Teacher pack for a listening episode: lead-in, discussion, language focus (plays the line), classroom tasks, role cards.
+const ETABS = [["pre", "До прослушивания"], ["post", "Обсуждение"], ["lang", "Язык"], ["task", "Задания"]];
+function Mark({ text, phrase }) {
+  const i = text.toLowerCase().indexOf(phrase.toLowerCase());
+  if (i < 0) return text;
+  return <>{text.slice(0, i)}<mark>{text.slice(i, i + phrase.length)}</mark>{text.slice(i + phrase.length)}</>;
+}
+function LangFocus({ ep }) {
+  const tm = ep.audio, src = `audio/${ep.id}.mp3`;
+  const [show, setShow] = useState({});
+  useEffect(() => () => audio.stop(), []);
+  const play = (li) => { if (!tm) return; audio.load(src); audio.range(tm.starts[li] - 0.1, tm.ends[li]); };
+  return <div className="langfocus">
+    <p className="muted small">Включите реплику, класс находит фразу на слух и объясняет её смысл. Затем — задание с этой фразой, по кругу.</p>
+    {ep.teach.lang.map((x, i) => <div key={i} className="card lf" style={{ "--i": i }}>
+      <h3>«{x.p}»</h3>
+      <div className="row">
+        {tm && <button className="btn" onClick={() => play(x.li)}>▶ Реплика</button>}
+        <button className="btn ghost" onClick={() => setShow({ ...show, [i]: !show[i] })}>{show[i] ? "Скрыть текст" : "Показать текст"}</button>
+      </div>
+      {show[i] && <p className="lfline"><b>{ep.lines[x.li].who}:</b> <Mark text={ep.lines[x.li].t} phrase={x.p} /></p>}
+      <p className="tip"><b>Задание:</b> {x.task}</p>
+    </div>)}
+  </div>;
+}
+export function EpTeach({ eps, id, go }) {
+  const st = useStore();
+  const [tab, setTab] = useState("pre");
+  const ep = eps.find((e) => e.id === id);
+  if (!ep || !ep.teach) return <div className="screen"><p>Материалы не найдены.</p></div>;
+  const tp = ep.teach;
+  const big = st.spSet && st.spSet.big;
+  return <div className={"screen speak teach" + (big ? " bigtext" : "")}>
+    <div className="runhead">
+      <button className="x" onClick={() => go("ep/" + ep.id)} aria-label="Назад">←</button>
+      <h1 className="h1" style={{ margin: 0, fontSize: "1.1rem" }}><span className={"lvl " + ep.level}>{ep.level}</span> {ep.title}</h1>
+      <button className="chip" onClick={() => update((s) => ({ spSet: { ...(s.spSet || {}), big: !big } }))} title="Крупный шрифт для проектора">Aa</button>
+    </div>
+    <Banner img={IMG[ep.format] || IMG.teach} kicker="Для учителя" title={ep.title} sub={ep.ru} />
+    <p className="lead">Урок вокруг записи: {tp.pre.length} вопроса для разогрева, {tp.post.length} для обсуждения, {tp.lang.length} фразы в фокусе, {tp.task.length + tp.role.length} задания.</p>
+    <div className="filter tabs2">{ETABS.map(([k, n]) => <button key={k} className={tab === k ? "on" : ""} onClick={() => setTab(k)}>{n}</button>)}</div>
+    {tab === "pre" && <Carousel key="pre" items={tp.pre} label="Вопрос"
+      hint="Перед первым прослушиванием: 2–3 минуты в парах, затем 2–3 ответа на весь класс. Запишите на доске предположения — после прослушивания проверьте их." />}
+    {tab === "post" && <Carousel key="post" items={tp.post} label="Вопрос"
+      hint="После эпизода: ученик отвечает 60–90 секунд и ссылается на то, что сказал говорящий (According to…, She argued that…). Класс задаёт один уточняющий вопрос." />}
+    {tab === "lang" && <LangFocus ep={ep} />}
+    {tab === "task" && <div>
+      <ol className="tasks">{tp.task.map((t, i) => <li key={i} className="card">{t}</li>)}</ol>
+      {tp.role.length > 0 && <><h2 className="h2">Ролевая игра</h2><Roles roles={tp.role} /></>}
+    </div>}
   </div>;
 }

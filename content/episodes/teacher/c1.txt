@@ -1,0 +1,224 @@
+=== cp01
+pre: When did you last feel really bored? What did you do about it?
+pre: Do you reach for your phone when you have nothing to do? Why?
+pre: Can boredom ever be useful? Predict what the hosts will say.
+post: Would you have pressed the button in the experiment? Why or why not?
+post: Theo says the study is often reported wrongly. Why is careful reporting of research important?
+post: Do you agree that boredom is a "signal"? What is yours usually telling you?
+post: Should schools leave "empty time" for children? Why?
+post: Nina is cautious about the creativity findings. Is she right to be?
+post: Where do you get your best ideas — and is boredom part of it?
+lang: I'd push back slightly on | Use it to politely disagree with a statement from today's news.
+lang: I'd add a caveat | Make a positive claim about technology, then add a caveat.
+lang: The broader point stands | Admit a small mistake in an argument, then say "but the broader point stands…".
+task: Try a "no phone" 15-minute walk this week. Report back: what did you notice or think about?
+task: In pairs, summarise the episode in exactly five sentences, including one caveat.
+role: Boredom at school | You're a parent who thinks children should be busy every minute. | You're a teacher who wants "boring" free time in the timetable. Persuade the parent.
+=== cp02
+pre: Would you rather work for a fast-growing startup or a slow, stable company?
+pre: Why do people start businesses without outside investment?
+pre: What do you think "survivorship bias" means?
+post: Was Leah brave or overly cautious? Explain.
+post: What are the pros and cons of not paying yourself for two years?
+post: Leah says growth targets can be "a lottery ticket". Do you agree?
+post: Which famous companies might be examples of survivorship bias?
+post: Would you take investment if you were Leah now?
+post: How does discipline change when it's your own money?
+lang: made my stomach turn | Describe a deal, offer or rule that would make your stomach turn.
+lang: paper over problems | Give an example of a company or government that papered over problems.
+lang: I'm not holding my breath | Name something you'd like to happen but aren't holding your breath for.
+task: Mini-debate: "Startups should grow fast, whatever the risk." Two teams, three minutes each.
+task: Write five interview questions for a founder you admire, then role-play the interview.
+role: Investor meeting | You're an investor offering five million for rapid growth. Push hard. | You're Leah. Explain your concerns and negotiate terms you could accept.
+=== cp03
+pre: What did you last repair, or pay someone to repair?
+pre: Why do people throw things away instead of fixing them?
+pre: What do you imagine happens at a "repair café"?
+post: Would you volunteer at a repair café? What could you fix?
+post: Are manufacturers deliberately making products hard to repair?
+post: Should governments force companies to sell spare parts? For how long?
+post: Is repairing about the environment, money or something else?
+post: Gareth says people "leave grinning". Why is fixing things so satisfying?
+post: Which products should be easiest to repair?
+lang: paint us a picture | Ask your partner to paint you a picture of their workplace or school.
+lang: it's hard to escape the conclusion that | Use it to make a careful but critical point about a company or product.
+lang: Bit of both, if I'm honest | Answer a question with two motives: "Why do you study English?"
+task: In groups, design a "right to repair" law for phones: three rules, then present it.
+task: List five things in your home that are broken. Decide: repair, replace or throw away — and justify.
+role: Customer service | You're a phone company employee. Your policy: no repairs, only replacements. | Your phone's battery is dying. Persuade the company to repair it.
+=== cp04
+pre: How many tabs or apps do you have open right now?
+pre: Do you think you're good at multitasking?
+pre: Predict: what does science say about doing two things at once?
+post: Which of the guest's ideas surprised you most?
+post: How much of your day is spent switching between tasks?
+post: Should offices have "no email" hours?
+post: Why do heavy multitaskers believe they're good at it?
+post: Which tasks can you genuinely combine?
+post: Which of her tips will you try this week?
+lang: as a sort of penance | Confess a small bad habit, then say what you do "as a sort of penance".
+lang: one of the most useful concepts here | Explain one of the most useful concepts from a subject you studied.
+lang: jot down exactly where you were | Give advice on stopping and restarting a task.
+task: For one day, count how many times you switch tasks. Report the number and how it felt.
+task: Create a one-page "focus guide" for your class or team using the episode's advice.
+role: Productivity coach | You're a busy manager who answers emails during every meeting. | You're a coach. Convince the manager to change their habits using the research.
+=== cp05
+pre: Have you ever read a book in translation? Did it feel "foreign"?
+pre: What makes a joke hard to translate?
+pre: Will machine translation replace human translators?
+post: Should a good translation be "invisible"? Why or why not?
+post: How should translators deal with unfamiliar food, customs or names?
+post: Is a translator a co-author of the book?
+post: Tell a joke or pun from your language. Can it be translated?
+post: Should authors be involved in translation?
+post: Why does Marta feel "a slight chill"? Would you feel the same in her job?
+lang: Up to a point | Partly agree with: "English is the easiest language to learn."
+lang: I'm wary of that | Name something many people like that you're wary of, and explain.
+lang: I'd be lying if I said | Admit a feeling you don't usually say aloud: "I'd be lying if I said I never…"
+task: Translate a short joke, proverb or menu item from your language into English in two ways: faithful and adapted. Compare.
+task: Two-minute talk: "A word from my language that English needs."
+role: Author and translator | You're an author who wants every sentence translated literally. | You're the translator. Explain why some changes are necessary and agree on an approach.
+=== cp06
+pre: What's the worst meeting you've ever been in?
+pre: How many meetings do you have a week? Are they useful?
+pre: Predict three tips the speakers might give.
+post: Do you agree that meetings over seven people make worse decisions?
+post: Would you dare to ask "What decision will we have made by the end?"
+post: Would a "silent start" work in your culture or workplace?
+post: Why do people keep scheduling unnecessary meetings?
+post: What should happen in the last five minutes of every meeting?
+post: Which of the speakers' ideas would you introduce first?
+lang: That's almost poetic | React ironically to a ridiculous situation at work or school.
+lang: my pet hate | Tell your partner your pet hate in meetings, classes or transport.
+lang: quite bluntly | Say something quite bluntly, then rephrase it diplomatically.
+task: Run a 10-minute class meeting using the tips: clear purpose, max seven speakers, silent reading start, action points.
+task: Rewrite a vague meeting invitation ("Catch-up") into a clear one with a purpose and decision.
+role: Meeting audit | You're a manager who loves long meetings. Defend them. | You're a consultant. Persuade the manager to cut meetings in half.
+=== cp07
+pre: Is your city easy to walk around? Why or why not?
+pre: What makes a street pleasant or unpleasant to walk along?
+pre: How far would you walk to the shops?
+post: Which street in your city is the best to walk along? Why?
+post: Do blank walls really make streets feel longer?
+post: Is walkability a luxury or a necessity?
+post: Should cities slow down cars to help pedestrians?
+post: Who suffers most in unwalkable cities?
+post: What one change would you make to your street?
+lang: it's only half of it | Say what really matters in a good school or job: "X matters, but it's only half of it."
+lang: I'd argue the opposite | Respond to: "Benches attract the wrong kind of people."
+lang: sound trivial but aren't | Name two things that sound trivial but aren't in a school or office.
+task: Draw a quick map of a street near you and mark three improvements. Present them in one minute.
+task: Mini-debate: "City centres should be car-free."
+role: Town hall | You're a shop owner who fears losing customers if parking is removed. | You're an urban designer. Persuade the shop owner that a walkable street will help.
+=== cp08
+pre: Have you ever worked with people in another time zone?
+pre: Do you prefer messages or calls?
+pre: Predict: what problems does a team on three continents have?
+post: Would you like to work in a team like Diego's?
+post: When is writing better than talking, and when is it worse?
+post: How can remote colleagues build trust?
+post: How can a manager tell if a remote employee is struggling?
+post: Have you ever misread the tone of a short message?
+post: Is meeting in person once a year enough?
+lang: quietly wearing people down | Describe something that is quietly wearing you down.
+lang: get up to speed | Explain how a new student or employee can get up to speed quickly.
+lang: Assume good intentions | Give advice for a situation where a message seems rude.
+task: Rewrite three short, "rude-sounding" messages so they sound friendly and clear.
+task: Design an onboarding plan for a new remote colleague: first week, step by step.
+role: One-to-one | You're a remote employee who's been quiet and unhappy for weeks. | You're Diego. Notice the change and have a supportive one-to-one.
+=== cm01
+pre: Has a company ever lost your personal data? How did you find out?
+pre: What should a company do first after a data breach?
+pre: Predict: what will the crisis team argue about?
+post: Was the CEO's decision right? Would you have waited?
+post: Why does the wording "no evidence" matter so much?
+post: Should companies compensate customers immediately?
+post: Who should speak to the press in a crisis?
+post: Which person in the meeting would you trust most? Why?
+post: How do you personally protect yourself from phishing?
+lang: I wouldn't stake my career on it | Make a prediction you're fairly sure of but wouldn't stake your career on.
+lang: we'll be reacting instead of leading | Explain why a company or school should act early on a problem.
+lang: I'd hold off on that | Advise a friend to wait before making a decision.
+task: Write the customer email the team agreed on: what happened, what we know, what we don't, what to do.
+task: Role-play the press call the next morning: one journalist, one spokesperson.
+role: Breach call | You're an angry customer whose address was leaked. Call the company. | You work in customer support. Calm the customer and explain the facts precisely.
+=== cm02
+pre: Which foreign brand has succeeded in your country? Why?
+pre: What makes entering a new country difficult for a company?
+pre: Predict: will the team say yes, no or "maybe"?
+post: Was the "phased approach" a good compromise?
+post: Who in the meeting was most convincing?
+post: Why is a local partner so important?
+post: Would your country's consumers like the brand's simple packaging?
+post: When should a company take a big risk instead of testing?
+post: What targets would you set for the online test?
+lang: give us the headline | Ask a colleague for the headline of a long report.
+lang: That strikes me as optimistic | React to an ambitious plan with this phrase and give a reason.
+lang: I take the point | Accept a criticism partly, then add your own view.
+task: In groups, write three measurable targets that would trigger a full launch.
+task: Present a one-minute "market entry" pitch for a brand from your country going abroad.
+role: Distributor meeting | You're a Japanese distributor. You're interested but demanding. | You're the brand's strategy manager. Convince the distributor to work with you.
+=== cm03
+pre: Should phones be allowed in schools?
+pre: What were the rules about phones when you were at school?
+pre: Who should decide — teachers, parents or students?
+post: Which argument in the meeting was strongest?
+post: Is a total ban "giving up" on teaching responsible use?
+post: How should a trial be measured?
+post: How would students react to the pouches?
+post: Should the same rule apply to teachers?
+post: How do you manage your own phone use?
+lang: I'd gently point out that | Gently point out a weakness in a friend's plan.
+lang: That's a fair point, although | Respond to an argument by accepting and adding a doubt.
+lang: get past the initial resistance | Describe a change that needed time to get past initial resistance.
+task: Hold a "school board" vote in class: three speakers for, three against, then vote.
+task: Design a short survey (five questions) for students before and after the trial.
+role: Parents' evening | You're a parent who wants your child to keep their phone. | You're the head teacher. Explain the ban and respond to the parent's concerns.
+=== cm04
+pre: Have you ever been part of a project that ran late? Why?
+pre: Who is usually blamed when a project is late?
+pre: Predict: how will the agency handle the angry client?
+post: Did the agency director handle the client well?
+post: Was the delay anyone's fault?
+post: Was sharing the extra cost fair?
+post: Why do approvals by several people slow projects down?
+post: How should bad news be reported in weekly updates?
+post: What would you do differently as the client?
+lang: I'll be candid | Be candid about a problem in your school or workplace.
+lang: it was buried on page six | Describe important information that was hidden or easy to miss.
+lang: realistic, not optimistic | Give a realistic, not optimistic, estimate for a task you have.
+task: Write a short, clear project update email: status, cause of delay, new date, what you need.
+task: In pairs, act out the meeting again but with the agency blaming the client. Discuss what changes.
+role: Late delivery | You're a client whose website is two weeks late. | You're the supplier. Take responsibility, explain and propose a plan.
+=== cm05
+pre: Should companies respond quickly to negative news stories?
+pre: What working conditions should delivery drivers have?
+pre: Predict: will the managers deny or investigate the claims?
+post: Was the team's response honest or just good PR?
+post: Why is "only nine drivers" a dangerous line?
+post: Should the review be independent? Why?
+post: Who is responsible when software sets impossible targets?
+post: Would drivers trust an anonymous line?
+post: What should happen if the review confirms the claims?
+lang: for what it's worth | Give a piece of advice, starting with "For what it's worth…".
+lang: Averages can hide a lot | Give an example where an average hides an important story.
+lang: That never ends well | Describe a behaviour that never ends well.
+task: Write the short public statement the team agreed on (max 80 words).
+task: Debate: "Companies should publish drivers' and couriers' real working hours."
+role: Journalist and HR | You're the journalist who wrote the article. Interview the HR director. | You're the HR director. Respond honestly without admitting more than you know.
+=== cm06
+pre: Have you been to a music festival? What makes one good?
+pre: Where does a small festival's money come from?
+pre: Predict: what will the committee cut first?
+post: Should they keep the headline act? Why?
+post: Is sponsorship a problem for a community festival?
+post: Would you donate to a crowdfunding campaign to save a local event?
+post: Was the treasurer right to use ticket data?
+post: Is a cheaper afternoon ticket a good idea?
+post: What would you cut if you were on the committee?
+lang: I'm reluctant to | Say something you're reluctant to give up and why.
+lang: That's not the same thing | Point out the difference between "liking" and "paying for" something.
+lang: We've always been a bit squeamish about | Name something your family or company is squeamish about.
+task: In groups, build a budget for a small local festival with 50,000 and present your priorities.
+task: Write a crowdfunding message (max 100 words) to save the festival.
+role: Sponsor deal | You're a bank that wants your logo on the main stage. | You're the festival chair. Agree sponsorship but defend your limits.

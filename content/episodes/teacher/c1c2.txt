@@ -1,0 +1,288 @@
+=== cl01
+pre: Have you ever shared something online that turned out to be false?
+pre: Why do false stories spread so quickly?
+pre: How do you check if a news story is true?
+post: Which explanation — novelty, emotion or inattention — is most convincing?
+post: Why might "prebunking" work better than correction?
+post: Should social media companies slow down sharing?
+post: Is it the platforms' job or the users' job to stop false news?
+post: Why do false beliefs "linger" even after correction?
+post: Which manipulation technique do you see most often?
+lang: The truth is often, frankly, a bit dull | Explain why true news in your country is sometimes less popular than rumours.
+lang: There's some truth in it | Respond to: "Young people believe everything they see online."
+lang: the effect fades over time | Describe something you learned that faded over time, and why.
+task: Find a false story that went viral. Analyse it: novelty, emotion, attention. Present in two minutes.
+task: Create a 30-second "prebunking" message warning people about one manipulation technique.
+role: Family chat | You're an uncle who shares a shocking but false health story in the family chat. | You're his niece/nephew. Correct him kindly without making him defensive.
+=== cl02
+pre: Which free apps or services do you use every day?
+pre: How do you think free apps make money?
+pre: Would you pay for an app you now use for free?
+post: Which business model — ads, freemium, cross-subsidy — seems fairest?
+post: "If you're not paying, you're the product." Do you agree?
+post: Why does the word "free" affect us so strongly?
+post: Would you pay a monthly fee for social media without ads?
+post: What do we really pay with when we use free services?
+post: Should children's apps be allowed to show ads?
+lang: Today's question is simple | Introduce a talk on a topic of your choice with this phrase.
+lang: Zero isn't just another price | Give an example from your shopping of the power of "free".
+lang: That's precisely what makes it so powerful | Explain what makes a product, idea or habit powerful.
+task: Choose an app. In two minutes, explain how it makes money and what users "pay" with.
+task: Debate in seminar groups: "Free digital services are a good deal for users."
+role: Pricing a new app | You're an investor who wants the app to be free with ads. | You're the founder. Argue for a freemium model instead.
+=== cl03
+pre: How many days off a week do you have? Has it always been like that?
+pre: Where do you think the idea of the weekend came from?
+pre: Would you prefer a three-day weekend?
+post: What surprised you most about the history of the weekend?
+post: Was Henry Ford generous or just smart?
+post: How did the weekend change culture and sport?
+post: Is the weekend now "due for renegotiation"?
+post: What would people do with a third day off?
+post: How do weekends differ in other countries you know?
+lang: The weekend feels like a law of nature | Name something else that feels like a law of nature but isn't.
+lang: Employers, unsurprisingly, hated it | Describe a change that a certain group, unsurprisingly, hated.
+lang: Ford's motives were not purely generous | Comment on a company's "generous" gesture with this phrase.
+task: Create a timeline of the weekend's history (five dates) and present it to the class.
+task: Write a proposal for a four-day school or work week: benefits, risks, how to measure it.
+role: Negotiating the week | You're a factory owner in 1926 who wants six-day weeks. | You're a union representative. Negotiate a five-day week.
+=== cl04
+pre: Can you name a famous company merger? Did it go well?
+pre: Why do companies buy other companies?
+pre: What can go wrong when two organisations join?
+post: Why is the "winner's curse" so common?
+post: Which reason for failure — price, synergies or culture — is most important?
+post: Why do the best employees leave after an acquisition?
+post: Have you experienced a merger or reorganisation? What happened?
+post: Why is it so hard to walk away from a deal?
+post: What would you protect if your company was bought?
+lang: depending on how you measure it | Make a claim about your city or school "depending on how you measure it".
+lang: Revenue synergies are a different matter | Compare two things using "X is fine. Y is a different matter."
+lang: sounds compelling in a presentation | Describe an idea that sounds compelling in a presentation but fails in practice.
+task: In groups, plan the first 100 days after one company buys another: what to integrate, what to leave alone.
+task: Explain the "winner's curse" with an example from auctions, sport transfers or house buying.
+role: The deal | You're a CEO who's spent months on a deal and wants to sign today. | You're the CFO. The price has risen 20%. Persuade the CEO to walk away.
+=== cl05
+pre: Do older people in your country complain about how young people speak?
+pre: Which new words have entered your language recently?
+pre: Is there a "correct" form of a language?
+post: Should dictionaries accept new meanings like "literally"?
+post: Who changes a language — young people, media, immigrants?
+post: Is language change good, bad or neither?
+post: Which English words come from your language?
+post: When is it important to use "standard" language?
+post: Which change in your language annoys you? Why?
+lang: has somehow survived all of them | Describe something that has survived many predictions of its death.
+lang: This annoys a great many people | Name a modern habit that annoys a great many people.
+lang: Does this mean anything goes? Not quite | Answer a question about rules: "Can you wear anything to work? Not quite…"
+task: Find three words whose meaning has changed in your language or in English. Present their "journey".
+task: Rewrite a formal job-application sentence as a text message, then back. Discuss what changes.
+role: Language debate | You're a strict teacher who wants to ban slang in class. | You're a linguist. Argue for teaching awareness of variation instead.
+=== cl06
+pre: Why do prices often end in .99?
+pre: Have you ever bought something because it seemed like a bargain?
+pre: Do you spend more with a card than with cash?
+post: Which pricing effect have you noticed in your own shopping?
+post: Where is the line between clever marketing and manipulation?
+post: Should hidden fees be illegal?
+post: Do luxury brands avoid discounts? Why?
+post: How do subscription services reduce "the pain of paying"?
+post: Which effect would you use if you owned a café?
+lang: A price isn't just a number | Explain what else a price "says" about a product.
+lang: It seems absurd that | Point out something absurd about consumer behaviour.
+lang: customers are not as naïve as | Defend customers against a cynical marketing plan.
+task: Find a real menu or price list and identify the pricing tricks used. Present them.
+task: Design ethical pricing for a new product: price, ending, options — and justify each choice.
+role: Marketing meeting | You're a marketing manager who wants hidden fees at checkout. | You're the head of customer experience. Argue against it, with alternatives.
+=== dd01
+pre: How much does university cost in your country?
+pre: Who benefits from higher education — the student or society?
+pre: Predict the main arguments for and against free tuition.
+post: Who won the debate in your opinion? Why?
+post: Is free tuition a subsidy for the better-off?
+post: Does fear of debt stop some students from applying?
+post: Are maintenance grants a better solution?
+post: Should graduates pay more tax instead of fees?
+post: How is university funded in your country, and is it fair?
+lang: I struggle to see | Criticise a policy using "I struggle to see what's … about that."
+lang: That argument only holds if | Challenge an argument by stating its hidden assumption.
+lang: is a hard sell | Name an idea that would be a hard sell to teenagers.
+task: Formal class debate on the same motion. Each speaker must concede one point.
+task: Write a 150-word opinion piece answering the question, with one concession and one rebuttal.
+role: Policy talk | You're a finance minister who wants to raise fees. | You're a student leader. Negotiate a compromise.
+=== dd02
+pre: Do you prefer working or studying at home or in a shared space?
+pre: Where do good ideas come from — conversations or quiet time?
+pre: Predict: what will a CEO and a researcher disagree about?
+post: Did the CEO prove that remote work hurt innovation?
+post: Why does the researcher distinguish preference from finding?
+post: Who benefits most from office "corridor chat"?
+post: How many office days per week would you choose? Why?
+post: Was the CEO's final concession enough?
+post: How can remote teams turn ideas into products?
+lang: I'll grant you that | Accept part of an argument about online learning, then disagree.
+lang: you can't untangle the two | Give an example of two causes that are hard to untangle.
+lang: presenting a preference as though it were a finding | Criticise a claim in the news this way.
+task: Design an evidence-based office policy for a 50-person company and defend it.
+task: Summarise both speakers' positions in 60 seconds each — neutrally.
+role: Back to the office | You're a CEO ordering staff back five days a week. | You're an experienced employee with caring duties. Negotiate a hybrid arrangement.
+=== dd03
+pre: When did you last visit a zoo? How did you feel?
+pre: What are zoos for?
+pre: Predict the strongest argument on each side.
+post: Should zoos exist? Has your view changed?
+post: Which animals should never be kept in zoos?
+post: Is "education" a good argument for zoos?
+post: Are sanctuaries better than zoos?
+post: Should money go to habitats instead of zoos?
+post: What did the two speakers finally agree on?
+lang: I wouldn't dream of dismissing them | Accept an opponent's evidence before challenging it.
+lang: treating it as typical | Accuse someone of judging a group by its worst example.
+lang: I'm less bothered about the name | Agree on substance but not on terminology in a debate.
+task: Design the "zoo of the future" in groups: which animals, how much space, what purpose.
+task: Debate a related motion: "Animals should never be used for entertainment."
+role: Zoo planning | You're a zoo director who wants to keep the elephants. | You're a welfare campaigner. Argue for moving them to a sanctuary.
+=== dd04
+pre: How much should a CEO earn compared to an average worker?
+pre: Is high pay a reward for talent, risk or luck?
+pre: Predict: what will an investor and a campaigner argue?
+post: Should executive pay be capped? Why or why not?
+post: Is the "global talent" argument convincing?
+post: Should pay ratios be published?
+post: Should employees sit on pay committees?
+post: How should executives' performance be measured?
+post: What pay ratio would you consider fair?
+lang: Nobody seriously believes that | Use it to challenge an exaggerated claim.
+lang: the evidence for it is surprisingly thin | Question a popular belief this way.
+lang: I could live with | Accept part of a proposal you don't fully like.
+task: In groups, design a fair pay policy for a company of 1,000 people and present it.
+task: Research the pay ratio at one large company and discuss whether it's justified.
+role: Shareholders' meeting | You're the chair defending a CEO's 10 million bonus. | You're a shareholder and employee. Challenge the bonus.
+=== dd05
+pre: Are there wolves, bears or other large predators where you live?
+pre: Should humans bring back animals that disappeared from a region?
+pre: Who might be for and against wolves returning?
+post: Should wolves be reintroduced? What about in your country?
+post: Did the farmer make fair points?
+post: Why does the ecologist admit some claims were "oversold"?
+post: Is a fenced trial a good compromise?
+post: How should farmers be compensated?
+post: Why do projects fail if local people oppose them?
+lang: I wouldn't want to pretend the risk is zero | Admit a risk in a plan you support.
+lang: That's actually fair | Accept a criticism of your position.
+lang: show us the results rather than the promises | Respond to a politician's promise this way.
+task: Prepare a "town meeting": farmer, ecologist, tourist business, hunter — each with a two-minute statement.
+task: Write a compensation scheme for farmers in five rules.
+role: Village meeting | You're a sheep farmer firmly against wolves. | You're a project leader. Listen, acknowledge concerns and propose safeguards.
+=== dd06
+pre: Do you use machine translation? For what?
+pre: Will translators and interpreters still exist in 20 years?
+pre: Predict: where will the founder and the interpreter agree?
+post: Where is machine translation good enough — and where isn't it?
+post: Who should check translations in high-risk situations?
+post: Is post-editing a fair job, and is it fairly paid?
+post: What can't machines convey in live interpreting?
+post: How will AI change your future job?
+post: What standards should be set now?
+lang: is doing a great deal of work in that sentence | Challenge a vague phrase in an advert or political speech.
+lang: Touché | Respond with "Touché" when your partner makes a clever point, then rephrase your claim.
+lang: Shrinking and changing, rather than disappearing | Predict the future of a job using this pattern.
+task: Compare a machine translation of a paragraph from your language with a human version. Present three differences.
+task: Debate: "AI will make most language jobs obsolete within ten years."
+role: Hospital decision | You're a hospital manager who wants to use only machine translation to save money. | You're an interpreter. Argue for human interpreters in medical situations.
+=== xl01
+pre: Do you find it hard to choose from a long menu?
+pre: Is more choice always better?
+pre: Have you heard of the "jam study"?
+post: Why do some famous findings fail to replicate?
+post: When do you feel overwhelmed by choice?
+post: Why do experts enjoy more choice?
+post: How could a website or shop structure choices better?
+post: Should important choices (like pensions) have defaults?
+post: How can you check whether a "scientific fact" is reliable?
+lang: It launched a thousand business books | Describe an idea that launched a thousand articles or videos.
+lang: Here's the awkward part | Tell a success story, then add "Here's the awkward part…".
+lang: hardened into received wisdom | Name a belief that hardened into received wisdom.
+task: Redesign a confusing choice (a phone plan, a menu, course options) using defaults and grouping.
+task: Find one popular psychology claim and check if it has been replicated. Report back.
+role: Menu design | You own a restaurant with a 60-item menu and think more choice is better. | You're a consultant. Persuade the owner to restructure the menu.
+=== xl02
+pre: Have you ever been judged by a number — a grade, a target, likes?
+pre: Do targets make people work better?
+pre: Can you think of a target that people "cheated"?
+post: Which example of gaming surprised you most?
+post: Are people who game targets dishonest or rational?
+post: What valuable work goes unmeasured in your school or job?
+post: How should schools measure success without distorting it?
+post: Should bonuses be tied to numbers at all?
+post: How would you game a target if your pay depended on it?
+lang: almost comically consistent | Describe a pattern that is almost comically consistent.
+lang: throwing the baby out with the bathwater | Warn against an overreaction using this idiom.
+lang: should start a conversation | Explain what a test result or score should start rather than end.
+task: Choose a target in a real organisation and predict three ways people might game it.
+task: Design a balanced set of three measures for a teacher, nurse or salesperson.
+role: KPI meeting | You're a manager introducing a target of 50 calls per day. | You're a team member. Explain how it could backfire and suggest better measures.
+=== xl03
+pre: Who do you think of when you hear the word "genius"?
+pre: Are great discoveries made by individuals or teams?
+pre: Have you ever had a sudden idea in the shower or on a walk?
+post: Is the "lone genius" story harmful?
+post: Why do discoveries often happen simultaneously?
+post: Should Nobel prizes go to teams?
+post: Where do your best ideas come from?
+post: How can schools encourage people to "be in the conversation"?
+post: Is talent overrated?
+lang: It's a wonderful story | Introduce a myth you're about to challenge.
+lang: That's not to diminish | Praise someone while making a critical point.
+lang: be in the conversation | Give advice to a young person entering your field.
+task: Research a case of "multiple discovery" and present it in two minutes.
+task: Write a short motivational talk for students who feel "not talented enough".
+role: Prize committee | You want to give the prize to one famous scientist. | You argue it should go to the whole team.
+=== xl04
+pre: Have you experienced empty shelves or shortages?
+pre: What does "efficient" mean for a business?
+pre: Is it wise to keep extra stock "just in case"?
+post: Why do efficiency and resilience conflict?
+post: Which industries should hold more spare stock?
+post: Why do organisations forget crises so quickly?
+post: How resilient is your own life (savings, backups, skills)?
+post: Is the monoculture analogy convincing?
+post: Who should pay for resilience — companies, governments or customers?
+lang: it worked spectacularly well | Praise something before pointing out its weakness.
+lang: insurance always looks like a waste of money | Explain why people avoid preparing for rare events.
+lang: That asymmetry | Describe an unfair asymmetry in sport, school or work.
+task: Map the supply chain of one everyday product as far back as you can. Where is it fragile?
+task: Write a one-page "resilience plan" for a small café or shop.
+role: Board decision | You're a CFO who wants to cut warehouse stock by 30%. | You're operations director. Argue for keeping it, using recent examples.
+=== xl05
+pre: What are you most afraid of? Is it actually dangerous?
+pre: Is flying more or less dangerous than driving?
+pre: How do news reports affect our fears?
+post: Which bias explains your own fears best?
+post: Why are we less afraid of risks we control?
+post: How should the media report rare dangers?
+post: Are our mental shortcuts "irrational"?
+post: How would you explain a medical risk to a worried patient?
+post: Answer "compared to what?" for one of your fears.
+lang: The mismatch is enormous | Point out a gap between perception and reality.
+lang: I want to resist the conclusion that | Avoid an unfair conclusion about a group of people.
+lang: compared to what? | Challenge a scary headline using this question.
+task: Rewrite three scary percentages as natural frequencies (e.g. 3 in 10,000) and compare.
+task: Find a recent scary headline and analyse it using availability, control and dread.
+role: Doctor and patient | You're a patient afraid of a vaccine's rare side effect. | You're a doctor. Explain the risk clearly with frequencies and comparisons.
+=== xl06
+pre: Do you trust strangers in your country? Would you leave your bag in a café?
+pre: How does trust affect business?
+pre: Would you return a lost wallet with money in it?
+post: Why are high-trust countries usually richer?
+post: Why were wallets with more money returned more often?
+post: How can a society escape a low-trust trap?
+post: Which institutions are most important for trust?
+post: How can a company rebuild trust after a scandal?
+post: Is trust in your country rising or falling?
+lang: the direction of causation is fiercely debated | Make a careful claim about two related things.
+lang: a fraction of the cost | Describe something trust or technology does at a fraction of the cost.
+lang: slow to build and quick to destroy | Name something else that is slow to build and quick to destroy.
+task: Design a "lost wallet" experiment for your city: predictions and method.
+task: Prepare a two-minute talk: "How my company/school could earn more trust."
+role: After the scandal | You're a customer who lost money because of a bank's mistake. | You're the bank's manager. Begin rebuilding trust.

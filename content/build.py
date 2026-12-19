@@ -108,6 +108,48 @@ def parse_episode(block, where):
     return ep
 
 
+def parse_teacher(eps):
+    """content/episodes/teacher/*.txt (see teacher/FORMAT.md) -> ep["teach"] = {pre, post, lang:[{p, task, li}], task, role:[{t,a,b}]}"""
+    byid = {e["id"]: e for e in eps}
+    cur = None
+    for f in sorted(glob.glob(str(ROOT / "content" / "episodes" / "teacher" / "*.txt"))):
+        for ln in Path(f).read_text(encoding="utf-8").splitlines():
+            ln = ln.strip()
+            if not ln or ln.startswith("#"):
+                continue
+            if ln.startswith("=== "):
+                eid = ln[4:].strip()
+                if eid not in byid:
+                    err(f"teacher {eid}", "unknown episode"); cur = None; continue
+                cur = byid[eid].setdefault("teach", {"pre": [], "post": [], "lang": [], "task": [], "role": []})
+                continue
+            if cur is None:
+                continue
+            k, _, v = ln.partition(":")
+            k, v = k.strip(), v.strip()
+            if re.search(r"[А-Яа-яЁё]", v):
+                err(f"teacher {eid}", f"Cyrillic: {v[:50]}")
+            if k in ("pre", "post", "task"):
+                cur[k].append(v)
+            elif k == "lang":
+                phrase, _, task = [x.strip() for x in v.partition(" | ")]
+                li = next((i for i, l in enumerate(byid[eid]["lines"]) if phrase.lower() in l["t"].lower()), None)
+                if li is None or not task:
+                    err(f"teacher {eid}", f"lang phrase not in transcript or no task: {phrase[:50]}"); continue
+                cur["lang"].append({"p": phrase, "task": task, "li": li})
+            elif k == "role":
+                parts = [x.strip() for x in v.split(" | ")]
+                if len(parts) != 3:
+                    err(f"teacher {eid}", "role needs Title | A | B"); continue
+                cur["role"].append({"t": parts[0], "a": parts[1], "b": parts[2]})
+            else:
+                err(f"teacher {eid}", f"unknown line {ln[:40]}")
+    for e in eps:
+        t = e.get("teach")
+        if t and (len(t["pre"]) < 2 or len(t["post"]) < 4 or len(t["lang"]) < 2):
+            err(f"teacher {e['id']}", "needs 2+ pre, 4+ post, 2+ lang")
+
+
 def main():
     eps, seen = [], set()
     for f in sorted(glob.glob(str(ROOT / "content" / "episodes" / "*.txt"))):
@@ -121,6 +163,7 @@ def main():
                 err(ep["id"], "duplicate id")
             seen.add(ep["id"])
             eps.append(ep)
+    parse_teacher(eps)
     timings = json.loads(TIMINGS.read_text()) if TIMINGS.exists() else {}
     for ep in eps:
         t = timings.get(ep["id"])

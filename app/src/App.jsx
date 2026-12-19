@@ -5,7 +5,7 @@ import { DrillHub, DrillRun, Review } from "./Drills";
 import { REFL } from "./Episode";
 import { IMG, Mark, Banner } from "./ui";
 import { SpeakHub, SpeakRun, Phrasebook } from "./Speak";
-import { Teach, TeachMix } from "./Teach";
+import { Teach, TeachMix, EpTeach } from "./Teach";
 import { STAGE_RU, FORMAT_RU, QTYPE_RU, DRILL_RU } from "./meta";
 
 const route = () => decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("?")[0];
@@ -32,6 +32,7 @@ export default function App() {
   else if (p0 === "speak") body = <SpeakHub sp={data.sp} go={go} />;
   else if (p0 === "teach" && p1 === "mix") body = <TeachMix sp={data.sp} go={go} />;
   else if (p0 === "teach" && p1) body = <Teach key={p1} sp={data.sp} uid={p1} go={go} />;
+  else if (p0 === "eteach" && p1) body = <EpTeach key={p1} eps={data.eps} id={p1} go={go} />;
   else if (p0 === "phrasebook") body = <Phrasebook sp={data.sp} go={go} />;
   else if (p0 === "review") body = <Review data={data} go={go} />;
   else if (p0 === "progress") body = <Progress data={data} />;
@@ -40,7 +41,7 @@ export default function App() {
   return (
     <div className="app">
       {body}
-      {p0 !== "ep" && p0 !== "drill" && p0 !== "review" && !(p0 === "speak" && p1) && !(p0 === "teach" && p1 !== "mix") && <nav className="tabs">
+      {p0 !== "ep" && p0 !== "eteach" && p0 !== "drill" && p0 !== "review" && !(p0 === "speak" && p1) && !(p0 === "teach" && p1 !== "mix") && <nav className="tabs">
         {[["", "Маршрут", "M4 6h16M4 12h10M4 18h6"], ["drills", "Тренажёры", "M5 9v6M9 6v12M13 9v6M17 4v16M21 10v4"], ["speak", "Говорим", "M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3"], ["progress", "Прогресс", "M4 20V10M10 20V4M16 20v-8M22 20H2"]].map(([k, n, d]) =>
           <button key={k} className={tab === k ? "on" : ""} onClick={() => go(k)}><svg viewBox="0 0 24 24"><path d={d} /></svg>{n}</button>)}
       </nav>}

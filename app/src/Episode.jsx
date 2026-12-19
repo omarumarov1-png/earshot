@@ -28,6 +28,7 @@ export default function Episode({ ep, next, go, all, relisten }) {
       <header className="ephead">
         <button className="iconbtn" onClick={() => go("")} aria-label="Назад">←</button>
         <div className="eptitle"><span className={"lvl " + ep.level}>{ep.level}</span><b>{ep.title}</b><i>{FORMAT_RU[ep.format]} · {ep.ru}</i></div>
+        {ep.teach && <button className="chip teachchip" onClick={() => { audio.stop(); go("eteach/" + ep.id); }} title="Материалы для учителя">🎓</button>}
       </header>
       {step !== "done" && !relisten && <ol className="steps">{STEPS.map(([k, n], i) => <li key={k} className={i < idx ? "past" : i === idx ? "now" : ""}><span>{i < idx ? "✓" : i + 1}</span><em>{n}</em></li>)}</ol>}
       {!ep.audio && <p className="warn">Аудио для этого эпизода ещё готовится.</p>}
@@ -332,6 +333,7 @@ function Done({ ep, res, next, go }) {
           : tips.length > 0 && <ul className="tips">{tips.map((k) => <li key={k}><b>{REFL_TIP[k][0]}:</b> {REFL_TIP[k][1]} {REFL_TIP[k][2] && <button className="link" onClick={() => go(REFL_TIP[k][2])}>Открыть →</button>}</li>)}</ul>}
       </div>
       <p className="tip">Этот эпизод вернётся для переслушивания через 1, 3 и 7 дней — так закрепляется восприятие.</p>
+      {ep.teach && <button className="btn dcard teachcta" onClick={() => go("eteach/" + ep.id)}><b>🎓 Обсудить с учителем</b><span className="muted"> — вопросы, фразы из записи, задания и ролевая игра</span></button>}
       <div className="row">
         {next && <button className="btn primary" onClick={() => go("ep/" + next.id)}>Следующий: {next.title}</button>}
         <button className="btn" onClick={() => go("")}>К маршруту</button>
