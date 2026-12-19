@@ -150,6 +150,41 @@ def parse_teacher(eps):
             err(f"teacher {e['id']}", "needs 2+ pre, 4+ post, 2+ lang")
 
 
+def parse_bteach(drills):
+    """content/business/teacher.txt -> {"bfunc-B1": {pre, post, task, role}}; one pack per business drill kind + level"""
+    f = ROOT / "content" / "business" / "teacher.txt"
+    packs, cur, key = {}, None, ""
+    if not f.exists():
+        return packs
+    have = {f"{d['kind']}-{d['level']}" for d in drills if d["kind"].startswith("b") and d["kind"] != "big"}
+    for ln in f.read_text(encoding="utf-8").splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith("#"):
+            continue
+        if ln.startswith("=== "):
+            key = "-".join(ln[4:].split())
+            if key not in have:
+                err(f"bteach {key}", "no drills of this kind/level"); cur = None; continue
+            cur = packs.setdefault(key, {"pre": [], "post": [], "task": [], "role": []}); continue
+        if cur is None:
+            continue
+        k, _, v = ln.partition(":"); k, v = k.strip(), v.strip()
+        if re.search(r"[А-Яа-яЁё]", v):
+            err(f"bteach {key}", f"Cyrillic: {v[:50]}")
+        if k in ("pre", "post", "task"):
+            cur[k].append(v)
+        elif k == "role":
+            parts = [x.strip() for x in v.split(" | ")]
+            if len(parts) != 3:
+                err(f"bteach {key}", "role needs Title | A | B"); continue
+            cur["role"].append({"t": parts[0], "a": parts[1], "b": parts[2]})
+        else:
+            err(f"bteach {key}", f"unknown line {ln[:40]}")
+    for k in sorted(have - set(packs)):
+        err(f"bteach {k}", "missing pack")
+    return packs
+
+
 def main():
     eps, seen = [], set()
     for f in sorted(glob.glob(str(ROOT / "content" / "episodes" / "*.txt"))):
@@ -179,6 +214,7 @@ def main():
     for i, e in enumerate(eps):          # file order = learning order (short -> long)
         e["n"] = i + 1
     (OUT / "episodes.json").write_text(json.dumps(eps, ensure_ascii=False, separators=(",", ":")))
+    (OUT / "bteach.json").write_text(json.dumps(parse_bteach(drills), ensure_ascii=False, separators=(",", ":")))
     (OUT / "drills.json").write_text(json.dumps(drills, ensure_ascii=False, separators=(",", ":")))
     from collections import Counter
     c = Counter((e["level"], e["format"]) for e in eps)

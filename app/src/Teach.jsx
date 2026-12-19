@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useStore, update, shuffle, audio } from "./lib";
 import { IMG, Banner } from "./ui";
+import { DRILL_RU, BUSINESS } from "./meta";
 
 const TABS = [["q", "Вопросы"], ["sit", "Ситуации"], ["role", "Ролевые"], ["games", "Игры"]];
 
@@ -210,6 +211,72 @@ export function EpTeach({ eps, id, go }) {
     {tab === "task" && <div>
       <ol className="tasks">{tp.task.map((t, i) => <li key={i} className="card">{t}</li>)}</ol>
       {tp.role.length > 0 && <><h2 className="h2">Ролевая игра</h2><Roles roles={tp.role} /></>}
+    </div>}
+  </div>;
+}
+
+// Teacher pack for a business drill set (kind + level): live class round built from the real drills, warm-up, discussion, tasks, roles.
+const FOLLOW = {
+  bfunc: "Скажите ту же функцию другими словами — ещё две фразы. Затем кто-то отвечает на неё.",
+  bmean: "Как сказать это прямо? А как ещё мягче? В какой ситуации эта фраза уместна?",
+  bact: "Перескажите сообщение коллеге своими словами (She said that…). Что сделать, кому и к какому сроку?",
+  breply: "Почему другие ответы не подходят: грамматика, смысл или тон? Придумайте свой ответ и продолжите диалог ещё на две реплики.",
+  bdict: "Один ученик пишет фразу на доске, класс исправляет. Затем замените одно слово так, чтобы смысл изменился.",
+};
+const BTABS = [["live", "Живой раунд"], ["pre", "Разогрев"], ["post", "Обсуждение"], ["task", "Задания"]];
+function LiveRound({ items, kind }) {
+  const order = useMemo(() => shuffle(items.map((_, i) => i)), [items]);
+  const [k, setK] = useState(0), [opts, setOpts] = useState(false), [ans, setAns] = useState(false);
+  useEffect(() => () => audio.stop(), []);
+  const d = items[order[k]];
+  const shown = useMemo(() => (d && d.o ? shuffle(d.o) : null), [d]);
+  const play = (slow) => { audio.load(`audio/${d.id}.mp3`); audio.seek(0); slow ? audio.range(0, 999, 0.75) : audio.play(); };
+  const go = (dir) => { setK((k + dir + items.length) % items.length); setOpts(false); setAns(false); audio.stop(); };
+  if (!d) return <p className="muted">Нет заданий.</p>;
+  return <div>
+    <p className="muted small">Включите запись для всего класса. Ученики отвечают устно или на мини-досках, потом откройте ответ. {kind === "bact" ? "Сначала прочитайте вопрос вслух." : ""}</p>
+    <div className="card bigq live">
+      <span className="muted small">Задание {k + 1} / {items.length}</span>
+      <p className="lq">{kind === "bact" ? d.ru : DRILL_RU[kind][0]}</p>
+      <div className="row"><button className="btn primary" onClick={() => play(false)}>▶ Слушать</button><button className="btn" onClick={() => play(true)}>Медленно</button></div>
+      {d.o && <button className="btn ghost" onClick={() => setOpts(!opts)}>{opts ? "Скрыть варианты" : "Показать варианты"}</button>}
+      {opts && shown && <ol className="lopts">{shown.map((o, i) => <li key={i} className={ans && o === d.a[0] ? "ok" : ""}>{o}</li>)}</ol>}
+      <button className="btn ghost" onClick={() => setAns(!ans)}>{ans ? "Скрыть ответ" : "Показать ответ"}</button>
+      {ans && <div className="lans"><p className="lsay">«{d.say}»</p>{kind !== "bdict" && <p><b>Ответ:</b> {d.a[0]}</p>}</div>}
+    </div>
+    <div className="row"><button className="btn" onClick={() => go(-1)}>← Назад</button><button className="btn primary" onClick={() => go(1)}>Дальше →</button></div>
+    <p className="tip"><b>После ответа:</b> {FOLLOW[kind]}</p>
+  </div>;
+}
+export function BTeach({ drills, id, go }) {
+  const st = useStore();
+  const [pk, setPk] = useState(null), [tab, setTab] = useState("live");
+  let [kind, lvl] = (id || "bfunc-B1").split("-");
+  if (!BUSINESS.includes(kind)) kind = "bfunc";
+  const levels = ["A2", "B1", "B2"].filter((l) => drills.some((d) => d.kind === kind && d.level === l));
+  if (!levels.includes(lvl)) lvl = levels.includes("B1") ? "B1" : levels[0];
+  useEffect(() => { fetch("data/bteach.json").then((r) => r.json()).then(setPk).catch(() => setPk({})); }, []);
+  const items = useMemo(() => drills.filter((d) => d.kind === kind && d.level === lvl && d.has), [drills, kind, lvl]);
+  const big = st.spSet && st.spSet.big;
+  const tp = pk && pk[kind + "-" + lvl];
+  const to = (k, l) => { const ls = ["A2", "B1", "B2"].filter((x) => drills.some((d) => d.kind === k && d.level === x)); go("bteach/" + k + "-" + (ls.includes(l) ? l : ls[0])); };
+  return <div className={"screen speak teach" + (big ? " bigtext" : "")}>
+    <div className="runhead">
+      <button className="x" onClick={() => go("drills")} aria-label="Назад">←</button>
+      <h1 className="h1" style={{ margin: 0, fontSize: "1.1rem" }}><span className={"lvl " + lvl}>{lvl}</span> {DRILL_RU[kind][0]}</h1>
+      <button className="chip" onClick={() => update((s) => ({ spSet: { ...(s.spSet || {}), big: !big } }))} title="Крупный шрифт для проектора">Aa</button>
+    </div>
+    <Banner img={IMG.business} kicker="Для учителя" title={DRILL_RU[kind][0]} sub={DRILL_RU[kind][1]} />
+    <div className="filter">{BUSINESS.map((k) => <button key={k} className={k === kind ? "on" : ""} onClick={() => to(k, lvl)}>{DRILL_RU[k][0]}</button>)}</div>
+    <div className="filter">{levels.map((l) => <button key={l} className={l === lvl ? "on" : ""} onClick={() => to(kind, l)}>{l}</button>)}<span className="muted small">{items.length} заданий с аудио</span></div>
+    <div className="filter tabs2">{BTABS.map(([k, n]) => <button key={k} className={tab === k ? "on" : ""} onClick={() => setTab(k)}>{n}</button>)}</div>
+    {tab === "live" && <LiveRound key={kind + lvl} items={items} kind={kind} />}
+    {tab !== "live" && !tp && <p className="muted">{pk ? "Материалы не найдены." : "Загрузка…"}</p>}
+    {tab === "pre" && tp && <Carousel key={"pre" + kind + lvl} items={tp.pre} label="Вопрос" hint="Перед тренажёром: 2–3 минуты в парах, затем несколько ответов на весь класс." />}
+    {tab === "post" && tp && <Carousel key={"post" + kind + lvl} items={tp.post} label="Вопрос" hint="После раунда: обсудите, что было трудно услышать и почему. Ученик отвечает 30–60 секунд с примером." />}
+    {tab === "task" && tp && <div>
+      <ol className="tasks">{tp.task.map((t, i) => <li key={i} className="card">{t}</li>)}</ol>
+      {tp.role.length > 0 && <><h2 className="h2">Ролевая игра</h2><Roles key={kind + lvl} roles={tp.role} /></>}
     </div>}
   </div>;
 }

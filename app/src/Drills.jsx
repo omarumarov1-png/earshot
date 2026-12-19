@@ -24,6 +24,7 @@ export function DrillHub({ drills, go }) {
         return <div key={name} className="dgroup">
           <Banner img={GROUP_IMG[gi]} title={name} sub={sub} />
           {bus && <div className="filter">{LEVELS.map(([k, n]) => <button key={k} className={blvl === k ? "on" : ""} onClick={() => update(() => ({ blvl: k }))}>{n}</button>)}</div>}
+          {bus && <button className="mixbtn teachcta" onClick={() => go("bteach/bfunc-" + (blvl === "all" ? "B1" : blvl))}><b>🎓 Для учителя</b><span>живой раунд для класса, вопросы, задания и ролевые карточки</span></button>}
           {bus && <button className="mixbtn" onClick={() => go("drill/bmix")}><b>Деловой микс</b><span>10 заданий из всех деловых тем{blvl !== "all" ? ` · ${blvl}` : ""}</span></button>}
           {kinds === DRILL_GROUPS[0][2] && <button className="mixbtn" onClick={() => go("drill/mix")}><b>Смешанная тренировка</b><span>10 заданий: цифры, даты, имена</span></button>}
           <div className="dgrid">{ks.map((k) => {

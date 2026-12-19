@@ -435,3 +435,11 @@ body { font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiase
 .tasks li { counter-increment: tk; font-size: 17px; line-height: 1.5; display: grid; grid-template-columns: 30px 1fr; gap: 10px; }
 .tasks li::before { content: counter(tk); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--b2); color: #fff; font-weight: 800; font-size: 13px; }
 .speak.bigtext .tasks li { font-size: 22px; }
+.live { display: grid; gap: 10px; justify-items: start; text-align: left; }
+.live .lq { font-family: var(--display); font-size: clamp(20px, 4.6vw, 30px); letter-spacing: -0.02em; margin: 0; }
+.speak.bigtext .live .lq { font-size: clamp(28px, 6vw, 44px); }
+.lopts { margin: 0; padding-left: 22px; display: grid; gap: 6px; font-size: 18px; }
+.lopts li.ok { font-weight: 800; color: var(--b2); }
+.lans { animation: rise .3s var(--ease) both; }
+.lans .lsay { font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+.speak.bigtext .lopts, .speak.bigtext .lans .lsay { font-size: 24px; }

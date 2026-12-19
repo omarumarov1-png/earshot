@@ -1,0 +1,185 @@
+# Teacher packs for business drills: one per drill kind + level (built by content/build.py into data/bteach.json)
+# === kind level ; pre: / post: / task: / role: Title | A | B   (English only)
+
+=== bfunc A2
+pre: How do you say "yes" politely in English? Give three ways.
+pre: How do you say "sorry" at work?
+pre: What do you say when you don't understand?
+post: Which phrases were easy to recognise? Which were difficult?
+post: How did the speaker's voice help you understand?
+post: Which phrase is more polite: "Again, please" or "Sorry, could you repeat that?"
+post: Which three phrases will you use this week?
+post: How do people agree or say sorry in your language? Is it different?
+task: Function cards: each student gets a card (agree, sorry, request, thank). They say a phrase; the class guesses the function.
+task: Write a short dialogue at work with four functions: greeting, request, thanks, goodbye.
+role: Office help | Ask your colleague for three things: a pen, a file, help with the printer. | Say yes, say sorry once, and offer help.
+role: Small problem | You're late for a meeting. Say sorry and give a reason. | Accept the apology and tell them what they missed.
+=== bfunc B1
+pre: How do you disagree politely in English?
+pre: What do you say when you want to change the topic in a meeting?
+pre: How do you check that someone understood you?
+post: Which functions were easiest to recognise? Why?
+post: Which phrases sounded too direct? Which sounded very polite?
+post: How did intonation help you recognise the function?
+post: Which function do you find hardest to use yourself?
+post: Is it rude to interrupt in your culture? How do people do it?
+task: Function bingo: students write nine functions in a grid; the teacher plays drills; first line wins.
+task: Hold a 5-minute mini-meeting where each student must use three functions from a card.
+role: Meeting | You're the chair. Suggest an idea, check understanding and summarise. | You disagree politely, ask to clarify and agree at the end.
+role: Customer call | You complain about a late order. | Apologise, offer help and confirm the next step.
+=== bfunc B2
+pre: How can you disagree without saying "I disagree"?
+pre: How do people give bad news at work?
+pre: What phrases do you use to summarise a discussion?
+post: Which phrases were hard to classify? Why?
+post: Can one phrase have two functions? Give an example.
+post: Which functions depend most on tone of voice?
+post: Which phrases will you add to your meeting vocabulary?
+post: How do you interrupt someone senior without sounding rude?
+task: Upgrade game: the teacher says a simple phrase ("I don't agree"); students make it sound more professional.
+task: Run a 10-minute meeting on a real decision. Observers tick each function they hear.
+role: Bad news | You must tell a client their project will be two weeks late. | You're the client. React, ask questions and agree on a plan.
+role: Strategy meeting | Interrupt politely, change the topic and summarise. | Defend your proposal and disagree diplomatically.
+=== bmean B1
+pre: Does "That's interesting" always mean "I like it"?
+pre: What do people say when they mean "no" but don't want to say it?
+pre: Are people in your country direct or indirect at work?
+post: Which phrases surprised you? Why?
+post: Why do people speak indirectly at work?
+post: Is indirect English confusing? When?
+post: Which phrase have you heard in real life?
+post: When is it better to be direct?
+task: Two columns: "What they say" / "What they mean". The class adds five phrases each.
+task: In pairs, say a direct sentence ("Your idea is bad"); your partner makes it polite.
+role: Feedback | Give polite but negative feedback on your partner's plan. | Read between the lines and ask what they really think.
+role: Invitation | Invite your colleague to a weekend event. | You don't want to go. Say no without saying "no".
+=== bmean B2
+pre: What does "With respect…" usually mean in a British meeting?
+pre: Can understatement cause problems in international teams?
+pre: How do you know when someone is being polite but critical?
+post: Which phrases were the hardest to decode? Why?
+post: How do tone and stress change the meaning?
+post: Should international teams avoid indirect phrases?
+post: How would you check what someone really meant?
+post: Which phrases would you use yourself, and which would you avoid?
+task: Decode and rewrite: the teacher plays a phrase; one group says the real meaning, another makes it even more polite.
+task: Write a "translation guide" for new international colleagues with eight phrases.
+role: Project review | You're a manager who never criticises directly. Give feedback on a weak report. | Read between the lines, ask for clarification and agree on changes.
+role: Negotiation | Say "We'll think about it" and other indirect phrases. | Find out what the other side really means.
+=== bact A2
+pre: What information is important in a phone message?
+pre: Do you write notes when you listen to a message?
+pre: What do people usually ask colleagues to do?
+post: Which information was hard to hear: times, places or names?
+post: Did reading the question first help? Why?
+post: What do you do when you miss information?
+post: Which messages were the most useful at work?
+post: How do you remember times and numbers?
+task: Message chain: the teacher reads a message to one student; it goes around the class; compare the last version with the first.
+task: Write three short messages for colleagues: who, what, when.
+role: Phone message | Leave a message: time change, room and a request. | Take notes and repeat the message back.
+role: Office help | Ask your colleague to do two things today. | Check the details: what, where and when.
+=== bact B1
+pre: What makes instructions clear or unclear?
+pre: How do you check what you have to do after a meeting?
+pre: Do you prefer instructions by email or by phone?
+post: Which details were easy to miss?
+post: How did you find the key word in the message?
+post: Which wrong answers were tempting? Why?
+post: What should you do if you're not sure about a task?
+post: How do you organise your tasks after a meeting?
+task: Listen and act: the teacher plays a message; students write the action, person and deadline in a table.
+task: Write a follow-up email confirming three tasks from a meeting.
+role: Task handover | You're going on holiday. Give your colleague three tasks with deadlines. | Ask questions and confirm the details.
+role: Client request | Call with a change to your order. | Note the change and repeat it back.
+=== bact B2
+pre: How much detail should a voicemail have?
+pre: How do you deal with unclear requests from senior people?
+pre: What questions do you ask before starting a task?
+post: Which messages had extra information that wasn't important?
+post: How did you separate the main point from background details?
+post: Which questions were most difficult? Why?
+post: How do you confirm a task without sounding unsure?
+post: What happens when instructions are misunderstood?
+task: Summary challenge: after each message, one student summarises it in one sentence of under 15 words.
+task: Write a voicemail with background and one clear action; your partner finds the action.
+role: Busy manager | Give fast, detailed instructions about a client visit. | Ask clarifying questions and confirm.
+role: Supplier call | Explain a delay and ask the client to choose an option. | Understand the options and decide.
+=== breply A2
+pre: What do you say when someone says "How are you?"
+pre: What do you say when someone offers you a coffee?
+pre: How do you answer the phone at work?
+post: Why were some answers wrong even when the grammar was correct?
+post: Which replies were natural and friendly?
+post: What answers do you use every day?
+post: How do you reply when you don't understand?
+post: Which reply was the most useful for you?
+task: Fast replies: the teacher says a phrase; students answer in under 3 seconds.
+task: Write five common questions at work and good replies.
+role: Office small talk | Ask three small-talk questions. | Reply naturally and ask one question back.
+role: Reception | Greet a visitor and offer help. | Reply politely and explain why you're there.
+=== breply B1
+pre: How do you reply when someone asks for something you can't do?
+pre: What's a good reply to "Could you send me the report?"
+pre: How do you keep a conversation going?
+post: Why were the wrong replies wrong: grammar, meaning or tone?
+post: Which replies were the most professional?
+post: How can a good reply also give information?
+post: Which replies would you like to use?
+post: What's a bad reply you've heard at work or school?
+task: Reply chain: student A says a line, B replies, C continues. Keep it going for six lines.
+task: Write three requests and two possible replies each: yes and a polite no.
+role: Requests | Ask your colleague for three favours. | Reply: yes, yes with a condition, and a polite no.
+role: Phone call | Call to speak to a manager who is busy. | Reply, take a message and confirm.
+=== breply B2
+pre: How do you reply when someone disagrees with your proposal?
+pre: What do you say when a deadline is impossible?
+pre: How can a reply move a discussion forward?
+post: Why do good replies often ask a question?
+post: Which wrong replies misunderstood the phrase?
+post: How can you reply to criticism without being defensive?
+post: Which replies sounded senior and confident?
+post: What makes a reply diplomatic?
+task: Better reply: the teacher plays a line; groups compete to give the most professional reply.
+task: Write a short tense email exchange (four messages) with diplomatic replies.
+role: Difficult client | Push for a lower price and a faster deadline. | Reply diplomatically and propose solutions.
+role: Team conflict | Criticise your colleague's report. | Reply calmly, ask questions and agree on changes.
+=== bdict A2
+pre: How do you spell your company or school name?
+pre: Which English words are hard to spell?
+pre: Do you write notes in English?
+post: Which words did you miss? Why?
+post: Which small words are hard to hear (a, the, at, on)?
+post: How did you check your answer?
+post: Which sentences will you use at work?
+post: What helps you write faster?
+task: Board dictation: one student writes on the board; the class corrects together.
+task: Change one word in each sentence to make a new sentence and dictate it to your partner.
+role: Office notes | Dictate a short message: name, time, room. | Write it and read it back.
+role: Order | Dictate a simple order: product, number, day. | Write it and check the details.
+=== bdict B1
+pre: Which words do people often say quickly and quietly?
+pre: When do you need to write exactly what someone says?
+pre: What's harder: hearing words or spelling them?
+post: Which sounds or words caused mistakes?
+post: Did you miss weak forms (to, for, of, can)?
+post: Which phrases are useful for emails?
+post: How did linking between words make it harder?
+post: What will you practise this week?
+task: Running dictation: sentences are on the wall; one student reads and runs back to dictate to their partner.
+task: Use five dictated phrases in a short email.
+role: Email by phone | Dictate a short email to your assistant. | Write it, read it back and correct mistakes.
+role: Meeting notes | Say three decisions from a meeting. | Write them as notes and check.
+=== bdict B2
+pre: Which business words are hard to spell (e.g. "receive", "occurred")?
+pre: Do you take minutes in meetings?
+pre: Why is it hard to write long sentences from listening?
+post: Which words were new? Which were hard to spell?
+post: How did you keep the whole sentence in memory?
+post: Which phrases are formal? Where would you use them?
+post: What strategy works best: write key words first or everything at once?
+post: Which sentences would fit in a report?
+task: Dictogloss: the teacher reads a sentence twice; students note key words, then rebuild it in groups.
+task: Write a short report paragraph using four dictated phrases.
+role: Minutes | Dictate three formal decisions from a board meeting. | Take minutes and read them back.
+role: Client call | Give complex information about a contract change. | Write the key points and confirm.
