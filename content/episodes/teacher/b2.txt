@@ -1,0 +1,260 @@
+=== n01
+pre: Should cars be banned from city centres? Why or why not?
+pre: Who would be happy and who would be unhappy about a car ban?
+post: What are the rules of the new ban, and who can still drive?
+post: Is the shop owner's worry fair? How does the council answer it?
+post: How will the council decide if the ban works?
+post: Would a car ban work in your city? Where exactly?
+post: What else could a city do to reduce pollution?
+lang: not everyone is convinced | Report a new rule at your school or work, then add who isn't convinced.
+lang: unsurprisingly, are delighted | Report a piece of news and say who, unsurprisingly, is delighted or angry.
+task: Write a short news report (6 sentences) about a change in your city: what, who, why, reactions.
+task: Hold a town meeting: shop owner, cyclist, resident, council member — one minute each.
+role: Shop owner and council | You run a furniture shop. You're afraid of losing customers. | You're from the council. Explain the ban and offer solutions.
+=== n02
+pre: Have you noticed food getting more expensive or smaller?
+pre: What do you think "shrinkflation" means?
+post: Why has the price of cocoa risen so much?
+post: How are companies responding?
+post: Is shrinkflation honest? Should it be illegal?
+post: Why won't prices fall soon?
+post: Who are the winners and losers?
+lang: Unusual weather is part of the problem | Explain a problem with "X is part of the problem, and so is Y".
+lang: prices are unlikely to fall soon | Make a careful prediction about prices in your country.
+task: Find a product that has become smaller or more expensive. Present the "before and after".
+task: Write a 100-word news story about a price rise, with one reason and one reaction.
+role: Customer complaint | You're a customer angry that your chocolate bar is smaller. | You work for the chocolate company. Explain why politely.
+=== n03
+pre: What time does school or work start for you? Is it too early?
+pre: Do teenagers need more sleep than adults?
+post: Why do teenagers find it hard to wake up early?
+post: What were the results at Ridgeway Academy?
+post: What problems did the change cause for families?
+post: Should all schools start later? Why or why not?
+post: What would be the perfect school or work timetable?
+lang: The results, published this week, are striking | Report a surprising result from your class or life.
+lang: better than nothing | Suggest a small change that's better than nothing.
+task: Survey your class about sleep: bedtime, wake-up time, how tired they feel. Present the results.
+task: Write a letter to your head teacher or manager suggesting a later start.
+role: School meeting | You're a parent. A later start is a problem for your family. | You're the head teacher. Explain the benefits and find a solution.
+=== n04
+pre: Where are your clothes made? Check a label.
+pre: Why do companies move factories abroad?
+post: Why is the company bringing production back?
+post: Will the new factory create as many jobs as before? Why?
+post: What's "reshoring", and is it a big trend?
+post: Is it better to buy products made locally? Why?
+post: How will machines change factory jobs?
+lang: So why the change? | Report a change, then ask "So why the change?" and answer.
+lang: Not everyone is celebrating, though | Give good news and then the other side.
+task: In groups, list pros and cons of making clothes locally vs abroad. Present your conclusion.
+task: Write three interview questions for the CEO and role-play the interview.
+role: Local radio | You're a radio journalist. Ask about jobs and machines. | You're the CEO. Explain the decision honestly.
+=== n05
+pre: Have you ever been affected by a flood or a storm?
+pre: What should you do when trains are cancelled?
+post: What has the rain closed?
+post: What can train passengers do?
+post: Why shouldn't drivers go through flood water?
+post: What's the good news?
+post: How well does your country deal with extreme weather?
+lang: that's about a month's rain in one night | Explain a big number in simple terms.
+lang: The good news | Give bad news, then the good news.
+task: Write and read a one-minute local news update about bad weather. The class notes key facts.
+task: Make a list of what a family should do before and during a flood.
+role: Station information | You work at the station. Explain the replacement buses and refunds. | You need to get to Carlford for a job interview today.
+=== n06
+pre: Would you use a delivery robot? Why or why not?
+pre: What jobs might robots do in the next ten years?
+post: How does the delivery robot service work?
+post: Who loves it, and why?
+post: What problems have residents complained about?
+post: Should robots be allowed on pavements?
+post: Would this service work in your town?
+lang: I love it, honestly | Give an honest opinion about a new service.
+lang: some residents have complained that | Report complaints about something new in your city.
+task: Design rules for delivery robots in your city: five rules.
+task: Debate: "Robots should not be allowed on pavements."
+role: Town meeting | You're a parent with a pram. The robots block the pavement. | You're from the robot company. Answer the complaint.
+=== n07
+pre: When did you last visit a museum?
+pre: Would you like to borrow a painting for your home?
+post: Why did the gallery start the lending scheme?
+post: What are the rules for borrowers?
+post: Why do they choose borrowers by lottery?
+post: How has the scheme changed people's relationship with art?
+post: What else could museums lend?
+lang: Demand has been enormous | Describe something very popular in your city.
+lang: reassuringly short | Report something that is reassuringly short or small.
+task: Choose a painting you'd borrow and present why in one minute.
+task: Design a lending scheme for your school or city: what, how long, rules.
+role: Museum desk | You work at the museum. Explain the rules. | You want to borrow a painting but you have three cats.
+=== n08
+pre: Do you prefer shopping online or in shops?
+pre: Are there many empty shops in your town?
+post: How has Castle Street changed?
+post: What kind of businesses are opening?
+post: Why did rents fall, and how did the council help?
+post: What will the high street of the future look like?
+post: What would you open on your high street?
+lang: Part of the change is down to | Explain one reason for a change.
+lang: Not every town is recovering, though | Add a limit to good news.
+task: In groups, design the "perfect high street" for your town and present it.
+task: Write a short news report about a street in your city.
+role: Landlord and tenant | You're a landlord who wants high rent. | You want to open a repair café. Negotiate the rent.
+=== lc01
+pre: What's your favourite brand? Why?
+pre: Is a brand just a logo?
+post: What's the lecturer's definition of a brand?
+post: What are the three sources of expectations?
+post: What happens if the sources don't match?
+post: Why do strong brands care about small things?
+post: Which brand has disappointed you? Why?
+lang: a question that sounds simple but isn't | Introduce a topic that sounds simple but isn't.
+lang: This is by far the most powerful | Say what is by far the most important factor in learning English.
+task: Do the seminar task: choose a brand, list your expectations and where each comes from.
+task: In groups, analyse one brand: experience, recommendations, communication. Do they match?
+role: Brand meeting | You're a manager who wants to spend more on advertising. | You're a consultant. Argue for training staff instead.
+=== lc02
+pre: How do companies show if they had a good or bad quarter?
+pre: Which numbers are most important for a business?
+post: What was the headline result?
+post: Why are subscriptions so important?
+post: Why did Asia do badly?
+post: Why did customer support costs rise, and was it worth it?
+post: What are the priorities for next quarter?
+lang: Let me start with the headline | Present the main result of your week or month.
+lang: That was a deliberate decision | Explain a decision that looked strange but was deliberate.
+task: Present three numbers about your class, school or company in a one-minute "results presentation".
+task: Prepare three questions an investor might ask, and answer them.
+role: Results Q&A | You're an investor. Ask about Asia and costs. | You're the presenter. Answer clearly.
+=== lc03
+pre: How many hours do you sleep before an exam?
+pre: Do you study late at night? Does it work?
+post: What is "consolidation"?
+post: What did the experiment show?
+post: Why is the first night after learning important?
+post: What are the three practical tips?
+post: Will you change how you study?
+lang: In other words | Explain an idea and then say it more simply.
+lang: by all means | Give permission with a condition.
+task: Make a one-week study plan with sleep in mind and present it.
+task: Explain consolidation to a younger student in 30 seconds.
+role: Exam night | You plan to study all night before an exam. | You're a friend. Persuade them to sleep.
+=== lc04
+pre: How many meetings or lessons do you have each week? Are they useful?
+pre: What makes a meeting a waste of time?
+post: What are the five habits?
+post: Which habit is the most important? Why?
+post: What happened at the company that used the habits?
+post: When are meetings really necessary?
+post: Which habit would help your school or team most?
+lang: Let's be honest | Start an honest comment about school, work or meetings.
+lang: The goal isn't zero meetings | Correct a misunderstanding: "The goal isn't… It's…".
+task: Do the workshop task: redesign one regular meeting or class using the five habits.
+task: Write a clear meeting invitation with a purpose, an agenda and a time.
+role: Meeting redesign | You're a manager who loves long meetings. | You're a trainer. Suggest the five habits.
+=== lc05
+pre: Why are strawberries more expensive in winter?
+pre: What makes prices go up or down?
+post: What's the difference between supply and demand?
+post: What is the equilibrium price?
+post: What happened to coffee prices and why?
+post: What are inelastic products?
+post: Which price has changed in your country recently? Why?
+lang: Supply works the other way round | Compare two things that work the other way round.
+lang: Notice that nobody had to decide this | Point out something that happened without a plan.
+task: Do the lecturer's task: explain one recent price change using supply and demand.
+task: Draw a simple supply and demand chart and explain it to your partner.
+role: Market stall | You sell strawberries. It's winter and prices are high. | You're a customer. Ask why and negotiate.
+=== lc06
+pre: What do you usually put off doing?
+pre: Is procrastination laziness?
+post: What is procrastination really about, according to research?
+post: What are the three strategies?
+post: Why does forgiving yourself help?
+post: Which strategy will you try?
+post: What feeling makes you procrastinate?
+lang: Let me start with a confession | Start a short talk with a confession.
+lang: what feeling am I trying to avoid? | Ask yourself this question about a task you're delaying.
+task: Choose a task you're avoiding. Make it smaller: write the first tiny step and do it today.
+task: Give a one-minute talk with a confession, a fact and a tip.
+role: Study buddy | You keep delaying your essay. | You're a friend. Help using the three strategies.
+=== lc07
+pre: Are you good at remembering names or numbers?
+pre: How do you study for exams?
+post: What are the three stages of memory?
+post: Why are phone numbers split into groups?
+post: What's the real problem with forgetting?
+post: What are the two best techniques?
+post: Why do students do the opposite?
+lang: Working memory is surprisingly small | Share a surprising fact.
+lang: Unfortunately, students tend to do the opposite | Describe what people tend to do wrong.
+task: Make five test questions on this lecture and test your partner (retrieval practice).
+task: Create a spacing plan to learn 50 new words in two weeks.
+role: Study advice | You re-read your notes three times before every exam. | Explain retrieval practice and spacing.
+=== lc08
+pre: Have you ever been part of a project that failed?
+pre: Why do projects often finish late?
+post: What are the four reasons projects fail?
+post: What is scope creep and how can you control it?
+post: What is the planning fallacy?
+post: Why does bad news travel slowly?
+post: Which reason have you seen most?
+lang: you're in trouble already | Describe an early warning sign of a problem.
+lang: The solution isn't to say no to everything | Suggest a balanced solution.
+task: Think of a failed project (school, work, home) and analyse it using the four reasons.
+task: Write a short plan to make it safe for a team to share bad news.
+role: Project check | You're a team member. The project is late but you're afraid to say so. | You're a project leader. Make it safe to share the problem.
+=== lc09
+pre: Do you work or study in cafés?
+pre: Why are cafés good places to meet?
+post: How did coffee reach Europe?
+post: Why were coffee houses so popular?
+post: How did Lloyd's start?
+post: Why did the king try to close them?
+post: Are modern cafés similar to old coffee houses?
+lang: Let me tell you how it | Start telling the history of something.
+lang: Not everyone was happy, of course | Add the other side of a story.
+task: Present the history of a place, drink or food from your country in one minute.
+task: Design a modern "coffee house for ideas" for your city.
+role: Café owner | You want to ban laptops in your café. | You're a student who works there every day. Persuade the owner.
+=== lc10
+pre: Have you ever negotiated a price or a salary?
+pre: Who should make the first offer in a negotiation?
+post: What is BATNA and why is it important?
+post: What is anchoring? Give an example.
+post: What's the difference between positions and interests?
+post: Explain the orange example.
+post: Which idea will you use next time?
+lang: In simple terms | Explain a difficult idea in simple terms.
+lang: why is that important to you? | Ask this question in a short negotiation.
+task: Find each other's interests in a role-play negotiation about a holiday destination.
+task: Write your BATNA for a real situation: buying a phone, finding a job.
+role: Car sale | You're selling your car. Your first offer is high. | You're buying it. Don't accept the anchor.
+=== lc11
+pre: Is your city hotter than the countryside in summer?
+pre: What can cities do to stay cool?
+post: What is the urban heat island effect?
+post: What are its three causes?
+post: Why is it dangerous?
+post: What solutions are cities using?
+post: Which solution would work best in your city?
+lang: There are three main causes | Explain a problem with three causes.
+lang: None of these is a complete solution | Admit that each solution is limited.
+task: Map hot and cool places in your town and suggest three changes.
+task: Prepare a one-minute talk for the city council about cooling the city.
+role: City council | You want to cut down trees for parking. | You're a scientist. Explain why trees matter.
+=== lc12
+pre: Why do customers choose one company over another?
+pre: What makes you leave a company or brand?
+post: What surprised the team about their customers?
+post: Why may the discount campaigns have been the wrong message?
+post: Why are customers who had a problem more loyal?
+post: What are the three recommendations?
+post: Which recommendation is the most important?
+lang: That has big implications | Give a fact and say it has big implications.
+lang: I'll stop there | End a presentation and invite questions.
+task: Survey five classmates about why they choose a shop or app. Present your findings.
+task: Write three recommendations based on your survey.
+role: Customer review | You're a customer who left after one bad experience. | You're from the company. Find out what went wrong and win the customer back.

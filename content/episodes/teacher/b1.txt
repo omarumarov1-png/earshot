@@ -1,0 +1,390 @@
+=== d01
+pre: Have you ever waited for an important delivery that was late? What happened?
+pre: What can a company do when it can't deliver on time?
+post: Was Emma's solution a good one? Why?
+post: Why did Carlos ask for an email?
+post: Is it better to tell a customer about a problem early or wait? Why?
+post: What would you do if the boards arrived on the sixteenth?
+post: Have you ever had to say "sorry" to a customer or a teacher? How did it go?
+lang: I'm afraid there's a small delay | Give bad news politely: a late train, a cancelled class, a broken machine.
+lang: That could work | Your partner suggests a plan. Accept it with "That could work" and add one condition.
+task: Write the email Emma sends to Carlos: the problem, the new plan, the free shipping.
+task: In pairs, act out the call again, but this time the delay is two weeks.
+role: Late order | You're a customer. Your order of 500 T-shirts will be one week late, but you need them for an event. | You're the supplier. Apologise and offer a solution.
+=== d02
+pre: How do you book a doctor's appointment in your country?
+pre: When do you go to the doctor and when do you wait?
+post: Why did Peter want an earlier appointment?
+post: Was the receptionist helpful? What did she offer?
+post: Why did Peter keep the Thursday appointment "just in case"?
+post: Is it easy to see a doctor quickly where you live?
+post: Do you prefer to phone or book online? Why?
+lang: Is there anything sooner? | Ask for an earlier time: haircut, dentist, meeting with your boss.
+lang: just in case | Say what you take on a trip just in case.
+task: In pairs, practise booking appointments: dentist, hairdresser, car service. Change roles.
+task: Write a short text message to cancel and rebook an appointment.
+role: At reception | You're a receptionist. The first free appointment is in ten days. | You're a patient with toothache. Ask for something sooner.
+=== d03
+pre: What questions do interviewers usually ask?
+pre: How do you answer "What's your main weakness?"
+post: Would you hire Daniel? Why or why not?
+post: Was his answer about his weakness a good one?
+post: Why is it good to ask questions at the end of an interview?
+post: Would you like a job with a lot of travel?
+post: What other questions could the interviewer ask Daniel?
+lang: What does that involve? | Ask your partner about their job or studies, then follow up with this question.
+lang: I'm learning to prioritise better | Talk about a weakness and what you're doing about it.
+task: Write three interview questions for a job you'd like and answer them.
+task: Hold short mock interviews in pairs. The class votes for the best answer to "Why should we hire you?".
+role: Job interview | You're the interviewer for a job in a hotel. Ask about experience, strengths and weaknesses. | You're the candidate. Answer with examples.
+=== d04
+pre: Have you ever received something broken? What did you do?
+pre: Do you prefer a refund or a replacement? Why?
+post: Was ShopNow's customer service good? Why?
+post: Why did Mrs Price want a replacement, not a refund?
+post: What questions did she ask? Were they useful?
+post: What makes good customer service?
+post: Have you ever complained about something? Did it work?
+lang: Would you prefer a replacement or a refund? | Offer a choice in a shop, a restaurant or a hotel.
+lang: free of charge | Name three things that are free of charge in your city.
+task: Write a short complaint email about a damaged product you received.
+task: Make a list of five phrases for complaining politely and practise them in pairs.
+role: Damaged order | You're a customer. Your new laptop has a broken screen. | You're the customer service agent. Apologise and solve the problem.
+=== d05
+pre: Have you ever been to a trade fair or an exhibition?
+pre: What do you need to plan for a trip with colleagues?
+post: What did they decide about the stand, the hotel and the brochures?
+post: Why do they need someone technical at the fair?
+post: Is it better to stay near the fair or save money? Why?
+post: What could go wrong at a trade fair?
+post: How do you organise group plans — a shared document, a chat, a list?
+lang: as long as it's on a direct line | Accept a plan with a condition: "OK, as long as…".
+lang: we ran out last year | Talk about something you ran out of at a party or event.
+task: In groups, plan a stand for your school or company at a fair: location, team, materials, budget.
+task: Write a checklist with eight things to do before a trade fair.
+role: Planning meeting | You're the manager. You want a cheaper hotel. | You're the organiser. You want a hotel near the fair. Agree on a solution.
+=== d06
+pre: What's important for you when choosing a flat?
+pre: Would you share a flat with a friend? Why or why not?
+post: Is the flat on Mill Street a good deal? Why?
+post: What other questions should the caller ask?
+post: What are the pros and cons of a furnished flat?
+post: How much is rent in your city?
+post: Where would you like to live if you could choose?
+lang: Is it still available? | Ask about a car, a ticket or a table at a restaurant.
+lang: There's a stop right outside | Describe what's right outside your home.
+task: Write an advert for your ideal flat: price, rooms, furniture, location.
+task: In pairs, phone about each other's adverts and ask five questions.
+role: Viewing a flat | You're a landlord. Your flat is small but cheap and near the centre. | You're a student looking for a flat. Ask questions and negotiate the price.
+=== d07
+pre: Do you shop more online or in shops? Why?
+pre: Why do shops offer free delivery?
+post: Why did sales go up in March?
+post: Why did the Brisbane shop do badly?
+post: Do you agree with Priya's recommendation? Why?
+post: Does free delivery make you buy more?
+post: What other promotions work well?
+lang: sales went up by eighteen percent | Describe a change in numbers: prices, students, visitors.
+lang: I'd recommend keeping | Make a recommendation for your school or company.
+task: Draw a simple chart with three months of sales and describe it to your partner.
+task: In groups, invent a promotion for a café and explain why it will work.
+role: Sales meeting | You're the manager. You want to stop free delivery to save money. | You're Priya. Explain why it's important and suggest a compromise.
+=== d08
+pre: Have you ever taken an evening course? What was it?
+pre: What would you like to learn in your free time?
+post: Is the course a good deal? Why?
+post: What questions did the caller ask? What else could she ask?
+post: Why are small classes better?
+post: Do you prefer learning online or in a classroom?
+post: Which hobby would you like to learn next year?
+lang: there's a ten percent discount if you sign up before | Advertise a course or event with a discount.
+lang: plenty of attention | Describe a place where you get plenty of attention.
+task: Create a poster for an evening course: days, times, price, discount.
+task: In pairs, phone about each other's courses and sign up.
+role: Course enquiry | You're the course organiser. The course is almost full. | You want to sign up, but you can only come on Wednesdays.
+=== d09
+pre: How do you ask your boss or teacher for a day off?
+pre: What's a good reason to miss work or school?
+post: Was Martin a good manager? Why?
+post: What did the employee offer to make it easier?
+post: What would happen if the slides weren't ready?
+post: How many days of holiday do people get in your country?
+post: Have you ever missed an important event because of work or school?
+lang: I was wondering if I could | Ask for something politely: leave early, borrow a book, change a date.
+lang: as long as you go through them with Dan | Agree with a condition.
+task: Write a short email asking for a day off and offering a solution.
+task: Make a list of polite requests and practise them in pairs.
+role: Day off | You're a manager. There's an important meeting on Friday. | You need Friday off for a family event. Ask politely and offer a plan.
+=== d10
+pre: How did you open your first bank account?
+pre: Do you use online banking? What for?
+post: What documents did the customer need?
+post: Why did he choose the basic account?
+post: Is three dollars a good price for a transfer?
+post: What's important for you in a bank?
+post: Do you think cash will disappear?
+lang: I'll go with the basic one for now | Choose between two options: phone plans, tickets, coffee sizes.
+lang: proof of address | Name documents you need to rent a flat or start a job.
+task: Compare two bank accounts or phone plans and present which one you'd choose.
+task: Write five questions to ask in a bank and answer them in pairs.
+role: Opening an account | You're a bank employee. Try to sell the premium account. | You're a new customer. Ask questions and decide.
+=== d11
+pre: What do you do when your computer or phone doesn't work?
+pre: How often do you change your passwords?
+post: What was the problem and how did Vikram solve it?
+post: Why do passwords expire?
+post: Is Vikram a good helpdesk assistant? Why?
+post: How do you remember your passwords?
+post: What are good rules for a safe password?
+lang: It keeps saying my password is wrong | Describe a problem with a machine or app: "It keeps…".
+lang: By the way | Add a useful tip at the end of a conversation.
+task: Write five rules for safe passwords for your class.
+task: In pairs, practise helpdesk calls: Wi-Fi, printer, email.
+role: Helpdesk | You're the helpdesk. Ask questions to find the problem. | Your laptop is very slow and you have a meeting in ten minutes.
+=== d12
+pre: Have you ever returned something to a shop? Why?
+pre: Do you always keep receipts?
+post: Was the shop's service good? Why?
+post: Why did the customer choose an exchange?
+post: What's the rule for returns in this shop?
+post: What are the return rules in your country?
+post: What would you do while you wait forty minutes?
+lang: the battery doesn't last more than three hours | Describe a problem with something you bought.
+lang: you can choose a refund or an exchange | Explain choices to a customer.
+task: Make a list of five products and say what problems they can have.
+task: Practise returning things in pairs: shoes, headphones, a jacket.
+role: Returning headphones | You're a shop assistant. The customer has no receipt. | You bought headphones last week; one side doesn't work.
+=== d13
+pre: What was confusing in your first week at a new job or school?
+pre: Who do you ask for help when you're new?
+post: Why was Tom confused?
+post: Was Priya helpful? How?
+post: What happens if you lose the receipt?
+post: What should every new employee know on their first day?
+post: Do you keep receipts? Why or why not?
+lang: Sorry to bother you | Ask a colleague or classmate a quick question.
+lang: Honestly, it's easier to | Give honest advice to a new student.
+task: Create a "first week" guide for a new student or employee: five tips.
+task: In pairs, take turns being new and asking questions about your school or company.
+role: First week | You're a new employee. Ask about lunch, holidays and the printer. | You're a friendly colleague. Explain how things work.
+=== d14
+pre: Do you go to a gym? Why or why not?
+pre: What's important when choosing a gym?
+post: Which membership would you choose? Why?
+post: Is a six-month contract fair?
+post: Why did the customer need the premium membership?
+post: Why do many people stop going to the gym?
+post: Is it worth paying for a gym or is exercising outside enough?
+lang: Then you'd need the premium, I'm afraid | Tell a customer they need a more expensive option.
+lang: Can I have a look around before I decide? | Ask to see a flat, a school or a hotel first.
+task: Compare three gyms or sports clubs and choose the best one for a student.
+task: Design your own gym membership offer and present it.
+role: Gym sales | You're a gym employee. Sell the most expensive membership. | You're a customer on a budget. Ask questions and decide.
+=== d15
+pre: How does your team or class celebrate success?
+pre: What do you need to think about when you book a restaurant for a group?
+post: What did they decide about the day, the place and the budget?
+post: Why did they choose a Lebanese restaurant?
+post: Is thirty-five pounds per person enough?
+post: What's the best place for a group lunch in your city?
+post: Do you prefer team lunches or team trips?
+lang: Wednesday works for me | Agree on a time with a friend.
+lang: I've heard it's very good | Recommend a place you haven't been to yet.
+task: In groups, plan a class or team celebration: day, place, food, budget.
+task: Write the calendar invitation for the lunch.
+role: Booking a table | You work at the restaurant. You're busy at one o'clock. | You want a table for twelve on Wednesday. Mention allergies.
+=== d16
+pre: Have you ever lost your luggage? What happened?
+pre: What do you always pack in your hand luggage?
+post: What happened to the suitcase?
+post: Was the airline helpful? Why?
+post: Why did the passenger describe the bag?
+post: What would you buy if your suitcase didn't arrive?
+post: Why is it good to have a ribbon or tag on your bag?
+lang: It missed the connection | Talk about a time you missed a connection or a bus.
+lang: At least I've got | Stay positive about a bad situation.
+task: Write a short description of your bag so someone could find it.
+task: In pairs, act out a lost-luggage report for different situations.
+role: Lost luggage | You work at the airport. Ask questions and fill in a form. | Your bag didn't arrive and you have a wedding tomorrow.
+=== d17
+pre: Have you ever found a mistake in something you ordered?
+pre: How should a company react when it makes a mistake?
+post: Whose mistake was it? How do they know?
+post: Was the company's answer good? Why?
+post: Why did Laura ask for a proof?
+post: What would happen if the cards weren't ready by Tuesday?
+post: Do people still use business cards? Why?
+lang: So the mistake was ours | Admit a mistake you made in a polite way.
+lang: just to be safe | Ask for an extra check "just to be safe".
+task: Write an email complaining about a mistake in an order and asking for a solution.
+task: Design a business card for yourself and check your partner's for mistakes.
+role: Wrong order | You ordered 200 cakes with "Happy 10th Birthday", but they say "Happy 1st Birthday". | You work at the bakery. Solve the problem.
+=== d18
+pre: Have you ever had a problem with a neighbour?
+pre: Is it OK to have a loud party on a Saturday night?
+post: Was Hannah polite? How?
+post: Was the neighbour's reaction good?
+post: What did they agree?
+post: What are the rules about noise in your country?
+post: How would you complain to a neighbour?
+lang: I'm sorry to complain, but | Complain politely about something.
+lang: I'll let you know in advance | Promise to tell someone about a plan early.
+task: Write a friendly note to a neighbour about a problem: noise, parking or rubbish.
+task: Make a list of "good neighbour rules" for your building.
+role: Noise problem | Your neighbour's dog barks all day while they are at work. | You're the dog owner. You didn't know. Find a solution.
+=== d19
+pre: How do you feel when someone gives you feedback?
+pre: What makes a presentation good?
+post: What was good and what was bad about the presentation?
+post: Was the feedback helpful? Why?
+post: Why is it a problem to speak for too long?
+post: How do you deal with nerves before speaking?
+post: What's the best feedback you've ever received?
+lang: Is there anything I could improve? | Ask for feedback on your homework, cooking or presentation.
+lang: That makes sense | Accept advice from your partner.
+task: Give a one-minute talk; your partner gives feedback: one good thing, one thing to improve.
+task: Write five tips for a good presentation.
+role: Feedback | You're the manager. Give feedback: good content, too long, too many notes. | You gave the presentation. Ask questions and respond.
+=== d20
+pre: What do you do when you have a cold?
+pre: Do you ask a pharmacist for advice?
+post: What questions did the pharmacist ask? Why?
+post: Why was the blood pressure medicine important?
+post: When should you see a doctor?
+post: Do you prefer natural remedies or medicine?
+post: What's in your medicine cabinet at home?
+lang: Can you recommend something? | Ask for a recommendation in a pharmacy, a shop or a café.
+lang: Will it make me sleepy? | Ask about side effects or problems with a plan.
+task: In pairs, act out visits to a pharmacy: headache, sunburn, stomach ache.
+task: Write simple instructions for taking a medicine.
+role: Pharmacy | You're a pharmacist. Ask about symptoms and other medicines. | You have a headache and a temperature. You have to work tonight.
+=== d21
+pre: Would you like to work from home? How often?
+pre: What are the pros and cons of working from home?
+post: Why did Lucas want to work from home?
+post: What conditions did the manager give?
+post: Was the manager fair? Why?
+post: Can students study from home as well as at school?
+post: What's the perfect work week for you?
+lang: Can I ask why? | Ask the reason for a request politely.
+lang: Let's try it for one month | Suggest a trial for a new idea.
+task: Write a request to work or study from home one day a week: reasons and a plan.
+task: Make two lists: pros and cons of working from home. Discuss in groups.
+role: Working from home | You're a manager. You think people work less at home. | Ask to work from home two days a week. Give reasons and offer conditions.
+=== d22
+pre: Do you prefer the sea or the mountains? Why?
+pre: How do you plan a weekend trip?
+post: Why did they choose the coast?
+post: Was the apartment a good choice?
+post: Would you spend money on breakfast or a nice dinner?
+post: What's the best weekend trip from your city?
+post: Who usually plans trips in your family?
+lang: I don't mind a longer journey if | Say what you don't mind if something good happens.
+lang: That's a bit expensive. Is there anything cheaper? | Negotiate a price politely.
+task: Plan a weekend trip in pairs: place, transport, hotel, budget. Present it.
+task: Write a short message inviting a friend on the trip.
+role: Travel agent | You're a travel agent. Sell a hotel by the sea. | You have a small budget. Ask for something cheaper.
+=== t01
+pre: Do you leave voicemails or send messages? Why?
+pre: What information should a good voicemail include?
+post: What two things does Rachel want to discuss?
+post: Why does she need training in May?
+post: What should Mark do next?
+post: Was it a good voicemail? Why?
+post: Do you prefer to call back or send an email?
+lang: overall we're very happy with it | Give general positive feedback, then add one problem.
+lang: Could you call me back before Thursday? | Ask for a call back with a deadline.
+task: Leave a 30-second voicemail for a classmate with three pieces of information. They write them down.
+task: Write Mark's email reply to Rachel.
+role: Callback | You're Rachel. Explain your two concerns. | You're Mark. Call back and offer solutions.
+=== t02
+pre: What's the worst flight delay you've had?
+pre: What do you do when your flight is delayed?
+post: What changed: time, gate or both?
+post: What can passengers get and how?
+post: Is a ten-pound voucher fair for a ninety-minute delay?
+post: How should airlines help passengers?
+post: Is it easy to understand announcements at airports?
+lang: due to a technical problem | Give the reason for a delay or cancellation.
+lang: We apologise for any inconvenience | Write a short announcement apologising for a problem.
+task: Write and read an announcement for a delayed train. The class notes the key information.
+task: In pairs, ask and answer about a delayed flight at the information desk.
+role: Information desk | You work at the information desk. The flight is delayed again. | You're a passenger with a connecting flight. Ask for help.
+=== t03
+pre: What happened on your first day at a new school or job?
+pre: What do new employees need to know?
+post: What are core hours? Do you have them?
+post: What are the fire rules?
+post: What happens this afternoon?
+post: Was it a good welcome? What's missing?
+post: Would you like a subsidised canteen?
+lang: Let me quickly go through a few practical things | Start a short briefing for new students.
+lang: my door is always open | Offer help to new people.
+task: Write a welcome briefing for new students at your school.
+task: In groups, list the five most important rules at your school or workplace.
+role: Welcome | You're the office manager. Give a short welcome. | You're new. Ask three questions.
+=== t04
+pre: Do you like guided tours? Why or why not?
+pre: What's the oldest place in your city?
+post: What will they see on the tour?
+post: What should you do if you get lost?
+post: Where can't you take photos? Why?
+post: What would you show tourists in your city?
+post: Is it better to explore a city with a guide or alone?
+lang: I'll be your guide for the next two hours | Introduce yourself as a guide.
+lang: if you do get lost | Give a safety instruction.
+task: Prepare a one-minute walking tour of your city or school and present it.
+task: Make a map of the tour with three stops and describe it.
+role: Tour | You're a guide. Answer questions about the tour. | You're a tourist. Ask about time, food and photos.
+=== t05
+pre: How do you tell colleagues about a change of plan?
+pre: What can go wrong when visitors arrive late?
+post: What's the new plan for tomorrow?
+post: What does Jenny need to do?
+post: Why Room 3?
+post: Was the voicemail clear? Why?
+post: Do you prefer voicemails or text messages for changes?
+lang: Quick change of plan for tomorrow | Tell your partner about a change of plan.
+lang: Could you move the meeting room booking | Ask a colleague to change a booking.
+task: Write a text message with the new schedule.
+task: Leave a voicemail about a change of plan; your partner writes the new schedule.
+role: New plan | You're Jenny. Ask questions about the new plan. | You're Ryan. Explain the changes.
+=== t06
+pre: Do you listen to the radio? When?
+pre: How do you check the weather and traffic?
+post: What will the weather be like today?
+post: Where are the problems on the roads and trains?
+post: When does the Christmas market open?
+post: What's the best way to get to work or school in bad weather?
+post: Do you prefer radio, apps or TV for news?
+lang: drivers should expect delays | Warn people about a problem.
+lang: Rain will move in from | Give a short weather forecast for tomorrow.
+task: Write and present a one-minute radio update for your city: weather, traffic and an event.
+task: Listen to your partner's update and write the three key facts.
+role: Traffic call | You're a radio presenter. Ask a driver about the traffic. | You're a driver stuck near junction 12. Describe the situation.
+=== t07
+pre: How does your manager or teacher share news?
+pre: What makes a good team update?
+post: What is the good news?
+post: What happens on Friday afternoon?
+post: Would you prefer a boat trip or a dinner?
+post: Was the update short and clear?
+post: What would you add to the update?
+lang: I'll keep this short, I promise | Start a short announcement.
+lang: well done to everyone who | Thank a group for their work.
+task: Give a one-minute update to your class: good news, a reminder, a question.
+task: Write the survey about the summer party: four questions.
+role: Party planning | You want a boat trip for the party. | You want a dinner. Discuss and agree.
+=== t08
+pre: Do you throw away food? Why?
+pre: How do you save money on food?
+post: What are the three tips?
+post: How much can families save?
+post: Which tip will you try?
+post: Why do people throw away so much food?
+post: What other ways to save money do you know?
+lang: It sounds obvious, but | Give advice that sounds obvious.
+lang: learn to love leftovers | Suggest something people should learn to love.
+task: Plan your meals for one week and write a shopping list.
+task: Record a one-minute "money tip" like a podcast.
+role: Shopping | You buy lots of food and throw away a lot. | You're a friend. Give three tips to save money.

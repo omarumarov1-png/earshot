@@ -1,0 +1,273 @@
+=== p01
+pre: Is it harder to learn a language when you're older? Why?
+pre: Why do people start learning a language?
+post: Why did Robert start learning Spanish?
+post: Why wasn't the app enough?
+post: What advantage did Robert have over young learners?
+post: Is his advice useful for you? Which part?
+post: What's the best way to start speaking a new language?
+lang: That's when I started speaking | Tell your partner when you started speaking English, or another skill.
+lang: Nobody is checking your grammar | Encourage a shy learner using this idea.
+task: Write your own "language plan" for the next three months: apps, people, habits.
+task: Interview a classmate about how they learned English and present one interesting fact.
+role: Encouraging a learner | You're 65 and think you're too old to learn English. | Encourage your partner with Robert's advice.
+=== p02
+pre: Would you like to run your own business? What kind?
+pre: Have you ever bought food from a food truck?
+post: Why did Kemi choose a truck and not a restaurant?
+post: What was harder than she expected?
+post: How does the weather affect her business?
+post: Why is social media so important for her?
+post: Would you like Kemi's job? Why or why not?
+lang: They kept saying | Talk about advice people kept giving you.
+lang: the weather is everything | Name something that is "everything" for your job, sport or hobby.
+task: In groups, plan a food truck: food, price, locations, name. Present it.
+task: Write the morning social media post for your food truck.
+role: Bank loan | You work at a bank. Ask questions about the business plan. | You want a loan for a food truck. Explain your plan.
+=== p03
+pre: How much do you walk every day?
+pre: Do you count your steps? Why or why not?
+post: What does "brisk" mean, and how can you test it?
+post: Where did the "ten thousand steps" idea come from?
+post: How does walking help the mind?
+post: Which tip will you try this week?
+post: Would walking meetings work at your school or office?
+lang: you're walking too slowly | Give a simple test for something: "If you can… you're…".
+lang: That's good news for busy people | Share a fact and say who it's good news for.
+task: Count your steps for three days and report back.
+task: Plan a 30-minute walking route near your school and describe it.
+role: Walking meeting | You're a manager. You prefer meetings in the office. | Suggest a walking meeting and explain the benefits.
+=== p04
+pre: Would you like to be a pilot? Why or why not?
+pre: What do you think a pilot does before a flight?
+post: What happens in the briefing before a flight?
+post: Who decides how much fuel to take? Why?
+post: Why are there strict limits on working hours?
+post: What's the hardest part of Claire's job?
+post: Which jobs miss family events too?
+lang: There's no typical day, honestly | Describe your typical day — or say why you don't have one.
+lang: it still makes me smile every time | Name something that still makes you smile.
+task: Describe "a day in the life" of a job you'd like in one minute.
+task: Interview a classmate about their day and write five questions and answers.
+role: Career interview | You're a radio host. Interview a guest about their job. | Choose a job and describe a typical day.
+=== p05
+pre: Do you make a list before shopping?
+pre: Why is milk often at the back of the supermarket?
+post: Why are fruit and flowers at the entrance?
+post: What does "eye level is buy level" mean?
+post: How does slow music affect shoppers?
+post: Which supermarket tricks have you noticed?
+post: How can you protect yourself from these tricks?
+lang: That's on purpose | Explain something in your school or city that's on purpose.
+lang: Write a list and stick to it | Give three short tips for shopping.
+task: Visit a supermarket and note three tricks. Report back.
+task: Design a supermarket that helps customers spend less. Present it.
+role: Supermarket manager | You're a manager. Explain your shop's layout. | You're a customer who spends too much. Complain and ask questions.
+=== p06
+pre: Have you ever asked for a pay rise or a better mark?
+pre: When is the best time to ask for something important?
+post: When is the best time to ask for a pay rise? Why?
+post: What should you prepare?
+post: What should you do if the answer is no?
+post: What can you ask for instead of money?
+post: Which tip is the most useful?
+lang: is much stronger than | Compare a weak and a strong sentence.
+lang: What would I need to do to get there? | Ask your teacher or manager how to reach a goal.
+task: Write a list of your achievements this year with numbers.
+task: Practise asking for a pay rise in pairs using the tips.
+role: Pay rise | You're a manager. The budget is small. | You've worked hard this year. Ask for a pay rise.
+=== p07
+pre: Could you live without a car? Why or why not?
+pre: How much does a car cost per year?
+post: Why did Ingrid sell the car?
+post: What surprised her when she checked?
+post: How does her family manage now?
+post: When do they still need a car?
+post: Would this work in your city?
+lang: That was the shock | Tell your partner about a number that shocked you.
+lang: Honestly, it started with money | Explain why you started or stopped a habit.
+task: Calculate the yearly cost of a car or another expensive thing you own.
+task: Debate: "Families in cities don't need cars."
+role: Family discussion | You want to keep the car. | You want to sell it. Give reasons.
+=== p08
+pre: Do you prefer big hotels or small family hotels?
+pre: Do you read reviews before booking?
+post: How has the hotel changed since 1952?
+post: How does Hamish deal with bad reviews?
+post: Why is it hard to find staff?
+post: Would you like to run a family business?
+post: Would you work abroad in a hotel to improve your English?
+lang: one bad review can cost us a lot of business | Explain the power of reviews.
+lang: If we made a mistake, I say so | Explain how you deal with mistakes.
+task: Write a polite answer to a bad hotel review.
+task: Create an advert for a family hotel in your area.
+role: Bad review | You're a guest. The room was cold and breakfast was late. | You're the hotel owner. Answer politely and offer a solution.
+=== bm01
+pre: What makes a meeting useful?
+pre: Is it better to launch on time or wait until everything is perfect?
+post: What was the problem with the website?
+post: Why did the team not want to delay?
+post: What was the compromise?
+post: Do you agree with the decision? Why?
+post: What did each person agree to do?
+lang: That's an interesting compromise | React to a partner's idea.
+lang: So, to sum up | Summarise a short discussion in pairs.
+task: Hold a 10-minute meeting with an agenda, a decision and action points.
+task: Write the minutes of the meeting in five sentences.
+role: Launch decision | You're in marketing. Launch on time. | You're a developer. Delay for one week. Find a compromise.
+=== bm02
+pre: If your school or company had to save money, what should it cut first?
+pre: Is it better to cut costs or earn more?
+post: What ideas did they discuss?
+post: Why is the lighting system a good idea?
+post: Should they stop going to trade fairs? Why?
+post: Why is the hiring freeze difficult?
+post: Which idea would you choose first?
+lang: I'll get straight to the point | Start a meeting with bad news.
+lang: That's worth looking at | React to a cost-saving idea.
+task: In groups, cut a 100,000 budget by 10% and present your plan.
+task: Write a short plan showing where you would save money and the risks.
+role: Budget meeting | You're the boss. You need to cut 10%. | You're a department head. Defend your budget.
+=== bm03
+pre: Have you ever negotiated a price?
+pre: What can you offer in a negotiation except money?
+post: What discounts were offered?
+post: Why did the supplier mention quality?
+post: How did the longer contract help?
+post: Was the final deal good for both sides?
+post: What else could they negotiate?
+lang: What did you have in mind? | Ask your partner for their proposal.
+lang: That seems reasonable, as long as | Accept an offer with a condition.
+task: Negotiate the price of a used bike in pairs. Use at least three conditions.
+task: Write the revised terms of the deal as a short email.
+role: Supplier deal | You're the buyer. You want 15% off. | You're the supplier. Offer less but add other benefits.
+=== bm04
+pre: What should a company do when a customer is very angry?
+pre: Is it better to give money back or a discount?
+post: What went wrong with the order?
+post: Whose fault was it?
+post: What did they decide to offer?
+post: Why did the manager phone the client personally?
+post: How should companies apologise?
+lang: From the client's point of view | Look at a problem from another person's point of view.
+lang: An email isn't enough for something like this | Say when you need a phone call or a meeting.
+task: Write an apology email to the client with the solution.
+task: In pairs, act out the phone call to the client.
+role: Angry client | You're the hotel manager. Your mattresses were late and damaged. | You're the supplier. Apologise and offer a solution.
+=== bm05
+pre: Would you prefer to work in the city centre or outside the city?
+pre: What makes a good office?
+post: What were the two options?
+post: What were the problems with each one?
+post: What did they decide?
+post: Which option would you choose?
+post: How important is location for young workers?
+lang: We can't plan on "might" | Respond to an uncertain promise.
+lang: I can live with that | Accept a compromise.
+task: Compare two places to study or work and present your choice.
+task: Write a short recommendation email to the CEO.
+role: Office choice | You're the finance manager. Choose the cheap option. | You're the HR manager. Choose the central option.
+=== bm06
+pre: What makes a good product name?
+pre: Which brand names do you like? Why?
+post: Why did they reject "Stride"?
+post: What were the problems with "Pulse" and "Homeroom"?
+post: Why did they like "TenFit"?
+post: How will they choose the final name?
+post: Which name would you choose?
+lang: no bad ideas | Start a brainstorm.
+lang: That could confuse people | Explain a problem with a name or idea.
+task: Brainstorm names for a new app in groups and choose a shortlist of three.
+task: Present your best name and explain why it works.
+role: Name discussion | You love the name "Pulse". | You think it sounds medical. Find a better name together.
+=== bm07
+pre: How do you feel about feedback on your work?
+pre: What should a good performance review include?
+post: What did Sofia do well this year?
+post: What did she find difficult?
+post: How will her manager help her?
+post: What are her goals for the future?
+post: Was it a good review? Why?
+lang: that was a real achievement | Praise a classmate's achievement.
+lang: I tend to speak too fast | Talk about a habit you want to change.
+task: Write a short self-review: two strengths, one difficulty, one goal.
+task: Practise a review conversation in pairs.
+role: Annual review | You're the manager. Give positive feedback and one area to improve. | You're the employee. Talk about your year and goals.
+=== bm08
+pre: Have you ever launched something before it was ready?
+pre: Is a delay always a bad thing?
+post: What's the problem with the software?
+post: Why don't they launch without payment?
+post: Why does a delay cost money?
+post: What did they decide?
+post: How will they turn the delay into something positive?
+lang: I'll get straight to the point | Start a meeting about a problem.
+lang: That's acceptable compared to the risk | Compare a cost and a risk.
+task: Write an email to journalists explaining the delay and offering early access.
+task: In groups, decide: launch on time or delay? Present your reasons.
+role: Launch delay | You're the marketing manager. You don't want a delay. | You're the developer. Explain why you need two weeks.
+=== bm09
+pre: How can offices save energy?
+pre: Do you switch off lights and computers?
+post: What problems did they find?
+post: Which solution costs nothing?
+post: Are motion sensors worth the money?
+post: Why should the air conditioning be warmer?
+post: Which idea would you start with?
+lang: they usually pay for themselves | Explain an investment that pays for itself.
+lang: since that costs nothing | Suggest starting with a cheap idea.
+task: Walk around your school or office and list five ways to save energy.
+task: Make a table: idea, cost, saving, payback time.
+role: Energy plan | You're the facilities manager. Suggest changes. | You're the finance manager. Ask about cost and saving.
+=== bm10
+pre: What's more important in a manager: experience or listening skills?
+pre: How do companies choose between two good candidates?
+post: What were the strengths of each candidate?
+post: Why did David's reference worry them?
+post: What did they decide?
+post: Was the decision fair?
+post: Who would you choose? Why?
+lang: That's a fair point | Accept your partner's argument.
+lang: Coordinating isn't the same as managing | Explain the difference between two similar things.
+task: In groups, compare two candidates for a job and make a decision.
+task: Write a short email offering a job to the winner.
+role: Hiring decision | You prefer Olivia. | You prefer David. Discuss and agree.
+=== bm11
+pre: What makes a customer leave a company?
+pre: Is a discount the best way to keep a customer?
+post: What were the client's three complaints?
+post: Which complaints were fair?
+post: What will they offer the client?
+post: Why didn't they want to start with a discount?
+post: Why is a dedicated contact person important?
+lang: I think we start by admitting that | Suggest admitting a mistake first.
+lang: I'd rather not start with a discount | Express a preference about a strategy.
+task: Write an email to the client asking for a meeting and admitting the problems.
+task: Prepare a 1-minute presentation to keep the client.
+role: Keeping a client | You're the client. You want a lower price. | You're the account manager. Keep the client without a big discount.
+=== bm12
+pre: Have you ever taken part in a charity event?
+pre: How can people raise money for charity?
+post: What needs to be done before the run?
+post: How will they raise six thousand pounds?
+post: Why are T-shirts only for some runners?
+post: Who does what?
+post: What charity event would you organise?
+lang: Let's go through the main jobs | Start planning an event.
+lang: That's usually where the real money is | Say where the real money or benefit comes from.
+task: In groups, plan a charity event: date, place, budget, jobs.
+task: Write a short advert for the fun run.
+role: Sponsor | You run a local shop. You're not sure about sponsoring. | Ask the shop to sponsor the event.
+=== bm13
+pre: Would you like to work four days a week?
+pre: What problems could a four-day week cause?
+post: What were the concerns?
+post: How will they measure results?
+post: What did the research show?
+post: What's the exit plan?
+post: Would a four-day week work in your country?
+lang: I'm open to a trial | Agree to try an idea.
+lang: I'm not against it, but | Agree partly and add a condition.
+task: Debate: "Everyone should work a four-day week."
+task: Write a plan for a four-day week trial: rules and measures.
+role: Four-day week | You're a manager worried about clients. | You're an employee who wants a four-day week. Persuade your manager.
