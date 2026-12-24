@@ -22,5 +22,14 @@ ia01:"m14",ia02:"m13",ia03:"m07",ia04:"s04",ia05:"m15",ia06:"t05",ia07:"d06",ia0
 ib01:"d18",ib02:"d03",ib03:"p07",ib04:"d22",ib05:"t04",ib06:"p03",ib07:"p02",ib08:"d08",
 ic01:"dd05",ic02:"bm13",ic03:"cp03",ic04:"cp01",ic05:"cm06",ic06:"lc09",ic07:"xl03",ic08:"cp07",
 id01:"lc10",id02:"cl01",id03:"p04",id04:"n07",id05:"n05",id06:"dd01",
-ie01:"cp05",ie02:"xl03",ie03:"cm05",ie04:"n07" };
+ie01:"cp05",ie02:"xl03",ie03:"cm05",ie04:"n07",
+ia09:"t08",ia10:"m06",ia11:"d17",ia12:"d01",ia13:"d13",ia14:"t03",ia15:"m11",ia16:"p07",ia17:"d18",ia18:"s10",ia19:"s08",ia20:"p02",ia21:"m13",ia22:"dd03",ia23:"n07",ia24:"p01",
+ib09:"d19",ib10:"cp03",ib11:"n01",ib12:"d15",ib13:"cm03",ib14:"xl03",ib15:"p07",ib16:"m17",ib17:"n05",ib18:"t06",ib19:"cp06",ib20:"m01",ib21:"n02",ib22:"p03",ib23:"lc11",ib24:"cp03",ib25:"n03",ib26:"cp05",
+ic09:"p05",ic10:"n01",ic11:"n07",ic12:"dd05",ic13:"p05",ic14:"p07",ic15:"bm12",ic16:"n08",ic17:"bm06",ic18:"d18",ic19:"t04",ic20:"n03",ic21:"t02",ic22:"s09",ic23:"dd03",ic24:"cl05",
+id07:"cl01",id08:"cp02",id09:"t08",id10:"d06",id11:"xl05",id12:"cl06",id13:"d13",id14:"cm06",id15:"n01",id16:"xl03",
+ie05:"dd01",ie06:"t04",ie07:"cp05",ie08:"lc06",ie09:"cm05",ie10:"dd06",
+ab15:"t08",ab16:"m06",ab17:"m05",ab18:"m14",ab19:"d20",ab20:"d22",ab21:"d12",ab22:"s01",ab23:"d18",ab24:"m07",ab25:"m13",ab26:"d14",ab27:"m17",ab28:"p02",ab29:"p03",ab30:"t01",ab31:"s12",ab32:"dd03",ab33:"s09",ab34:"t02",ab35:"cm03",ab36:"cl03",ab37:"m13",ab38:"m15",
+ac15:"m02",ac16:"dd01",ac17:"d18",ac18:"t06",ac19:"m11",ac20:"d03",ac21:"m14",ac22:"bm12",ac23:"dd05",ac24:"lc07",ac25:"cl05",ac26:"t03",ac27:"n07",ac28:"p07",ac29:"cp03",ac30:"p01",ac31:"p02",ac32:"s11",ac33:"d19",ac34:"cp05",ac35:"cm03",ac36:"n03",
+ad13:"lc11",ad14:"n01",ad15:"t04",ad16:"n05",ad17:"s04",ad18:"p03",ad19:"d13",ad20:"p04",ad21:"d02",ad22:"cp08",ad23:"cm06",ad24:"lc05",ad25:"cp01",ad26:"cp07",ad27:"dd01",ad28:"d22",ad29:"n08",ad30:"t04",
+ae11:"lc10",ae12:"cp05",ae13:"cl01",ae14:"cp07",ae15:"cl05",ae16:"xl03",ae17:"n05",ae18:"p08",ae19:"cm01",ae20:"dd01",ae21:"n07",ae22:"xl05",ae23:"dd06",ae24:"cm03" };
 export const epImg = (id) => "img/ep/" + (A[id] || id) + ".webp";

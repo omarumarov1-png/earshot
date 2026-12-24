@@ -1,0 +1,305 @@
+id: id07
+lang: it
+level: C1
+area: general
+format: podcast
+title: Podcast: The luxury of changing your mind
+ru: Why consistency is overrated
+setting: A host talks to a political scientist.
+--
+Conduttrice [f-it]: Professor Galli, in politica chi cambia idea viene chiamato banderuola. Lei invece lo difende. || Professor Galli, in politics anyone who changes their mind is called a weathercock. You, on the other hand, defend them.
+Professor Galli [m-it]: Difendo chi la cambia davanti ai fatti, non davanti ai sondaggi. La differenza è tutta lì, ed è faticosa da spiegare in venti secondi. || I defend those who change it in the face of facts, not of opinion polls. That's the whole difference, and it's hard to explain in twenty seconds.
+Conduttrice [f-it]: Come si distinguono gli uni dagli altri? || How do you tell one from the other?
+Professor Galli [m-it]: Chi si è ricreduto onestamente sa raccontare il percorso: pensavo questo, poi ho scoperto quest'altro. L'opportunista, invece, finge di averlo sempre pensato. || Someone who has honestly reconsidered can describe the path: I thought this, then I found out that. The opportunist pretends to have always thought so.
+Conduttrice [f-it]: Eppure noi elettori premiamo chi non vacilla mai. || And yet we voters reward those who never waver.
+Professor Galli [m-it]: Perché scambiamo la testardaggine per carattere. Un orologio fermo, dopotutto, è di una coerenza esemplare. || Because we mistake stubbornness for character. A stopped clock, after all, is exemplary in its consistency.
+Conduttrice [f-it]: Lei su che cosa ha cambiato idea? || What have you changed your mind about?
+Professor Galli [m-it]: Sul voto ai sedicenni. Ero contrario, poi ho passato un anno nelle scuole. Ho trovato più ignoranza tra i miei colleghi. || On votes for sixteen-year-olds. I was against it, then I spent a year in schools. I found more ignorance among my colleagues.
+Conduttrice [f-it]: Le è costato ammetterlo? || Did it cost you to admit it?
+Professor Galli [m-it]: Un'amicizia e due inviti in televisione. Il che, a pensarci bene, è un prezzo ragionevole. || One friendship and two television invitations. Which, come to think of it, is a reasonable price.
+Conduttrice [f-it]: Un consiglio pratico per chi discute a cena? || A practical tip for people arguing over dinner?
+Professor Galli [m-it]: Chiedetevi che cosa dovrebbe succedere perché cambiaste opinione. Se la risposta è "niente", passate direttamente al dolce. || Ask yourself what would have to happen for you to change your opinion. If the answer is "nothing", go straight to dessert.
+--
+vocab: banderuola = weathercock | sondaggi = opinion polls | si è ricreduto = has reconsidered | finge = pretends | vacilla = wavers | testardaggine = stubbornness | coerenza = consistency | sedicenni = sixteen-year-olds | ragionevole = reasonable
+gist: What does Professor Galli argue? | *Honestly changing one's mind is a virtue | Politicians should never change position | Voters are always right
+mcq: How can you recognise an honest change of mind? | *The person can explain how it happened | The person denies it | It happens before elections  #4
+mcq: What does the stopped clock illustrate? | *Consistency isn't always a merit | Time is precious | Politicians are slow  #6
+mcq: What changed his view on young voters? | *A year spent in schools | A television debate | A book by a colleague  #8
+gap: Admitting it cost him one friendship and [[two|2]] TV invitations.  #10
+tf: If nothing could change your opinion, he recommends arguing longer. | F  #12
+dict: 4, 6, 10
+===
+id: id08
+lang: it
+level: C1
+area: general
+format: podcast
+title: Interview: The perfumer who lost her sense of smell
+ru: Memory as a tool
+setting: A radio interview about an unusual career.
+--
+Conduttore [m-it]: Isabella, tre anni fa ha perso l'olfatto. Per chi crea profumi è come per un pittore perdere la vista. || Isabella, three years ago you lost your sense of smell. For someone who creates perfumes, it's like a painter losing their sight.
+Isabella [f-it]: Mi sono svegliata, ho avvicinato il naso al caffè, e non c'era nulla. Un liquido caldo e muto. || I woke up, put my nose to the coffee, and there was nothing. A hot, mute liquid.
+Conduttore [m-it]: Ha pensato di smettere? || Did you think of giving up?
+Isabella [f-it]: L'ho pensato per un inverno intero. Poi un'assistente mi ha chiesto come correggere un accordo di iris, e ho risposto senza esitare. || I thought about it for a whole winter. Then an assistant asked me how to correct an iris accord, and I answered without hesitating.
+Conduttore [m-it]: Senza sentirlo? || Without smelling it?
+Isabella [f-it]: Ricordandolo. Beethoven non aveva bisogno di sentire il pianoforte, e io, con molta meno grandezza, non avevo bisogno di sentire l'iris. || Remembering it. Beethoven didn't need to hear the piano, and I, with far less greatness, didn't need to smell the iris.
+Conduttore [m-it]: Quindi si può comporre a memoria. || So one can compose from memory.
+Isabella [f-it]: Si può, ma bisogna fidarsi degli altri. Prima ero un tiranno, ora chiedo: "Che cosa senti? A chi somiglia?" Le risposte sono più interessanti delle mie. || One can, but you have to trust others. I used to be a tyrant; now I ask: "What do you smell? Whom does it resemble?" The answers are more interesting than mine.
+Conduttore [m-it]: L'olfatto è tornato? || Has your sense of smell come back?
+Isabella [f-it]: A pezzi, e stonato. Per mesi le rose sapevano di gomma bruciata. || In pieces, and out of tune. For months roses smelled of burnt rubber.
+Conduttore [m-it]: E ne ha fatto qualcosa? || And did you make something of it?
+Isabella [f-it]: Il profumo che vendo di più. Rosa, fumo e un'ombra di gomma. I clienti lo trovano audace; io lo trovo autobiografico. || My best-selling perfume. Rose, smoke and a hint of rubber. Customers find it daring; I find it autobiographical.
+--
+vocab: olfatto = sense of smell | la vista = (one's) sight | muto = mute | un accordo = an accord, a chord | esitare = to hesitate | fidarsi = to trust | somiglia = resembles | stonato = out of tune | gomma bruciata = burnt rubber | audace = daring
+gist: How did Isabella continue her work? | *By relying on memory and on other people | By changing profession | By using a machine
+gap: She lost her sense of smell [[three|3]] years ago.  #1
+mcq: When did she realise she could still work? | *When she answered an assistant's question | When she heard Beethoven | When her smell returned  #4
+mcq: How has she changed as a boss? | *She now asks others for their impressions | She has become stricter | She works alone  #8
+mcq: What did roses smell of for months? | *Burnt rubber | Coffee | Smoke  #10
+tf: The perfume inspired by her illness sells badly. | F  #12
+dict: 4, 8, 10
+===
+id: id09
+lang: it
+level: C1
+area: general
+format: podcast
+title: Podcast: Who owns a recipe?
+ru: Tradition, invention and a good marketing office
+setting: A food historian provokes the listeners.
+--
+Conduttrice [f-it]: Lei sostiene che molte ricette "della nonna" siano più giovani della nonna stessa. Vuole farsi dei nemici? || You maintain that many of "grandma's" recipes are younger than grandma herself. Do you want to make enemies?
+Storico [m-it]: Ne ho già parecchi, e cucinano benissimo. Ma i documenti sono testardi: alcuni piatti che crediamo antichissimi compaiono solo nel dopoguerra. || I already have plenty, and they're excellent cooks. But documents are stubborn: some dishes we think ancient appear only after the war.
+Conduttrice [f-it]: Mi faccia capire: ci hanno ingannati? || Help me understand: have we been deceived?
+Storico [m-it]: Direi che ci siamo raccontati una bella storia. L'Italia del boom aveva bisogno di radici proprio mentre lasciava la campagna. || I'd say we told ourselves a nice story. The Italy of the economic boom needed roots at the very moment it was leaving the countryside.
+Conduttrice [f-it]: Mia nonna, però, i suoi tortellini li faceva davvero. || My grandmother really did make her tortellini, though.
+Storico [m-it]: Non ne dubito, probabilmente due volte all'anno. Il resto del tempo si mangiavano polenta, legumi e molto silenzio. || I don't doubt it, probably twice a year. The rest of the time people ate polenta, pulses and a great deal of silence.
+Conduttrice [f-it]: Allora la tradizione non esiste? || So tradition doesn't exist?
+Storico [m-it]: Esiste eccome, ma è un verbo, non un monumento. Ogni generazione aggiunge, toglie, e poi giura di non aver toccato nulla. || It certainly does, but it's a verb, not a monument. Each generation adds, takes away, and then swears it hasn't touched a thing.
+Conduttrice [f-it]: E chi litiga sugli ingredienti "autentici"? || And people who quarrel about "authentic" ingredients?
+Storico [m-it]: Litiga per appartenere, non per mangiare. Trovo la cosa commovente, purché nessuno chiami la polizia. || They quarrel in order to belong, not to eat. I find it touching, as long as nobody calls the police.
+Conduttrice [f-it]: La sua ricetta preferita? || Your favourite recipe?
+Storico [m-it]: La carbonara. È giovane, di origine incerta, e tutti ne parlano come di una reliquia. È il piatto più italiano che ci sia. || Carbonara. It's young, of uncertain origin, and everyone speaks of it as a relic. It's the most Italian dish there is.
+--
+vocab: nemici = enemies | parecchi = quite a few | testardi = stubborn | dopoguerra = post-war period | radici = roots | legumi = pulses | giura = swears | appartenere = to belong | commovente = touching | reliquia = relic
+gist: What is the historian's argument? | *Culinary tradition is constantly reinvented | Italian food is overrated | Old recipes must never change
+mcq: When do some "ancient" dishes first appear? | *After the war | In the Middle Ages | In Roman times  #2
+mcq: Why did Italians need these stories? | *They were leaving the countryside | They were hungry | Tourists asked for them  #4
+mcq: What did people normally eat in the past? | *Polenta and pulses | Tortellini | Meat  #6
+mcq: Why do people argue about ingredients, he says? | *To feel they belong | To save money | To improve the taste  #10
+tf: He says the origin of carbonara is well known. | F  #12
+dict: 6, 9, 10
+===
+id: id10
+lang: it
+level: C1
+area: general
+format: news
+title: Report: The town that sells houses for one euro
+ru: Bargain or burden?
+setting: A long radio report from an inland village.
+--
+Reporter [f-it]: L'annuncio ha fatto il giro del mondo: case in vendita a un euro. Sono venuta a vedere che cosa si compra, davvero, con una moneta. || The advert went round the world: houses for sale at one euro. I've come to see what you really buy with a coin.
+Sindaco [m-it]: Si compra un impegno. Chi acquista deve presentare un progetto entro un anno e finire i lavori entro tre. || You buy a commitment. Whoever buys must submit a plan within a year and finish the work within three.
+Reporter [f-it]: La casa costa un euro; il tetto, il notaio e le tubature possono costarne quarantamila. || The house costs one euro; the roof, the notary and the plumbing can cost forty thousand.
+Acquirente [f-it]: Mio marito guardava le crepe, io guardavo la valle. Abbiamo firmato prima di aver finito di litigare. || My husband was looking at the cracks, I was looking at the valley. We signed before we'd finished arguing.
+Reporter [f-it]: Finora sono state vendute sessantadue abitazioni, quasi tutte a stranieri. Una ventina è già abitata, ma per lo più soltanto d'estate. || So far sixty-two homes have been sold, almost all to foreigners. About twenty are already lived in, but mostly only in summer.
+Sindaco [m-it]: Me lo rimproverano spesso. Ma una finestra accesa ad agosto è meglio di un tetto crollato tutto l'anno. || I'm often reproached for that. But a lit window in August is better than a collapsed roof all year round.
+Reporter [f-it]: I pochi giovani rimasti pongono un'altra domanda: perché agli stranieri si offre una casa, e a loro non si offre un lavoro? || The few young people left ask another question: why are foreigners offered a house, while they aren't offered a job?
+Sindaco [m-it]: Hanno ragione. Le case non bastano. Se non arrivano un medico e una connessione decente, avremo soltanto un presepe ristrutturato. || They're right. Houses aren't enough. If a doctor and a decent connection don't arrive, we'll only have a renovated nativity scene.
+Reporter [f-it]: Qualcosa però si muove. Un'impresa edile locale è passata da due a undici operai, e ha riaperto la scuola serale di italiano. || Something is moving, however. A local building firm has gone from two to eleven workers, and the evening school of Italian has reopened.
+Acquirente [f-it]: La prima parola che ho imparato è "umidità". La seconda è "pazienza". || The first word I learned was "damp". The second was "patience".
+--
+vocab: impegno = commitment | tubature = plumbing | crepe = cracks | firmato = signed | abitazioni = homes | rimproverano = reproach | crollato = collapsed | presepe = nativity scene | impresa edile = building firm | umidità = damp
+gist: What picture does the report give? | *A useful scheme that can't solve everything | A complete fraud | A perfect solution for villages
+gap: Buyers must finish the work within [[three|3]] years.  #2
+gap: [[62|Sixty-two|Sixty two]] homes have been sold so far.  #5
+mcq: How are most of the houses used? | *Only in summer | All year round | As offices  #5
+mcq: What do local young people complain about? | *There are no jobs for them | There are too many tourists | Houses are too small  #7
+mcq: What does the mayor think is also needed? | *A doctor and good internet | A new road | A hotel  #8
+tf: The building firm has had to dismiss workers. | F  #9
+dict: 4, 8, 10
+===
+id: id11
+lang: it
+level: C1
+area: general
+format: news
+title: Report: Judges, algorithms and a scooter accident
+ru: When software gives advice
+setting: A legal affairs report.
+--
+Conduttore [m-it]: Un incidente banale, un motorino e un cancello, sta facendo discutere i giuristi di mezza Europa. Al centro c'è un software. || A trivial accident, a scooter and a gate, is causing debate among lawyers across half of Europe. At its centre is a piece of software.
+Giornalista [f-it]: Il programma stima quanto un danno valga in tribunale, confrontando migliaia di sentenze. In questo caso ha suggerito novemila euro. || The program estimates how much an injury is worth in court, comparing thousands of rulings. In this case it suggested nine thousand euros.
+Avvocata [f-it]: La mia assistita ne aveva chiesti ventimila. Quando ho domandato su quali casi si basasse la cifra, mi hanno risposto che era un segreto industriale. || My client had asked for twenty thousand. When I asked which cases the figure was based on, they told me it was a trade secret.
+Giornalista [f-it]: Il giudice non ha seguito il suggerimento, ma lo ha citato nella motivazione. Ed è bastato per aprire la polemica. || The judge didn't follow the suggestion, but cited it in the reasoning. And that was enough to start the controversy.
+Ingegnere [m-it]: Il sistema non decide nulla. Indica una media, come fa un termometro. Nessuno accusa il termometro di avere la febbre. || The system decides nothing. It indicates an average, as a thermometer does. Nobody accuses the thermometer of having a fever.
+Avvocata [f-it]: Peccato che un termometro non impari dai pregiudizi dei medici precedenti. || A pity that a thermometer doesn't learn from the prejudices of previous doctors.
+Giornalista [f-it]: I sostenitori ricordano che oggi, per lo stesso danno, due tribunali vicini possono riconoscere somme molto diverse. || Supporters point out that today, for the same injury, two neighbouring courts can award very different sums.
+Giornalista [f-it]: I critici replicano che un'ingiustizia uniforme resta un'ingiustizia, soltanto più difficile da vedere. || Critics reply that a uniform injustice is still an injustice, only harder to see.
+Conduttore [m-it]: Una commissione presenterà le sue raccomandazioni in primavera. Su un punto l'accordo sembra già esserci: chi usa la macchina dovrà dirlo. || A commission will present its recommendations in the spring. On one point there already seems to be agreement: whoever uses the machine will have to say so.
+--
+vocab: banale = trivial | giuristi = legal experts | stima = estimates | sentenze = rulings | assistita = client (f) | cifra = figure, sum | motivazione = (written) reasoning | pregiudizi = prejudices | sostenitori = supporters | uniforme = uniform
+gist: What is the debate about? | *Using software to estimate compensation in court | The safety of scooters | Replacing all judges with robots
+gap: The software suggested [[9000|9,000|nine thousand|9.000]] euros.  #2
+mcq: Why couldn't the lawyer check the figure? | *The method was a trade secret | The data had been lost | The judge refused  #3
+mcq: What does the engineer compare the system to? | *A thermometer | A doctor | A calculator  #5
+mcq: What is the lawyer's reply? | *The system can learn prejudices | The system is too slow | The system is too expensive  #6
+mcq: What do most people seem to agree on? | *The use of software must be declared | Software must be banned | Judges must obey it  #9
+tf: The judge followed the software's suggestion. | F  #4
+dict: 5, 6, 8
+===
+id: id12
+lang: it
+level: C1
+area: general
+format: lecture
+title: Lecture: The museum of useless inventions
+ru: In praise of failure, with care
+setting: A historian of technology speaks at a science festival.
+--
+Professoressa [f-it]: Nel mio ufficio tengo un paio di occhiali con i tergicristalli. Furono brevettati, prodotti e dimenticati nel giro di due anni. || In my office I keep a pair of glasses with windscreen wipers. They were patented, produced and forgotten within two years.
+Professoressa [f-it]: I miei studenti ridono. Poi chiedo loro perché ridono, e la lezione comincia. || My students laugh. Then I ask them why they're laughing, and the lesson begins.
+Professoressa [f-it]: Un'invenzione inutile non è un'idea stupida: spesso è una risposta corretta a una domanda che nessuno aveva fatto. || A useless invention isn't a stupid idea: it's often a correct answer to a question nobody had asked.
+Professoressa [f-it]: Altre volte è una risposta arrivata troppo presto. Il videotelefono fu presentato con grande clamore negli anni Sessanta, e fu un fiasco. || At other times it's an answer that came too soon. The videophone was presented with great fanfare in the sixties, and it was a flop.
+Professoressa [f-it]: Non mancava la tecnica: mancava il motivo. Nessuno voleva pettinarsi per rispondere al telefono. || It wasn't the technology that was missing: it was the reason. Nobody wanted to comb their hair to answer the phone.
+Professoressa [f-it]: Diffido però della retorica del fallimento, oggi così di moda. La maggior parte dei fallimenti non insegna nulla e costa parecchio. || I'm wary, though, of the rhetoric of failure, so fashionable today. Most failures teach nothing and cost a good deal.
+Professoressa [f-it]: Insegnano qualcosa solo se qualcuno prende appunti. Edison, prima che un genio, fu un archivista ostinato dei propri errori. || They teach something only if somebody takes notes. Edison, before being a genius, was an obstinate archivist of his own mistakes.
+Professoressa [f-it]: C'è infine una categoria che amo più delle altre: gli oggetti inutili e felici, inventati per far sorridere una persona sola. || Finally, there's a category I love more than the others: useless, happy objects, invented to make a single person smile.
+Professoressa [f-it]: Un orologiaio di Trieste costruì per la moglie una sveglia che la mattina, invece di suonare, bussava piano. || A watchmaker in Trieste built his wife an alarm clock which, instead of ringing in the morning, knocked softly.
+Professoressa [f-it]: Non fu mai brevettata. Non so se questo la renda un fallimento, o il contrario. || It was never patented. I don't know whether that makes it a failure, or the opposite.
+--
+vocab: tergicristalli = windscreen wipers | brevettati = patented | clamore = fanfare | fiasco = flop | pettinarsi = to comb one's hair | diffido = I'm wary | di moda = fashionable | appunti = notes | ostinato = obstinate | bussava = knocked
+gist: What does the lecturer say about failed inventions? | *They are worth studying, but failure teaches only if recorded | They are always stupid | They always become successful later
+mcq: Why did the videophone fail in the sixties? | *People saw no reason to use it | The picture was too poor | It was too heavy  #5
+mcq: What does she think of the fashion for failure? | *She is suspicious of it | She supports it completely | She has never heard of it  #6
+mcq: How does she describe Edison? | *As a keeper of records of his mistakes | As a lucky man | As a thief  #7
+mcq: What was special about the watchmaker's alarm clock? | *It knocked instead of ringing | It never stopped | It played music  #9
+tf: The alarm clock was patented and sold widely. | F  #10
+dict: 3, 5, 9
+===
+id: id13
+lang: it
+level: C1
+area: general
+format: lecture
+title: Lecture: The grammar of politeness
+ru: How languages say "please"
+setting: A linguist analyses everyday requests.
+--
+Linguista [m-it]: "Avrebbe mica da accendere?" In questa domanda innocua si nascondono almeno tre strategie diplomatiche. || "You wouldn't happen to have a light, would you?" In this harmless question at least three diplomatic strategies are hidden.
+Linguista [m-it]: Il condizionale allontana la richiesta dalla realtà: non le chiedo un accendino, evoco un mondo in cui lei potrebbe averne uno. || The conditional distances the request from reality: I'm not asking you for a lighter, I'm evoking a world in which you might have one.
+Linguista [m-it]: Quel "mica" prepara il terreno al rifiuto, così che dire di no non costi nulla. || That little word "mica" prepares the ground for a refusal, so that saying no costs nothing.
+Linguista [m-it]: E infine il "lei", cioè una terza persona: parliamo a qualcuno come se fosse assente. || And finally the formal "lei", that is, a third person: we speak to someone as though they were absent.
+Linguista [m-it]: La cortesia, insomma, funziona al contrario dell'efficienza. Più parole sprechiamo, più mostriamo rispetto. || Politeness, in short, works the opposite way to efficiency. The more words we waste, the more respect we show.
+Linguista [m-it]: Ma ogni cultura spreca in modo diverso. In alcune lingue un "per favore" di troppo suona freddo, perché tra amici non si ringrazia. || But each culture wastes in a different way. In some languages one "please" too many sounds cold, because friends don't thank each other.
+Linguista [m-it]: Ecco perché gli stranieri più scrupolosi vengono talvolta giudicati distanti, e i più disinvolti maleducati. || That's why the most conscientious foreigners are sometimes judged distant, and the most relaxed ones rude.
+Linguista [m-it]: Nessuno dei due ha sbagliato un verbo: hanno sbagliato la distanza. || Neither has got a verb wrong: they've got the distance wrong.
+Linguista [m-it]: La grammatica della cortesia non sta nei manuali, si impara osservando chi esita, e quando. || The grammar of politeness isn't in textbooks; it's learned by observing who hesitates, and when.
+Linguista [m-it]: E se proprio non sapete come comportarvi, ricordate che il sorriso è l'unica forma verbale senza eccezioni. O quasi. || And if you really don't know how to behave, remember that a smile is the only verb form without exceptions. Or almost.
+--
+vocab: innocua = harmless | accendino = lighter | prepara il terreno = prepares the ground | rifiuto = refusal | assente = absent | cortesia = politeness | sprechiamo = we waste | scrupolosi = conscientious | disinvolti = relaxed, casual | maleducati = rude
+gist: What is the lecture's central idea? | *Politeness is about managing distance, not just grammar | Italians are the most polite people | Formal language should disappear
+mcq: What does the conditional do in a request? | *It makes it less direct | It makes it shorter | It makes it an order  #2
+mcq: What does "mica" make easier? | *Refusing | Accepting | Paying  #3
+mcq: How is politeness related to efficiency? | *It works the opposite way | It is the same thing | It helps save time  #5
+mcq: Why may careful foreigners seem cold? | *They use too many polite formulas | They speak too fast | They make grammar mistakes  #6
+tf: He says politeness is best learned from textbooks. | F  #9
+dict: 5, 8, 9
+===
+id: id14
+lang: it
+level: C1
+area: general
+format: meeting
+title: Should the festival accept the sponsor?
+ru: Money and principles
+setting: Four people run a literary festival.
+--
+Presidente [f-it]: Punto unico all'ordine del giorno: una compagnia energetica ci offre ottantamila euro. Vorrei che ne uscissimo stasera con una decisione. || There's one item on the agenda: an energy company is offering us eighty thousand euros. I'd like us to come out of this tonight with a decision.
+Tesoriere [m-it]: Vi ricordo la situazione: senza quei soldi tagliamo due giornate su cinque e il programma per le scuole. || Let me remind you of the situation: without that money we cut two days out of five and the schools programme.
+Volontaria [f-it]: Con quei soldi, però, perdiamo la faccia. L'anno scorso il tema del festival era il clima! || With that money, though, we lose face. Last year the festival's theme was the climate!
+Direttore [m-it]: Tre autori mi hanno già scritto. Se compare quel marchio, non vengono. || Three authors have already written to me. If that logo appears, they won't come.
+Tesoriere [m-it]: E quanti non verranno perché non potremo pagargli il treno? || And how many won't come because we can't pay their train fare?
+Presidente [f-it]: Separiamo le questioni. È un problema di chi ci dà i soldi, o di che cosa chiede in cambio? || Let's separate the issues. Is it a problem of who gives us the money, or of what they ask in return?
+Direttore [m-it]: Chiedono il nome sul palco principale e un incontro con il loro amministratore delegato. || They're asking for their name on the main stage and an event with their chief executive.
+Volontaria [f-it]: Un incontro senza domande dal pubblico. L'ho letto a pagina sette. || An event without questions from the audience. I read it on page seven.
+Presidente [f-it]: Questo cambia tutto. Un festival che vieta le domande non è più un festival. || That changes everything. A festival that forbids questions is no longer a festival.
+Tesoriere [m-it]: Allora trattiamo: il loro dirigente viene, ma dialoga con uno scienziato, e il pubblico chiede ciò che vuole. || Then let's negotiate: their executive comes, but in conversation with a scientist, and the audience asks whatever it likes.
+Direttore [m-it]: Se accettano, difendo la scelta davanti agli autori. Se rifiutano, avremo la risposta che cercavamo. || If they accept, I'll defend the choice to the authors. If they refuse, we'll have the answer we were looking for.
+Volontaria [f-it]: E nel frattempo lancerei una raccolta fondi tra i lettori. Anche piccola, ma nostra. || And meanwhile I'd launch a fundraising campaign among readers. Small, even, but ours.
+Presidente [f-it]: Mi pare un percorso dignitoso. Scrivo io la lettera, e la rileggiamo insieme domattina. || That seems a dignified path. I'll write the letter, and we'll reread it together tomorrow morning.
+--
+vocab: ordine del giorno = agenda | tagliamo = we cut | perdiamo la faccia = we lose face | marchio = logo, brand | in cambio = in return | palco = stage | amministratore delegato = chief executive | trattiamo = let's negotiate | raccolta fondi = fundraising | dignitoso = dignified
+gist: What do they decide? | *To accept only if the public can ask questions | To accept all the sponsor's conditions | To cancel the festival
+gap: The company offers [[80,000|80000|eighty thousand|80.000]] euros.  #1
+mcq: What would be cut without the money? | *Two days and the schools programme | The authors' fees | The main stage  #2
+mcq: Why is the sponsor embarrassing? | *Last year's theme was the climate | It once cancelled a contract | It sponsors a rival festival  #3
+mcq: What did the volunteer find on page seven? | *No audience questions would be allowed | The money comes late | The logo must be red  #8
+mcq: What does she suggest meanwhile? | *Raising money from readers | Writing to the newspapers | Raising ticket prices  #12
+tf: The treasurer is against any sponsor. | F  #5
+dict: 5, 9, 12
+===
+id: id15
+lang: it
+level: C1
+area: general
+format: debate
+title: Debate: Should cities stop growing?
+ru: Density, parks and ambitions
+setting: An architect and an economist disagree.
+--
+Conduttrice [f-it]: Costruire ancora o fermarsi? Ne discutono un'architetta che da dieci anni non progetta edifici nuovi e un economista che ne vorrebbe molti di più. || Build more or stop? Discussing it are an architect who hasn't designed a new building for ten years and an economist who'd like many more.
+Architetta [f-it]: Nella mia città ci sono settemila alloggi vuoti. Prima di posare un mattone, vorrei che qualcuno aprisse quelle porte. || In my city there are seven thousand empty homes. Before laying a brick, I'd like someone to open those doors.
+Economista [m-it]: Vuoti sì, ma spesso dove nessuno vuole vivere. I prezzi salgono perché molti desiderano pochi quartieri. O li ingrandiamo, o li regaliamo ai ricchi. || Empty, yes, but often where nobody wants to live. Prices rise because many people want a few neighbourhoods. Either we enlarge them, or we hand them to the rich.
+Architetta [f-it]: Ingrandire dove? In altezza togliamo la luce, in larghezza mangiamo i campi. || Enlarge them where? Upwards we take away the light, outwards we eat up the fields.
+Economista [m-it]: Un palazzo di sei piani non ha mai oscurato nessuno. Parigi è fatta così, e non mi pare che i turisti fuggano. || A six-storey building has never put anyone in the dark. Paris is made that way, and I don't see tourists fleeing.
+Architetta [f-it]: Parigi ha però pochissimo verde per abitante, e d'estate se ne accorge. || Paris, however, has very little green space per inhabitant, and in summer it notices.
+Economista [m-it]: Giusto, e infatti io costruirei sui parcheggi, non sui parchi. In certe zone le auto hanno più metri quadrati dei bambini. || Fair enough, and indeed I'd build on car parks, not on parks. In some areas cars have more square metres than children.
+Architetta [f-it]: Su questo potrei perfino riprendere la matita. || For that I might even pick up my pencil again.
+Conduttrice [f-it]: È un annuncio? || Is that an announcement?
+Architetta [f-it]: È una condizione. Prima si recupera il vuoto, poi si costruisce sull'asfalto, e mai su un prato. || It's a condition. First you reclaim what's empty, then you build on asphalt, and never on a meadow.
+Economista [m-it]: Accetto l'ordine, se mettiamo una scadenza. Altrimenti il recupero diventa una scusa per non fare nulla. || I accept the order, if we set a deadline. Otherwise reclaiming becomes an excuse to do nothing.
+Architetta [f-it]: Cinque anni. Poi vengo a contare le porte ancora chiuse. || Five years. Then I'll come and count the doors still shut.
+--
+vocab: alloggi = homes, housing units | mattone = brick | quartieri = neighbourhoods | oscurato = put in the dark | fuggano = flee | parcheggi = car parks | metri quadrati = square metres | asfalto = asphalt | prato = meadow | scadenza = deadline
+gist: What compromise emerges? | *Reuse empty homes first, then build on car parks | Build everywhere quickly | Never build again
+gap: There are [[7000|7,000|seven thousand|7.000]] empty homes in the architect's city.  #2
+mcq: Why do prices rise, according to the economist? | *Many people want a few areas | Bricks are expensive | Tourists buy flats  #3
+mcq: What criticism of Paris does the architect make? | *It has too little green space | It is too tall | It is too expensive  #6
+mcq: Where would the economist build? | *On car parks | On parks | On farmland  #7
+mcq: What does he fear? | *That reuse becomes an excuse for inaction | That architects will strike | That nobody will buy  #11
+gap: The architect accepts a deadline of [[five|5]] years.  #12
+dict: 6, 8, 11
+===
+id: id16
+lang: it
+level: C1
+area: general
+format: debate
+title: Debate: Is nostalgia dangerous?
+ru: Were things really better before?
+setting: A singer-songwriter and a sociologist meet on stage.
+--
+Conduttore [m-it]: "Si stava meglio quando si stava peggio": saggezza popolare o trappola? Un cantautore e una sociologa. || "We were better off when we were worse off": folk wisdom or trap? A singer-songwriter and a sociologist.
+Cantautore [m-it]: Io di nostalgia ci vivo, letteralmente. Metà del mio pubblico viene a riprendersi i propri vent'anni. || I live off nostalgia, literally. Half my audience comes to get their twenties back.
+Sociologa [f-it]: E finché li cerca in una canzone, non c'è nulla di male. Mi preoccupo quando li cerca in un programma elettorale. || And as long as they look for them in a song, there's no harm. I worry when they look for them in an election manifesto.
+Cantautore [m-it]: Però il passato qualcosa di buono l'aveva. Le porte aperte, le tavolate, i vicini... || But the past did have something good. Open doors, long tables, neighbours...
+Sociologa [f-it]: Le porte erano aperte anche perché in casa c'era poco da rubare. E a quelle tavolate, chi serviva? || Doors were open partly because there was little to steal indoors. And at those long tables, who was serving?
+Cantautore [m-it]: Mia madre. Sempre in piedi, è vero. In effetti nelle fotografie non c'è mai. || My mother. Always on her feet, it's true. In fact she's never in the photographs.
+Sociologa [f-it]: Ecco. La nostalgia è una fotografia: bisogna chiedersi chi la stava scattando. || There you are. Nostalgia is a photograph: you have to ask who was taking it.
+Cantautore [m-it]: Questa gliela rubo per un ritornello. Ma mi lasci difendere una cosa: chi non rimpiange niente forse non ha amato niente. || I'm stealing that for a chorus. But let me defend one thing: someone who misses nothing has perhaps loved nothing.
+Sociologa [f-it]: È bellissimo, e lo sottoscrivo. Rimpiangere una persona è amore; rimpiangere un'epoca, spesso, è cattiva memoria. || That's beautiful, and I agree with it. Missing a person is love; missing an era is often bad memory.
+Conduttore [m-it]: Esiste una nostalgia utile? || Is there a useful kind of nostalgia?
+Sociologa [f-it]: Sì, quella che ci dice che cosa ci manca adesso. Se rimpiangiamo i vicini, non serve tornare indietro: basta suonare a una porta. || Yes, the kind that tells us what we're missing now. If we miss our neighbours, there's no need to go back: just ring a doorbell.
+Cantautore [m-it]: E magari, stavolta, far sedere mia madre. || And perhaps, this time, get my mother to sit down.
+--
+vocab: saggezza = wisdom | trappola = trap | cantautore = singer-songwriter | programma elettorale = election manifesto | tavolate = long tables (of diners) | rubare = to steal | ritornello = chorus | rimpiange = misses, regrets | sottoscrivo = I endorse | epoca = era
+gist: What do the speakers conclude about nostalgia? | *It is useful if it shows what we lack today | It should be forbidden | The past was better in every way
+mcq: When does nostalgia worry the sociologist? | *When it enters politics | When it is sung | When it makes people cry  #3
+mcq: Why, she says, were doors left open? | *There was little to steal | People were more honest | It was too hot  #5
+mcq: What does the singer notice about the old photographs? | *His mother is never in them | They are all blurred | They have been lost  #6
+gap: The sociologist says missing a person is [[love]].  #9
+mcq: What is her practical advice? | *Ring a neighbour's doorbell | Throw away old photos | Write songs  #11
+dict: 6, 7, 11

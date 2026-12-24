@@ -1,0 +1,645 @@
+id: ac15
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: A mistake in the bill
+ru: At a hotel reception
+setting: A guest checks the bill before leaving.
+--
+Guest [f-jo]: صباح الخير. أظن أن هناك خطأ في الفاتورة. || Good morning. I think there's a mistake in the bill.
+Receptionist [m-lb]: آسف يا سيدتي. ما المشكلة؟ || I'm sorry, madam. What's the problem?
+Guest [f-jo]: دفعت ثمن الإفطار عند الحجز، ولكنه مكتوب هنا مرة أخرى. || I paid for breakfast when I booked, but it's written here again.
+Receptionist [m-lb]: دعيني أراجع الحاسوب. نعم، أنتِ على حق. || Let me check the computer. Yes, you're right.
+Guest [f-jo]: وهناك شيء آخر: لم أستعمل الهاتف أبدا. || And there's something else: I never used the phone.
+Receptionist [m-lb]: غريب. هذه المكالمة إلى اليابان استمرت ساعتين! || Strange. This call to Japan lasted two hours!
+Guest [f-jo]: أنا لا أعرف أحدا في اليابان. || I don't know anyone in Japan.
+Receptionist [m-lb]: أظن أنها من الغرفة المجاورة. سأحذفها فورا. || I think it's from the room next door. I'll delete it immediately.
+Guest [f-jo]: شكرا. الغرفة كانت مريحة على كل حال. || Thank you. The room was comfortable in any case.
+Receptionist [m-lb]: نعتذر عن الإزعاج. الليلة القادمة عندنا بنصف السعر. || We apologise for the trouble. Your next night with us is half price.
+--
+vocab: الفاتورة = the bill | الحجز = the booking | على حق = right | المكالمة = the phone call | استمرت = lasted | المجاورة = neighbouring | فورا = immediately | الإزعاج = the trouble
+gist: What is the guest doing? | *Pointing out mistakes in her bill | Booking a room | Complaining about the breakfast
+mcq: When did she pay for breakfast? | *When she booked | This morning | She didn't pay  #3
+gap: The phone call lasted [[two|2]] hours.  #6
+mcq: Who probably made the call? | *Someone in the next room | The receptionist | Her husband  #8
+mcq: What does the hotel offer her? | *A night at half price | A free breakfast | A bigger room  #10
+dict: 3, 5, 10
+===
+id: ac16
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: Choosing a university
+ru: Father and daughter
+setting: A daughter explains her decision.
+--
+Father [m-sa]: هل قررتِ يا حنان؟ الطب أم الهندسة؟ || Have you decided, Hanan? Medicine or engineering?
+Hanan [f-ae]: لا هذا ولا ذاك يا أبي. أريد أن أدرس التاريخ. || Neither one nor the other, Dad. I want to study history.
+Father [m-sa]: التاريخ؟ وماذا ستعملين بعد التخرج؟ || History? And what will you do after graduating?
+Hanan [f-ae]: أريد أن أعمل في متحف، أو أن أكتب للأطفال. || I want to work in a museum, or write for children.
+Father [m-sa]: درجاتكِ ممتازة. يمكنكِ أن تصبحي طبيبة. || Your marks are excellent. You could become a doctor.
+Hanan [f-ae]: أعرف، ولكنني أخاف من الدم! || I know, but I'm afraid of blood!
+Father [m-sa]: هذا سبب مقنع. ولماذا التاريخ بالذات؟ || That's a convincing reason. And why history in particular?
+Hanan [f-ae]: بسببك أنت. كنت تحكي لي قصص المدن القديمة كل ليلة. || Because of you. You used to tell me stories of ancient cities every night.
+Father [m-sa]: إذن أنا المسؤول! كان يجب أن أحكي عن الأطباء. || So I'm to blame! I should have told you about doctors.
+Hanan [f-ae]: هل أنت غاضب؟ || Are you angry?
+Father [m-sa]: لا. ولكن بشرط: خذيني معكِ إلى كل متحف. || No. But on one condition: take me with you to every museum.
+--
+vocab: الطب = medicine | الهندسة = engineering | التخرج = graduation | متحف = museum | درجاتك = your marks | الدم = blood | مقنع = convincing | غاضب = angry | بشرط = on condition
+gist: What has Hanan decided? | *To study history | To study medicine | To leave university
+mcq: Where would she like to work? | *In a museum | In a hospital | In an office  #4
+mcq: Why doesn't she want to be a doctor? | *She is afraid of blood | Her marks are bad | It takes too long  #6
+mcq: What made her love history? | *Her father's stories | A film | A teacher  #8
+tf: Her father is angry in the end. | F  #11
+dict: 2, 4, 8
+===
+id: ac17
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: The neighbour's tree
+ru: A small dispute
+setting: Two neighbours discuss a lemon tree.
+--
+Bassam [m-lb]: صباح الخير يا جارتي. أريد أن أتكلم معكِ عن شجرة الليمون. || Good morning, neighbour. I want to talk to you about the lemon tree.
+Itidal [f-eg]: ما بها؟ هل هي مريضة؟ || What's wrong with it? Is it ill?
+Bassam [m-lb]: بالعكس، كبرت كثيرا، والآن نصفها فوق حديقتي. || On the contrary, it's grown a lot, and now half of it is over my garden.
+Itidal [f-eg]: وهل هذا يزعجك؟ || And does that bother you?
+Bassam [m-lb]: الظل يمنع الشمس عن الطماطم. || The shade keeps the sun from the tomatoes.
+Itidal [f-eg]: لم أكن أعرف. لكن زوجي زرع هذه الشجرة قبل ثلاثين عاما، ولا أريد أن أقطعها. || I didn't know. But my husband planted this tree thirty years ago, and I don't want to cut it down.
+Bassam [m-lb]: لا أطلب ذلك أبدا! يكفي أن نقص بعض الأغصان. || I'm not asking for that at all! It's enough to trim a few branches.
+Itidal [f-eg]: حسنا، ومن سيصعد؟ أنا عمري سبعون سنة! || All right, and who'll climb up? I'm seventy!
+Bassam [m-lb]: ابني سيفعل ذلك يوم الجمعة. || My son will do it on Friday.
+Itidal [f-eg]: وماذا عن الليمون الذي يسقط في حديقتك؟ || And what about the lemons that fall into your garden?
+Bassam [m-lb]: أعترف أننا نشرب عصير الليمون كل يوم! || I admit that we drink lemon juice every day!
+Itidal [f-eg]: إذن سنتبادل: ليمون مني، وطماطم منك. || Then we'll swap: lemons from me, and tomatoes from you.
+--
+vocab: شجرة = tree | بالعكس = on the contrary | يزعجك = bothers you | الظل = the shade | أقطعها = I cut it down | الأغصان = the branches | أعترف = I admit | سنتبادل = we will exchange
+gist: How is the dispute settled? | *They trim the tree and share their produce | They cut down the tree | They go to court
+mcq: What problem does the tree cause? | *It blocks the sun | It makes noise | It attracts insects  #5
+gap: Her husband planted it [[30|thirty]] years ago.  #6
+mcq: Who will cut the branches? | *Bassam's son | Itidal | A gardener  #9
+mcq: What does Bassam admit? | *His family uses her lemons | He hates lemons | He broke a branch  #11
+dict: 3, 5, 9
+===
+id: ac18
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: Lost in the mountains
+ru: An emergency call
+setting: A hiker phones for help.
+--
+Operator [f-sa]: خدمة الإنقاذ، كيف أساعدك؟ || Rescue service, how can I help you?
+Sami [m-ae]: نحن ثلاثة أصدقاء، وقد ضعنا في الجبل. || We're three friends, and we've got lost on the mountain.
+Operator [f-sa]: هل أحد منكم مصاب؟ || Is any of you injured?
+Sami [m-ae]: صديقي سقط ولا يستطيع أن يمشي. || My friend fell and can't walk.
+Operator [f-sa]: ماذا ترون حولكم؟ || What do you see around you?
+Sami [m-ae]: نرى بحيرة صغيرة وبرجا أبيض بعيدا. || We see a small lake and a white tower far away.
+Operator [f-sa]: ممتاز، أعرف المكان. هل معكم ماء وملابس دافئة؟ || Excellent, I know the place. Do you have water and warm clothes?
+Sami [m-ae]: الماء يكفي، ولكن البرد شديد. || There's enough water, but the cold is severe.
+Operator [f-sa]: اجلسوا قريبين بعضكم من بعض، ولا تتركوا مكانكم. || Sit close to one another, and don't leave your place.
+Sami [m-ae]: بطارية الهاتف ضعيفة. || The phone battery is weak.
+Operator [f-sa]: أغلق الهاتف وافتحه كل ربع ساعة. الفريق سيصل بعد ساعة تقريبا. || Switch off the phone and turn it on every quarter of an hour. The team will arrive in about an hour.
+Sami [m-ae]: شكرا لكِ. لن ننسى الخريطة مرة أخرى! || Thank you. We won't forget the map again!
+--
+vocab: الإنقاذ = rescue | مصاب = injured | بحيرة = lake | برجا = a tower | دافئة = warm | شديد = severe | بطارية = battery | الفريق = the team | الخريطة = the map
+gist: What is the situation? | *Three friends need rescuing on a mountain | A tourist wants to climb a tower | A boat is lost on a lake
+mcq: What happened to Sami's friend? | *He fell and can't walk | He went for help | He fell into the lake  #4
+mcq: What can they see? | *A lake and a white tower | A road and a village | A bridge  #6
+mcq: What should they do? | *Stay where they are | Walk to the tower | Light a fire  #9
+mcq: What did they forget? | *The map | The water | The phone  #12
+tf: The team will arrive in about an hour. | T  #11
+dict: 4, 6, 8
+===
+id: ac19
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: An unusual pet
+ru: At the vet's
+setting: A girl's father brings in a tortoise.
+--
+Vet [f-jo]: ما اسم هذه السلحفاة الجميلة؟ || What's this lovely tortoise's name?
+Mazin [m-sa]: اسمها سريعة. ابنتي اختارت الاسم. || Her name is Speedy. My daughter chose the name.
+Vet [f-jo]: اسم مناسب جدا! ما مشكلتها؟ || A very suitable name! What's her problem?
+Mazin [m-sa]: لم تأكل منذ أسبوعين، ولا تتحرك. || She hasn't eaten for two weeks, and she doesn't move.
+Vet [f-jo]: في أي مكان تعيش؟ || Where does she live?
+Mazin [m-sa]: في صندوق في الشرفة. || In a box on the balcony.
+Vet [f-jo]: والجو بارد هذه الأيام. أظن أنها نائمة فقط. || And the weather's cold these days. I think she's just asleep.
+Mazin [m-sa]: نائمة منذ أسبوعين؟ || Asleep for two weeks?
+Vet [f-jo]: نعم، بعض السلاحف تنام طول الشتاء. هذا طبيعي. || Yes, some tortoises sleep all winter. That's natural.
+Mazin [m-sa]: الحمد لله! ابنتي بكت كثيرا. وماذا نفعل الآن؟ || Thank God! My daughter cried a lot. And what do we do now?
+Vet [f-jo]: ضعوها في مكان هادئ، ولا توقظوها. سأفحص وزنها كل شهر. || Put her in a quiet place, and don't wake her. I'll check her weight every month.
+Mazin [m-sa]: ليتني كنت سلحفاة! || I wish I were a tortoise!
+--
+vocab: السلحفاة = the tortoise | مناسب = suitable | تتحرك = moves | صندوق = box | الشرفة = the balcony | نائمة = asleep | الشتاء = the winter | طبيعي = natural | وزنها = her weight
+gist: What is wrong with the tortoise? | *Nothing, she is sleeping for the winter | She has a broken leg | She ate something bad
+gap: She hasn't eaten for [[two|2]] weeks.  #4
+mcq: Where does the tortoise live? | *On the balcony | In the garden | In the kitchen  #6
+mcq: How did the daughter react? | *She cried | She laughed | She didn't notice  #10
+mcq: What does the vet advise? | *Not to wake her | To give her medicine | To buy another one  #11
+dict: 2, 4, 9
+===
+id: ac20
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: A job at a radio station
+ru: Testing a voice
+setting: A manager interviews a young presenter.
+--
+Manager [m-jo]: لماذا اخترتِ الإذاعة وليس التلفزيون؟ || Why did you choose radio and not television?
+Lina [f-ae]: لأن الناس في الإذاعة يسمعون الفكرة قبل أن يروا الوجه. || Because on the radio people hear the idea before they see the face.
+Manager [m-jo]: جواب جميل. هل عندكِ خبرة؟ || A nice answer. Do you have experience?
+Lina [f-ae]: قدمت برنامجا في إذاعة الجامعة سنتين. || I presented a programme on the university radio for two years.
+Manager [m-jo]: عم كان البرنامج؟ || What was the programme about?
+Lina [f-ae]: عن الأصوات: صوت المطر، صوت السوق، صوت القطار الأخير. || About sounds: the sound of rain, the sound of the market, the sound of the last train.
+Manager [m-jo]: وماذا تفعلين إذا انقطع الاتصال بالضيف على الهواء؟ || And what do you do if the connection with a guest is cut on air?
+Lina [f-ae]: أحكي للمستمعين قصة قصيرة حتى يعود. || I tell the listeners a short story until they're back.
+Manager [m-jo]: وإذا لم يعد؟ || And if they don't come back?
+Lina [f-ae]: أحكي قصة طويلة! || I tell a long story!
+Manager [m-jo]: أعجبتني. عندنا برنامج في الخامسة صباحا. هل هذا مبكر؟ || I like that. We have a programme at five in the morning. Is that early?
+Lina [f-ae]: لا أبدا، في هذه الساعة لا يقاطعني أحد. || Not at all, at that hour nobody interrupts me.
+--
+vocab: الإذاعة = the radio | خبرة = experience | برنامجا = a programme | المطر = the rain | على الهواء = on air | للمستمعين = to the listeners | مبكر = early | يقاطعني = interrupts me
+gist: What is happening? | *A job interview for a radio presenter | A radio programme about rain | A university lesson
+gap: She worked at the university radio for [[two|2]] years.  #4
+mcq: What was her programme about? | *Sounds | Politics | Sport  #6
+mcq: What does she do if a guest disappears? | *She tells a story | She plays music | She ends the programme  #8
+mcq: When is the programme she is offered? | *At five in the morning | At midnight | In the afternoon  #11
+tf: She thinks the hour is too early. | F  #12
+dict: 4, 6, 8
+===
+id: ac21
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: Returning a favour
+ru: An old debt
+setting: Two old friends meet by chance.
+--
+Rashid [m-sa]: فارس! هل هذا أنت؟ لم أرك منذ عشر سنوات! || Faris! Is that you? I haven't seen you for ten years!
+Faris [m-jo]: راشد! كنت أبحث عنك طول هذه السنين. || Rashid! I've been looking for you all these years.
+Rashid [m-sa]: تبحث عني؟ لماذا؟ || Looking for me? Why?
+Faris [m-jo]: هل تذكر عندما أعطيتني مالا لأشتري تذكرة الطائرة؟ || Do you remember when you gave me money to buy the plane ticket?
+Rashid [m-sa]: لا أذكر أبدا. || I don't remember at all.
+Faris [m-jo]: أنا أذكر جيدا. بفضلك وصلت إلى المقابلة وحصلت على العمل. || I remember well. Thanks to you I got to the interview and got the job.
+Rashid [m-sa]: هذا خبر جميل! || That's lovely news!
+Faris [m-jo]: أريد أن أعيد لك المال، وأكثر. || I want to give you the money back, and more.
+Rashid [m-sa]: لا أريد المال. ولكن عندي طلب. || I don't want the money. But I have a request.
+Faris [m-jo]: أي شيء! || Anything!
+Rashid [m-sa]: ابنة أختي تبحث عن عمل، وتحتاج إلى نصيحة. || My niece is looking for work, and needs advice.
+Faris [m-jo]: لتأت إلى مكتبي غدا. هكذا ينتقل المعروف من يد إلى يد. || Let her come to my office tomorrow. That's how a favour passes from hand to hand.
+--
+vocab: تذكر = you remember | تذكرة = ticket | المقابلة = the interview | حصلت = I got | طلب = request | نصيحة = advice | المعروف = the favour, kindness
+gist: What does Faris want to do? | *Repay an old kindness | Borrow money | Buy a plane ticket
+gap: They haven't met for [[ten|10]] years.  #1
+mcq: What did Rashid once do? | *He paid for a ticket | He found Faris a house | He taught Faris to drive  #4
+mcq: What does Rashid ask for? | *Help for his niece | His money | A job for himself  #11
+tf: Rashid remembers the event clearly. | F  #5
+dict: 2, 8, 11
+===
+id: ac22
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: The marathon
+ru: Before the race
+setting: Two runners talk at the starting line.
+--
+Taghrid [f-eg]: هل هذا أول سباق لك؟ || Is this your first race?
+Wael [m-lb]: نعم. وأظن أنني سأصل بعد الجميع. || Yes. And I think I'll arrive after everyone.
+Taghrid [f-eg]: لا يهم. المهم أن تصل. كم شهرا تدربت؟ || It doesn't matter. The important thing is to arrive. How many months did you train?
+Wael [m-lb]: ستة أشهر. قبل ذلك كنت أتعب من صعود الدرج. || Six months. Before that I used to get tired climbing the stairs.
+Taghrid [f-eg]: وما الذي غير حياتك؟ || And what changed your life?
+Wael [m-lb]: ابنتي سألتني: لماذا لا تلعب معي يا أبي؟ || My daughter asked me: why don't you play with me, Dad?
+Taghrid [f-eg]: أفهمك. أنا بدأت الجري بعد أن فقدت عملي. || I understand you. I started running after I lost my job.
+Wael [m-lb]: وهل ساعدكِ ذلك؟ || And did it help you?
+Taghrid [f-eg]: كثيرا. كل صباح كنت أنجز شيئا على الأقل. || A lot. Every morning I was achieving something at least.
+Wael [m-lb]: هل عندكِ نصيحة لي؟ || Do you have any advice for me?
+Taghrid [f-eg]: لا تركض بسرعة في البداية، حتى لو كان الجميع أمامك. || Don't run fast at the beginning, even if everyone is ahead of you.
+Wael [m-lb]: هذا سهل. الجميع أمامي دائما! || That's easy. Everyone is always ahead of me!
+--
+vocab: سباق = race | تدربت = you trained | الدرج = the stairs | الجري = running | فقدت = I lost | أنجز = I achieve | على الأقل = at least | نصيحة = advice
+gist: What are the two people about to do? | *Run a race | Start a new job | Climb a mountain
+gap: Wael trained for [[six|6]] months.  #4
+mcq: What made Wael start? | *His daughter's question | His doctor | A friend  #6
+mcq: When did Taghrid start running? | *After losing her job | At school | After an illness  #7
+mcq: What is her advice? | *Start slowly | Drink coffee | Run ahead of everyone  #11
+dict: 4, 7, 9
+===
+id: ac23
+lang: ar
+level: B1
+area: general
+format: talk
+title: The man who planted trees
+ru: A true-to-life story
+setting: A teacher tells a story about patience.
+--
+Salma [f-sa]: في قريتنا كان يعيش رجل اسمه العم إدريس. || In our village there lived a man called Uncle Idris.
+Salma [f-sa]: عندما كان عمره ستين سنة، بدأ يزرع شجرة زيتون كل أسبوع. || When he was sixty years old, he began to plant one olive tree every week.
+Salma [f-sa]: كان الناس يسألونه: لماذا تتعب؟ لن تأكل من هذا الزيتون. || People used to ask him: why tire yourself? You won't eat these olives.
+Salma [f-sa]: وكان يجيب: أكلت من أشجار لم أزرعها. || And he used to answer: I ate from trees I didn't plant.
+Salma [f-sa]: عاش حتى التسعين، وأكل من زيتونه عشرين سنة. || He lived to ninety, and ate his own olives for twenty years.
+Salma [f-sa]: اليوم صارت الأرض الجافة غابة صغيرة. || Today the dry land has become a small wood.
+Salma [f-sa]: عادت الطيور، وعاد بعض الشباب ليعملوا هنا. || The birds came back, and some of the young people came back to work here.
+Salma [f-sa]: كل طفل يولد في القرية يزرع أهله شجرة باسمه. || For every child born in the village, the family plants a tree in its name.
+Salma [f-sa]: شجرتي رقمها سبعون، وهي الآن أطول مني بكثير. || My tree is number seventy, and it's now much taller than me.
+--
+vocab: يزرع = he plants | زيتون = olives | يجيب = he answers | الجافة = dry | غابة = a wood | الطيور = the birds | يولد = is born | أطول = taller
+gist: What is the message of the story? | *What we plant today helps others tomorrow | Old people should rest | Olives are expensive
+gap: He began planting when he was [[60|sixty]].  #2
+mcq: What did he answer people? | *That he had eaten from others' trees | That he was bored | That he liked olives  #4
+mcq: What came back to the village? | *Birds and young people | The rain | Tourists  #7
+mcq: What do families do when a child is born? | *Plant a tree | Hold a race | Buy a book  #8
+tf: He never ate any of his own olives. | F  #5
+dict: 4, 6, 8
+===
+id: ac24
+lang: ar
+level: B1
+area: general
+format: talk
+title: Why we forget names
+ru: Advice from a psychologist
+setting: A radio talk about memory.
+--
+Nabil [m-lb]: تقابل شخصا، يقول لك اسمه، وبعد دقيقة تنساه. لماذا؟ || You meet someone, they tell you their name, and a minute later you forget it. Why?
+Nabil [m-lb]: السبب بسيط: أنت لم تنس الاسم، بل لم تسمعه جيدا. || The reason is simple: you didn't forget the name; you didn't really hear it.
+Nabil [m-lb]: كنت تفكر في ما ستقوله أنت. || You were thinking about what you were going to say.
+Nabil [m-lb]: هناك ثلاث خطوات تساعدك. || There are three steps that will help you.
+Nabil [m-lb]: أولا، كرر الاسم فورا: أهلا بك يا منير. || First, repeat the name at once: hello, Munir.
+Nabil [m-lb]: ثانيا، اربط الاسم بصورة. منير يحمل مصباحا مثلا. || Second, link the name to a picture. Munir is carrying a lamp, for example.
+Nabil [m-lb]: ثالثا، استعمل الاسم مرة أخرى عند الوداع. || Third, use the name again when saying goodbye.
+Nabil [m-lb]: وإذا نسيت، فلا تخجل من السؤال. || And if you forget, don't be embarrassed to ask.
+Nabil [m-lb]: الناس يحبون أن نسألهم عن أسمائهم أكثر من أن نتظاهر بالمعرفة. || People prefer us to ask for their names rather than pretend to know.
+--
+vocab: تنساه = you forget it | خطوات = steps | كرر = repeat | اربط = link | مصباحا = a lamp | الوداع = the goodbye | تخجل = you are embarrassed | نتظاهر = we pretend
+gist: What is the talk about? | *How to remember people's names | How to choose a name | How to make friends online
+mcq: Why do we usually forget a name? | *We weren't really listening | It is too long | We are tired  #2
+gap: He gives [[three|3]] steps.  #4
+mcq: What is the second step? | *Link the name to a picture | Write it down | Say it loudly  #6
+mcq: What should you do if you forget? | *Ask again | Pretend to know | Leave  #8
+dict: 2, 5, 7
+===
+id: ac25
+lang: ar
+level: B1
+area: general
+format: talk
+title: The story of paper
+ru: From China to Baghdad
+setting: A museum guide explains an invention.
+--
+Amina [f-eg]: قبل الورق كان الناس يكتبون على الحجر والجلد والقماش. || Before paper, people used to write on stone, leather and cloth.
+Amina [f-eg]: كان الكتاب الواحد يحتاج إلى جلود حيوانات كثيرة. || A single book needed the skins of many animals.
+Amina [f-eg]: عرف الصينيون صناعة الورق قبل حوالي ألفي سنة. || The Chinese knew how to make paper about two thousand years ago.
+Amina [f-eg]: ثم وصلت الصناعة إلى سمرقند، وبعدها إلى بغداد. || Then the craft reached Samarkand, and after that Baghdad.
+Amina [f-eg]: صار الورق أرخص، فصار الكتاب أرخص. || Paper became cheaper, and so books became cheaper.
+Amina [f-eg]: وظهر في بغداد سوق كامل لبائعي الكتب. || And in Baghdad a whole market of booksellers appeared.
+Amina [f-eg]: كان بعض العلماء يستأجرون الدكان ليلا ليقرؤوا حتى الصباح. || Some scholars used to rent the shop at night in order to read until morning.
+Amina [f-eg]: من هناك انتقل الورق إلى المغرب والأندلس، ثم إلى أوروبا. || From there paper moved to Morocco and al-Andalus, and then to Europe.
+Amina [f-eg]: انظروا إلى هذه الصفحة: عمرها ألف سنة، وما زلنا نقرؤها. || Look at this page: it's a thousand years old, and we can still read it.
+--
+vocab: الورق = paper | الحجر = stone | القماش = cloth | جلود = skins | صناعة = making, industry | العلماء = the scholars | يستأجرون = they rent | الصفحة = the page
+gist: What does the guide explain? | *How paper spread across the world | How to make a book today | Why stone is better than paper
+mcq: What was paper's effect on books? | *They became cheaper | They became heavier | They disappeared  #5
+mcq: Why did some scholars rent the shop at night? | *To read until morning | To sleep | To sell paper  #7
+mcq: Which city did paper reach before Baghdad? | *Samarkand | Cairo | Fez  #4
+gap: The page in the museum is [[1000|a thousand|one thousand|1,000]] years old.  #9
+dict: 4, 5, 7
+===
+id: ac26
+lang: ar
+level: B1
+area: general
+format: talk
+title: My first week as a teacher
+ru: A diary
+setting: A young teacher records his impressions.
+--
+Yunus [m-ae]: يوم الأحد دخلت الصف أول مرة، وكان قلبي يدق بسرعة. || On Sunday I entered the classroom for the first time, and my heart was beating fast.
+Yunus [m-ae]: كتبت اسمي على اللوح، ولكنني نسيت حرفا! || I wrote my name on the board, but I left out a letter!
+Yunus [m-ae]: ضحك الطلاب، وضحكت معهم. هكذا بدأنا. || The students laughed, and I laughed with them. That's how we began.
+Yunus [m-ae]: يوم الاثنين حضرت درسا طويلا، وانتهى بعد عشر دقائق فقط. || On Monday I prepared a long lesson, and it was over after only ten minutes.
+Yunus [m-ae]: يوم الثلاثاء سألني ولد سؤالا صعبا، فقلت: لا أعرف، سنبحث معا. || On Tuesday a boy asked me a difficult question, so I said: I don't know, we'll look it up together.
+Yunus [m-ae]: كنت خائفا من هذا الجواب، ولكن الطلاب احترموه. || I was afraid of that answer, but the students respected it.
+Yunus [m-ae]: يوم الأربعاء فقدت صوتي من كثرة الكلام. || On Wednesday I lost my voice from talking so much.
+Yunus [m-ae]: شرحت الدرس بالرسم والإشارات، وكان أفضل درس في الأسبوع. || I explained the lesson with drawings and gestures, and it was the best lesson of the week.
+Yunus [m-ae]: تعلمت شيئا مهما: المعلم الذي يتكلم أقل يسمع أكثر. || I learned something important: a teacher who talks less hears more.
+--
+vocab: الصف = the classroom | يدق = beats | اللوح = the board | حرفا = a letter | حضرت = I prepared | احترموه = they respected it | الإشارات = gestures | شرحت = I explained
+gist: What is the main lesson he learned? | *To talk less and listen more | To prepare longer lessons | To be stricter
+mcq: What mistake did he make on the first day? | *He misspelled his name | He went to the wrong class | He arrived late  #2
+mcq: How long did Monday's lesson last? | *Ten minutes | An hour | All day  #4
+mcq: What did he say when he didn't know the answer? | *We'll look for it together | Be quiet | Ask your parents  #5
+mcq: Why did he use drawings on Wednesday? | *He had lost his voice | The board was broken | The students asked  #7
+dict: 3, 6, 9
+===
+id: ac27
+lang: ar
+level: B1
+area: general
+format: talk
+title: A museum of small things
+ru: An audio guide
+setting: An audio guide welcomes visitors to an unusual museum.
+--
+Guide [f-jo]: أهلا بكم في متحف الأشياء الصغيرة. || Welcome to the Museum of Small Things.
+Guide [f-jo]: لن تجدوا هنا ذهبا ولا ملوكا، بل أشياء من بيوت عادية. || You won't find gold or kings here, but things from ordinary houses.
+Guide [f-jo]: في الغرفة الأولى مفاتيح بيوت لم تعد موجودة. || In the first room there are keys to houses that no longer exist.
+Guide [f-jo]: كل مفتاح معه ورقة كتبها صاحبه. || Every key has with it a note written by its owner.
+Guide [f-jo]: في الغرفة الثانية رسائل لم يرسلها أحد. || In the second room there are letters that nobody ever sent.
+Guide [f-jo]: يمكنكم أن تقرؤوها، ولكن من فضلكم لا تصوروها. || You can read them, but please don't photograph them.
+Guide [f-jo]: الغرفة الثالثة فارغة تقريبا، وفيها طاولة وأقلام. || The third room is almost empty, and in it there's a table and pens.
+Guide [f-jo]: اكتبوا عن شيء صغير في بيتكم لا يعرف قصته أحد. || Write about a small thing in your home whose story nobody knows.
+Guide [f-jo]: في نهاية كل سنة نختار عشر قصص ونضعها في المتحف. || At the end of each year we choose ten stories and put them in the museum.
+--
+vocab: ملوكا = kings | عادية = ordinary | مفاتيح = keys | صاحبه = its owner | رسائل = letters | تصوروها = photograph them | فارغة = empty | نختار = we choose
+gist: What is special about this museum? | *It shows ordinary objects and their stories | It has famous gold treasures | It is only for children
+mcq: What is in the first room? | *Keys | Letters | Paintings  #3
+mcq: What isn't allowed in the second room? | *Taking photographs | Reading | Speaking  #6
+mcq: What do visitors do in the third room? | *Write a story | Buy souvenirs | Watch a film  #8
+gap: Each year [[ten|10]] stories are chosen.  #9
+dict: 2, 5, 6
+===
+id: ac28
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Podcast: Living without a car
+ru: A family experiment
+setting: A host talks to a mother of three.
+--
+Host [m-jo]: شيرين، بعتم السيارة قبل سنة. كيف كان الشهر الأول؟ || Shireen, you sold the car a year ago. How was the first month?
+Shireen [f-ae]: صعبا! كنت أنظر إلى مكانها كل صباح كأنني فقدت صديقا. || Hard! I looked at its place every morning as if I'd lost a friend.
+Host [m-jo]: ولماذا أخذتم هذا القرار؟ || And why did you take this decision?
+Shireen [f-ae]: حسبنا المال الذي ندفعه، فوجدنا أننا نعمل شهرين في السنة من أجل السيارة. || We calculated the money we were paying, and found that we work two months a year for the car.
+Host [m-jo]: وكيف يذهب الأولاد إلى المدرسة؟ || And how do the children get to school?
+Shireen [f-ae]: يمشون مع أولاد الجيران. كل يوم يرافقهم واحد من الأهل. || They walk with the neighbours' children. Each day one of the parents goes with them.
+Host [m-jo]: ماذا خسرتم؟ || What did you lose?
+Shireen [f-ae]: زيارة أمي في القرية صارت أصعب. نستأجر سيارة مرة في الشهر. || Visiting my mother in the village became harder. We rent a car once a month.
+Host [m-jo]: وماذا ربحتم؟ || And what did you gain?
+Shireen [f-ae]: نعرف كل دكان في الحي، وابني الصغير ينام بسرعة لأنه يمشي كثيرا. || We know every shop in the neighbourhood, and my little son falls asleep quickly because he walks a lot.
+Host [m-jo]: هل ستشترون سيارة مرة أخرى؟ || Will you buy a car again?
+Shireen [f-ae]: ربما، ولكن سيكون ذلك اختيارا وليس عادة. || Perhaps, but it will be a choice and not a habit.
+--
+vocab: القرار = the decision | حسبنا = we calculated | يرافقهم = accompanies them | خسرتم = you lost | نستأجر = we rent | ربحتم = you gained | اختيارا = a choice | عادة = habit
+gist: What did the family do? | *They gave up their car | They moved to a village | They changed schools
+gap: They worked [[two|2]] months a year to pay for the car.  #4
+mcq: How do the children go to school? | *On foot with others | By bus | By bicycle  #6
+mcq: What has become harder? | *Visiting her mother | Going to work | Shopping  #8
+mcq: What does she say about her youngest son? | *He falls asleep quickly | He misses the car | He is often ill  #10
+tf: She says they will never own a car again. | F  #12
+dict: 6, 8, 12
+===
+id: ac29
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Interview: The boat builder
+ru: Wood and water
+setting: A reporter visits a workshop on the coast.
+--
+Reporter [f-sa]: يا خلفان، كم من الوقت تحتاج لتبني قاربا واحدا؟ || Khalfan, how much time do you need to build one boat?
+Khalfan [m-ae]: ستة أشهر للقارب الصغير، وسنة ونصفا للكبير. || Six months for a small boat, and a year and a half for a big one.
+Reporter [f-sa]: هل ترسم القارب على الورق أولا؟ || Do you draw the boat on paper first?
+Khalfan [m-ae]: لا، الرسم في رأسي. أبي علمني ذلك، وجدي علمه. || No, the drawing is in my head. My father taught me that, and my grandfather taught him.
+Reporter [f-sa]: ومن يشتري القوارب الخشبية اليوم؟ || And who buys wooden boats today?
+Khalfan [m-ae]: بعض الفنادق للسياح، وبعض الصيادين الذين يحبون القديم. || Some hotels for tourists, and some fishermen who love old things.
+Reporter [f-sa]: ما أصعب جزء في العمل؟ || What's the hardest part of the job?
+Khalfan [m-ae]: اختيار الخشب. يجب أن تطرق عليه وتسمع صوته. || Choosing the wood. You have to knock on it and listen to its sound.
+Reporter [f-sa]: وماذا يقول لك الصوت؟ || And what does the sound tell you?
+Khalfan [m-ae]: إذا كان الصوت واضحا فالخشب قوي. وإذا كان ضعيفا ففي داخله ماء. || If the sound is clear, the wood is strong. And if it's weak, there's water inside.
+Reporter [f-sa]: هل يتعلم أولادك هذه المهنة؟ || Are your children learning this trade?
+Khalfan [m-ae]: ابنتي فقط. إخوتها يحبون الحواسيب، وهي تحب رائحة الخشب. || Only my daughter. Her brothers love computers, and she loves the smell of wood.
+--
+vocab: قاربا = a boat | الخشبية = wooden | الصيادين = the fishermen | الخشب = the wood | تطرق = you knock | واضحا = clear | المهنة = the trade | رائحة = smell
+gist: What does Khalfan do? | *He builds wooden boats | He sells fish | He runs a hotel
+gap: A small boat takes [[six|6]] months.  #2
+mcq: Where does he keep the design? | *In his head | On paper | On a computer  #4
+mcq: How does he check the wood? | *He listens to its sound | He weighs it | He puts it in water  #8
+mcq: Who is learning the trade from him? | *His daughter | His sons | Nobody  #12
+dict: 4, 8, 10
+===
+id: ac30
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Podcast: The late reader
+ru: Learning at fifty
+setting: A host interviews a woman who learned to read late in life.
+--
+Host [m-lb]: يا زهرة، تعلمتِ القراءة وعمركِ خمسون سنة. ماذا كنتِ تفعلين قبل ذلك؟ || Zahra, you learned to read at the age of fifty. What did you do before that?
+Zahra [f-eg]: كنت أخفي الأمر. في المستشفى كنت أقول: نسيت نظارتي. || I hid it. At the hospital I used to say: I forgot my glasses.
+Host [m-lb]: ولماذا لم تذهبي إلى المدرسة وأنتِ صغيرة؟ || And why didn't you go to school when you were little?
+Zahra [f-eg]: كانت المدرسة بعيدة، وكان عندي ستة إخوة أصغر مني. || The school was far away, and I had six younger siblings.
+Host [m-lb]: ما الذي جعلكِ تبدئين؟ || What made you begin?
+Zahra [f-eg]: حفيدي طلب مني أن أقرأ له قصة. فتحت الكتاب واخترعت القصة من رأسي. || My grandson asked me to read him a story. I opened the book and invented the story from my head.
+Host [m-lb]: وهل عرف ذلك؟ || And did he realise?
+Zahra [f-eg]: قال: يا جدتي، أمس كانت القصة مختلفة! || He said: Grandma, yesterday the story was different!
+Host [m-lb]: ما أول شيء قرأتِه وحدكِ؟ || What was the first thing you read alone?
+Zahra [f-eg]: اسم الشارع الذي أسكن فيه منذ ثلاثين سنة. || The name of the street I've lived in for thirty years.
+Host [m-lb]: وماذا تقرئين اليوم؟ || And what do you read today?
+Zahra [f-eg]: كل شيء، حتى ما هو مكتوب على علب الطعام. لا أحد يستطيع أن يوقفني! || Everything, even what's written on food tins. Nobody can stop me!
+--
+vocab: أخفي = I hide | نظارتي = my glasses | إخوة = siblings, brothers | حفيدي = my grandson | اخترعت = I invented | مختلفة = different | علب = tins, boxes | يوقفني = stops me
+gist: What is Zahra's story? | *She learned to read at fifty | She writes children's books | She lost her glasses
+mcq: What did she say at the hospital? | *That she had forgotten her glasses | That she was a teacher | That she couldn't hear  #2
+gap: She had [[six|6]] younger siblings.  #4
+mcq: How did her grandson notice? | *The story changed | She read slowly | She held the book upside down  #8
+mcq: What was the first thing she read alone? | *Her street's name | A letter | A newspaper  #10
+dict: 2, 8, 10
+===
+id: ac31
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Podcast: Food for the road
+ru: A long-distance driver's kitchen
+setting: A host speaks to a truck driver who cooks.
+--
+Host [f-jo]: منصور، أنت سائق شاحنة ومشهور بسبب الطبخ. كيف بدأت القصة؟ || Mansour, you're a lorry driver and famous for cooking. How did the story begin?
+Mansour [m-sa]: تعبت من الطعام السريع، فاشتريت موقدا صغيرا ووضعته خلف المقعد. || I got tired of fast food, so I bought a small stove and put it behind the seat.
+Host [f-jo]: وأين تطبخ؟ || And where do you cook?
+Mansour [m-sa]: في مواقف الشاحنات. في البداية كنت أطبخ لنفسي، ثم جاء السائقون بسبب الرائحة. || In lorry parks. At first I cooked for myself; then the drivers came because of the smell.
+Host [f-jo]: ما أشهر طبق عندك؟ || What's your most famous dish?
+Mansour [m-sa]: العدس مع الليمون. رخيص، ولا يحتاج إلى ثلاجة. || Lentils with lemon. It's cheap, and doesn't need a fridge.
+Host [f-jo]: من صور أول فيديو؟ || Who filmed the first video?
+Mansour [m-sa]: سائق شاب من تونس. نشره، وفي الصباح كان قد شاهده مئة ألف شخص. || A young driver from Tunis. He posted it, and by the morning a hundred thousand people had watched it.
+Host [f-jo]: وهل فكرت في فتح مطعم؟ || And have you thought about opening a restaurant?
+Mansour [m-sa]: عرضوا علي ذلك، ولكن المطعم لا يتحرك. أنا أحب الطريق. || They offered me that, but a restaurant doesn't move. I love the road.
+Host [f-jo]: ما أجمل شيء في هذه الحياة؟ || What's the best thing about this life?
+Mansour [m-sa]: أن يجلس حول قدر واحد رجال من خمسة بلدان. || When men from five countries sit around one pot.
+--
+vocab: شاحنة = lorry | موقدا = a stove | المقعد = the seat | العدس = lentils | نشره = he posted it | عرضوا = they offered | قدر = pot | بلدان = countries
+gist: Why is Mansour famous? | *He cooks for drivers on the road | He owns a restaurant | He won a race
+mcq: Where did he put the stove? | *Behind the seat | On the roof | In a hotel  #2
+mcq: What is his most famous dish? | *Lentils with lemon | Rice with fish | Grilled chicken  #6
+gap: By morning [[100,000|100000|a hundred thousand|one hundred thousand]] people had seen the video.  #8
+mcq: Why doesn't he want a restaurant? | *He loves the road | He has no money | He can't cook for many people  #10
+dict: 2, 6, 10
+===
+id: ac32
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: A complaint about a parcel
+ru: A call to a delivery company
+setting: A customer's parcel has gone missing.
+--
+Agent [m-jo]: شركة التوصيل السريع، مساء الخير. || Express Delivery, good evening.
+Haifa [f-sa]: طلبت كتابا قبل ثلاثة أسابيع ولم يصل. وأنتم تكتبون: تم التسليم! || I ordered a book three weeks ago and it hasn't arrived. And you write: delivered!
+Agent [m-jo]: لحظة من فضلكِ. نعم، تسلمه رجل اسمه سالم يوم الاثنين. || One moment, please. Yes, a man called Salim received it on Monday.
+Haifa [f-sa]: أنا أسكن وحدي، ولا أعرف أحدا اسمه سالم. || I live alone, and I don't know anyone called Salim.
+Agent [m-jo]: هل هناك حارس في العمارة؟ || Is there a doorman in the building?
+Haifa [f-sa]: نعم، ولكن اسمه عبد الله. || Yes, but his name is Abdullah.
+Agent [m-jo]: ربما أخذه جار لكِ. || Perhaps a neighbour took it.
+Haifa [f-sa]: لحظة... في الطابق الثالث عائلة جديدة. || One moment... there's a new family on the third floor.
+Agent [m-jo]: هل يمكنكِ أن تسأليهم؟ سأنتظر على الخط. || Could you ask them? I'll hold the line.
+Haifa [f-sa]: وجدته! ابنهم سالم عمره ست سنوات، وقد وقع باسمه! || I found it! Their son Salim is six years old, and he signed his name!
+Agent [m-jo]: وهل الكتاب بخير؟ || And is the book all right?
+Haifa [f-sa]: نعم، وقد لون الصفحة الأولى. لا بأس، أصبح الكتاب أجمل. || Yes, and he's coloured in the first page. Never mind, the book's become more beautiful.
+--
+vocab: التوصيل = delivery | تم التسليم = delivered | تسلمه = received it | حارس = doorman, guard | العمارة = the building | الخط = the line | وقع = he signed | لون = he coloured
+gist: Where was the parcel? | *With a new neighbour's family | At the post office | In another city
+gap: Haifa ordered the book [[three|3]] weeks ago.  #2
+mcq: Who signed for it? | *A six-year-old boy | The doorman | Her brother  #10
+mcq: On which floor does the new family live? | *The third | The first | The sixth  #8
+mcq: How does Haifa react to the coloured page? | *She doesn't mind | She is furious | She wants her money back  #12
+dict: 4, 8, 9
+===
+id: ac33
+lang: ar
+level: B1
+area: general
+format: talk
+title: Three tips for speaking in public
+ru: A trainer's advice
+setting: A trainer opens a workshop.
+--
+Trainer [m-sa]: من منكم يخاف من الكلام أمام الناس؟ أرى أيدي كثيرة، ويدي معكم. || Which of you is afraid of speaking in front of people? I see many hands, and mine is with yours.
+Trainer [m-sa]: أدرب المتحدثين منذ خمسة عشر عاما، وما زال فمي يجف قبل كل محاضرة. || I've been training speakers for fifteen years, and my mouth still goes dry before every lecture.
+Trainer [m-sa]: النصيحة الأولى: لا تحفظوا الكلام كله، احفظوا البداية والنهاية فقط. || The first tip: don't memorise the whole speech; memorise only the beginning and the end.
+Trainer [m-sa]: من يحفظ كل كلمة يضيع إذا نسي كلمة واحدة. || Anyone who memorises every word is lost if they forget a single one.
+Trainer [m-sa]: النصيحة الثانية: انظروا إلى شخص واحد، ثم إلى آخر. || The second tip: look at one person, then at another.
+Trainer [m-sa]: من ينظر إلى الجميع لا ينظر إلى أحد. || Whoever looks at everyone looks at no one.
+Trainer [m-sa]: النصيحة الثالثة، وهي الأصعب: اسكتوا قليلا. || The third tip, and it's the hardest: be silent for a moment.
+Trainer [m-sa]: الصمت يخيف المتحدث، ولكنه يعطي المستمع وقتا ليفكر. || Silence frightens the speaker, but it gives the listener time to think.
+Trainer [m-sa]: والآن سنبدأ بتمرين بسيط: قفوا هنا، ولا تقولوا شيئا لمدة عشر ثوان. || And now we'll start with a simple exercise: stand here and say nothing for ten seconds.
+--
+vocab: أدرب = I train | يجف = goes dry | محاضرة = lecture | تحفظوا = you memorise | يضيع = gets lost | الصمت = silence | المستمع = the listener | تمرين = exercise | ثوان = seconds
+gist: What is the speaker teaching? | *How to speak in public | How to read faster | How to sing
+gap: He has been training speakers for [[15|fifteen]] years.  #2
+mcq: What should you memorise? | *The beginning and the end | Every word | Nothing  #3
+mcq: What is the hardest tip? | *Being silent for a moment | Looking at people | Speaking loudly  #7
+mcq: What is the first exercise? | *Standing in silence for ten seconds | Telling a joke | Reading a text  #9
+tf: The trainer is never nervous. | F  #2
+dict: 4, 5, 8
+===
+id: ac34
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: A film without an ending
+ru: After the cinema
+setting: Two friends disagree about a film.
+--
+Reem [f-ae]: هذا أسوأ فيلم شاهدته هذه السنة! || That's the worst film I've seen this year!
+Talal [m-lb]: حقا؟ أنا أعجبني كثيرا. || Really? I liked it a lot.
+Reem [f-ae]: كيف؟ لم نعرف هل عاد الأب أم لا! || How? We didn't find out whether the father came back or not!
+Talal [m-lb]: هذا أجمل ما فيه. النهاية مفتوحة. || That's the best thing about it. The ending is open.
+Reem [f-ae]: دفعت ثمن فيلم كامل، وأريد نهاية كاملة. || I paid for a whole film, and I want a whole ending.
+Talal [m-lb]: فكري في المشهد الأخير. ماذا كان على الطاولة؟ || Think of the last scene. What was on the table?
+Reem [f-ae]: ثلاثة أكواب من الشاي. || Three glasses of tea.
+Talal [m-lb]: ومن كان في البيت؟ || And who was in the house?
+Reem [f-ae]: الأم والبنت فقط... إذن الكوب الثالث للأب! || Only the mother and the girl... so the third glass was for the father!
+Talal [m-lb]: ربما عاد، وربما ما زالت الأم تنتظره. || Maybe he came back, and maybe the mother is still waiting for him.
+Reem [f-ae]: الآن سأفكر في هذا طول الليل! || Now I'll be thinking about this all night!
+Talal [m-lb]: أرأيتِ؟ الفيلم لم ينته بعد. || You see? The film isn't over yet.
+--
+vocab: أسوأ = worst | النهاية = the ending | مفتوحة = open | المشهد = the scene | أكواب = glasses, cups | تنتظره = waits for him | طول الليل = all night
+gist: What are they discussing? | *A film with an open ending | A tea shop | A family problem
+mcq: Why is Reem annoyed at first? | *The film has no clear ending | The ticket was expensive | The film was too long  #3
+gap: There were [[three|3]] glasses of tea on the table.  #7
+mcq: Who was in the house in the last scene? | *The mother and the girl | The father alone | Nobody  #9
+tf: Talal didn't like the film. | F  #2
+mcq: What will Reem do tonight? | *Keep thinking about the film | Watch it again | Write a review  #11
+dict: 5, 10, 12
+===
+id: ac35
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Podcast: The smallest school
+ru: One teacher, seven pupils
+setting: A reporter visits an island school.
+--
+Reporter [m-jo]: أستاذة وداد، كم طالبا في مدرستكِ؟ || Ms Widad, how many pupils are in your school?
+Widad [f-eg]: سبعة. كانوا ثمانية، ولكن واحدا منهم انتقل إلى المدينة. || Seven. There were eight, but one of them moved to the city.
+Reporter [m-jo]: وكيف تدرسين أعمارا مختلفة في صف واحد؟ || And how do you teach different ages in one class?
+Widad [f-eg]: الكبار يساعدون الصغار. من يشرح الدرس يفهمه أكثر. || The older ones help the younger ones. Whoever explains a lesson understands it better.
+Reporter [m-jo]: ما الذي ينقصكم؟ || What do you lack?
+Widad [f-eg]: فريق كرة قدم! نلعب أربعة ضد ثلاثة، وأنا الحكم. || A football team! We play four against three, and I'm the referee.
+Reporter [m-jo]: وماذا يحدث عندما يكون البحر هائجا؟ || And what happens when the sea is rough?
+Widad [f-eg]: لا يصل القارب، فأنام في المدرسة. الأولاد يحبون هذه الأيام. || The boat doesn't come, so I sleep at the school. The children love those days.
+Reporter [m-jo]: سمعت أن الحكومة تريد أن تغلق المدرسة. || I heard that the government wants to close the school.
+Widad [f-eg]: نعم. ولكن إذا أُغلقت المدرسة رحلت العائلات، وماتت الجزيرة. || Yes. But if the school closes, the families will leave, and the island will die.
+Reporter [m-jo]: وماذا ستفعلون؟ || And what will you do?
+Widad [f-eg]: كتب الأولاد رسالة إلى الوزير، ودعوه إلى مباراة. نحن نحتاج إلى لاعب ثامن! || The children wrote a letter to the minister and invited him to a match. We need an eighth player!
+--
+vocab: انتقل = moved | يشرح = explains | الحكم = the referee | هائجا = rough | الحكومة = the government | رحلت = would leave, left | الجزيرة = the island | الوزير = the minister | مباراة = match
+gist: What is the school's problem? | *It may be closed | It has too many pupils | It has no teacher
+gap: There are [[seven|7]] pupils.  #2
+mcq: How does she teach different ages together? | *Older pupils help younger ones | She teaches online | She divides the day  #4
+mcq: What happens when the sea is rough? | *She sleeps at the school | School is closed | The children swim  #8
+mcq: What did the children do? | *They invited the minister to a match | They went to the city | They made a film  #12
+dict: 4, 8, 10
+===
+id: ac36
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Podcast: The sleepless city
+ru: People who work at night
+setting: A host talks to a nurse who works at night.
+--
+Host [f-sa]: أنس، أنت ممرض وتعمل في الليل منذ ثماني سنوات. لماذا اخترت الليل؟ || Anas, you're a nurse and you've worked nights for eight years. Why did you choose the night?
+Anas [m-lb]: في النهار المستشفى مثل السوق. في الليل يتكلم الناس بصدق. || By day the hospital is like a market. At night people speak honestly.
+Host [f-sa]: عم يتكلمون؟ || What do they talk about?
+Anas [m-lb]: عن أشياء بسيطة. رجل عجوز كان يصف لي حديقته شجرة شجرة. || About simple things. An old man used to describe his garden to me tree by tree.
+Host [f-sa]: ومتى ترى أولادك؟ || And when do you see your children?
+Anas [m-lb]: أصل إلى البيت وهم يستيقظون. أنا أتعشى وهم يفطرون. || I get home when they're waking up. I have dinner while they have breakfast.
+Host [f-sa]: ألا يتعب جسمك؟ || Doesn't your body get tired?
+Anas [m-lb]: طبعا. في السنة الأولى نقص وزني عشرة كيلوغرامات. || Of course. In the first year I lost ten kilograms.
+Host [f-sa]: وماذا تعلمت؟ || And what did you learn?
+Anas [m-lb]: أن أنام في غرفة مظلمة، وألا أشرب القهوة بعد منتصف الليل. || To sleep in a dark room, and not to drink coffee after midnight.
+Host [f-sa]: ما أجمل لحظة في الليل؟ || What's the most beautiful moment of the night?
+Anas [m-lb]: عندما يولد طفل في الرابعة صباحا، والمدينة كلها نائمة ولا تعرف. || When a child is born at four in the morning, and the whole city is asleep and doesn't know.
+--
+vocab: ممرض = nurse (m) | بصدق = honestly | يصف = he describes | يستيقظون = they wake up | نقص = decreased | وزني = my weight | مظلمة = dark | منتصف الليل = midnight
+gist: What does Anas talk about? | *Working at night in a hospital | Growing a garden | Raising children alone
+gap: He has worked at night for [[eight|8]] years.  #1
+mcq: Why does he like the night? | *People speak honestly | He earns more | There is no work  #2
+mcq: What does he do when his children have breakfast? | *He has dinner | He sleeps | He leaves for work  #6
+mcq: What does he avoid after midnight? | *Coffee | Sugar | Music  #10
+tf: His favourite moment is when a child is born. | T  #12
+dict: 4, 6, 10

@@ -1,0 +1,476 @@
+id: ic09
+lang: it
+level: B2
+area: general
+format: news
+title: News: The library of seeds
+ru: Saving old vegetables
+setting: A radio report about a seed bank.
+--
+Conduttrice [f-it]: In un secolo abbiamo perso gran parte delle varietà di frutta e verdura coltivate dai nostri bisnonni. In Umbria qualcuno prova a rimediare. || In a century we have lost most of the varieties of fruit and vegetables grown by our great-grandparents. In Umbria someone is trying to put that right.
+Inviato [m-it]: Questa stanza sembra una farmacia: scaffali, vasetti, etichette. Ma dentro i vasetti ci sono semi, circa quattromila varietà. || This room looks like a pharmacy: shelves, little jars, labels. But inside the jars there are seeds, about four thousand varieties.
+Ricercatrice [f-it]: Li conserviamo a quattro gradi. Alcuni ce li hanno portati anziani contadini, avvolti in un fazzoletto. || We keep them at four degrees. Some were brought to us by elderly farmers, wrapped in a handkerchief.
+Inviato [m-it]: Ogni primavera una parte viene seminata, perché un seme conservato troppo a lungo perde la capacità di germogliare. || Every spring some of them are sown, because a seed stored for too long loses the ability to sprout.
+Ricercatrice [f-it]: Non è nostalgia. Un vecchio fagiolo che resiste alla siccità potrebbe servirci moltissimo tra vent'anni. || It isn't nostalgia. An old bean that resists drought could be extremely useful to us in twenty years' time.
+Inviato [m-it]: Il centro presta i semi gratuitamente, proprio come una biblioteca: chi li riceve deve restituirne il doppio dopo il raccolto. || The centre lends the seeds free of charge, just like a library: whoever receives them must give back double after the harvest.
+Inviato [m-it]: Le richieste sono triplicate in due anni, e la maggior parte arriva da persone sotto i trentacinque anni. || Requests have tripled in two years, and most come from people under thirty-five.
+Conduttrice [f-it]: Resta il problema dei fondi: il finanziamento regionale scade a dicembre, e per ora nessuno ha promesso di rinnovarlo. || The problem of money remains: regional funding expires in December, and so far nobody has promised to renew it.
+--
+vocab: bisnonni = great-grandparents | rimediare = to put right | vasetti = little jars | fazzoletto = handkerchief | germogliare = to sprout | siccità = drought | raccolto = harvest | finanziamento = funding | scade = expires
+gist: What does the centre do? | *Preserves and lends old varieties of seeds | Sells organic vegetables | Produces medicines
+gap: The seeds are kept at [[four|4]] degrees.  #3
+mcq: Why are some seeds sown every spring? | *They would lose the ability to grow | To sell the vegetables | To teach children  #4
+mcq: What must borrowers do? | *Return twice as many seeds | Pay a fee | Send photographs  #6
+mcq: Who makes most of the requests? | *People under thirty-five | Elderly farmers | Restaurants  #7
+tf: The funding has already been renewed. | F  #8
+dict: 3, 5, 7
+===
+id: ic10
+lang: it
+level: B2
+area: general
+format: news
+title: News: The bus that comes when you call
+ru: Transport for small towns
+setting: A regional news report.
+--
+Conduttore [m-it]: Nei piccoli comuni l'autobus passa due volte al giorno, spesso vuoto. In provincia di Cuneo hanno deciso di abolire gli orari. || In small towns the bus comes by twice a day, often empty. In the province of Cuneo they've decided to abolish timetables.
+Giornalista [f-it]: Funziona così: si telefona o si usa un'applicazione, si indica la fermata, e un pulmino arriva entro mezz'ora. || It works like this: you phone or use an app, say which stop, and a minibus arrives within half an hour.
+Giornalista [f-it]: Un programma calcola il percorso raggruppando le richieste, in modo che il mezzo viaggi quasi sempre pieno. || A program calculates the route by grouping requests, so that the vehicle almost always travels full.
+Passeggera [f-it]: Prima dovevo chiedere a mia figlia ogni volta che andavo dal medico. Adesso è lei che chiede a me quando sono libera! || Before, I had to ask my daughter every time I went to the doctor. Now she's the one asking me when I'm free!
+Giornalista [f-it]: In dieci mesi i passeggeri sono passati da novecento a oltre cinquemila al mese. || In ten months passengers have gone from nine hundred to over five thousand a month.
+Giornalista [f-it]: Qualche critica non manca. I tassisti temono di perdere clienti, e nelle ore di punta l'attesa può superare i cinquanta minuti. || There's no shortage of criticism. Taxi drivers fear losing customers, and at peak times the wait can exceed fifty minutes.
+Giornalista [f-it]: Chi non ha dimestichezza con il telefono può prenotare in farmacia, dove il servizio è diventato anche un'occasione per chiacchierare. || People who aren't comfortable with phones can book at the pharmacy, where the service has also become a chance to chat.
+Conduttore [m-it]: La regione valuterà a giugno se estendere il progetto ad altre tre province. || In June the region will consider whether to extend the project to three more provinces.
+--
+vocab: comuni = municipalities | orari = timetables | pulmino = minibus | raggruppando = grouping | ore di punta = peak hours | attesa = wait | dimestichezza = familiarity | estendere = to extend
+gist: What is new about this bus service? | *It runs on request, without timetables | It is free for everyone | It has no driver
+gap: The minibus normally arrives within half an [[hour]].  #2
+mcq: What has changed for the passenger? | *She no longer depends on her daughter | She has learned to drive | She goes to a new doctor  #4
+gap: Over [[5000|5,000|five thousand|5.000]] people a month now use the service.  #5
+mcq: Who is worried about the service? | *Taxi drivers | Pharmacists | Teachers  #6
+mcq: Where can you book without a phone? | *At the pharmacy | At the town hall | On the bus  #7
+dict: 2, 4, 8
+===
+id: ic11
+lang: it
+level: B2
+area: general
+format: news
+title: Culture news: The painting in the kitchen
+ru: A lucky discovery
+setting: A radio culture bulletin.
+--
+Conduttrice [f-it]: Per cinquant'anni è rimasto appeso sopra una cucina a gas, tra il calendario e lo scolapasta. Vale probabilmente milioni. || For fifty years it hung above a gas cooker, between the calendar and the colander. It's probably worth millions.
+Reporter [m-it]: Il piccolo dipinto, venti centimetri per venticinque, apparteneva a una signora novantenne della provincia di Ferrara. || The little painting, twenty centimetres by twenty-five, belonged to a ninety-year-old lady from the province of Ferrara.
+Nipote [f-it]: La nonna lo chiamava "quello brutto". Lo teneva solo perché copriva una macchia sul muro. || Grandma called it "the ugly one". She only kept it because it covered a stain on the wall.
+Reporter [m-it]: Prima di svuotare la casa, la famiglia ha chiamato una casa d'aste. L'esperta aveva una settimana per esaminare i mobili. || Before clearing the house, the family called an auction house. The expert had one week to examine the furniture.
+Reporter [m-it]: Entrando in cucina si è fermata di colpo. Le analisi hanno poi confermato che la tavola risale al Trecento. || Entering the kitchen, she stopped dead. Tests then confirmed that the panel dates back to the fourteenth century.
+Nipote [f-it]: Mio fratello voleva buttarlo. Adesso non ne parla volentieri! || My brother wanted to throw it away. He doesn't like talking about it now!
+Reporter [m-it]: Lo Stato potrebbe esercitare il diritto di acquisto per tenerlo in Italia. La famiglia si dice favorevole. || The State could exercise its right to purchase in order to keep it in Italy. The family says it is in favour.
+Conduttrice [f-it]: Quanto alla macchia sul muro, assicurano, è ancora lì. || As for the stain on the wall, they assure us, it's still there.
+--
+vocab: scolapasta = colander | dipinto = painting | macchia = stain | casa d'aste = auction house | di colpo = suddenly | risale al = dates back to | buttarlo = throw it away | diritto = right
+gist: What is the story about? | *A valuable old painting found in a kitchen | A stolen painting | A kitchen fire
+mcq: Why did the old lady keep the painting? | *It hid a stain | She loved it | It was a wedding present  #3
+gap: It had hung in the kitchen for [[50|fifty]] years.  #1
+mcq: From which century is the painting? | *The fourteenth | The sixteenth | The nineteenth  #5
+mcq: Who wanted to throw it away? | *The brother | The expert | The grandmother  #6
+tf: The family is against selling it to the State. | F  #7
+dict: 3, 4, 6
+===
+id: ic12
+lang: it
+level: B2
+area: general
+format: news
+title: Science news: Trees that talk
+ru: What lives under a forest
+setting: A science reporter visits researchers.
+--
+Conduttore [m-it]: Gli alberi comunicano fra loro? La risposta degli scienziati è più prudente di quella dei libri di successo. || Do trees communicate with each other? The scientists' answer is more cautious than that of the bestsellers.
+Reporter [f-it]: Sotto i nostri piedi, in questo bosco del Trentino, si estende una rete di funghi sottilissimi che collega le radici. || Under our feet, in this wood in Trentino, there stretches a network of extremely fine fungi connecting the roots.
+Botanico [m-it]: È accertato che attraverso i funghi passino acqua e sostanze nutritive. Che gli alberi "si aiutino" è un'interpretazione, non un dato. || It's established that water and nutrients pass through the fungi. That trees "help each other" is an interpretation, not a fact.
+Reporter [f-it]: Nel laboratorio hanno marcato il carbonio di una betulla e lo hanno ritrovato, giorni dopo, in un abete vicino. || In the laboratory they labelled the carbon in a birch and found it, days later, in a nearby fir.
+Botanico [m-it]: Un risultato affascinante. Ma la quantità è minima, e non sappiamo se all'abete serva davvero. || A fascinating result. But the amount is minimal, and we don't know whether the fir really benefits.
+Reporter [f-it]: Perché allora la storia del bosco solidale piace tanto? || Why, then, is the story of the caring forest so popular?
+Botanico [m-it]: Perché parla di noi. Vorremmo che la natura ci desse il buon esempio. || Because it's about us. We'd like nature to set us a good example.
+Conduttore [m-it]: La ricerca continua: i prossimi risultati sono attesi per l'autunno. || The research continues: the next results are expected in the autumn.
+--
+vocab: prudente = cautious | funghi = fungi, mushrooms | radici = roots | sostanze nutritive = nutrients | un dato = a fact, a piece of data | betulla = birch | abete = fir | minima = minimal | buon esempio = good example
+gist: What is the scientist's attitude? | *Interested but careful about big claims | Convinced that trees have feelings | Not interested in the question
+mcq: What connects the roots? | *A network of fungi | Underground rivers | Insects  #2
+mcq: What is certain, according to the botanist? | *Water and nutrients pass through fungi | Trees help each other | Trees feel pain  #3
+mcq: What did the experiment follow? | *Carbon from a birch | Water from a river | Leaves in the wind  #4
+mcq: Why do people like the story? | *They want nature to be a good example | It makes them laugh | Schools teach it  #7
+gap: New results are expected in the [[autumn|fall]].  #8
+dict: 3, 5, 7
+===
+id: ic13
+lang: it
+level: B2
+area: general
+format: podcast
+title: Podcast: Why we buy what we don't need
+ru: Tricks of the supermarket
+setting: A host talks to a marketing expert who changed sides.
+--
+Conduttrice [f-it]: Lorenzo, per quindici anni ha progettato supermercati. Oggi insegna a difendersene. Da che cosa cominciamo? || Lorenzo, for fifteen years you designed supermarkets. Today you teach people to defend themselves from them. Where shall we begin?
+Lorenzo [m-it]: Dall'ingresso. Frutta e verdura sono lì perché ci fanno sentire virtuosi, e chi si sente virtuoso poi si concede i biscotti. || With the entrance. Fruit and vegetables are there because they make us feel virtuous, and people who feel virtuous then allow themselves biscuits.
+Conduttrice [f-it]: E il latte sempre in fondo? || And the milk always at the back?
+Lorenzo [m-it]: È il prodotto che serve a tutti. Per raggiungerlo si attraversa l'intero negozio. || It's the product everyone needs. To reach it you cross the entire shop.
+Conduttrice [f-it]: La musica conta? || Does the music matter?
+Lorenzo [m-it]: Moltissimo. Una musica lenta rallenta il passo, e ogni minuto in più vale denaro. || Enormously. Slow music slows our pace, and every extra minute is worth money.
+Conduttrice [f-it]: Qual era il trucco di cui andava più fiero? || Which trick were you proudest of?
+Lorenzo [m-it]: I carrelli grandi. Quando li abbiamo ingranditi di un terzo, la gente ha comprato molto di più, solo perché le sembrava di aver preso poco. || Big trolleys. When we made them a third bigger, people bought a lot more, just because it seemed to them they'd taken so little.
+Conduttrice [f-it]: E perché ha smesso? || And why did you stop?
+Lorenzo [m-it]: Un giorno ho visto mia madre alla cassa con sei confezioni di tonno in offerta. Lei il tonno lo detesta. || One day I saw my mother at the checkout with six packs of tuna on offer. She hates tuna.
+Conduttrice [f-it]: Ci lasci un consiglio. || Leave us with one tip.
+Lorenzo [m-it]: Lista, cestino e stomaco pieno. E se possibile, le cuffie: la musica scegliela tu. || A list, a basket and a full stomach. And if possible, headphones: choose the music yourself.
+--
+vocab: difendersene = to defend oneself from it | si concede = allows oneself | in fondo = at the back | rallenta = slows down | fiero = proud | carrelli = trolleys | alla cassa = at the checkout | in offerta = on special offer | cestino = basket
+gist: What does Lorenzo explain? | *How shops make us buy more | How to open a supermarket | How to cook cheaply
+mcq: Why are vegetables near the entrance? | *They make us feel good about ourselves | They need fresh air | They are heavy  #2
+mcq: Why is milk at the back? | *So that customers cross the whole shop | It must be kept cold | It sells badly  #4
+gap: The trolleys were made a [[third|1/3]] bigger.  #8
+mcq: What made him change his job? | *Seeing his mother buy things she hated | Losing his job | A book  #10
+tf: He advises shopping when you are hungry. | F  #12
+dict: 4, 6, 10
+===
+id: ic14
+lang: it
+level: B2
+area: general
+format: podcast
+title: Interview: The voice inside your satnav
+ru: A famous unknown
+setting: A radio host meets an actress whose voice everyone knows.
+--
+Conduttore [m-it]: Nessuno la riconosce per strada, eppure milioni di automobilisti le obbediscono. Tiziana, che effetto fa? || Nobody recognises you in the street, yet millions of drivers obey you. Tiziana, how does it feel?
+Tiziana [f-it]: Strano. A casa mia, per dire, non mi ascolta nessuno. || Strange. At my house, for instance, nobody listens to me.
+Conduttore [m-it]: Come si registra un navigatore? || How do you record a satnav?
+Tiziana [f-it]: Tre settimane in una cabina senza finestre, a ripetere "tra duecento metri" con lo stesso identico tono. || Three weeks in a booth with no windows, repeating "in two hundred metres" in exactly the same tone.
+Conduttore [m-it]: Qual è la frase più difficile? || What's the hardest phrase?
+Tiziana [f-it]: "Fate inversione a U." Va detta senza far sentire in colpa chi ha sbagliato. || "Make a U-turn." It has to be said without making whoever went wrong feel guilty.
+Conduttore [m-it]: Le è mai capitato di perdersi, con la sua stessa voce? || Have you ever got lost, with your own voice?
+Tiziana [f-it]: Una volta, in Molise. Mi sono insultata da sola per venti chilometri. || Once, in Molise. I insulted myself for twenty kilometres.
+Conduttore [m-it]: Oggi le voci si possono creare artificialmente. Teme di essere sostituita? || Today voices can be created artificially. Are you afraid of being replaced?
+Tiziana [f-it]: Lo sono già stata. Mi ha dato fastidio non la macchina, ma scoprire che l'avevano addestrata con le mie registrazioni. || I already have been. What bothered me wasn't the machine, but finding out they'd trained it on my recordings.
+Conduttore [m-it]: Ha protestato? || Did you protest?
+Tiziana [f-it]: Sì, e ho ottenuto un compenso. Ma soprattutto adesso leggo i contratti fino all'ultima riga. || Yes, and I got compensation. But above all I now read contracts to the last line.
+--
+vocab: obbediscono = obey | cabina = booth | tono = tone | inversione a U = U-turn | mi sono insultata = I insulted myself | sostituita = replaced | addestrata = trained | compenso = payment, compensation | riga = line
+gist: What is Tiziana known for? | *Being the voice of a navigation system | Acting in films | Reading the radio news
+gap: The recording took [[three|3]] weeks.  #4
+mcq: What is difficult about the U-turn phrase? | *It mustn't make the driver feel guilty | It is too long | It is hard to pronounce  #6
+mcq: What upset her most about the artificial voice? | *It was trained on her recordings | It sounded bad | It had a foreign accent  #10
+mcq: What does she do now? | *Reads contracts carefully | Refuses all work | Drives without a satnav  #12
+tf: She has never got lost using her own voice. | F  #8
+dict: 2, 6, 12
+===
+id: ic15
+lang: it
+level: B2
+area: general
+format: podcast
+title: Podcast: Learning to lose
+ru: A coach against trophies
+setting: A host interviews a children's football coach.
+--
+Conduttrice [f-it]: Lei allena bambini di otto anni e ha abolito la classifica. I genitori l'avranno odiata! || You coach eight-year-olds and you've abolished the league table. The parents must have hated you!
+Mister Aldo [m-it]: All'inizio sì. Un padre mi disse che stavo crescendo una generazione di perdenti. || At first, yes. One father told me I was raising a generation of losers.
+Conduttrice [f-it]: E lei? || And you?
+Mister Aldo [m-it]: Gli chiesi quando avesse vinto l'ultima volta qualcosa di importante. Rimase zitto. || I asked him when he'd last won something important. He went quiet.
+Conduttrice [f-it]: Ma i bambini vogliono sapere chi ha vinto. || But children want to know who won.
+Mister Aldo [m-it]: E lo sanno benissimo, contano i gol meglio dell'arbitro. Cinque minuti dopo, però, pensano alla merenda. Sono gli adulti che ci restano male fino a lunedì. || And they know perfectly well; they count goals better than the referee. Five minutes later, though, they're thinking about their snack. It's the adults who stay upset till Monday.
+Conduttrice [f-it]: Che cosa premia, allora? || What do you reward, then?
+Mister Aldo [m-it]: Ogni domenica diamo il pallone a chi ha aiutato di più un compagno. Lo votano loro. || Every Sunday we give the ball to whoever helped a teammate most. They vote for it.
+Conduttrice [f-it]: Non rischia di togliere la grinta? || Don't you risk taking away their fighting spirit?
+Mister Aldo [m-it]: Al contrario. Chi non ha paura di sbagliare prova il dribbling. Chi ha paura passa la palla indietro per tutta la vita. || On the contrary. Someone who isn't afraid of making a mistake tries to dribble. Someone who's afraid passes the ball back all their life.
+Conduttrice [f-it]: E quel padre? || And that father?
+Mister Aldo [m-it]: Adesso prepara i panini. Dice che gli manca la classifica, ma è sempre il primo ad arrivare. || Now he makes the sandwiches. He says he misses the league table, but he's always the first to arrive.
+--
+vocab: allena = coaches | classifica = league table | perdenti = losers | zitto = silent | arbitro = referee | merenda = snack | premia = rewards | grinta = fighting spirit | compagno = teammate
+gist: What is the coach's philosophy? | *Children play better without fear of losing | Only winning matters | Sport is bad for children
+gap: The children are [[eight|8]] years old.  #1
+mcq: Who suffers most after a defeat? | *The adults | The children | The referee  #6
+mcq: Who wins the ball on Sundays? | *The child who helped others most | The best scorer | The fastest runner  #8
+mcq: What does a frightened player do? | *Passes the ball back | Shoots too early | Stops playing  #10
+tf: The critical father left the team. | F  #12
+dict: 4, 8, 10
+===
+id: ic16
+lang: it
+level: B2
+area: general
+format: podcast
+title: Podcast: The last cobbler in town
+ru: Shoes with a story
+setting: A journalist talks to a craftswoman.
+--
+Conduttore [m-it]: Ornella, una donna calzolaio di trent'anni non si incontra spesso. || Ornella, one doesn't often meet a female cobbler of thirty.
+Ornella [f-it]: Infatti chi entra mi chiede sempre dov'è il titolare. Rispondo che è uscito, e poi riparo le scarpe. || Indeed, people who come in always ask me where the owner is. I say he's gone out, and then I mend the shoes.
+Conduttore [m-it]: Lei però ha una laurea in filosofia. || But you have a degree in philosophy.
+Ornella [f-it]: Serve più di quanto sembri. Le persone non portano solo scarpe, portano le ragioni per cui non riescono a buttarle. || It's more useful than you'd think. People don't just bring shoes, they bring the reasons why they can't throw them away.
+Conduttore [m-it]: Ci racconti una di queste storie. || Tell us one of these stories.
+Ornella [f-it]: Un signore ha fatto risuolare un paio di sandali da donna, numero trentasei. Erano di sua madre. Li tiene accanto al letto. || A man had a pair of women's sandals resoled, size thirty-six. They were his mother's. He keeps them by his bed.
+Conduttore [m-it]: Le scarpe di oggi sono peggiori? || Are today's shoes worse?
+Ornella [f-it]: Molte sono incollate in modo da non poter essere aperte. Non sono fatte male: sono fatte per morire. || Many are glued in such a way that they can't be opened. They aren't badly made: they're made to die.
+Conduttore [m-it]: Si guadagna abbastanza? || Do you earn enough?
+Ornella [f-it]: Si paga l'affitto, non lo yacht. Ho dovuto alzare i prezzi, e ho perso qualche cliente ma nessun amico. || It pays the rent, not the yacht. I had to put up prices, and I lost a few customers but no friends.
+Conduttore [m-it]: Che cosa direbbe a un giovane che vuole provare? || What would you say to a young person who wants to try?
+Ornella [f-it]: Che ci vogliono due anni per imparare e molti di più per accorgersi di non aver finito. || That it takes two years to learn and many more to realise you haven't finished.
+--
+vocab: calzolaio = cobbler | titolare = owner | laurea = degree | buttarle = throw them away | risuolare = to resole | sandali = sandals | incollate = glued | alzare = to raise | accorgersi = to realise
+gist: What does Ornella like about her work? | *Shoes carry people's stories | She earns a lot | She works alone
+mcq: What do customers often ask? | *Where the owner is | How old she is | What the shoes cost  #2
+mcq: What did she study? | *Philosophy | Design | Economics  #3
+mcq: Whose sandals did the man bring? | *His mother's | His wife's | His own  #6
+mcq: What is the problem with many modern shoes? | *They can't be opened for repair | They are too heavy | They are uncomfortable  #8
+gap: It takes [[two|2]] years to learn the trade.  #12
+dict: 2, 8, 10
+===
+id: ic17
+lang: it
+level: B2
+area: general
+format: meeting
+title: Naming the new ice cream
+ru: A creative meeting goes off track
+setting: Three people in a small company discuss a new flavour.
+--
+Direttore [m-it]: Il gusto c'è, ed è ottimo: ricotta, fichi e un po' di pepe. Manca il nome, e il catalogo va in stampa domani. || The flavour is there, and it's excellent: ricotta, figs and a little pepper. The name is missing, and the catalogue goes to print tomorrow.
+Marta [f-it]: Io proporrei "Settembre". È il mese dei fichi, è breve e fa venire nostalgia. || I'd suggest "September". It's the month of figs, it's short and it makes you nostalgic.
+Zeno [m-it]: Bello, ma a luglio chi compra un gelato che si chiama Settembre? A me ricorda il primo giorno di scuola! || Nice, but in July who buys an ice cream called September? It reminds me of the first day of school!
+Direttore [m-it]: Zeno non ha tutti i torti. Altre idee? || Zeno has a point. Any other ideas?
+Zeno [m-it]: "Fico". Doppio senso, i ragazzi lo capiscono al volo. || "Fico". A double meaning: kids will get it straight away.
+Marta [f-it]: Con tutto il rispetto, mi sembra la battuta di uno zio al pranzo di Natale. || With all due respect, it sounds like an uncle's joke at Christmas lunch.
+Direttore [m-it]: E all'estero non funzionerebbe. Il trenta per cento delle vendite viene da Austria e Svizzera. || And it wouldn't work abroad. Thirty per cent of our sales come from Austria and Switzerland.
+Marta [f-it]: Allora partiamo dalla storia. Chi ha inventato la ricetta? || Then let's start from the story. Who invented the recipe?
+Direttore [m-it]: Mia nonna Adele. La faceva quando c'erano ospiti inattesi. || My grandmother Adele. She made it when there were unexpected guests.
+Zeno [m-it]: Ospiti inattesi... E se lo chiamassimo proprio così: "L'ospite"? || Unexpected guests... What if we called it exactly that: "The Guest"?
+Marta [f-it]: Mi piace! Si può scrivere sulla confezione che va diviso con qualcuno. || I like it! We can write on the packaging that it should be shared with someone.
+Direttore [m-it]: Zeno, a volte mi sorprendi. Verifichiamo che il marchio sia libero. || Zeno, sometimes you surprise me. Let's check that the trademark is free.
+Marta [f-it]: Ci penso io, entro le sei vi faccio sapere. || I'll see to it, I'll let you know by six.
+Direttore [m-it]: E mandate una vaschetta a mia madre, altrimenti chi la sente. || And send a tub to my mother, or I'll never hear the end of it.
+--
+vocab: gusto = flavour | fichi = figs | in stampa = to print | al volo = straight away | battuta = joke | inattesi = unexpected | confezione = packaging | marchio = trademark | vaschetta = tub
+gist: What do they finally choose? | *A name inspired by a family story | The name of a month | A joke for young people
+mcq: Why is there a hurry? | *The catalogue is printed tomorrow | The shop opens tomorrow | A competitor has the same idea  #1
+mcq: What is Zeno's objection to "September"? | *It reminds him of school | It's too long | It already exists  #3
+gap: [[30|Thirty]] per cent of sales come from abroad.  #7
+mcq: When did the grandmother make the recipe? | *When unexpected guests came | At Christmas | On Sundays  #9
+tf: Marta will check the trademark. | T  #13
+dict: 2, 9, 12
+===
+id: ic18
+lang: it
+level: B2
+area: general
+format: meeting
+title: The noisy piazza
+ru: Bars versus residents
+setting: A mediator leads a meeting about noise at night.
+--
+Mediatrice [f-it]: L'obiettivo di stasera è semplice da dire e difficile da fare: che si dorma e che si lavori, nella stessa piazza. || Tonight's aim is easy to state and hard to achieve: that people can sleep and work in the same square.
+Residente [f-it]: Io mi sveglio alle cinque, faccio l'infermiera. Sotto la mia finestra si canta fino alle due. || I get up at five, I'm a nurse. Under my window there's singing until two.
+Gestore [m-it]: Capisco, signora, ma io alle undici e mezza spengo la musica. Chi resta a cantare non è più nel mio locale. || I understand, madam, but I turn the music off at half past eleven. The people who stay and sing are no longer in my bar.
+Residente [f-it]: Però il bicchiere che hanno in mano è suo! || But the glass in their hand is yours!
+Mediatrice [f-it]: Questo mi sembra un punto concreto. E se dopo le undici si servisse solo all'interno? || That seems a concrete point. What if after eleven you served only indoors?
+Gestore [m-it]: Perderei metà dell'incasso. D'estate dentro non ci vuole stare nessuno. || I'd lose half my takings. In summer nobody wants to be inside.
+Residente [f-it]: E un vetro diverso, alle finestre? Mia cugina a Bologna non sente più niente. || And different glass in the windows? My cousin in Bologna doesn't hear a thing any more.
+Mediatrice [f-it]: Il Comune copre il sessanta per cento della spesa per i doppi vetri. Il resto è a carico dei proprietari. || The council covers sixty per cent of the cost of double glazing. The rest is up to the owners.
+Gestore [m-it]: Il resto lo mettiamo noi gestori. Siamo in quattro, si può fare. || We bar owners will put in the rest. There are four of us, it can be done.
+Residente [f-it]: Non me l'aspettavo. Però d'estate si dorme con le finestre aperte... || I didn't expect that. But in summer we sleep with the windows open...
+Gestore [m-it]: Allora aggiungo una persona che dalle undici in poi inviti la gente a spostarsi verso il parco. || Then I'll add someone who from eleven onwards invites people to move towards the park.
+Mediatrice [f-it]: Proviamo per due mesi e poi ci rivediamo, con i dati in mano? || Shall we try it for two months and then meet again, with figures in hand?
+Residente [f-it]: D'accordo. E lei, una sera, venga a bere una camomilla da me. || Agreed. And you, one evening, come and have a camomile tea at my place.
+--
+vocab: obiettivo = aim | infermiera = nurse | locale = bar, venue | incasso = takings | doppi vetri = double glazing | a carico dei = to be paid by the | gestori = managers, bar owners | spostarsi = to move | camomilla = camomile tea
+gist: What is the result of the meeting? | *A trial agreement to reduce noise | The bar must close | The residents will move away
+mcq: What is the resident's job? | *Nurse | Teacher | Baker  #2
+mcq: Why does the bar owner refuse to serve only indoors? | *He would lose half his income | There's no space | It's illegal  #6
+gap: The council pays [[60|sixty]] per cent of the cost of new windows.  #8
+mcq: Who will pay the rest? | *The bar owners | The residents | The mediator  #9
+gap: They will try the plan for [[two|2]] months.  #12
+dict: 4, 6, 11
+===
+id: ic19
+lang: it
+level: B2
+area: general
+format: lecture
+title: Lecture: The secret life of maps
+ru: Every map tells a lie
+setting: A geographer speaks to an audience.
+--
+Geografa [f-it]: Ogni carta geografica è una bugia necessaria. La Terra è una sfera, il foglio è piatto: qualcosa bisogna sacrificare. || Every map is a necessary lie. The Earth is a sphere, the sheet is flat: something has to be sacrificed.
+Geografa [f-it]: La carta più famosa, quella di Mercatore, nacque nel 1569 per aiutare i marinai a tenere la rotta. || The most famous map, Mercator's, was created in 1569 to help sailors keep their course.
+Geografa [f-it]: Per farlo conserva gli angoli, ma gonfia tutto ciò che è lontano dall'equatore. || To do so it preserves angles, but inflates everything far from the equator.
+Geografa [f-it]: Così la Groenlandia ci sembra grande quanto l'Africa, mentre l'Africa è quattordici volte più estesa. || So Greenland looks as big as Africa to us, whereas Africa is fourteen times larger.
+Geografa [f-it]: Mercatore non voleva ingannare nessuno. L'errore è nostro: abbiamo appeso in classe uno strumento per navigatori. || Mercator didn't want to deceive anyone. The mistake is ours: we hung a tool for navigators in the classroom.
+Geografa [f-it]: Anche la scelta del centro non è innocente. In Italia mettiamo in mezzo l'Europa; in Giappone vedrete l'oceano Pacifico. || The choice of centre isn't innocent either. In Italy we put Europe in the middle; in Japan you'll see the Pacific Ocean.
+Geografa [f-it]: E chi ha deciso che il nord debba stare in alto? Molte carte arabe medievali mettevano in alto il sud. || And who decided that north should be at the top? Many medieval Arab maps put south at the top.
+Geografa [f-it]: Oggi la mappa sul telefono fa una cosa mai vista prima: mette al centro ciascuno di noi. || Today the map on our phone does something never seen before: it puts each of us at the centre.
+Geografa [f-it]: È comodissimo, ma c'è un prezzo: sappiamo sempre dove siamo, e sempre meno che cosa c'è intorno. || It's extremely convenient, but there's a price: we always know where we are, and less and less what's around us.
+Geografa [f-it]: Vi propongo un esercizio: stasera disegnate a memoria la strada verso casa. Scoprirete la vostra bugia personale. || I suggest an exercise: this evening draw the way home from memory. You'll discover your own personal lie.
+--
+vocab: bugia = lie | piatto = flat | marinai = sailors | la rotta = the course | gonfia = inflates | ingannare = to deceive | in alto = at the top | ciascuno = each one | a memoria = from memory
+gist: What is the speaker's main point? | *Every map involves choices and distortions | Old maps were useless | Phones give perfect maps
+gap: Mercator's map dates from [[1569]].  #2
+mcq: Why was it created? | *To help sailors | To teach children | To show borders  #2
+gap: Africa is [[14|fourteen]] times larger than Greenland.  #4
+mcq: What was different about many medieval Arab maps? | *South was at the top | They were round | They had no seas  #7
+mcq: What is the disadvantage of phone maps? | *We know less about our surroundings | They are often wrong | They cost too much  #9
+dict: 5, 7, 9
+===
+id: ic20
+lang: it
+level: B2
+area: general
+format: lecture
+title: Talk: A short history of sleep
+ru: We used to sleep twice
+setting: A historian gives an evening talk.
+--
+Storico [m-it]: Se vi svegliate alle tre di notte e pensate di essere malati, forse siete soltanto medievali. || If you wake up at three in the morning and think you're ill, perhaps you're just medieval.
+Storico [m-it]: Secondo alcuni storici, prima della luce elettrica molte persone dormivano in due tempi. || According to some historians, before electric light many people slept in two phases.
+Storico [m-it]: Andavano a letto poco dopo il tramonto e si svegliavano intorno a mezzanotte per un'ora o due. || They went to bed shortly after sunset and woke around midnight for an hour or two.
+Storico [m-it]: In quell'intervallo si pregava, si chiacchierava, si controllavano gli animali, qualcuno andava perfino dai vicini. || In that interval people prayed, chatted, checked on the animals; some even visited the neighbours.
+Storico [m-it]: Poi cominciava il "secondo sonno", fino all'alba. || Then the "second sleep" began, until dawn.
+Storico [m-it]: Le prove si trovano nei diari, nei processi, nei libri di medicina. Non tutti gli studiosi, però, sono convinti che fosse un'abitudine universale. || The evidence is found in diaries, trials and medical books. Not all scholars, however, are convinced it was a universal habit.
+Storico [m-it]: Con l'illuminazione delle strade la notte diventò un luogo da frequentare, e si cominciò ad andare a letto più tardi. || With street lighting the night became a place to go, and people began going to bed later.
+Storico [m-it]: La fabbrica fece il resto: serviva un operaio puntuale, non uno che chiacchierasse a mezzanotte. || The factory did the rest: what was needed was a punctual worker, not one who chatted at midnight.
+Storico [m-it]: Le otto ore di fila, insomma, sono in parte un'invenzione industriale. || Eight hours in a row, in short, are partly an industrial invention.
+Storico [m-it]: Non vi consiglio di tornare al Medioevo. Ma se vi svegliate alle tre, non fate tragedie: leggete, respirate, e aspettate il secondo sonno. || I don't recommend going back to the Middle Ages. But if you wake at three, don't make a drama of it: read, breathe, and wait for the second sleep.
+--
+vocab: tramonto = sunset | intervallo = interval | pregava = prayed | alba = dawn | processi = trials | illuminazione = lighting | operaio = worker | di fila = in a row | insomma = in short
+gist: What is the talk about? | *How sleeping habits have changed | Why sleep is dangerous | How to cure insomnia with medicine
+mcq: What did people do between the two sleeps? | *Prayed, talked and checked animals | Worked in factories | Ate a large meal  #4
+mcq: Where does the evidence come from? | *Diaries, trials and medical books | Paintings | Factory records  #6
+tf: All scholars agree with this theory. | F  #6
+mcq: What did street lighting change? | *People went to bed later | People slept longer | Crime increased  #7
+gap: The speaker calls eight hours in a row partly an [[industrial]] invention.  #9
+dict: 2, 7, 9
+===
+id: ic21
+lang: it
+level: B2
+area: general
+format: lecture
+title: Talk: The mathematics of queues
+ru: Why the other line is faster
+setting: A mathematician entertains a festival audience.
+--
+Matematica [f-it]: Perché la fila accanto alla nostra è sempre più veloce? Non è sfortuna, è aritmetica. || Why is the queue next to ours always faster? It isn't bad luck, it's arithmetic.
+Matematica [f-it]: Immaginate tre casse. La probabilità di aver scelto la più veloce è una su tre: due volte su tre, dunque, qualcuno accanto a voi vi supera. || Imagine three checkouts. The probability of having picked the fastest is one in three: so two times out of three, someone beside you overtakes you.
+Matematica [f-it]: Poi ci si mette la memoria. Quando scorriamo veloci non ci facciamo caso; quando siamo fermi, contiamo i secondi. || Then memory steps in. When we move quickly we don't notice; when we're stuck, we count the seconds.
+Matematica [f-it]: La soluzione esiste da tempo: una fila unica che si divide solo alla fine, come negli aeroporti. || The solution has existed for a long time: a single queue that divides only at the end, as in airports.
+Matematica [f-it]: L'attesa media resta simile, ma nessuno può più essere superato da chi è arrivato dopo. || The average wait stays similar, but nobody can be overtaken any more by someone who arrived later.
+Matematica [f-it]: E questo ci tranquillizza, perché ciò che non sopportiamo non è aspettare, è l'ingiustizia. || And this calms us, because what we can't stand isn't waiting, it's unfairness.
+Matematica [f-it]: Un grande aeroporto riceveva molte lamentele per i bagagli troppo lenti. || A big airport was receiving many complaints about slow luggage.
+Matematica [f-it]: Invece di accelerare, spostò gli arrivi più lontano: la gente camminava sei minuti invece di aspettarne sei. Le lamentele sparirono. || Instead of speeding up, it moved arrivals further away: people walked for six minutes instead of waiting six. The complaints disappeared.
+Matematica [f-it]: Il tempo occupato, insomma, pesa meno del tempo vuoto. || Occupied time, in short, weighs less than empty time.
+Matematica [f-it]: Quindi, la prossima volta che siete in fila, non cambiate: fatevi un amico. || So next time you're in a queue, don't switch: make a friend.
+--
+vocab: fila = queue | sfortuna = bad luck | vi supera = overtakes you | non ci facciamo caso = we don't notice | media = average | sopportiamo = we can stand | ingiustizia = unfairness | lamentele = complaints | accelerare = to speed up
+gist: What does the speaker explain? | *The logic and psychology of waiting in line | How to jump a queue | Why airports are expensive
+gap: With three checkouts, the chance of choosing the fastest is one in [[three|3]].  #2
+mcq: When do we notice the time most? | *When we're not moving | When we're moving fast | When we're with friends  #3
+mcq: What is the advantage of a single queue? | *Nobody can overtake you | It's much shorter | It needs fewer staff  #5
+mcq: How did the airport stop complaints? | *It made passengers walk further | It hired more staff | It gave out free coffee  #8
+tf: According to her, people hate waiting more than unfairness. | F  #6
+dict: 1, 5, 9
+===
+id: ic22
+lang: it
+level: B2
+area: general
+format: debate
+title: Debate: Should we ban phones at dinner?
+ru: Family rules
+setting: A mother and a teenage-rights blogger argue.
+--
+Conduttore [m-it]: Telefoni a tavola: vietarli o no? Simona, madre di tre figli, ha messo una scatola all'ingresso della cucina. || Phones at the table: ban them or not? Simona, a mother of three, has put a box by the kitchen door.
+Simona [f-it]: Alle otto si depositano tutti, compreso il mio. All'inizio c'era un silenzio imbarazzante. Adesso si litiga, che è già un progresso. || At eight they all go in, mine included. At first there was an embarrassing silence. Now we argue, which is already progress.
+Pietro [m-it]: Io ho vent'anni e la scatola me la ricordo bene. Il risultato era che mangiavo in quattro minuti. || I'm twenty and I remember the box well. The result was that I ate in four minutes.
+Simona [f-it]: Forse perché nessuno ti chiedeva niente di interessante! || Perhaps because nobody asked you anything interesting!
+Pietro [m-it]: Esatto! Il problema non era il telefono, era la conversazione. Vietare è più facile che ascoltare. || Exactly! The problem wasn't the phone, it was the conversation. Banning is easier than listening.
+Conduttore [m-it]: Un punto per Pietro. Simona? || A point to Pietro. Simona?
+Simona [f-it]: Glielo concedo. Ma per ascoltare qualcuno devo prima vedergli gli occhi. || I'll grant him that. But to listen to someone I first have to see their eyes.
+Pietro [m-it]: E se durante la cena mia nonna mi manda una foto? Per me anche quella è famiglia. || And if during dinner my grandmother sends me a photo? For me that's family too.
+Simona [f-it]: Allora la guardiamo tutti insieme. Un telefono al centro della tavola non mi disturba; cinque telefoni sotto la tavola sì. || Then we all look at it together. One phone in the middle of the table doesn't bother me; five phones under the table do.
+Pietro [m-it]: Questa regola mi piace: si può usare solo se si condivide. || I like that rule: you can use it only if you share.
+Conduttore [m-it]: Quindi la scatola va in pensione? || So the box is going into retirement?
+Simona [f-it]: La scatola resta. Ma da stasera ci scrivo sopra: "Aprire in caso di nonna". || The box stays. But from tonight I'm writing on it: "Open in case of grandma".
+--
+vocab: vietarli = to ban them | scatola = box | si litiga = we argue | progresso = progress | concedo = I grant | disturba = bothers | si condivide = one shares | va in pensione = is retiring
+gist: What rule do they agree on? | *A phone is fine if everyone shares it | No phones at any time | Everyone can use their phone freely
+mcq: What happened at first in Simona's family? | *There was an awkward silence | The children left home | They talked for hours  #2
+gap: Pietro is [[20|twenty]] years old.  #3
+mcq: What does Pietro think the real problem was? | *Nobody listened | The food was bad | Dinner was too late  #5
+mcq: What bothers Simona? | *Hidden phones under the table | Photos of grandmothers | Loud music  #9
+tf: Simona throws the box away. | F  #12
+dict: 2, 5, 9
+===
+id: ic23
+lang: it
+level: B2
+area: general
+format: debate
+title: Debate: Is it wrong to keep wild animals as pets?
+ru: Parrots, snakes and love
+setting: A vet and a parrot owner disagree politely.
+--
+Conduttrice [f-it]: Bruno vive da vent'anni con un pappagallo, Otello. La dottoressa Neri cura animali esotici e vorrebbe che nessuno ne comprasse più. || Bruno has lived for twenty years with a parrot, Otello. Dr Neri treats exotic animals and wishes nobody would buy them any more.
+Veterinaria [f-it]: Con tutta la simpatia per Otello: in natura vola per chilometri e vive in gruppo. In salotto può fare tre metri. || With all my affection for Otello: in the wild he flies for kilometres and lives in a group. In a living room he can go three metres.
+Bruno [m-it]: Otello esce dalla gabbia tutto il giorno. E canta l'opera, le sembra depresso? || Otello is out of his cage all day. And he sings opera; does he seem depressed to you?
+Veterinaria [f-it]: Canta perché cerca compagnia, e il suo gruppo è lei. Quando lei esce, per lui è come perdere la famiglia. || He sings because he's looking for company, and his group is you. When you go out, for him it's like losing his family.
+Bruno [m-it]: Questo, le confesso, non me l'aveva mai detto nessuno. Neanche il negoziante. || That, I confess, nobody had ever told me. Not even the shopkeeper.
+Veterinaria [f-it]: Il negoziante non dice nemmeno che un pappagallo può vivere sessant'anni. Chi lo erediterà? || The shopkeeper doesn't say either that a parrot can live for sixty years. Who will inherit him?
+Bruno [m-it]: Mio nipote, ma imparerà le parolacce dello zio. || My nephew, but he'll learn his uncle's swear words.
+Conduttrice [f-it]: Dottoressa, allora che cosa dovrebbe fare Bruno? Liberarlo? || Doctor, so what should Bruno do? Set him free?
+Veterinaria [f-it]: Per carità, non sopravviverebbe una settimana. Deve solo dargli più compagnia, magari un altro pappagallo da un centro di recupero. || Heavens, no, he wouldn't survive a week. He just needs to give him more company, perhaps another parrot from a rescue centre.
+Bruno [m-it]: Due pappagalli che cantano la Tosca? I vicini chiameranno i carabinieri! || Two parrots singing Tosca? The neighbours will call the police!
+Veterinaria [f-it]: Meglio due pappagalli rumorosi che uno solo e triste. || Better two noisy parrots than one that's alone and sad.
+Bruno [m-it]: E va bene, vengo a vedere questo centro. Ma il nuovo si chiamerà Desdemona. || All right then, I'll come and see this centre. But the new one will be called Desdemona.
+--
+vocab: pappagallo = parrot | in natura = in the wild | gabbia = cage | compagnia = company | negoziante = shopkeeper | erediterà = will inherit | parolacce = swear words | centro di recupero = rescue centre | rumorosi = noisy
+gist: What does Bruno decide at the end? | *To consider a companion for his parrot | To free his parrot | To sell his parrot
+gap: Bruno has had Otello for [[20|twenty]] years.  #1
+mcq: Why does the parrot sing, according to the vet? | *He is looking for company | He is happy | He is hungry  #4
+gap: A parrot can live for [[60|sixty]] years.  #6
+mcq: Why shouldn't Otello be freed? | *He wouldn't survive | It's illegal | He would come back  #9
+tf: The shopkeeper had explained everything to Bruno. | F  #5
+dict: 4, 6, 11
+===
+id: ic24
+lang: it
+level: B2
+area: general
+format: debate
+title: Debate: Handwriting or keyboard?
+ru: What schools should teach
+setting: A teacher and a programmer discuss writing by hand.
+--
+Conduttore [m-it]: In alcuni paesi il corsivo non si insegna più. Perdita o progresso? Letizia è maestra, Nico scrive programmi. || In some countries joined-up handwriting is no longer taught. Loss or progress? Letizia is a teacher, Nico writes programs.
+Nico [m-it]: Io non scrivo a mano da anni, tranne la lista della spesa. E poi non riesco a leggerla! || I haven't written by hand for years, except the shopping list. And then I can't read it!
+Letizia [f-it]: Eppure se la ricorda, scommetto. Quando scriviamo a mano siamo costretti a scegliere, perché la mano è lenta. || And yet you remember it, I bet. When we write by hand we're forced to choose, because the hand is slow.
+Nico [m-it]: È vero, a lezione chi usa il computer finisce per copiare tutto senza pensare. Lo facevo anch'io. || It's true, in lectures people using a computer end up copying everything without thinking. I did it too.
+Letizia [f-it]: Allora siamo d'accordo! Trasmissione finita? || Then we agree! Programme over?
+Nico [m-it]: Non proprio. Conosco bambini dislessici per cui il corsivo è una tortura. Con la tastiera hanno scoperto di avere delle idee. || Not quite. I know dyslexic children for whom joined-up writing is torture. With a keyboard they've discovered they have ideas.
+Letizia [f-it]: E infatti io a quei bambini do il computer dal primo giorno. Una regola uguale per tutti non è sempre giusta. || And indeed I give those children a computer from day one. A rule that's the same for everyone isn't always fair.
+Conduttore [m-it]: Che cosa perderemmo, senza il corsivo? || What would we lose without joined-up writing?
+Letizia [f-it]: Le lettere dei nonni. Ho alunni che non riescono a leggere le cartoline di famiglia. || Our grandparents' letters. I have pupils who can't read the family postcards.
+Nico [m-it]: Questo mi ha colpito. Mio padre mi ha lasciato un quaderno, e ci ho messo un mese a decifrarlo. || That strikes home. My father left me a notebook, and it took me a month to decipher it.
+Letizia [f-it]: E ne è valsa la pena? || And was it worth it?
+Nico [m-it]: Ogni pagina. Va bene, maestra: corsivo per leggere, tastiera per chi ne ha bisogno. || Every page. All right, teacher: joined-up writing for reading, a keyboard for those who need it.
+--
+vocab: corsivo = joined-up writing | tranne = except | costretti = forced | tastiera = keyboard | dislessici = dyslexic | cartoline = postcards | quaderno = notebook | decifrarlo = to decipher it | valsa la pena = been worth it
+gist: What conclusion do they reach? | *Teach both, according to need | Abolish handwriting | Ban computers at school
+mcq: What advantage of handwriting does Letizia mention? | *It makes us select what matters | It is faster | It is more beautiful  #3
+mcq: For whom is joined-up writing especially hard? | *Dyslexic children | Older people | Programmers  #6
+mcq: What can some of her pupils not read? | *Family postcards | Road signs | Computer screens  #9
+gap: Nico needed a [[month]] to decipher his father's notebook.  #10
+tf: Letizia refuses to let any child use a computer. | F  #7
+dict: 2, 7, 9

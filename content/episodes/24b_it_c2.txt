@@ -1,0 +1,181 @@
+id: ie05
+lang: it
+level: C2
+area: general
+format: lecture
+title: Lecture: On the usefulness of clichés
+ru: A defence nobody asked for
+setting: An essayist opens a writing school.
+--
+Saggista [f-it]: Vi hanno insegnato a fuggire i luoghi comuni come la peste. Frase, lo noterete, che è essa stessa un luogo comune, e dei più frusti. || You've been taught to avoid clichés like the plague. A phrase which, you'll notice, is itself a cliché, and one of the most threadbare.
+Saggista [f-it]: Permettetemi dunque di spezzare una lancia in loro favore, visto che ormai non li difende più nessuno, tranne chi li usa senza saperlo. || Allow me, then, to take up the cudgels for them, since nobody defends them any more, except those who use them unawares.
+Saggista [f-it]: Un luogo comune fu, in origine, un'intuizione felice. Il primo che paragonò i denti alle perle era un poeta; il millesimo, un dentista. || A cliché was originally a happy intuition. The first person who compared teeth to pearls was a poet; the thousandth, a dentist.
+Saggista [f-it]: È una moneta che, a furia di passare di mano in mano, ha perduto l'effigie ma non il valore: ci si compra ancora il pane. || It's a coin which, by dint of passing from hand to hand, has lost its image but not its value: you can still buy bread with it.
+Saggista [f-it]: Ai funerali, per esempio, nessuno vi sarà grato di una metafora inedita. Le parole logore, lì, sono le uniche abbastanza morbide da non ferire. || At funerals, for example, nobody will thank you for an original metaphor. There, worn words are the only ones soft enough not to hurt.
+Saggista [f-it]: Il guaio comincia quando la formula precede il pensiero, e ci dispensa dall'averne uno. || The trouble begins when the formula precedes the thought, and exempts us from having one.
+Saggista [f-it]: Chi scrive che la situazione è "a trecentosessanta gradi", con ogni probabilità, non si è voltato nemmeno di dieci. || Anyone who writes about "a three-hundred-and-sixty-degree view" has, in all probability, not turned by even ten.
+Saggista [f-it]: Il mio consiglio, perciò, non è di bandirli, ma di guardarli in faccia. Smontateli, chiedete loro da dove vengano; qualcuno, lusingato, ricomincerà a parlare. || My advice, therefore, isn't to banish them, but to look them in the face. Take them apart, ask them where they come from; one or two, flattered, will start to speak again.
+Saggista [f-it]: E diffidate dell'originalità a ogni costo: è il più affollato dei luoghi comuni. || And beware of originality at all costs: it's the most crowded of commonplaces.
+--
+vocab: luoghi comuni = clichés | frusti = threadbare | spezzare una lancia = to speak up for | a furia di = by dint of | inedita = original, unpublished | logore = worn out | ferire = to hurt | dispensa = exempts | bandirli = to banish them | lusingato = flattered | affollato = crowded
+gist: What is the speaker's attitude to clichés? | *They can be valuable if used consciously | They must be avoided completely | They are better than original ideas
+mcq: What does the example of teeth and pearls show? | *A cliché was once a fresh idea | Poets need dentists | Comparisons are always wrong  #3
+mcq: Where are worn words appropriate? | *At funerals | In advertising | In newspapers  #5
+mcq: When do clichés become a problem? | *When they replace thought | When they are too old | When foreigners use them  #6
+mcq: What does she recommend doing with them? | *Examining where they come from | Banning them | Translating them  #8
+tf: She recommends being original at any price. | F  #9
+dict: 5, 6, 9
+===
+id: ie06
+lang: it
+level: C2
+area: general
+format: lecture
+title: Lecture: The ruin and the restorer
+ru: What to do with what is broken
+setting: An art theorist speaks in a half-ruined church.
+--
+Teorico [m-it]: Siamo seduti sotto un tetto che non c'è. Qualcuno lo trova suggestivo; il parroco, che ci si bagna ogni novembre, un po' meno. || We're sitting under a roof that isn't there. Some find it evocative; the parish priest, who gets wet every November, rather less so.
+Teorico [m-it]: Ogni rovina pone una domanda sgarbata: preferite la verità o l'ombrello? || Every ruin poses a rude question: do you prefer the truth or an umbrella?
+Teorico [m-it]: L'Ottocento, che aveva le idee chiare, ricostruiva volentieri, e se mancavano i documenti suppliva con l'entusiasmo. || The nineteenth century, which had clear ideas, gladly rebuilt, and where documents were missing it made up for them with enthusiasm.
+Teorico [m-it]: Dobbiamo a quell'entusiasmo guglie che il Medioevo non si era mai sognato, e che oggi, per ironia, tuteliamo come antiche. || To that enthusiasm we owe spires the Middle Ages never dreamed of, and which today, ironically, we protect as ancient.
+Teorico [m-it]: Il Novecento reagì con un rigore quasi penitenziale: nulla si aggiunga che non si riconosca come aggiunto. || The twentieth century reacted with an almost penitential rigour: let nothing be added that can't be recognised as an addition.
+Teorico [m-it]: Principio nobile, che ha tuttavia partorito qualche mostro di cemento, esibito con l'orgoglio di chi ha la coscienza a posto. || A noble principle, which has nevertheless given birth to the odd concrete monster, displayed with the pride of someone with a clear conscience.
+Teorico [m-it]: Io, che invecchio insieme ai miei convincimenti, sono arrivato a una regola più dimessa: riparare quanto basta perché la vita ci rientri. || I, who am growing old along with my convictions, have arrived at a humbler rule: repair just enough for life to come back in.
+Teorico [m-it]: Un edificio salvato dagli uomini soltanto per essere guardato è, a ben vedere, una rovina meglio illuminata. || A building saved by people only to be looked at is, on closer inspection, a better-lit ruin.
+Teorico [m-it]: Qui, a giugno, si celebreranno tre matrimoni. Il tetto sarà di vetro, si vedrà benissimo che è nuovo, e nessuna sposa se ne lamenterà. || Here, in June, three weddings will be celebrated. The roof will be of glass, it will be perfectly obvious that it's new, and no bride will complain.
+--
+vocab: suggestivo = evocative | parroco = parish priest | sgarbata = rude | suppliva = made up for it | guglie = spires | tuteliamo = we protect | rigore = rigour | partorito = given birth to | dimessa = humble, modest | a ben vedere = on closer inspection
+gist: What rule does the speaker propose? | *Repair enough for the building to be used again | Never touch a ruin | Rebuild everything as it was
+mcq: What did nineteenth-century restorers do without documents? | *They invented | They stopped work | They asked the church  #3
+mcq: What was the principle of the twentieth century? | *Additions must be recognisable | Additions must be hidden | Everything must be demolished  #5
+mcq: How does he describe a building that is only looked at? | *A better-lit ruin | A perfect museum | A success  #8
+gap: The new roof will be made of [[glass]].  #9
+tf: The speaker's opinions have never changed. | F  #7
+dict: 2, 6, 8
+===
+id: ie07
+lang: it
+level: C2
+area: general
+format: podcast
+title: Interview: The ghostwriter
+ru: A life in the first person of others
+setting: A literary programme talks to a professional ghostwriter.
+--
+Conduttrice [f-it]: Lei ha scritto le memorie di un calciatore, di un cardinale e di una soubrette. Non le viene mai il dubbio di chi sia, al mattino? || You've written the memoirs of a footballer, a cardinal and a showgirl. Don't you ever wonder who you are in the morning?
+Ghostwriter [m-it]: Finché non ho bevuto il caffè, potrei essere chiunque. Dopo, purtroppo, torno io, che sono il meno venduto dei tre. || Until I've had my coffee I could be anyone. Afterwards, alas, I'm myself again, the worst-selling of the three.
+Conduttrice [f-it]: È un mestiere per persone senza vanità? || Is it a trade for people without vanity?
+Ghostwriter [m-it]: Al contrario, ce ne vuole parecchia: bisogna essere tanto vanitosi da godere di un segreto. || On the contrary, it takes a good deal: you have to be vain enough to enjoy a secret.
+Conduttrice [f-it]: Come si ruba una voce? || How do you steal a voice?
+Ghostwriter [m-it]: Non ascolto che cosa dicono, ma dove inciampano. Il cardinale, prima di mentire, si schiariva la gola. Nel libro ci ho messo molte virgole. || I don't listen to what they say but to where they stumble. The cardinal cleared his throat before lying. In the book I put in a lot of commas.
+Conduttrice [f-it]: Le è mai capitato di scrivere qualcosa che il cliente non aveva detto? || Have you ever written something the client hadn't said?
+Ghostwriter [m-it]: Una frase sul padre del calciatore. Lui la lesse, pianse, e da allora la cita in tutte le interviste come un ricordo. Forse lo è diventato. || A sentence about the footballer's father. He read it, wept, and has quoted it in every interview since as a memory. Perhaps it has become one.
+Conduttrice [f-it]: Non lo trova inquietante? || Don't you find that disturbing?
+Ghostwriter [m-it]: Trovo inquietante che gli altri credano ai propri ricordi senza bisogno di uno scrittore. || What I find disturbing is that other people believe their own memories without needing a writer.
+Conduttrice [f-it]: E il libro con il suo nome in copertina? || And the book with your own name on the cover?
+Ghostwriter [m-it]: Ci lavoro da undici anni. Il protagonista mi sfugge: non riesco proprio a sentirne la voce. || I've been working on it for eleven years. The main character eludes me: I just can't hear his voice.
+--
+vocab: calciatore = footballer | vanità = vanity | godere = to enjoy | inciampano = stumble | mentire = to lie | si schiariva la gola = cleared his throat | virgole = commas | inquietante = disturbing | copertina = cover | mi sfugge = eludes me
+gist: What irony runs through the interview? | *He can capture every voice except his own | He has never written a book | He hates all his clients
+mcq: What does he say about vanity? | *The job requires a lot of it | He has none | It ruins writers  #4
+mcq: What revealed when the cardinal was lying? | *He cleared his throat | He smiled | He spoke Latin  #6
+mcq: What happened to the invented sentence? | *The footballer now treats it as a memory | It was cut | It caused a lawsuit  #8
+gap: He has been working on his own book for [[11|eleven]] years.  #12
+tf: He believes people's memories are perfectly reliable. | F  #10
+dict: 4, 9, 10
+===
+id: ie08
+lang: it
+level: C2
+area: general
+format: podcast
+title: Podcast: The tyranny of authenticity
+ru: Be yourself, but which one?
+setting: A host talks to a psychoanalyst with a sharp tongue.
+--
+Conduttore [m-it]: Dottoressa, "sii te stesso" campeggia ormai sulle magliette, sulle tazze e perfino sugli zerbini. A lei fa venire l'orticaria. || Doctor, "be yourself" now adorns T-shirts, mugs and even doormats. It brings you out in hives.
+Psicoanalista [f-it]: Perché è un ordine travestito da carezza. E poi presuppone che là sotto ci sia un inquilino solo, pronto ad affacciarsi. || Because it's an order disguised as a caress. And then it assumes there's a single tenant down there, ready to come to the window.
+Conduttore [m-it]: E invece? || And instead?
+Psicoanalista [f-it]: Un condominio. Con le sue liti, il vicino insopportabile e qualcuno che non paga le spese da anni. || A block of flats. With its quarrels, its unbearable neighbour and someone who hasn't paid the charges for years.
+Conduttore [m-it]: Dunque recitiamo sempre? || So are we always acting?
+Psicoanalista [f-it]: Sì, ma recitare non vuol dire fingere. Con mia figlia sono una persona, con il fisco un'altra, e sono sincera con entrambe. Con mia figlia un po' di più. || Yes, but acting doesn't mean pretending. With my daughter I'm one person, with the taxman another, and I'm sincere with both. With my daughter a little more so.
+Conduttore [m-it]: C'è chi in nome dell'autenticità dice tutto ciò che pensa. || There are those who, in the name of authenticity, say everything they think.
+Psicoanalista [f-it]: Quella non è autenticità, è incontinenza. Tra il pensiero e la bocca la civiltà ha impiegato millenni a costruire un corridoio: usiamolo. || That isn't authenticity, it's incontinence. Between thought and mouth civilisation took millennia to build a corridor: let's use it.
+Conduttore [m-it]: Che cosa dice, allora, a chi viene da lei per "ritrovarsi"? || So what do you say to those who come to you to "find themselves"?
+Psicoanalista [f-it]: Che di solito non ci siamo persi: ci siamo annoiati. E che conviene cercarsi in ciò che si fa per gli altri, piuttosto che allo specchio. || That usually we haven't got lost: we've got bored. And that it's better to look for oneself in what one does for others than in the mirror.
+Conduttore [m-it]: Lei, in questo momento, è sé stessa? || Are you, at this moment, yourself?
+Psicoanalista [f-it]: Sono la versione che va in radio. Quella vera, se esiste, sta cercando parcheggio. || I'm the version that goes on the radio. The real one, if she exists, is looking for a parking space.
+--
+vocab: campeggia = stands out, is displayed | zerbini = doormats | travestito = disguised | carezza = caress | inquilino = tenant | affacciarsi = to appear at the window | condominio = block of flats | recitiamo = we act | il fisco = the taxman | civiltà = civilisation | specchio = mirror
+gist: What does the psychoanalyst criticise? | *The idea that there is one true self to display | People who go to therapy | Radio programmes
+mcq: What image does she use for the self? | *A block of flats | An empty house | A mirror  #4
+mcq: What is the difference between acting and pretending? | *One can play roles sincerely | There is no difference | Acting is worse  #6
+mcq: What does she say about people who say everything they think? | *They lack self-control | They are the most honest | They are brave  #8
+mcq: Where should we look for ourselves? | *In what we do for others | In the mirror | In old photographs  #10
+tf: She claims most of her patients are truly lost. | F  #10
+dict: 2, 6, 12
+===
+id: ie09
+lang: it
+level: C2
+area: general
+format: debate
+title: Debate: May we laugh at everything?
+ru: Satire and its limits
+setting: A satirist and a judge of the press council.
+--
+Conduttrice [f-it]: La satira ha dei limiti? Domanda vecchia quanto la satira. Con noi chi la fa di mestiere e chi, di mestiere, riceve le proteste. || Does satire have limits? A question as old as satire. With us are someone who does it for a living and someone who, for a living, receives the complaints.
+Satirico [m-it]: I limiti li ha eccome: deve far ridere. È un limite severissimo, e quasi nessuno lo rispetta. || It certainly has limits: it has to be funny. It's a very strict limit, and hardly anyone respects it.
+Garante [f-it]: Battuta impeccabile, e mi ha già disarmata per metà. Ma l'altra metà le chiede: ridere di chi? || An impeccable quip, and it's already half disarmed me. But the other half asks you: laughing at whom?
+Satirico [m-it]: Di chi sta sopra. La regola è semplice: si tira verso l'alto, altrimenti non è satira, è tiro al bersaglio. || At those above. The rule is simple: you aim upwards, otherwise it isn't satire, it's target practice.
+Garante [f-it]: Semplice finché si sa dov'è l'alto. Un uomo potente può essere un malato, una minoranza può avere un tiranno. Lei con quale metro misura? || Simple as long as you know where up is. A powerful man may be ill, a minority may have a tyrant. What yardstick do you use?
+Satirico [m-it]: Con l'orecchio, e ogni tanto sbaglio. Una volta feci una battuta su un incidente. Ricevetti la lettera di una vedova. Non mi insultava: mi spiegava. || My ear, and now and then I get it wrong. Once I made a joke about an accident. I received a letter from a widow. She didn't insult me: she explained.
+Garante [f-it]: E lei che cosa fece? || And what did you do?
+Satirico [m-it]: Le scrissi, a mano. Non ritrattai la satira, mi scusai della pigrizia: avevo preso di mira il dolore perché era più comodo del colpevole. || I wrote to her, by hand. I didn't retract satire, I apologised for laziness: I'd targeted the grief because it was easier than the culprit.
+Garante [f-it]: Se tutti distinguessero così, il mio ufficio potrebbe chiudere. Purtroppo mi arrivano due specie di lettere: chi non ha capito la battuta, e chi l'ha capita benissimo. || If everyone made that distinction, my office could close. Unfortunately I get two kinds of letters: from those who didn't get the joke, and from those who got it only too well.
+Satirico [m-it]: Le seconde le incornicerei. || I'd frame the second kind.
+Garante [f-it]: Lo faccio. Le tengo sopra la scrivania, a ricordarmi che l'offesa, da sola, non è mai una prova. || I do. I keep them above my desk, to remind me that offence, on its own, is never proof.
+Conduttrice [f-it]: Dunque nessun divieto, ma una responsabilità? || So no ban, but a responsibility?
+Satirico [m-it]: Una sola: rileggersi il giorno dopo. Se ride ancora soltanto l'autore, conviene cestinare. || Just one: reread yourself the next day. If only the author is still laughing, best bin it.
+--
+vocab: proteste = complaints | severissimo = very strict | impeccabile = impeccable | bersaglio = target | metro = yardstick | vedova = widow | ritrattai = I retracted | pigrizia = laziness | incornicerei = I would frame | offesa = offence | divieto = ban | cestinare = to throw in the bin
+gist: On what do the two speakers largely agree? | *Satire needs responsibility rather than bans | Satire should be forbidden | Any joke is acceptable
+mcq: What is the satirist's first limit? | *It must be funny | It must be polite | It must be short  #2
+mcq: What difficulty does the woman raise about "aiming upwards"? | *It isn't always clear who is powerful | It is illegal | It isn't funny  #5
+mcq: What did he apologise to the widow for? | *Being lazy in choosing his target | Writing satire at all | Not answering sooner  #8
+mcq: What does she keep above her desk? | *Letters from people who understood the joke | Her diploma | Old cartoons  #11
+tf: She believes that being offended proves something is wrong. | F  #11
+dict: 4, 9, 11
+===
+id: ie10
+lang: it
+level: C2
+area: general
+format: debate
+title: Debate: Should we translate the classics into modern Italian?
+ru: Dante without footnotes
+setting: A schoolteacher and a philologist disagree with affection.
+--
+Conduttore [m-it]: Boccaccio in italiano d'oggi: tradimento o salvataggio? Un'insegnante di liceo e un filologo, che peraltro furono compagni di banco. || Boccaccio in today's Italian: betrayal or rescue? A secondary-school teacher and a philologist who, incidentally, sat next to each other at school.
+Insegnante [f-it]: Lui copiava da me, sia messo agli atti. Vengo al punto: i miei studenti leggono le note, non le novelle. Arrivano in fondo stremati e convinti che il Trecento sia una malattia. || He used to copy from me, let the record show. I'll come to the point: my students read the notes, not the tales. They reach the end exhausted and convinced that the fourteenth century is an illness.
+Filologo [m-it]: E la cura sarebbe togliergli il Trecento? Una novella di Boccaccio senza la sua sintassi è una barzelletta raccontata da un vigile. || And the cure would be to take the fourteenth century away from them? A Boccaccio tale without his syntax is a joke told by a traffic warden.
+Insegnante [f-it]: Meglio una barzelletta capita che un capolavoro subìto. Nessuno si scandalizza se un inglese legge Dante in inglese. || Better a joke understood than a masterpiece endured. Nobody is scandalised if an English person reads Dante in English.
+Filologo [m-it]: Perché quell'inglese sa di leggere una traduzione. Il nostro ragazzo crederebbe di aver letto Boccaccio, e avrebbe letto te. || Because that English person knows they're reading a translation. Our youngster would think he'd read Boccaccio, and he'd have read you.
+Insegnante [f-it]: Il che non sarebbe una tragedia. Ma accolgo l'obiezione: scriviamolo in copertina, a caratteri cubitali. || Which wouldn't be a tragedy. But I accept the objection: let's write it on the cover, in huge letters.
+Filologo [m-it]: E l'originale? || And the original?
+Insegnante [f-it]: A fronte, sempre. Comincio dalla versione moderna e, quando ridono, faccio la domanda perfida: volete sapere come l'ha detto lui? || On the facing page, always. I start with the modern version and, when they laugh, I ask the wicked question: do you want to know how he said it?
+Filologo [m-it]: E lo vogliono sapere? || And do they?
+Insegnante [f-it]: Non tutti. Ma quelli che voltano lo sguardo sulla pagina accanto non lo fanno più per dovere. È lì che comincia il mestiere mio, e finisce il tuo. || Not all. But those who turn their eyes to the facing page no longer do it out of duty. That's where my job begins, and yours ends.
+Filologo [m-it]: Direi piuttosto che comincia il mio. Va bene, mi arrendo a metà: la traduzione come porta, purché nessuno la scambi per la casa. || I'd say rather that mine begins. All right, I half surrender: translation as a door, provided nobody mistakes it for the house.
+Insegnante [f-it]: Lo dicevi anche a sedici anni, e poi copiavi. || You used to say that at sixteen too, and then you'd copy.
+--
+vocab: tradimento = betrayal | salvataggio = rescue | novelle = tales, short stories | stremati = exhausted | sintassi = syntax | vigile = traffic warden | capolavoro = masterpiece | subìto = endured | a caratteri cubitali = in huge letters | a fronte = on the facing page | per dovere = out of duty | mi arrendo = I surrender
+gist: What compromise do they reach? | *A modern version beside the original, as a way in | Only the original should be read | Classics should be dropped from school
+mcq: What is the teacher's complaint about her students? | *They read the notes instead of the stories | They copy from each other | They prefer English books  #2
+mcq: What is the philologist's worry about translations? | *Readers would think they had read the original | They are too expensive | They contain mistakes  #5
+mcq: What does the teacher suggest putting on the cover? | *A clear notice that it is a translation | A picture of Dante | Her own name  #6
+mcq: How does she lead students to the original? | *By making them laugh first | By giving bad marks | By reading the notes aloud  #8
+tf: All of her students want to see the original. | F  #10
+gap: For the philologist, translation is a [[door]], not the house.  #11
+dict: 4, 6, 12

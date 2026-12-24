@@ -1,0 +1,434 @@
+id: ia09
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: At the market
+ru: Fruit, prices and a little advice
+setting: A woman buys fruit from her usual market stall.
+--
+Fruttivendolo [m-it]: Buongiorno, signora Rita! Che cosa le do oggi? || Good morning, Mrs Rita! What can I get you today?
+Cliente [f-it]: Un chilo di pesche, per favore. Sono dolci? || A kilo of peaches, please. Are they sweet?
+Fruttivendolo [m-it]: Dolcissime! Ne assaggi una. || Very sweet! Try one.
+Cliente [f-it]: Mmm, buona! Allora ne prendo due chili. || Mmm, lovely! Then I'll take two kilos.
+Fruttivendolo [m-it]: Vuole anche dei pomodori? Questi sono perfetti per il sugo. || Would you like some tomatoes too? These are perfect for sauce.
+Cliente [f-it]: No, grazie, li ho comprati ieri. Però mi serve un po' di basilico. || No, thanks, I bought some yesterday. But I need a bit of basil.
+Fruttivendolo [m-it]: Il basilico glielo regalo io. || The basil is on me.
+Cliente [f-it]: Che gentile! Quanto pago? || How kind! How much do I owe?
+Fruttivendolo [m-it]: Sei euro in tutto. A sabato! || Six euros in total. See you on Saturday!
+--
+vocab: pesche = peaches | dolci = sweet | ne assaggi = taste (one) | pomodori = tomatoes | sugo = sauce | basilico = basil
+gist: What is happening? | *A regular customer is shopping for fruit | A cook is making sauce | A tourist is asking the way
+gap: She buys [[two|2]] kilos of peaches.  #4
+mcq: Why doesn't she buy tomatoes? | *She bought some yesterday | They are too expensive | They aren't ripe  #6
+mcq: What does she get for free? | *Basil | A peach pie | Tomatoes  #7
+gap: She pays [[six|6]] euros.  #9
+dict: 2, 6, 8
+===
+id: ia10
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: A haircut
+ru: Shorter, but not too short
+setting: A client visits a new hairdresser.
+--
+Parrucchiera [f-it]: Ciao, prego, siediti. Come li facciamo? || Hi, please, have a seat. How shall we do it?
+Marco [m-it]: Un po' più corti ai lati, ma sopra lasciali così. || A bit shorter at the sides, but leave the top as it is.
+Parrucchiera [f-it]: Va bene. Quando li hai tagliati l'ultima volta? || OK. When did you last have it cut?
+Marco [m-it]: Tre mesi fa. Li ha tagliati mia sorella, e si vede! || Three months ago. My sister cut it, and it shows!
+Parrucchiera [f-it]: In effetti qui dietro c'è un buco! Non ti preoccupare, lo sistemo. || Indeed there's a hole at the back here! Don't worry, I'll fix it.
+Marco [m-it]: Domani ho un matrimonio, quindi conto su di te. || I have a wedding tomorrow, so I'm counting on you.
+Parrucchiera [f-it]: Il tuo matrimonio? || Your wedding?
+Marco [m-it]: No, quello di mia sorella! || No, my sister's!
+Parrucchiera [f-it]: Allora devi essere bellissimo. Facciamo anche la barba? || Then you have to look great. Shall we do the beard too?
+Marco [m-it]: Sì, ma solo una spuntatina. || Yes, but just a little trim.
+--
+vocab: corti = short | ai lati = at the sides | un buco = a hole | matrimonio = wedding | la barba = the beard | una spuntatina = a little trim
+gist: Why does Marco want to look good? | *His sister is getting married | He has a job interview | He is getting married himself
+mcq: What does he want on top? | *No change | A shorter cut | A new colour  #2
+gap: His last haircut was [[three|3]] months ago.  #4
+mcq: Who cut his hair last time? | *His sister | A friend | The same hairdresser  #4
+tf: He wants to shave his beard off completely. | F  #10
+dict: 3, 6, 9
+===
+id: ia11
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: Calling a plumber
+ru: Water everywhere
+setting: A man phones for help with a leak.
+--
+Signor Bassi [m-it]: Pronto, è l'idraulica? C'è acqua dappertutto in bagno! || Hello, is that the plumber? There's water everywhere in the bathroom!
+Idraulica [f-it]: Stia calmo. Da dove esce l'acqua? || Stay calm. Where is the water coming from?
+Signor Bassi [m-it]: Da sotto il lavandino. || From under the sink.
+Idraulica [f-it]: Per prima cosa chiuda il rubinetto generale. Di solito è vicino al contatore. || First of all, close the main tap. It's usually near the meter.
+Signor Bassi [m-it]: Un momento... Ecco, l'ho chiuso. L'acqua si è fermata! || One moment... There, I've closed it. The water has stopped!
+Idraulica [f-it]: Benissimo. Posso venire oggi alle cinque. Le va bene? || Very good. I can come today at five. Is that all right?
+Signor Bassi [m-it]: Non può venire prima? Alle quattro arrivano i miei suoceri! || Can't you come earlier? My in-laws are arriving at four!
+Idraulica [f-it]: Allora faccio il possibile per essere lì alle tre e mezza. || Then I'll do my best to be there at half past three.
+Signor Bassi [m-it]: Grazie! Via Garibaldi dodici, terzo piano. || Thank you! Twelve Via Garibaldi, third floor.
+Idraulica [f-it]: Intanto metta degli asciugamani per terra. || Meanwhile, put some towels on the floor.
+--
+vocab: dappertutto = everywhere | lavandino = sink | rubinetto = tap | si è fermata = has stopped | suoceri = in-laws | asciugamani = towels | per terra = on the floor
+gist: What is the man's problem? | *A water leak at home | He has lost his keys | His shower is cold
+mcq: Where is the water coming from? | *Under the sink | The ceiling | The washing machine  #3
+mcq: Why does he want her to come early? | *His in-laws are coming | He has to go to work | The shops are closing  #7
+gap: The plumber will try to be there at half past [[three|3]].  #8
+gap: He lives on the [[third|3rd]] floor.  #9
+dict: 3, 5, 10
+===
+id: ia12
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: At the post office
+ru: Sending a parcel abroad
+setting: A student sends a parcel to a friend in Germany.
+--
+Anna [f-it]: Buongiorno, vorrei spedire questo pacco in Germania. || Good morning, I'd like to send this parcel to Germany.
+Impiegato [m-it]: Lo metta sulla bilancia, per favore. Due chili e mezzo. Che cosa contiene? || Put it on the scales, please. Two and a half kilos. What does it contain?
+Anna [f-it]: Caffè, biscotti e un libro. È un regalo di compleanno. || Coffee, biscuits and a book. It's a birthday present.
+Impiegato [m-it]: Vuole la spedizione normale o quella veloce? || Would you like normal delivery or express?
+Anna [f-it]: Quanto tempo ci mette quella normale? || How long does the normal one take?
+Impiegato [m-it]: Circa sei giorni. Quella veloce arriva in due giorni, ma costa il doppio. || About six days. The express one arrives in two days, but costs double.
+Anna [f-it]: Il compleanno è fra una settimana, quindi va bene quella normale. || The birthday is in a week, so the normal one is fine.
+Impiegato [m-it]: Sono quattordici euro. Compili questo modulo con l'indirizzo. || That's fourteen euros. Fill in this form with the address.
+Anna [f-it]: Posso seguire il pacco su internet? || Can I track the parcel online?
+Impiegato [m-it]: Certo, il codice è sulla ricevuta. || Of course, the code is on the receipt.
+--
+vocab: spedire = to send | bilancia = scales | regalo = present | il doppio = double | modulo = form | indirizzo = address | ricevuta = receipt
+gist: What is Anna doing? | *Posting a birthday present | Collecting a parcel | Buying a book
+gap: The parcel weighs [[two and a half|2.5|2,5|2 and a half]] kilos.  #2
+mcq: Why does she choose normal delivery? | *There is enough time | It's safer | The express service is closed  #7
+gap: She pays [[14|fourteen]] euros.  #8
+mcq: Where is the tracking code? | *On the receipt | On the parcel | In an email  #10
+dict: 1, 5, 9
+===
+id: ia13
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: A new neighbour
+ru: Meeting on the stairs
+setting: Two neighbours meet for the first time.
+--
+Piero [m-it]: Buonasera! Lei è la nuova inquilina del quarto piano? || Good evening! Are you the new tenant on the fourth floor?
+Nadia [f-it]: Sì, mi chiamo Nadia. Mi sono trasferita sabato. || Yes, my name's Nadia. I moved in on Saturday.
+Piero [m-it]: Io sono Piero, abito al secondo. Diamoci del tu! || I'm Piero, I live on the second. Let's use "tu"!
+Nadia [f-it]: Volentieri! Senti, l'ascensore è sempre rotto? || Gladly! Listen, is the lift always broken?
+Piero [m-it]: Purtroppo sì, almeno una volta al mese. Ti aiuto con le borse? || Unfortunately yes, at least once a month. Can I help you with the bags?
+Nadia [f-it]: Grazie, questa è pesantissima. Sono libri di medicina. || Thanks, this one is very heavy. They're medical books.
+Piero [m-it]: Sei un medico? || Are you a doctor?
+Nadia [f-it]: Non ancora, mi laureo l'anno prossimo. || Not yet, I graduate next year.
+Piero [m-it]: Perfetto, qui siamo tutti anziani: avrai molti pazienti! || Perfect, we're all elderly here: you'll have plenty of patients!
+Nadia [f-it]: Allora comincio con un caffè. Vieni su, è appena fatto. || Then I'll start with a coffee. Come up, I've just made some.
+--
+vocab: inquilina = tenant (f) | mi sono trasferita = I moved in | ascensore = lift | pesantissima = very heavy | mi laureo = I graduate | anziani = elderly | pazienti = patients
+gist: What is this conversation? | *Two neighbours getting to know each other | A patient visiting a doctor | Friends moving furniture
+mcq: Which floor does Nadia live on? | *The fourth | The second | The third  #1
+mcq: What does Nadia study? | *Medicine | Law | Languages  #6
+gap: She will graduate next [[year]].  #8
+tf: The lift often breaks down. | T  #5
+dict: 2, 6, 10
+===
+id: ia14
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: Two tickets for the opera
+ru: Seats and prices
+setting: A man books seats by phone.
+--
+Biglietteria [f-it]: Teatro Verdi, buongiorno. || Verdi Theatre, good morning.
+Ugo [m-it]: Buongiorno, vorrei due biglietti per la Traviata di venerdì sera. || Good morning, I'd like two tickets for La Traviata on Friday evening.
+Biglietteria [f-it]: Venerdì è tutto esaurito, mi dispiace. Ho qualche posto per domenica. || Friday is sold out, I'm sorry. I have a few seats for Sunday.
+Ugo [m-it]: A che ora comincia lo spettacolo domenica? || What time does the performance start on Sunday?
+Biglietteria [f-it]: Alle quattro del pomeriggio, e dura quasi tre ore. || At four in the afternoon, and it lasts almost three hours.
+Ugo [m-it]: Quanto costano i posti in galleria? || How much are the seats in the gallery?
+Biglietteria [f-it]: Trentacinque euro. Si sente benissimo, ma si vede un po' meno. || Thirty-five euros. You can hear perfectly, but you see a bit less.
+Ugo [m-it]: Va bene così. Mia moglie chiude sempre gli occhi quando ascolta. || That's fine. My wife always closes her eyes when she listens.
+Biglietteria [f-it]: Allora è il posto ideale! A che nome? || Then it's the ideal seat! What name?
+Ugo [m-it]: Ugo Ferrante. Ritiro i biglietti domani. || Ugo Ferrante. I'll collect the tickets tomorrow.
+--
+vocab: tutto esaurito = sold out | posto = seat, place | spettacolo = performance | dura = lasts | galleria = gallery | moglie = wife | gli occhi = the eyes
+gist: What does Ugo do? | *Books seats for Sunday | Cancels his tickets | Complains about his seats
+mcq: What is the problem with Friday? | *It's sold out | The theatre is closed | It's too expensive  #3
+gap: On Sunday it starts at [[four|4|4:00]] in the afternoon.  #5
+gap: A gallery seat costs [[35|thirty-five|thirty five]] euros.  #7
+mcq: Why don't the seats worry him? | *His wife listens with her eyes closed | He has seen the opera before | He has good eyesight  #8
+dict: 4, 6, 8
+===
+id: ia15
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: A sick cat
+ru: At the vet's
+setting: A worried owner brings her cat to the vet.
+--
+Veterinario [m-it]: Allora, che cosa ha questo bel gattone? || So, what's wrong with this fine big cat?
+Paola [f-it]: Non mangia da due giorni e dorme sempre. || He hasn't eaten for two days and sleeps all the time.
+Veterinario [m-it]: Quanti anni ha? || How old is he?
+Paola [f-it]: Nove. Si chiama Pepe. || Nine. His name is Pepe.
+Veterinario [m-it]: Vediamo... Non ha la febbre. Ha mangiato qualcosa di strano? || Let's see... He hasn't got a temperature. Has he eaten anything strange?
+Paola [f-it]: Non credo. Però il mio vicino gli dà sempre il prosciutto. || I don't think so. But my neighbour always gives him ham.
+Veterinario [m-it]: Sempre? Ecco il problema! Pepe non è malato, è pieno. || Always? There's the problem! Pepe isn't ill, he's full.
+Paola [f-it]: Che sollievo! Ma allora perché a casa non mangia? || What a relief! But then why doesn't he eat at home?
+Veterinario [m-it]: Perché mangia meglio dal vicino! Niente prosciutto per due settimane. || Because he eats better at the neighbour's! No ham for two weeks.
+Paola [f-it]: Glielo dico stasera. Al vicino, non al gatto. || I'll tell him this evening. The neighbour, not the cat.
+--
+vocab: dorme = sleeps | febbre = temperature, fever | strano = strange | prosciutto = ham | malato = ill | pieno = full | sollievo = relief
+gist: What is wrong with the cat? | *He is overfed by a neighbour | He has a high fever | He has broken his leg
+gap: Pepe is [[nine|9]] years old.  #4
+mcq: How long hasn't he eaten at home? | *Two days | A week | Nine days  #2
+mcq: What does the neighbour give him? | *Ham | Fish | Milk  #6
+gap: He can't have ham for [[two|2]] weeks.  #9
+dict: 2, 5, 9
+===
+id: ia16
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: Learning to drive
+ru: The first lesson
+setting: A driving instructor and a nervous student.
+--
+Istruttore [m-it]: Prima di partire, che cosa facciamo? || Before setting off, what do we do?
+Greta [f-it]: Mettiamo la cintura e controlliamo gli specchietti. || We put on our seat belts and check the mirrors.
+Istruttore [m-it]: Brava. Adesso metti la prima e parti piano. || Good. Now put it in first and pull away slowly.
+Greta [f-it]: Oh no, si è spenta un'altra volta! || Oh no, it's stalled again!
+Istruttore [m-it]: Non fa niente, succede a tutti. Riprova. || It doesn't matter, it happens to everyone. Try again.
+Greta [f-it]: Ecco, va! Dove giro? || There, it's going! Where do I turn?
+Istruttore [m-it]: Al semaforo gira a destra. È rosso, quindi frena. || At the traffic light turn right. It's red, so brake.
+Greta [f-it]: Ho paura delle rotonde. || I'm scared of roundabouts.
+Istruttore [m-it]: Allora oggi ne facciamo dieci! Così ti passa. || Then today we'll do ten of them! That way you'll get over it.
+Greta [f-it]: Dieci? Secondo me passa a lei la voglia di insegnare! || Ten? I think you'll be the one who gets over wanting to teach!
+--
+vocab: cintura = seat belt | specchietti = mirrors | piano = slowly | riprova = try again | semaforo = traffic light | frena = brake | rotonde = roundabouts
+gist: Where are the speakers? | *In a car, during a lesson | At a garage | On a bus
+mcq: What does Greta do before leaving? | *Checks the mirrors | Opens the window | Turns on the radio  #2
+mcq: Where must she turn right? | *At the traffic light | At the roundabout | At the bridge  #7
+mcq: What is she afraid of? | *Roundabouts | Motorways | Parking  #8
+gap: They will practise [[ten|10]] roundabouts.  #9
+dict: 2, 7, 8
+===
+id: ia17
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: A birthday surprise
+ru: Planning in secret
+setting: Two friends organise a party for Tommaso.
+--
+Emma [f-it]: Tommaso compie trent'anni sabato. Facciamo una festa a sorpresa? || Tommaso turns thirty on Saturday. Shall we throw a surprise party?
+Dario [m-it]: Sì! Però lui odia le sorprese. || Yes! But he hates surprises.
+Emma [f-it]: Tutti dicono così, poi sono contenti. La facciamo a casa mia. || Everyone says that, then they're happy. We'll have it at my place.
+Dario [m-it]: Io porto la musica. Chi fa la torta? || I'll bring the music. Who's making the cake?
+Emma [f-it]: La ordino in pasticceria. Quella al cioccolato, con le nocciole. || I'll order it from the pastry shop. The chocolate one, with hazelnuts.
+Dario [m-it]: Attenta, Tommaso è allergico alle nocciole! || Careful, Tommaso is allergic to hazelnuts!
+Emma [f-it]: Menomale che me l'hai detto! Allora la prendo alla frutta. || Good thing you told me! Then I'll get a fruit one.
+Dario [m-it]: E come lo portiamo da te? || And how do we get him to your place?
+Emma [f-it]: Digli che ho un problema con il computer. Lui viene sempre ad aiutarmi. || Tell him I have a problem with my computer. He always comes to help me.
+Dario [m-it]: Geniale. Alle otto in punto suono il campanello. || Brilliant. At eight on the dot I'll ring the bell.
+--
+vocab: compie = turns (an age) | festa = party | torta = cake | pasticceria = pastry shop | nocciole = hazelnuts | allergico = allergic | campanello = doorbell
+gist: What are they planning? | *A surprise party | A computer course | A dinner at a restaurant
+gap: Tommaso will be [[30|thirty]] on Saturday.  #1
+mcq: What cake will Emma order? | *A fruit cake | A chocolate cake | A hazelnut cake  #7
+mcq: How will they get Tommaso to come? | *They'll say Emma's computer has a problem | They'll invite him to dinner | They'll say Dario is ill  #9
+gap: Dario will ring the bell at [[eight|8|8:00]].  #10
+dict: 4, 6, 9
+===
+id: ia18
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: Renting a bike
+ru: A day in Lucca
+setting: A tourist hires a bicycle.
+--
+Noleggiatrice [f-it]: Ciao! Per quanto tempo vuoi la bici? || Hi! How long do you want the bike for?
+Turista [m-it]: Per tutto il giorno. Quanto costa? || For the whole day. How much is it?
+Noleggiatrice [f-it]: Quindici euro, con il casco e il lucchetto. Mi lasci un documento? || Fifteen euros, with helmet and lock. Could you leave me an ID?
+Turista [m-it]: Ecco la carta d'identità. Che giro mi consigli? || Here's my identity card. Which route do you recommend?
+Noleggiatrice [f-it]: Fai il giro delle mura: sono quattro chilometri, tutto in piano. || Ride round the walls: it's four kilometres, all flat.
+Turista [m-it]: E se voglio uscire dalla città? || And if I want to get out of the city?
+Noleggiatrice [f-it]: Segui il fiume verso il mare. C'è una pista ciclabile bellissima. || Follow the river towards the sea. There's a beautiful cycle path.
+Turista [m-it]: A che ora devo riportarla? || What time do I have to bring it back?
+Noleggiatrice [f-it]: Entro le sette. Se buchi, chiamami a questo numero. || By seven. If you get a puncture, call me on this number.
+Turista [m-it]: Speriamo di no! A più tardi. || Let's hope not! See you later.
+--
+vocab: casco = helmet | lucchetto = lock | giro = ride, tour | mura = city walls | in piano = flat | fiume = river | pista ciclabile = cycle path | se buchi = if you get a puncture
+gist: What does the tourist want? | *To hire a bicycle for a day | To buy a helmet | To report a stolen bike
+gap: The bike costs [[15|fifteen]] euros.  #3
+gap: The ride round the walls is [[four|4]] kilometres.  #5
+mcq: Where does the river path go? | *Towards the sea | To the mountains | To the station  #7
+mcq: What should he do if he gets a puncture? | *Call her | Go to a garage | Leave the bike  #9
+dict: 2, 4, 8
+===
+id: ia19
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: Too much luggage
+ru: At the airport check-in
+setting: A passenger's bag is too heavy.
+--
+Hostess [f-it]: Buongiorno, passaporto e prenotazione, prego. || Good morning, passport and booking, please.
+Leo [m-it]: Ecco. Vorrei un posto vicino al finestrino. || Here you are. I'd like a window seat.
+Hostess [f-it]: Certo. Metta la valigia qui. Ah, pesa ventisei chili, il limite è ventitré. || Of course. Put your suitcase here. Ah, it weighs twenty-six kilos; the limit is twenty-three.
+Leo [m-it]: Quanto devo pagare in più? || How much extra do I have to pay?
+Hostess [f-it]: Quaranta euro. Oppure può togliere qualcosa. || Forty euros. Or you can take something out.
+Leo [m-it]: Ho tre chili di parmigiano per mia zia. Lo metto nello zaino? || I have three kilos of Parmesan for my aunt. Shall I put it in my backpack?
+Hostess [f-it]: Sì, il formaggio duro si può portare a bordo. || Yes, hard cheese is allowed on board.
+Leo [m-it]: Perfetto. Adesso pesa ventitré chili esatti! || Perfect. Now it weighs exactly twenty-three kilos!
+Hostess [f-it]: Imbarco alle dieci e quaranta, uscita B sette. || Boarding at ten forty, gate B seven.
+Leo [m-it]: Grazie. Chi si siede accanto a me mangerà con gli occhi! || Thanks. Whoever sits next to me will be drooling!
+--
+vocab: finestrino = (plane, train) window | valigia = suitcase | limite = limit | togliere = to take out | zaino = backpack | a bordo = on board | imbarco = boarding
+gist: How does Leo solve the problem? | *He moves cheese to his backpack | He pays extra | He leaves the suitcase
+gap: The weight limit is [[23|twenty-three|twenty three]] kilos.  #3
+gap: Extra weight would cost [[40|forty]] euros.  #5
+mcq: Who is the cheese for? | *His aunt | His mother | A friend  #6
+tf: Hard cheese isn't allowed on the plane. | F  #7
+dict: 2, 5, 7
+===
+id: ia20
+lang: it
+level: A2+
+area: general
+format: talk
+title: My grandmother's kitchen
+ru: A childhood memory
+setting: A man remembers Sundays with his grandmother.
+--
+Roberto [m-it]: Quando ero bambino, passavo ogni domenica dalla nonna, in campagna. || When I was a child I spent every Sunday at my grandmother's, in the country.
+Roberto [m-it]: La sua cucina era piccola e calda, e c'era sempre odore di pane. || Her kitchen was small and warm, and there was always a smell of bread.
+Roberto [m-it]: Lei si alzava alle cinque per fare la pasta a mano. || She got up at five to make pasta by hand.
+Roberto [m-it]: Io l'aiutavo, ma mangiavo più di quanto lavoravo. || I helped her, but I ate more than I worked.
+Roberto [m-it]: A pranzo eravamo sempre in quindici, e i bambini avevano un tavolo separato. || There were always fifteen of us at lunch, and the children had a separate table.
+Roberto [m-it]: La nonna non si sedeva mai: portava i piatti e ci guardava felice. || Grandma never sat down: she brought the plates and watched us happily.
+Roberto [m-it]: Un giorno le ho chiesto la ricetta del suo sugo. || One day I asked her for her sauce recipe.
+Roberto [m-it]: Mi ha risposto: "Non c'è ricetta. Devi solo avere tempo." || She answered: "There's no recipe. You just need to have time."
+--
+vocab: campagna = countryside | odore = smell | a mano = by hand | pranzo = lunch | separato = separate | piatti = plates, dishes | ricetta = recipe
+gist: What is Roberto talking about? | *Childhood Sundays with his grandmother | His restaurant | A cookery course
+gap: His grandmother got up at [[five|5|5:00]] o'clock.  #3
+gap: There were always [[15|fifteen]] people at lunch.  #5
+mcq: What did his grandmother do during lunch? | *She served and watched | She ate with the children | She slept  #6
+mcq: What was the secret of her sauce? | *Time | Garlic | Special tomatoes  #8
+dict: 2, 3, 6
+===
+id: ia21
+lang: it
+level: A2+
+area: general
+format: talk
+title: Train announcement
+ru: Listen for the changes
+setting: You are on a train to Rome.
+--
+Capotreno [f-it]: Gentili viaggiatori, benvenuti a bordo del treno per Roma. || Dear passengers, welcome aboard the train to Rome.
+Capotreno [f-it]: Il treno viaggia con venti minuti di ritardo per lavori sulla linea. || The train is running twenty minutes late because of work on the line.
+Capotreno [f-it]: La carrozza ristorante si trova al centro del treno, nella carrozza cinque. || The restaurant car is in the middle of the train, in coach five.
+Capotreno [f-it]: Oggi il riscaldamento non funziona nella carrozza otto. || Today the heating isn't working in coach eight.
+Capotreno [f-it]: Chi ha un posto in quella carrozza può sedersi nella carrozza nove. || Anyone with a seat in that coach may sit in coach nine.
+Capotreno [f-it]: Vi ricordiamo di non lasciare i bagagli davanti alle porte. || We remind you not to leave luggage in front of the doors.
+Capotreno [f-it]: La prossima fermata è Orvieto. Ci scusiamo per il disagio e vi auguriamo buon viaggio. || The next stop is Orvieto. We apologise for the inconvenience and wish you a good journey.
+--
+vocab: viaggiatori = passengers | carrozza = coach, carriage | non funziona = isn't working | bagagli = luggage | fermata = stop | disagio = inconvenience
+gist: What is this announcement mainly about? | *Practical information for train passengers | A cancelled flight | Special offers on tickets
+gap: The train is [[20|twenty]] minutes late.  #2
+gap: The restaurant is in coach number [[five|5]].  #3
+mcq: What is the problem in coach eight? | *There is no heating | It is full | The doors are broken  #4
+mcq: Where should luggage not be left? | *In front of the doors | Under the seats | In the restaurant car  #6
+dict: 2, 4, 6
+===
+id: ia22
+lang: it
+level: A2+
+area: general
+format: talk
+title: My job at the zoo
+ru: An unusual working day
+setting: A young zookeeper describes her work.
+--
+Serena [f-it]: Lavoro allo zoo da due anni e mi occupo dei pinguini. || I've worked at the zoo for two years and I look after the penguins.
+Serena [f-it]: La mattina arrivo alle sette e preparo il pesce: cinquanta chili al giorno! || In the morning I arrive at seven and prepare the fish: fifty kilos a day!
+Serena [f-it]: Poi pulisco la vasca, mentre loro mi seguono dappertutto. || Then I clean the pool, while they follow me everywhere.
+Serena [f-it]: Ogni pinguino ha un nome e un carattere diverso. || Each penguin has a name and a different personality.
+Serena [f-it]: Gino, per esempio, è geloso: se do da mangiare a un altro, mi tira i pantaloni. || Gino, for example, is jealous: if I feed another one, he pulls my trousers.
+Serena [f-it]: La parte che mi piace meno è l'odore. Sull'autobus nessuno si siede vicino a me! || The part I like least is the smell. On the bus nobody sits next to me!
+Serena [f-it]: Però quando nasce un piccolo, dimentico tutto. || But when a chick is born, I forget everything.
+--
+vocab: mi occupo = I look after | pesce = fish | vasca = pool, tank | carattere = personality | geloso = jealous | pantaloni = trousers | nasce = is born
+gist: What does Serena do? | *She looks after penguins | She sells fish | She drives a bus
+gap: The penguins eat [[50|fifty]] kilos of fish a day.  #2
+mcq: What is Gino like? | *Jealous | Lazy | Shy  #5
+mcq: What does she like least? | *The smell | Getting up early | The cold water  #6
+tf: She has worked there for ten years. | F  #1
+dict: 1, 4, 7
+===
+id: ia23
+lang: it
+level: A2+
+area: general
+format: talk
+title: Museum closing time
+ru: An announcement for visitors
+setting: You are inside a museum in the late afternoon.
+--
+Voce [m-it]: Signore e signori, il museo chiude fra trenta minuti. || Ladies and gentlemen, the museum closes in thirty minutes.
+Voce [m-it]: Vi preghiamo di andare verso l'uscita al piano terra. || Please make your way to the exit on the ground floor.
+Voce [m-it]: Il negozio resta aperto fino alle sei e mezza. || The shop stays open until half past six.
+Voce [m-it]: Oggi i poster della mostra costano la metà. || Today the exhibition posters are half price.
+Voce [m-it]: Il guardaroba è a sinistra dell'ingresso: non dimenticate ombrelli e giacche. || The cloakroom is to the left of the entrance: don't forget umbrellas and jackets.
+Voce [m-it]: Abbiamo trovato un orsacchiotto blu al secondo piano. || We have found a blue teddy bear on the second floor.
+Voce [m-it]: Il bambino che lo cerca può venire alla biglietteria. || The child who's looking for it can come to the ticket office.
+Voce [m-it]: Domani, lunedì, il museo è chiuso. Grazie della visita e arrivederci. || Tomorrow, Monday, the museum is closed. Thank you for visiting, and goodbye.
+--
+vocab: uscita = exit | piano terra = ground floor | la metà = half | guardaroba = cloakroom | ombrelli = umbrellas | orsacchiotto = teddy bear | biglietteria = ticket office
+gist: What is the main message? | *The museum is about to close | A new exhibition is opening | A guided tour is starting
+gap: The museum closes in [[30|thirty]] minutes.  #1
+mcq: What is half price today? | *Posters | Tickets | Umbrellas  #4
+mcq: What was found on the second floor? | *A teddy bear | A jacket | A phone  #6
+gap: The museum is closed on [[Monday|Mondays]].  #8
+dict: 3, 4, 6
+===
+id: ia24
+lang: it
+level: A2+
+area: general
+format: talk
+title: Learning Italian in Bologna
+ru: A foreign student's first months
+setting: A student from Poland tells her story.
+--
+Kasia [f-it]: Sono arrivata a Bologna a settembre per studiare storia dell'arte. || I arrived in Bologna in September to study art history.
+Kasia [f-it]: Conoscevo la grammatica, ma non capivo niente quando la gente parlava. || I knew the grammar, but I understood nothing when people spoke.
+Kasia [f-it]: Il primo giorno ho ordinato il burro invece del pane, perché ero nervosa. || On the first day I ordered butter instead of bread, because I was nervous.
+Kasia [f-it]: Poi ho fatto un accordo con la mia coinquilina: a cena parliamo solo italiano. || Then I made a deal with my flatmate: at dinner we speak only Italian.
+Kasia [f-it]: Chi usa un'altra lingua lava i piatti. || Whoever uses another language does the washing-up.
+Kasia [f-it]: Nel primo mese li ho lavati sempre io! || In the first month I always washed them!
+Kasia [f-it]: Adesso capisco quasi tutto, anche le barzellette. || Now I understand almost everything, even jokes.
+Kasia [f-it]: E ieri, finalmente, i piatti li ha lavati lei. || And yesterday, at last, she did the dishes.
+--
+vocab: burro = butter | nervosa = nervous | un accordo = a deal | coinquilina = flatmate | lava i piatti = does the washing-up | barzellette = jokes | finalmente = at last
+gist: How did Kasia improve her Italian? | *By speaking it every evening at dinner | By watching films | By changing university
+mcq: When did she arrive? | *In September | In December | In June  #1
+mcq: What did she order by mistake? | *Butter | Bread | Coffee  #3
+mcq: What must you do if you use another language? | *Wash the dishes | Cook dinner | Pay for the meal  #5
+tf: She still can't understand jokes. | F  #7
+dict: 1, 4, 7

@@ -1,0 +1,417 @@
+id: ae11
+lang: ar
+level: C1
+area: general
+format: podcast
+title: Podcast: The art of asking
+ru: Why good questions are rare
+setting: A host interviews a veteran interviewer.
+--
+Host [f-ae]: أستاذ وجدي، حاورت رؤساء وفلاحين على مدى أربعين عاما. من كان أصعب؟ || Mr Wajdi, you've interviewed presidents and farmers over forty years. Who was harder?
+Wajdi [m-lb]: الرؤساء سهلون، فهم يجيبون عن السؤال الذي تمنوا أن تطرحه. الفلاح ينظر إليك ويسأل: ولماذا تريد أن تعرف؟ || Presidents are easy: they answer the question they wished you'd asked. The farmer looks at you and asks: and why do you want to know?
+Host [f-ae]: وما الفرق بين السؤال الجيد والسؤال الذكي؟ || And what's the difference between a good question and a clever one?
+Wajdi [m-lb]: السؤال الذكي يلفت النظر إلى السائل، والسؤال الجيد ينسيك أن هناك سائلا. || The clever question draws attention to the asker; the good question makes you forget there is one.
+Host [f-ae]: هل ندمت على سؤال طرحته؟ || Have you regretted a question you asked?
+Wajdi [m-lb]: سألت أما فقدت بيتها: بماذا تشعرين؟ نظرت إلي طويلا وقالت: وأنت، بماذا تشعر حين تسألني هذا؟ || I asked a mother who had lost her home: what do you feel? She looked at me for a long time and said: and you, what do you feel when you ask me that?
+Host [f-ae]: وبماذا أجبتها؟ || And what did you answer her?
+Wajdi [m-lb]: أغلقت المسجل، وساعدتها في حمل ما بقي. وبعد ساعة بدأت تحكي وحدها. || I switched off the recorder and helped her carry what was left. An hour later she began to talk of her own accord.
+Host [f-ae]: كأنك تقول إن الصمت سؤال أيضا. || It's as though you're saying silence is a question too.
+Wajdi [m-lb]: بل هو أصدقها. المبتدئ يخاف من الصمت فيملؤه بسؤال جديد، فيضيع الجواب الذي كان في الطريق. || It's the most honest one. The beginner fears silence and fills it with a new question, and so loses the answer that was on its way.
+Host [f-ae]: وما السؤال الذي لم يطرحه عليك أحد؟ || And what's the question nobody has ever asked you?
+Wajdi [m-lb]: هذا. وأحتاج إلى بعض الصمت قبل أن أجيب. || That one. And I need a little silence before I answer.
+--
+vocab: حاورت = you interviewed | رؤساء = presidents | تطرحه = you ask it | يلفت النظر = draws attention | ندمت = you regretted | المسجل = the recorder | أصدقها = the most honest of them | المبتدئ = the beginner | يملؤه = fills it
+gist: What does Wajdi teach about interviewing? | *Listening and silence matter more than cleverness | Presidents should be interviewed first | Questions must be prepared in writing
+gap: He has worked for [[40|forty]] years.  #1
+mcq: How does he define a good question? | *One that makes you forget the asker | One that surprises the audience | One that is very short  #4
+mcq: What did he do after the mother's reply? | *He stopped recording and helped her | He apologised and left | He repeated the question  #8
+mcq: What mistake do beginners make? | *They fill silence with a new question | They ask too little | They speak too quietly  #10
+tf: He finds presidents harder to interview than farmers. | F  #2
+dict: 4, 9, 12
+===
+id: ae12
+lang: ar
+level: C1
+area: general
+format: podcast
+title: Podcast: Homesick for a place you never saw
+ru: Children of migrants
+setting: A host talks to a novelist about inherited memory.
+--
+Host [m-jo]: تمارا، كتبتِ رواية كاملة عن قرية لم تزوريها قط. من أين جئتِ بالتفاصيل؟ || Tamara, you wrote a whole novel about a village you've never visited. Where did you get the details?
+Tamara [f-sa]: من مطبخ جدتي. كانت تصف الطريق إلى العين كلما قشرت البصل، حتى حفظت الطريق أكثر من طريق مدرستي. || From my grandmother's kitchen. She described the path to the spring whenever she peeled onions, until I knew that path better than the way to my school.
+Host [m-jo]: هل يمكن أن يرث الإنسان الحنين كما يرث لون العينين؟ || Can a person inherit longing as they inherit the colour of their eyes?
+Tamara [f-sa]: أظن أننا نرث الأسئلة. جدتي كانت تحن إلى مكان، أما أنا فأحن إلى حنينها. || I think we inherit the questions. My grandmother longed for a place; I long for her longing.
+Host [m-jo]: ثم سافرتِ إلى القرية بعد صدور الرواية. || Then you travelled to the village after the novel came out.
+Tamara [f-sa]: نعم، ووجدت العين جافة، والطريق أقصر بكثير مما كتبت. || Yes, and I found the spring dry, and the path much shorter than I'd written.
+Host [m-jo]: هل خاب أملكِ؟ || Were you disappointed?
+Tamara [f-sa]: في البداية. ثم قرأ لي رجل من أهل القرية صفحة من كتابي وقال: هكذا كانت حين كنت طفلا. || At first. Then a man from the village read me a page of my book and said: that's how it was when I was a child.
+Host [m-jo]: أيهما أصدق إذن، المكان أم الحكاية؟ || Which is truer, then, the place or the tale?
+Tamara [f-sa]: المكان يتغير كل يوم دون أن يستأذننا، والحكاية تتغير كلما رويناها. لا شيء منهما ثابت، وهذا يريحني. || The place changes every day without asking our permission, and the tale changes whenever we tell it. Neither is fixed, and that comforts me.
+Host [m-jo]: وماذا ستورثين ابنتكِ؟ || And what will you pass on to your daughter?
+Tamara [f-sa]: وصفة البصل، والطريق. ولها أن تخترع الباقي. || The onion recipe, and the path. She's free to invent the rest.
+--
+vocab: رواية = novel | التفاصيل = the details | العين = the spring (also: the eye) | قشرت = she peeled | يرث = inherits | الحنين = longing | صدور = publication | خاب أملك = you were disappointed | يستأذننا = asks our permission | ثابت = fixed
+gist: What is the conversation about? | *Memories inherited from a grandmother | A cookery book | A journey to find water
+mcq: When did the grandmother describe the path? | *While peeling onions | Before sleeping | On the way to school  #2
+mcq: What does Tamara long for? | *Her grandmother's longing | Her old school | A house in the village  #4
+mcq: What did she find in the village? | *A dry spring and a short path | A crowded town | Her grandmother's house  #6
+mcq: What did the villager say about her book? | *It matched his childhood memories | It was full of mistakes | It was too long  #8
+tf: Tamara believes that the place never changes. | F  #10
+dict: 4, 6, 12
+===
+id: ae13
+lang: ar
+level: C1
+area: general
+format: podcast
+title: Podcast: The ethics of the last seat
+ru: Small dilemmas
+setting: A host and a philosopher discuss everyday morality.
+--
+Host [f-jo]: دكتور يزن، أنت تدرس الأخلاق من خلال الحافلة، لا من خلال الكتب الكبيرة. لماذا؟ || Dr Yazan, you teach ethics through the bus, not through the great books. Why?
+Dr Yazan [m-ae]: لأن أحدا من طلابي لن يقود جيشا، ولكنهم جميعا سيجلسون على المقعد الأخير وأمامهم شخص متعب. || Because none of my students will lead an army, but all of them will sit in the last seat with a tired person in front of them.
+Host [f-jo]: والجواب واضح: نقف له. || And the answer's clear: we stand up for them.
+Dr Yazan [m-ae]: واضح حتى تكون أنت أيضا متعبا. هنا تبدأ الأخلاق، حيث يصبح للخير ثمن. || Clear until you're tired too. That's where ethics begins, where goodness comes at a price.
+Host [f-jo]: وماذا يفعل معظم الناس؟ || And what do most people do?
+Dr Yazan [m-ae]: ينظرون إلى الهاتف. لا يرفضون المساعدة، بل يرفضون أن يروا. وهذا في رأيي أخطر. || They look at their phone. They don't refuse to help; they refuse to see. And that, in my opinion, is more dangerous.
+Host [f-jo]: أليس في ذلك قسوة؟ ربما هم مرهقون فعلا. || Isn't that harsh? Maybe they really are exhausted.
+Dr Yazan [m-ae]: بلى، ولذلك لا أطلب منهم أن يقفوا دائما، بل أن يعترفوا لأنفسهم بالقرار: رأيته، واخترت أن أبقى جالسا. || Indeed, and that's why I don't ask them to stand every time, but to admit the decision to themselves: I saw them, and I chose to stay seated.
+Host [f-jo]: وما فائدة هذا الاعتراف إذا كانت النتيجة واحدة؟ || And what's the use of that admission if the result is the same?
+Dr Yazan [m-ae]: النتيجة واحدة اليوم. لكن من يعترف مرة يصعب عليه أن يكرر ذلك عشر مرات. || The result is the same today. But whoever admits it once finds it hard to repeat it ten times.
+Host [f-jo]: وأنت، متى جلست آخر مرة وأنت تعرف أن عليك أن تقف؟ || And you, when did you last sit knowing you should stand?
+Dr Yazan [m-ae]: هذا الصباح، وأنا في طريقي إليكِ لأتحدث عن الأخلاق. || This morning, on my way to you to talk about ethics.
+--
+vocab: الأخلاق = ethics | جيشا = an army | المقعد = the seat | ثمن = price | أخطر = more dangerous | قسوة = harshness | مرهقون = exhausted | يعترفوا = they admit | الاعتراف = the admission
+gist: What does the philosopher want people to do? | *Be honest with themselves about small choices | Always give up their seat | Read the great books
+mcq: Why does he use the example of the bus? | *Everyone faces such situations | He is a driver | Books are expensive  #2
+mcq: When does ethics begin, for him? | *When doing good costs something | When there is a law | When others are watching  #4
+mcq: What does he think is more dangerous than refusing help? | *Refusing to see | Being tired | Standing up  #6
+mcq: Why is admission useful? | *It makes it harder to repeat the behaviour | It pleases others | It saves time  #10
+tf: He admits that he failed to stand up that morning. | T  #12
+dict: 4, 6, 12
+===
+id: ae14
+lang: ar
+level: C1
+area: general
+format: lecture
+title: Lecture: The city as a clock
+ru: How places shape our time
+setting: A lecture by an urban sociologist.
+--
+Sociologist [f-eg]: نظن أن الساعة واحدة في كل مكان، ولكن الدقيقة في السوق ليست هي الدقيقة في المحطة. || We think the hour is the same everywhere, but a minute in the market isn't a minute in the station.
+Sociologist [f-eg]: قاس باحثون سرعة المشي في مدن كثيرة، فوجدوا أن الناس يسرعون كلما كبرت المدينة، حتى حين لا ينتظرهم شيء. || Researchers measured walking speed in many cities and found that people hurry more the bigger the city, even when nothing is waiting for them.
+Sociologist [f-eg]: لا أحد يأمرنا بالإسراع. نحن نأخذ إيقاعنا من أقدام الآخرين، كما يأخذ العازف إيقاعه من الفرقة. || Nobody orders us to hurry. We take our rhythm from others' feet, as a musician takes theirs from the band.
+Sociologist [f-eg]: كانت المدن القديمة تعيش على أوقات الصلاة والسوق والحصاد، وهي أوقات تتغير مع الشمس. || Old cities lived by the times of prayer, market and harvest, times that shift with the sun.
+Sociologist [f-eg]: ثم جاء القطار، فاحتاجت المدن إلى ساعة موحدة، وصار التأخر ذنبا بعد أن كان عادة. || Then came the train, and cities needed a single standard time, and lateness became a sin where it had been a habit.
+Sociologist [f-eg]: واليوم حذفنا الليل نفسه. نشتري في منتصف الليل، ونجيب عن الرسائل قبل الفجر، ثم نشكو من ضيق الوقت. || And today we've deleted night itself. We shop at midnight, answer messages before dawn, then complain about lack of time.
+Sociologist [f-eg]: لا أدعو إلى كسر الساعات. أدعو إلى أن نسأل عند تخطيط كل ساحة: هل تسمح هذه الساحة بالبطء؟ || I'm not calling for clocks to be smashed. I'm calling on us to ask, when planning each square: does this square allow slowness?
+Sociologist [f-eg]: مقعد في الظل، ونافورة، وشجرة: هذه ليست زينة، بل هي أدوات لتوسيع الوقت. || A bench in the shade, a fountain, a tree: these aren't decoration, but tools for widening time.
+Sociologist [f-eg]: المدينة العادلة لا توزع الماء والكهرباء فقط، بل توزع الدقائق أيضا. || A just city doesn't distribute only water and electricity; it distributes minutes too.
+--
+vocab: إيقاعنا = our rhythm | العازف = the musician | الحصاد = the harvest | موحدة = unified | ذنبا = a sin | نشكو = we complain | تخطيط = planning | البطء = slowness | نافورة = fountain | العادلة = just
+gist: What is the lecture's main idea? | *Cities shape how we experience time | Clocks should be abolished | Trains made cities richer
+mcq: What did the researchers find? | *People walk faster in bigger cities | People walk faster in villages | Speed depends on age  #2
+mcq: What made a standard time necessary? | *The train | The market | Electricity  #5
+mcq: What does she say about benches, fountains and trees? | *They help us experience time differently | They are pure decoration | They cost too much  #8
+mcq: What should a just city distribute, besides water and electricity? | *Time | Money | Houses  #9
+tf: She calls for people to destroy their clocks. | F  #7
+dict: 1, 5, 9
+===
+id: ae15
+lang: ar
+level: C1
+area: general
+format: lecture
+title: Lecture: The words we borrow
+ru: Travelling vocabulary
+setting: A linguist gives a lecture on loanwords.
+--
+Linguist [m-sa]: تخيلوا أن اللغة بيت، وأن الكلمات أثاثه. كم قطعة في بيتكم اشتريتموها من الجيران؟ || Imagine language is a house, and words its furniture. How many pieces in your house did you buy from the neighbours?
+Linguist [m-sa]: لا توجد لغة كبيرة لم تقترض. ومن يفاخر بنقاء لغته لم يفتح معجما بعد. || There's no major language that hasn't borrowed. And anyone who boasts of their language's purity hasn't yet opened a dictionary.
+Linguist [m-sa]: أخذت العربية قديما كلمات من الفارسية واليونانية وغيرهما، ثم أعطت غيرها كلمات في الطب والفلك والتجارة. || Arabic long ago took words from Persian, Greek and others, then gave other languages words in medicine, astronomy and trade.
+Linguist [m-sa]: الكلمة المقترضة كالمسافر: تصل بلهجة غريبة، ثم تتزوج، وبعد جيلين لا يسألها أحد من أين جاءت. || A borrowed word is like a traveller: it arrives with a strange accent, then marries, and after two generations nobody asks it where it came from.
+Linguist [m-sa]: لكن هناك فرقا بين الاقتراض والكسل. نقترض حين يأتينا شيء جديد، ونكسل حين نترك كلمة حية من أجل أخرى أكثر لمعانا. || But there's a difference between borrowing and laziness. We borrow when something new comes to us; we're lazy when we abandon a living word for a shinier one.
+Linguist [m-sa]: حاولت المجامع اللغوية أن تضع بدائل، فنجح بعضها نجاحا باهرا، وبقي بعضها الآخر نكتة. || Language academies have tried to coin alternatives; some succeeded brilliantly, and others remained a joke.
+Linguist [m-sa]: كلمة هاتف عاشت، لأنها جميلة وقصيرة، ولأن أحدا لم يفرضها بالقوة. || The word "hatif" (telephone) lived, because it's beautiful and short, and because nobody imposed it by force.
+Linguist [m-sa]: الناس هم المجمع الحقيقي. يصوتون كل صباح بألسنتهم، ولا يعلنون النتائج. || The people are the real academy. They vote every morning with their tongues, and don't announce the results.
+Linguist [m-sa]: فلا تخافوا على لغة تستقبل الضيوف، بل خافوا على لغة لم يعد أحد يطرق بابها. || So don't fear for a language that receives guests; fear for a language whose door nobody knocks on any more.
+--
+vocab: تقترض = borrows | يفاخر = boasts | نقاء = purity | معجما = a dictionary | الفلك = astronomy | جيلين = two generations | لمعانا = shine | المجامع = the academies | بدائل = alternatives | يفرضها = imposes it | يصوتون = they vote
+gist: What is the speaker's view of borrowed words? | *Borrowing is natural and healthy | Borrowing must be banned | Only old words are correct
+mcq: What does he compare a borrowed word to? | *A traveller | A thief | A child  #4
+mcq: When is it laziness rather than borrowing? | *When we abandon a living word | When we name something new | When we use a dictionary  #5
+mcq: Why did the word for telephone succeed? | *It is short, beautiful and wasn't imposed | The law required it | It came from Greek  #7
+mcq: Who is the real academy, he says? | *The people | The teachers | The writers  #8
+tf: He knows of major languages that never borrowed. | F  #2
+dict: 1, 7, 8
+===
+id: ae16
+lang: ar
+level: C1
+area: general
+format: lecture
+title: Lecture: What the map of stars owes us
+ru: Names in the sky
+setting: An astronomer speaks on a summer night.
+--
+Astronomer [f-ae]: ارفعوا رؤوسكم. أكثر من مئة نجم فوقكم تحمل أسماء من أصل عربي، حتى في كتب لا يعرف مؤلفوها العربية. || Raise your heads. More than a hundred stars above you carry names of Arabic origin, even in books whose authors know no Arabic.
+Astronomer [f-ae]: الطائر، والواقع، والدبران: أسماء سافرت من الصحراء إلى المراصد، ومنها إلى اللاتينية. || Altair, Vega, Aldebaran: names that travelled from the desert to the observatories, and from there into Latin.
+Astronomer [f-ae]: لم يكن البدوي ينظر إلى النجوم شاعرا فقط. كان يقرأ فيها الطريق وموعد المطر. || The Bedouin didn't look at the stars only as a poet. They read in them the road and the time of the rains.
+Astronomer [f-ae]: ثم جاء علماء مثل عبد الرحمن الصوفي، فراجع في القرن العاشر مواقع النجوم التي سجلها بطليموس. || Then came scholars like Abd al-Rahman al-Sufi, who in the tenth century revised the positions of the stars recorded by Ptolemy.
+Astronomer [f-ae]: لاحظ الصوفي بقعة ضبابية ووصفها بأنها سحابة صغيرة. نعرف اليوم أنها مجرة كاملة، هي أندروميدا. || Al-Sufi noticed a hazy patch and described it as a little cloud. Today we know it's an entire galaxy, Andromeda.
+Astronomer [f-ae]: تأملوا هذا التواضع: لم يعرف ما هي، فلم يدع المعرفة، بل وصف ما رآه بدقة. || Consider this humility: he didn't know what it was, so he didn't claim to; he described precisely what he saw.
+Astronomer [f-ae]: والوصف الدقيق رسالة إلى المستقبل، يفتحها من يملك أداة أفضل. || And a precise description is a letter to the future, opened by whoever has a better instrument.
+Astronomer [f-ae]: اليوم نرى أبعد منه بكثير، ولكن أغلب أطفالنا لم يروا مجرتنا قط، بسبب أضواء المدن. || Today we see much further than he did, but most of our children have never seen our own galaxy, because of city lights.
+Astronomer [f-ae]: أطفئوا المصباح الذي خلفكم من فضلكم. أحيانا يبدأ العلم بأن نطفئ شيئا. || Please turn off the lamp behind you. Sometimes science begins with switching something off.
+--
+vocab: المراصد = the observatories | البدوي = the Bedouin | سجلها = recorded them | بقعة = patch | سحابة = cloud | مجرة = galaxy | التواضع = humility | بدقة = precisely | أداة = instrument | المصباح = the lamp
+gist: What does the astronomer want to show? | *How careful observers of the past shaped our knowledge of the sky | How to become an astronaut | That old books were wrong
+gap: More than a [[hundred|100]] stars have names of Arabic origin.  #1
+mcq: What practical use did the stars have in the desert? | *Finding the way and predicting rain | Decorating houses | Measuring weight  #3
+mcq: What did al-Sufi call the hazy patch? | *A little cloud | A lamp | A bird  #5
+mcq: What does she admire in him? | *He described accurately without claiming to know | He was very rich | He invented the telescope  #6
+mcq: Why haven't most children seen our galaxy? | *Because of city lights | Because of clouds | Because they sleep early  #8
+dict: 3, 7, 9
+===
+id: ae17
+lang: ar
+level: C1
+area: general
+format: news
+title: Report: A river with rights
+ru: When nature goes to court
+setting: A legal and environmental report.
+--
+Presenter [m-jo]: أثار قرار قضائي نقاشا واسعا بعد أن اعترف لنهر بحق المطالبة بالحماية، كما لو كان شخصا. || A court ruling has provoked wide debate after recognising a river's right to demand protection, as though it were a person.
+Reporter [f-sa]: قد تبدو الفكرة غريبة، ولكن القانون يعترف منذ زمن بأشخاص ليسوا بشرا، مثل الشركات. || The idea may seem strange, but the law has long recognised persons who aren't human, such as companies.
+Lawyer [m-lb]: للشركة محام يتكلم باسمها، ولا أحد يستغرب ذلك. لماذا نستغرب أن يكون للنهر محام أيضا؟ || A company has a lawyer who speaks for it, and nobody finds that odd. Why are we surprised that a river should have one too?
+Farmer [m-ae]: أنا أشرب من هذا النهر وأسقي به أرضي. إذا صار شخصا، فهل يستطيع أن يرفع علي دعوى؟ || I drink from this river and water my land with it. If it becomes a person, can it sue me?
+Lawyer [m-lb]: لا أحد يمنع الري. ما يمنعه القرار هو أن يُؤخذ من النهر أكثر مما يستطيع أن يعوض. || Nobody is forbidding irrigation. What the ruling forbids is taking more from the river than it can replace.
+Reporter [f-sa]: يرى المعارضون أن الاسم الجديد لن يغير شيئا، إذا بقيت المصانع أقوى من المراقبين. || Opponents think the new name will change nothing if the factories remain stronger than the inspectors.
+Farmer [m-ae]: والله لا يهمني إن سموه شخصا أو بابا. المهم أن يصل الماء نظيفا إلى آخر الوادي. || Honestly, I don't care whether they call it a person or a door. What matters is that the water reaches the end of the valley clean.
+Presenter [m-jo]: وستعين المحكمة خلال شهرين ثلاثة أوصياء على النهر، أحدهم من المزارعين. || Within two months the court will appoint three guardians for the river, one of them a farmer.
+--
+vocab: قضائي = judicial | المطالبة = demanding | نستغرب = we find odd | دعوى = lawsuit | الري = irrigation | يعوض = replaces, compensates | المعارضون = the opponents | المراقبين = the inspectors | المحكمة = the court | أوصياء = guardians
+gist: What is the ruling about? | *Giving a river legal rights | Building a dam | Closing a company
+mcq: What example shows that the idea isn't completely new? | *Companies are legal persons | Animals can vote | Lakes have owners  #2
+mcq: What worries the farmer at first? | *That the river could sue him | That the water will disappear | That he must move  #4
+mcq: What does the ruling forbid? | *Taking more water than can be replaced | All irrigation | Fishing  #5
+mcq: What do opponents say? | *Names don't matter if factories remain stronger | Rivers can't speak | The lawyer is too expensive  #6
+gap: The court will appoint [[three|3]] guardians.  #8
+dict: 3, 6, 7
+===
+id: ae18
+lang: ar
+level: C1
+area: general
+format: news
+title: Report: The village that sells silence
+ru: Quiet as a resource
+setting: A long report from a remote valley.
+--
+Reporter [m-sa]: لا بحر هنا ولا آثار، ولا حتى إشارة للهاتف. ومع ذلك، غرف القرية محجوزة حتى الصيف القادم. || There's no sea here, no ruins, not even a phone signal. And yet the village's rooms are booked until next summer.
+Mayor [f-eg]: كنا نعد ما ينقصنا: لا مصنع، لا طريق سريع، لا مركز تجاري. ثم قالت لنا زائرة: أنتم تملكون الصمت، وهو نادر. || We used to list what we lacked: no factory, no motorway, no shopping centre. Then a visitor told us: you own silence, and it's rare.
+Reporter [m-sa]: قاس فريق جامعي مستوى الصوت ليلا، فوجد أنه من أدنى المستويات في المنطقة كلها. || A university team measured the sound level at night and found it among the lowest in the entire region.
+Guest [m-lb]: في الليلة الأولى لم أستطع النوم. كنت أسمع قلبي، وهذا مخيف لمن يعيش في العاصمة. || On the first night I couldn't sleep. I could hear my heart, and that's frightening for someone who lives in the capital.
+Reporter [m-sa]: يدفع الزائر رسما صغيرا يذهب إلى مدرسة القرية، ويوقع تعهدا بألا يستعمل مكبرات الصوت. || Visitors pay a small fee that goes to the village school, and sign a promise not to use loudspeakers.
+Mayor [f-eg]: المفارقة أن النجاح قد يقتلنا. إذا جاء الجميع بحثا عن الصمت، فلن يجده أحد. || The irony is that success may kill us. If everyone comes in search of silence, nobody will find it.
+Reporter [m-sa]: لذلك حددت القرية العدد بثلاثين ضيفا، ورفضت عرضا من شركة فنادق كبيرة. || So the village limited the number to thirty guests, and turned down an offer from a large hotel company.
+Mayor [f-eg]: عرضوا علينا مالا كثيرا. سألناهم سؤالا واحدا: كم صوتا سيأتي مع هذا المال؟ فلم يجيبوا. || They offered us a lot of money. We asked them one question: how much noise will come with this money? They didn't answer.
+Guest [m-lb]: سأعود في الخريف. لا أستطيع أن أشرح لأصدقائي ماذا فعلت هنا، لأنني لم أفعل شيئا. || I'll be back in the autumn. I can't explain to my friends what I did here, because I did nothing.
+--
+vocab: آثار = ruins, antiquities | محجوزة = booked | نادر = rare | المستويات = the levels | مخيف = frightening | رسما = a fee | تعهدا = a promise, undertaking | مكبرات الصوت = loudspeakers | المفارقة = the irony | عرضا = an offer
+gist: What attracts visitors to the village? | *Its silence | Its beach | Its ruins
+mcq: Who made the villagers realise what they had? | *A visitor | The university | A hotel company  #2
+mcq: Why couldn't the guest sleep on the first night? | *He could hear his own heart | The room was cold | There was music  #4
+mcq: Where does the visitors' fee go? | *To the village school | To the mayor | To the hotel company  #5
+gap: The village accepts at most [[30|thirty]] guests.  #7
+mcq: What is the mayor afraid of? | *That success will destroy the silence | That nobody will come | That the school will close  #6
+dict: 4, 6, 7
+===
+id: ae19
+lang: ar
+level: C1
+area: general
+format: meeting
+title: The letter of apology
+ru: A company decides what to say
+setting: Three managers discuss how to respond after a mistake.
+--
+Director [f-jo]: وصلت إلى زبائننا فواتير خاطئة، ودفع بعضهم الضعف. يجب أن نكتب لهم اليوم. ماذا نقول؟ || Our customers received wrong bills, and some paid double. We must write to them today. What do we say?
+Legal adviser [m-sa]: أقترح عبارة حذرة: نأسف لأي إزعاج ربما حدث. لا نذكر كلمة خطأ حتى ينتهي التحقيق. || I suggest a cautious phrase: we regret any inconvenience that may have occurred. We don't mention the word "mistake" until the investigation is over.
+Head of communications [f-ae]: ربما حدث؟ من دفع الضعف يعرف جيدا ما حدث. هذه الجملة ستغضبه أكثر من الفاتورة. || May have occurred? Anyone who paid double knows very well what occurred. That sentence will anger them more than the bill.
+Legal adviser [m-sa]: كل كلمة نكتبها قد تُستعمل ضدنا في المحكمة. || Every word we write may be used against us in court.
+Head of communications [f-ae]: وكل كلمة نخفيها ستُستعمل ضدنا في الصحف. || And every word we hide will be used against us in the newspapers.
+Director [f-jo]: لنكن عمليين. ما الذي يريده الزبون حقا؟ || Let's be practical. What does the customer really want?
+Head of communications [f-ae]: ثلاثة أشياء: أن نعترف، وأن نعيد المال، وأن نقول متى. || Three things: that we admit it, return the money, and say when.
+Legal adviser [m-sa]: إعادة المال في حد ذاتها اعتراف. إذا أعدناه خلال أسبوع، فلن تبقى قضية أصلا. || Returning the money is in itself an admission. If we return it within a week, there won't be a case at all.
+Director [f-jo]: إذن أنتما متفقان دون أن تلاحظا. || Then you two agree without noticing.
+Head of communications [f-ae]: أريد أن تبدأ الرسالة بجملة قصيرة: أخطأنا في فاتورتك، وسنعيد إليك المال قبل يوم الخميس. || I want the letter to begin with a short sentence: we made a mistake in your bill, and we'll return your money before Thursday.
+Legal adviser [m-sa]: أقبلها، بشرط أن نكون قادرين فعلا على ذلك قبل الخميس. الوعد الكاذب أسوأ من الخطأ. || I accept it, provided we're really able to do so before Thursday. A false promise is worse than the mistake.
+Director [f-jo]: سأسأل قسم الحسابات الآن. ووقعوا الرسالة باسمي، لا باسم الشركة. || I'll ask the accounts department now. And sign the letter with my name, not the company's.
+Head of communications [f-ae]: باسمكِ ورقم هاتف حقيقي، يجيب عليه إنسان. || With your name and a real phone number, answered by a human being.
+--
+vocab: فواتير = bills | الضعف = double | حذرة = cautious | التحقيق = the investigation | نخفيها = we hide it | نعترف = we admit | قضية = a case | متفقان = in agreement | الوعد = the promise | الكاذب = false
+gist: What kind of apology do they choose? | *Short, clear and with a date | Long and legal | They decide not to apologise
+mcq: What happened to some customers? | *They paid twice as much | They lost their accounts | They received no bill  #1
+mcq: Why does the lawyer want cautious language? | *The words could be used in court | The customers won't read it | The director asked for it  #4
+gap: Customers want [[three|3]] things.  #7
+mcq: What condition does the lawyer set? | *They must be able to keep the promise | The letter must be secret | Nobody signs it  #11
+mcq: How will the letter be signed? | *With the director's name | With the company's name | It won't be signed  #12
+dict: 5, 8, 9
+===
+id: ae20
+lang: ar
+level: C1
+area: general
+format: meeting
+title: Rewriting the history book
+ru: Whose story comes first?
+setting: A committee revises a school textbook.
+--
+Chair [f-sa]: أمامنا فصل واحد وخلاف كبير: كيف نحكي للأطفال قصة هذه المدينة في عشرين صفحة؟ || We have one chapter before us and a big disagreement: how do we tell children the story of this city in twenty pages?
+Historian [m-jo]: الكتاب الحالي قائمة ملوك ومعارك. من يقرؤه يظن أن أحدا لم يخبز الخبز طوال ألف سنة. || The current book is a list of kings and battles. Anyone who reads it thinks nobody baked bread for a thousand years.
+Editor [m-ae]: لكن إذا حذفنا الملوك ضاع التسلسل. الطفل يحتاج إلى خيط يمسك به. || But if we delete the kings, the sequence is lost. A child needs a thread to hold on to.
+Teacher [f-eg]: طلابي ينسون الملوك بعد الامتحان بيوم. لكنهم يذكرون رسالة تاجر يشكو من ابنه الكسول. || My students forget the kings a day after the exam. But they remember a merchant's letter complaining about his lazy son.
+Chair [f-sa]: ماذا لو جعلنا الخيط شارعا واحدا؟ نحكي ما حدث فيه قرنا بعد قرن. || What if we made the thread a single street? We tell what happened in it century after century.
+Historian [m-jo]: فكرة رائعة، ويمر الملك في الشارع حين يمر حقا، لا قبل ذلك. || A wonderful idea, and the king passes along the street when he really does pass, and not before.
+Editor [m-ae]: وماذا عن الأحداث المؤلمة؟ في هذا الشارع احترق سوق، وطُردت منه عائلات. || And what about the painful events? In this street a market burned, and families were driven out.
+Teacher [f-eg]: نقولها. الأطفال يعرفون الظلم من ساحة المدرسة. ما يربكهم هو الكذب. || We tell them. Children know injustice from the playground. What confuses them is lying.
+Historian [m-jo]: بشرط أن نذكر المصدر، وأن نقول أحيانا: لا نعرف. || Provided we cite the source, and sometimes say: we don't know.
+Editor [m-ae]: جملة "لا نعرف" في كتاب مدرسي؟ سيرفضها الوزير. || The sentence "we don't know" in a school book? The minister will reject it.
+Chair [f-sa]: سأدافع عنها أنا. هي أهم جملة علمية في الكتاب كله. || I'll defend it. It's the most important scientific sentence in the whole book.
+Teacher [f-eg]: وفي آخر الفصل صفحة بيضاء: ماذا سيُكتب عن شارعكم بعد مئة سنة؟ || And at the end of the chapter, a blank page: what will be written about your street in a hundred years?
+--
+vocab: فصل = chapter | معارك = battles | التسلسل = the sequence | خيط = thread | تاجر = merchant | الكسول = lazy | المؤلمة = painful | احترق = burned | الظلم = injustice | يربكهم = confuses them | المصدر = the source
+gist: How will the new chapter tell the city's story? | *Through the life of one street | Through a list of kings | Through photographs only
+gap: The chapter has [[20|twenty]] pages.  #1
+mcq: What do the teacher's students remember? | *A merchant's letter about his son | The dates of battles | The names of kings  #4
+mcq: What confuses children, according to the teacher? | *Lying | Painful events | Long texts  #8
+mcq: Which sentence will the chair defend? | *"We don't know" | "The king was great" | "It is forbidden"  #11
+mcq: What will be on the last page? | *Empty space for the pupils | A map | A list of sources  #12
+dict: 6, 8, 9
+===
+id: ae21
+lang: ar
+level: C1
+area: general
+format: debate
+title: Debate: Must art be understood?
+ru: A black square and a tired visitor
+setting: A gallery director and a sceptical journalist.
+--
+Moderator [f-ae]: وقف نزار أمام لوحة سوداء تماما، وكتب مقالا ساخرا قرأه نصف مليون شخص. سهام هي مديرة المتحف. || Nizar stood before a completely black painting and wrote a sarcastic article read by half a million people. Siham is the director of the museum.
+Nizar [m-lb]: كتبت ما شعر به كل زائر: أنني ضحية مزحة لا أعرف صاحبها. || I wrote what every visitor felt: that I was the victim of a joke whose author I didn't know.
+Siham [f-eg]: شكرا على المقال، فقد تضاعف عدد الزوار. ولكن قل لي: كم دقيقة وقفت أمامها؟ || Thank you for the article; the number of visitors doubled. But tell me: how many minutes did you stand in front of it?
+Nizar [m-lb]: دقيقة، وربما أقل. ماذا سأرى في الدقيقة الثانية، سوادا أكثر؟ || A minute, perhaps less. What would I see in the second minute, more black?
+Siham [f-eg]: نعم، حرفيا. بعد ثلاث دقائق تعتاد العين، فتظهر طبقات من الأزرق والأحمر تحت السواد. || Yes, literally. After three minutes the eye adjusts, and layers of blue and red appear beneath the black.
+Nizar [m-lb]: ولماذا لم تكتبوا ذلك على الجدار؟ تركتموني أشعر بالغباء، ثم لمتموني على الغضب. || And why didn't you write that on the wall? You let me feel stupid, then blamed me for being angry.
+Siham [f-eg]: هذا نقد عادل. نحن أحيانا نحرس الغموض كأنه ملك لنا. || That's fair criticism. We sometimes guard mystery as though it belonged to us.
+Moderator [f-ae]: هل الشرح يفسد العمل الفني؟ || Does explanation spoil a work of art?
+Siham [f-eg]: يفسده إذا قال لك ماذا تشعر. ويخدمه إذا قال لك أين تقف، وكم تنتظر. || It spoils it if it tells you what to feel. It serves it if it tells you where to stand and how long to wait.
+Nizar [m-lb]: أستطيع أن أقبل ذلك. لا أطلب جوابا، بل أطلب مقعدا أمام اللوحة وسطرا واحدا صادقا. || I can accept that. I'm not asking for an answer; I'm asking for a seat in front of the painting and one honest line.
+Siham [f-eg]: المقعد سيكون هناك غدا. والسطر، ما رأيك أن تكتبه أنت؟ || The seat will be there tomorrow. And the line: how about you write it?
+Nizar [m-lb]: سأكتب: اجلس، فالسواد ليس مستعجلا. || I'll write: sit down, the black is in no hurry.
+--
+vocab: لوحة = painting | ساخرا = sarcastic | ضحية = victim | مزحة = joke | حرفيا = literally | تعتاد = gets used to it | طبقات = layers | الغباء = stupidity | الغموض = mystery | يفسد = spoils | مستعجلا = in a hurry
+gist: What do they agree on? | *Visitors need time and a little honest guidance | Modern art is a joke | Art must never be explained
+mcq: What was the effect of the article? | *The number of visitors doubled | The museum closed | The painting was sold  #3
+gap: The hidden colours appear after [[three|3]] minutes.  #5
+mcq: What does Nizar complain about? | *He was made to feel stupid | The ticket price | The noise  #6
+mcq: When is explanation helpful, according to Siham? | *When it says where to stand and how long to wait | When it says what to feel | Never  #9
+mcq: Who will write the line on the wall? | *Nizar | The painter | The moderator  #11
+dict: 7, 10, 12
+===
+id: ae22
+lang: ar
+level: C1
+area: general
+format: debate
+title: Debate: Should we live to a hundred and fifty?
+ru: Longer or better?
+setting: A biologist and a palliative doctor.
+--
+Moderator [m-sa]: يعدنا بعض العلماء بعمر يصل إلى مئة وخمسين عاما. هل هذا حلم أم كابوس؟ || Some scientists promise us a lifespan of up to a hundred and fifty years. Is that a dream or a nightmare?
+Biologist [f-jo]: قبل قرنين كان متوسط العمر أقل من أربعين. لو سألنا أجدادنا عن الثمانين، لقالوا: مستحيل، وربما قالوا: ممل! || Two centuries ago average life expectancy was under forty. Had we asked our ancestors about eighty, they'd have said: impossible, and perhaps: boring!
+Doctor [m-jo]: أنا لا أخاف من الرقم، بل من السنوات التي تُضاف. هل نضيف حياة، أم نضيف انتظارا؟ || I'm not afraid of the number, but of the years that are added. Are we adding life, or adding waiting?
+Biologist [f-jo]: هدفنا أن نؤخر المرض، لا أن نطيله. أريد أن يركض الإنسان في التسعين، لا أن ينام عشرين سنة أخرى. || Our aim is to delay illness, not to prolong it. I want people to run at ninety, not lie in bed for another twenty years.
+Doctor [m-jo]: هدف جميل. لكن من سيدفع ثمنه؟ أخشى أن يعيش الأغنياء قرنا ونصفا، ويموت غيرهم في الستين. || A lovely aim. But who will pay for it? I fear the rich will live a century and a half, and others will die at sixty.
+Biologist [f-jo]: هذا خطر حقيقي، ولكنه كان حقيقيا مع كل دواء جديد. الحل هو العدالة، لا وقف البحث. || That's a real danger, but it was real with every new medicine. The solution is justice, not stopping research.
+Doctor [m-jo]: أجلس كل يوم مع أناس في أيامهم الأخيرة. لم يطلب مني أحد خمسين سنة. طلبوا أسبوعا واحدا مع شخص معين. || I sit every day with people in their last days. Nobody has asked me for fifty years. They asked for one week with a particular person.
+Biologist [f-jo]: هذه الجملة ستبقى معي في المختبر. || That sentence will stay with me in the laboratory.
+Moderator [m-sa]: لو عُرض عليك الدواء غدا يا دكتور، فهل تأخذه؟ || If you were offered the medicine tomorrow, doctor, would you take it?
+Doctor [m-jo]: سأسأل أولا: من سيكون معي هناك؟ || I'd ask first: who will be there with me?
+Biologist [f-jo]: وأنا سآخذه، بشرط أن يأخذه طبيبي أيضا. || And I'd take it, on condition my doctor takes it too.
+--
+vocab: كابوس = nightmare | مستحيل = impossible | تُضاف = are added | نؤخر = we delay | نطيله = we prolong it | أخشى = I fear | العدالة = justice | معين = particular | المختبر = the laboratory
+gist: What question divides and unites the speakers? | *What makes a longer life worth living | How to pay doctors | Whether medicine is useful
+gap: Two centuries ago average life expectancy was under [[40|forty]].  #2
+mcq: What is the biologist's aim? | *To delay illness | To replace doctors | To help people sleep  #4
+mcq: What does the doctor fear? | *That only the rich will benefit | That research will stop | That people will work longer  #5
+mcq: What do his patients ask for? | *A week with a particular person | Fifty more years | A new medicine  #7
+tf: The biologist would refuse the medicine. | F  #11
+dict: 3, 6, 10
+===
+id: ae23
+lang: ar
+level: C1
+area: general
+format: podcast
+title: Podcast: The translator of silence
+ru: Interpreting for the deaf
+setting: A host talks to a sign-language interpreter.
+--
+Host [m-ae]: عبير، تترجمين نشرة الأخبار إلى لغة الإشارة. يظن كثيرون أنها مجرد حركات باليد. || Abir, you interpret the news into sign language. Many think it's just hand movements.
+Abir [f-sa]: اليد نصف الجملة فقط. رفع الحاجب قد يحول الخبر إلى سؤال، وميل الكتف قد يقول: هذا رأيهم، لا رأيي. || The hand is only half the sentence. Raising an eyebrow can turn a statement into a question, and a tilt of the shoulder can say: that's their opinion, not mine.
+Host [m-ae]: كيف دخلتِ هذا العالم؟ || How did you enter this world?
+Abir [f-sa]: ولدت فيه. والداي لا يسمعان. كنت في السابعة حين ترجمت بين أبي ومدير البنك. || I was born into it. My parents are deaf. I was seven when I interpreted between my father and the bank manager.
+Host [m-ae]: في السابعة! وماذا كان الموضوع؟ || At seven! And what was it about?
+Abir [f-sa]: رفض المدير القرض بكلام جارح. قلت لأبي إنه يعتذر. كانت تلك أول خيانة لي في هذه المهنة. || The manager refused the loan in hurtful words. I told my father he was apologising. That was my first betrayal in this profession.
+Host [m-ae]: خيانة أم رحمة؟ || Betrayal, or mercy?
+Abir [f-sa]: سألت أبي بعد سنوات، فضحك وقال: كنت أقرأ وجهه قبل أن تترجمي. || I asked my father years later, and he laughed and said: I was reading his face before you interpreted.
+Host [m-ae]: هل يحدث اليوم أن تترجمي كلاما لا تحتملينه؟ || Does it happen today that you interpret words you can't bear?
+Abir [f-sa]: كثيرا. أترجمه بأمانة، ثم أبقى في الممر خمس دقائق أحرك يدي في الهواء، كأنني أغسلهما. || Often. I interpret it faithfully, then stay in the corridor for five minutes moving my hands in the air as though washing them.
+Host [m-ae]: ماذا يفوتنا نحن الذين نسمع؟ || What do those of us who hear miss?
+Abir [f-sa]: أن ننظر إلى من يكلمنا. في لغتنا، إذا أدرت وجهك، انتهى الحديث. || Looking at the person who's speaking to us. In our language, if you turn your face away, the conversation is over.
+--
+vocab: لغة الإشارة = sign language | الحاجب = the eyebrow | الكتف = the shoulder | القرض = the loan | جارح = hurtful | خيانة = betrayal | رحمة = mercy | بأمانة = faithfully | الممر = the corridor | يفوتنا = we miss
+gist: What is Abir's profession? | *Sign-language interpreter | Bank manager | News editor
+mcq: What can raising an eyebrow do? | *Turn a statement into a question | End a conversation | Express thanks  #2
+gap: She was [[seven|7]] when she interpreted at the bank.  #4
+mcq: What did she tell her father at the bank? | *That the manager was apologising | The exact words | That the loan was approved  #6
+mcq: How had her father understood the truth? | *He read the manager's face | A friend told him | He received a letter  #8
+mcq: What do hearing people often miss? | *Looking at the speaker | Reading the news | Speaking slowly  #12
+dict: 8, 11, 12
+===
+id: ae24
+lang: ar
+level: C1
+area: general
+format: debate
+title: Debate: Can kindness be taught?
+ru: A lesson on Thursday morning
+setting: A minister's adviser and a school caretaker's daughter turned writer.
+--
+Moderator [f-eg]: تفكر الوزارة في إضافة مادة جديدة إلى المدارس: اللطف، بساعة في الأسبوع. وبعلامة أيضا! || The ministry is considering adding a new subject to schools: kindness, one hour a week. And with a mark too!
+Adviser [m-ae]: نعلم الرياضة لأن الجسم يحتاج إلى تدريب. فلماذا نترك القلب للصدفة؟ || We teach sport because the body needs training. So why leave the heart to chance?
+Writer [f-jo]: كان أبي حارس مدرسة. كان يعرف أي طفل جاء بلا فطور. لم يأخذ في ذلك ساعة ولا علامة. || My father was a school caretaker. He knew which child had come without breakfast. He had neither a lesson nor a mark for it.
+Adviser [m-ae]: أبوكِ رجل نادر، ولا يمكن أن نبني نظاما على النادرين. || Your father was a rare man, and we can't build a system on the rare.
+Writer [f-jo]: ولكن الأطفال تعلموا منه، لأنهم رأوه، لا لأنه شرح لهم. اللطف ينتقل بالعدوى، لا بالسبورة. || But the children learned from him because they saw him, not because he explained it to them. Kindness spreads by contagion, not by blackboard.
+Moderator [f-eg]: وماذا عن العلامة؟ هل يرسب طفل في اللطف؟ || And what about the mark? Can a child fail kindness?
+Adviser [m-ae]: أعترف أن هذه النقطة ضعيفة. من يساعد غيره من أجل علامة يتعلم التجارة، لا اللطف. || I admit that point is weak. Whoever helps others for a mark learns trade, not kindness.
+Writer [f-jo]: إذن احذفوا العلامة، وأعطوا الساعة للأطفال أنفسهم: يزورون دار المسنين، أو يصلحون شيئا مكسورا. || Then drop the mark, and give the hour to the children themselves: let them visit an old people's home, or mend something broken.
+Adviser [m-ae]: وأقترح أن نبدأ بالكبار. لا فائدة من درس في اللطف يعطيه معلم مرهق لا يشكره أحد. || And I suggest we begin with the adults. There's no use in a lesson on kindness given by an exhausted teacher whom nobody thanks.
+Writer [f-jo]: هذه أول مرة أسمع فيها جملة لطيفة من وزارة. || That's the first time I've heard a kind sentence from a ministry.
+Adviser [m-ae]: سأنقلها إلى الوزير، وسأقول إنها منكِ. || I'll pass it on to the minister, and say it came from you.
+Moderator [f-eg]: وأنا سأسأل حارس هذا المبنى عن اسمه. أعمل هنا منذ ست سنوات، ولا أعرفه. || And I'm going to ask the caretaker of this building his name. I've worked here for six years, and I don't know it.
+--
+vocab: الوزارة = the ministry | اللطف = kindness | تدريب = training | حارس = caretaker, guard | العدوى = contagion | يرسب = fails | دار المسنين = old people's home | مرهق = exhausted | المبنى = the building
+gist: What do the debaters conclude? | *Kindness is learned by example and practice, not marks | Kindness needs a strict exam | Schools have no role in kindness
+mcq: What does the adviser compare kindness to? | *Sport | Mathematics | Music  #2
+mcq: What did the writer's father notice? | *Which children had no breakfast | Which children were late | Which children cheated  #3
+mcq: What does the adviser admit? | *Giving marks for kindness is a weak idea | The minister was wrong about sport | Teachers earn too much  #7
+mcq: Where should they begin, according to the adviser? | *With the adults | With the youngest | With the parents' homes  #9
+gap: The moderator has worked in the building for [[six|6]] years.  #12
+dict: 5, 7, 8

@@ -1,0 +1,654 @@
+id: ab15
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: At the fruit market
+ru: Buying fruit by the kilo
+setting: A woman buys fruit from a market seller.
+--
+Seller [m-sa]: أهلا وسهلا! الفواكه اليوم طازجة جدا. || Welcome! The fruit is very fresh today.
+Zaynab [f-jo]: صباح الخير. بكم كيلو التفاح؟ || Good morning. How much is a kilo of apples?
+Seller [m-sa]: بسبعة ريالات، والبرتقال بخمسة. || Seven riyals, and the oranges are five.
+Zaynab [f-jo]: أريد كيلو من التفاح وكيلوين من البرتقال. || I'd like one kilo of apples and two kilos of oranges.
+Seller [m-sa]: هل تريدين العنب أيضا؟ هو حلو جدا. || Would you like grapes too? They're very sweet.
+Zaynab [f-jo]: لا، شكرا. أولادي لا يحبون العنب. || No, thank you. My children don't like grapes.
+Seller [m-sa]: تفضلي. الحساب سبعة عشر ريالا. || Here you are. That's seventeen riyals.
+Zaynab [f-jo]: هذه عشرون ريالا. || Here are twenty riyals.
+Seller [m-sa]: وهذه ثلاثة ريالات لكِ. مع السلامة! || And here are three riyals for you. Goodbye!
+--
+vocab: الفواكه = fruit | طازجة = fresh | التفاح = apples | البرتقال = oranges | العنب = grapes | الحساب = the bill
+gist: What is Zaynab doing? | *Buying fruit | Selling fruit | Cooking dinner
+mcq: What does she buy? | *Apples and oranges | Apples and grapes | Only oranges  #4
+mcq: Why doesn't she buy grapes? | *Her children don't like them | They are expensive | They aren't sweet  #6
+gap: She pays [[17|seventeen]] riyals.  #7
+tf: The oranges are more expensive than the apples. | F  #3
+dict: 2, 4, 6
+===
+id: ab16
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: A new haircut
+ru: At the barber's
+setting: A customer talks to his barber.
+--
+Barber [m-lb]: تفضل، اجلس هنا. كيف تريد شعرك؟ || Please, sit here. How would you like your hair?
+Karim [m-ae]: أريده قصيرا، ولكن ليس قصيرا جدا. || I want it short, but not very short.
+Barber [m-lb]: هل عندك مناسبة اليوم؟ || Do you have a special occasion today?
+Karim [m-ae]: نعم، سأقابل والد خطيبتي أول مرة. || Yes, I'm meeting my fiancée's father for the first time.
+Barber [m-lb]: مبروك! إذن يجب أن يكون الشعر ممتازا. || Congratulations! Then the hair must be excellent.
+Karim [m-ae]: أنا خائف قليلا. هو رجل جاد. || I'm a little scared. He's a serious man.
+Barber [m-lb]: ما اسمه؟ أنا أعرف كل الناس في هذا الحي. || What's his name? I know everyone in this neighbourhood.
+Karim [m-ae]: اسمه سليم حداد. || His name is Salim Haddad.
+Barber [m-lb]: سليم؟ هو صديقي! يحب كرة القدم والقهوة. || Salim? He's my friend! He loves football and coffee.
+Karim [m-ae]: شكرا لك! الآن أعرف ماذا سأقول له. || Thank you! Now I know what I'll say to him.
+--
+vocab: شعرك = your hair | قصيرا = short | مناسبة = special occasion | خطيبتي = my fiancée | خائف = scared | جاد = serious | الحي = the neighbourhood
+gist: Why does Karim want a good haircut? | *He is meeting his fiancée's father | He has a job interview | He is getting married today
+mcq: How does Karim feel? | *A little scared | Very angry | Tired  #6
+mcq: How does the barber know Salim? | *They are friends | They are brothers | They work together  #9
+mcq: What does Salim love? | *Football and coffee | Books and tea | Cars and music  #9
+tf: Karim wants his hair very short. | F  #2
+dict: 2, 6, 10
+===
+id: ab17
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: The wrong bus
+ru: On the way to the university
+setting: A passenger asks the driver a question.
+--
+Mona [f-eg]: عفوا، هل تذهب هذه الحافلة إلى الجامعة؟ || Excuse me, does this bus go to the university?
+Driver [m-sa]: لا، هذه الحافلة تذهب إلى المستشفى. || No, this bus goes to the hospital.
+Mona [f-eg]: يا إلهي! عندي امتحان بعد نصف ساعة. || Oh my God! I have an exam in half an hour.
+Driver [m-sa]: لا تخافي. انزلي في المحطة القادمة. || Don't worry. Get off at the next stop.
+Mona [f-eg]: وبعد ذلك؟ || And after that?
+Driver [m-sa]: خذي الحافلة رقم تسعة. تصل بعد خمس دقائق. || Take bus number nine. It arrives in five minutes.
+Mona [f-eg]: وهل المحطة قريبة من الجامعة؟ || And is the stop near the university?
+Driver [m-sa]: نعم، أمام باب الجامعة تماما. || Yes, right in front of the university gate.
+Mona [f-eg]: شكرا جزيلا. أنت أنقذت يومي! || Thank you very much. You've saved my day!
+Driver [m-sa]: بالتوفيق في الامتحان! || Good luck in the exam!
+--
+vocab: الحافلة = the bus | المستشفى = the hospital | امتحان = exam | المحطة القادمة = the next stop | تماما = exactly | بالتوفيق = good luck
+gist: What is Mona's problem? | *She is on the wrong bus | She lost her ticket | She missed her exam
+mcq: Where does this bus go? | *To the hospital | To the university | To the airport  #2
+gap: Mona has an exam in half an [[hour]].  #3
+gap: She must take bus number [[nine|9]].  #6
+tf: The stop is far from the university. | F  #8
+dict: 1, 4, 7
+===
+id: ab18
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: A cake for the teacher
+ru: A class surprise
+setting: Two students plan a small party.
+--
+Layla [f-sa]: عمر، غدا آخر يوم للأستاذة هدى في المدرسة. || Omar, tomorrow is Ms Huda's last day at the school.
+Omar [m-jo]: أعرف. أنا حزين جدا. ماذا سنفعل؟ || I know. I'm very sad. What shall we do?
+Layla [f-sa]: أريد أن نعمل حفلة صغيرة. || I want us to have a little party.
+Omar [m-jo]: فكرة جميلة! أمي ستصنع كعكة. || Lovely idea! My mother will make a cake.
+Layla [f-sa]: وأنا سأشتري الزهور. ومن يكتب البطاقة؟ || And I'll buy the flowers. And who will write the card?
+Omar [m-jo]: أنتِ، لأن خطكِ جميل. || You, because your handwriting is beautiful.
+Layla [f-sa]: حسنا. الحفلة في الساعة الواحدة، بعد الدرس. || All right. The party's at one o'clock, after the lesson.
+Omar [m-jo]: وماذا سنقول للأستاذة؟ || And what will we tell her?
+Layla [f-sa]: لا شيء! هذه مفاجأة. || Nothing! It's a surprise.
+Omar [m-jo]: لكن أخي الصغير يعرف، وهو لا يحفظ الأسرار! || But my little brother knows, and he can't keep secrets!
+--
+vocab: حزين = sad | حفلة = party | كعكة = cake | الزهور = the flowers | البطاقة = the card | مفاجأة = surprise | الأسرار = secrets
+gist: What are Layla and Omar planning? | *A surprise party for their teacher | A birthday party for Omar | A school trip
+mcq: Who will make the cake? | *Omar's mother | Layla | The teacher  #4
+mcq: Why will Layla write the card? | *She has beautiful handwriting | She is the oldest | She knows a poem  #6
+gap: The party is at [[one|1]] o'clock.  #7
+mcq: Who might tell the secret? | *Omar's little brother | Omar's mother | Layla's sister  #10
+dict: 3, 5, 7
+===
+id: ab19
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: At the pharmacy
+ru: A sore throat
+setting: A man asks a pharmacist for help.
+--
+Rami [m-jo]: مساء الخير. أريد دواء للسعال من فضلكِ. || Good evening. I'd like some cough medicine, please.
+Pharmacist [f-ae]: منذ متى عندك سعال؟ || How long have you had a cough?
+Rami [m-jo]: منذ ثلاثة أيام. وعندي ألم في الحلق أيضا. || For three days. And I have a sore throat too.
+Pharmacist [f-ae]: هل عندك حرارة؟ || Do you have a temperature?
+Rami [m-jo]: لا، ولكن لا أنام جيدا في الليل. || No, but I don't sleep well at night.
+Pharmacist [f-ae]: خذ هذا الدواء مرتين في اليوم، بعد الأكل. || Take this medicine twice a day, after meals.
+Rami [m-jo]: هل أستطيع أن أشرب القهوة؟ || Can I drink coffee?
+Pharmacist [f-ae]: الشاي مع العسل أفضل. || Tea with honey is better.
+Rami [m-jo]: وإذا لم أشعر بتحسن؟ || And if I don't feel better?
+Pharmacist [f-ae]: اذهب إلى الطبيب بعد أسبوع. مع السلامة! || Go to the doctor after a week. Goodbye!
+--
+vocab: دواء = medicine | سعال = a cough | ألم = pain | الحلق = the throat | حرارة = a temperature | العسل = honey | تحسن = improvement
+gist: What does Rami need? | *Something for his cough | Something for his stomach | A doctor's address
+gap: He has had a cough for [[three|3]] days.  #3
+mcq: How often should he take the medicine? | *Twice a day | Once a day | Three times a day  #6
+mcq: What drink does the pharmacist recommend? | *Tea with honey | Coffee | Cold water  #8
+tf: Rami has a temperature. | F  #5
+dict: 3, 5, 6
+===
+id: ab20
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: A house by the sea
+ru: Holiday plans
+setting: A husband and wife choose where to go.
+--
+Nadia [f-jo]: أين سنذهب في الصيف؟ || Where shall we go in the summer?
+Tariq [m-lb]: أريد أن أذهب إلى الجبل. الجو هناك بارد. || I want to go to the mountains. The weather's cool there.
+Nadia [f-jo]: ولكن الأولاد يحبون البحر. || But the children love the sea.
+Tariq [m-lb]: البحر مزدحم في الصيف. || The sea is crowded in summer.
+Nadia [f-jo]: وجدت بيتا صغيرا في قرية هادئة. البحر أمام البيت والجبل خلفه. || I found a small house in a quiet village. The sea is in front of the house and the mountain is behind it.
+Tariq [m-lb]: حقا؟ وكم غرفة في البيت؟ || Really? And how many rooms are in the house?
+Nadia [f-jo]: غرفتان ومطبخ وحديقة. || Two rooms, a kitchen and a garden.
+Tariq [m-lb]: وهل هو غال؟ || And is it expensive?
+Nadia [f-jo]: لا، أرخص من الفندق. || No, it's cheaper than the hotel.
+Tariq [m-lb]: ممتاز! أنتِ تجدين الحل دائما. || Excellent! You always find the solution.
+--
+vocab: الصيف = the summer | الجبل = the mountain | مزدحم = crowded | هادئة = quiet | خلفه = behind it | حديقة = garden | أرخص = cheaper | الحل = the solution
+gist: What do they decide? | *To stay in a house near the sea and mountains | To stay at home | To go to a hotel
+mcq: Why does Tariq prefer the mountains? | *The weather is cool | They are near | He likes climbing  #2
+mcq: What is behind the house? | *The mountain | The sea | A hotel  #5
+gap: The house has [[two|2]] rooms.  #7
+tf: The house is cheaper than the hotel. | T  #9
+dict: 2, 7, 9
+===
+id: ab21
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: The broken phone
+ru: At a repair shop
+setting: A customer brings a phone to be fixed.
+--
+Fatima [f-sa]: السلام عليكم. هاتفي لا يعمل. || Peace be upon you. My phone isn't working.
+Technician [m-ae]: وعليكم السلام. ماذا حدث؟ || And upon you be peace. What happened?
+Fatima [f-sa]: سقط في الماء وأنا أغسل الصحون. || It fell in the water while I was washing the dishes.
+Technician [m-ae]: متى حدث هذا؟ || When did this happen?
+Fatima [f-sa]: أمس في المساء. ووضعته في الأرز طول الليل. || Yesterday evening. And I put it in rice all night.
+Technician [m-ae]: الأرز لا يساعد كثيرا. دعيني أنظر إليه. || Rice doesn't help much. Let me look at it.
+Fatima [f-sa]: كل صور ابنتي في هذا الهاتف! || All my daughter's photos are on this phone!
+Technician [m-ae]: لا تقلقي. الصور بخير، ولكن الشاشة مكسورة. || Don't worry. The photos are fine, but the screen is broken.
+Fatima [f-sa]: كم سيكون السعر؟ || How much will the price be?
+Technician [m-ae]: مئتا ريال. تعالي غدا بعد الظهر. || Two hundred riyals. Come tomorrow afternoon.
+--
+vocab: هاتفي = my phone | سقط = fell | الصحون = the dishes | الأرز = rice | صور = photos | الشاشة = the screen | مكسورة = broken | السعر = the price
+gist: What happened to the phone? | *It fell in water | It was stolen | It fell from a window
+mcq: When did it happen? | *Yesterday evening | This morning | Last week  #5
+mcq: What is broken? | *The screen | The camera | The battery  #8
+gap: The repair costs [[200|two hundred]] riyals.  #10
+tf: Fatima has lost all her photos. | F  #8
+dict: 3, 6, 10
+===
+id: ab22
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: The first day at work
+ru: Meeting a colleague
+setting: A new employee is shown the office.
+--
+Samira [f-eg]: أهلا يا آدم! أنا سميرة. هذا مكتبك. || Hello Adam! I'm Samira. This is your desk.
+Adam [m-sa]: شكرا. المكتب قريب من النافذة، هذا جميل. || Thanks. The desk is near the window, that's nice.
+Samira [f-eg]: نبدأ العمل في الساعة الثامنة وننتهي في الرابعة. || We start work at eight and finish at four.
+Adam [m-sa]: وأين نأكل الغداء؟ || And where do we eat lunch?
+Samira [f-eg]: هناك مطعم صغير في الطابق الأول. الطعام لذيذ يوم الخميس فقط! || There's a small restaurant on the first floor. The food is only tasty on Thursdays!
+Adam [m-sa]: وفي الأيام الأخرى؟ || And on the other days?
+Samira [f-eg]: نحضر الطعام من البيت. || We bring food from home.
+Adam [m-sa]: ومن هذا الرجل الذي يحمل القهوة؟ || And who's that man carrying the coffee?
+Samira [f-eg]: هذا المدير. يصنع القهوة لنا كل صباح. || That's the manager. He makes coffee for us every morning.
+Adam [m-sa]: إذن أنا أحب هذا العمل من الآن! || Then I like this job already!
+--
+vocab: مكتبك = your desk | النافذة = the window | ننتهي = we finish | الغداء = lunch | الطابق = the floor | لذيذ = tasty | المدير = the manager
+gist: What is Samira doing? | *Showing a new colleague the office | Looking for a job | Ordering lunch
+mcq: Where is Adam's desk? | *Near the window | Near the door | In the restaurant  #2
+gap: Work starts at [[eight|8|8:00]] o'clock.  #3
+mcq: When is the restaurant's food good? | *On Thursday | Every day | On Sunday  #5
+mcq: Who makes the coffee? | *The manager | Samira | The cook  #9
+dict: 2, 7, 9
+===
+id: ab23
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: A cat on the roof
+ru: Neighbours help
+setting: Two neighbours try to save a cat.
+--
+Huda [f-ae]: يا جمال! هل هذه قطتك فوق السقف؟ || Jamal! Is that your cat on the roof?
+Jamal [m-jo]: نعم! هي هناك منذ الصباح. || Yes! She's been there since the morning.
+Huda [f-ae]: لماذا لا تنزل؟ || Why doesn't she come down?
+Jamal [m-jo]: هي خائفة من كلبكِ. || She's scared of your dog.
+Huda [f-ae]: كلبي؟ كلبي صغير وعجوز! || My dog? My dog is small and old!
+Jamal [m-jo]: القطة لا تعرف ذلك. هل عندكِ سلم؟ || The cat doesn't know that. Do you have a ladder?
+Huda [f-ae]: نعم، سلم طويل في الحديقة. || Yes, a long ladder in the garden.
+Jamal [m-jo]: شكرا. ولكن أنا أخاف من الأماكن العالية! || Thanks. But I'm afraid of high places!
+Huda [f-ae]: إذن سأصعد أنا. وأنت امسك السلم جيدا. || Then I'll go up. And you hold the ladder well.
+Jamal [m-jo]: انظري! القطة نزلت وحدها. هي تشرب الحليب الآن! || Look! The cat has come down by herself. She's drinking milk now!
+--
+vocab: قطتك = your cat | السقف = the roof | كلبك = your dog | سلم = ladder | العالية = high | سأصعد = I will go up | وحدها = by herself | الحليب = the milk
+gist: What happens at the end? | *The cat comes down alone | Huda falls | The dog saves the cat
+mcq: Why is the cat on the roof? | *She is scared of a dog | She is looking for food | She is ill  #4
+mcq: Where is the ladder? | *In the garden | In the kitchen | In the car  #7
+mcq: What is Jamal afraid of? | *High places | Cats | Dogs  #8
+tf: The dog is big and young. | F  #5
+dict: 2, 7, 8
+===
+id: ab24
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: A table for five
+ru: At a restaurant
+setting: A family orders dinner.
+--
+Waiter [m-lb]: مساء الخير. كم عددكم؟ || Good evening. How many are you?
+Sara [f-jo]: نحن خمسة. نريد طاولة قرب النافذة من فضلك. || There are five of us. We'd like a table near the window, please.
+Waiter [m-lb]: تفضلوا. ماذا تحبون أن تأكلوا؟ || Please come in. What would you like to eat?
+Sara [f-jo]: ما هو طبق اليوم؟ || What's the dish of the day?
+Waiter [m-lb]: سمك مع الأرز، والشوربة مجانا. || Fish with rice, and the soup is free.
+Sara [f-jo]: إذن أربعة أطباق سمك. ابني لا يأكل السمك. || Then four fish dishes. My son doesn't eat fish.
+Waiter [m-lb]: عندنا دجاج مشوي للأطفال. || We have grilled chicken for children.
+Sara [f-jo]: ممتاز. وخمسة أكواب من عصير الليمون. || Excellent. And five glasses of lemon juice.
+Waiter [m-lb]: هل تريدون شيئا حلوا بعد العشاء؟ || Would you like something sweet after dinner?
+Sara [f-jo]: طبعا! ولكن لا تقل ذلك لطبيبي. || Of course! But don't tell my doctor.
+--
+vocab: طاولة = table | طبق = dish | سمك = fish | مجانا = free | دجاج مشوي = grilled chicken | عصير = juice | حلوا = sweet
+gist: Where is Sara? | *In a restaurant with her family | At the doctor's | In a shop
+gap: There are [[five|5]] people.  #2
+mcq: What is free? | *The soup | The juice | The dessert  #5
+mcq: Why does the son order chicken? | *He doesn't eat fish | He is ill | The fish is finished  #6
+tf: Sara doesn't want anything sweet. | F  #10
+dict: 2, 6, 8
+===
+id: ab25
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: The old photograph
+ru: A grandfather remembers
+setting: A granddaughter finds a picture.
+--
+Dana [f-sa]: جدي، من هذا الشاب في الصورة؟ || Grandpa, who's this young man in the picture?
+Grandfather [m-jo]: هذا أنا يا حبيبتي! كان عمري عشرين سنة. || That's me, my dear! I was twenty years old.
+Dana [f-sa]: أنت؟ كان شعرك طويلا وأسود! || You? Your hair was long and black!
+Grandfather [m-jo]: نعم، والآن لا طويل ولا أسود. || Yes, and now it's neither long nor black.
+Dana [f-sa]: ومن هذه المرأة بجانبك؟ || And who's this woman next to you?
+Grandfather [m-jo]: هذه جدتكِ. كان هذا أول يوم رأيتها فيه. || That's your grandmother. That was the first day I saw her.
+Dana [f-sa]: أين كنتما؟ || Where were you two?
+Grandfather [m-jo]: كنا في القطار. هي نسيت كتابها، وأنا ركضت خلفها. || We were on the train. She forgot her book, and I ran after her.
+Dana [f-sa]: وماذا قالت لك؟ || And what did she say to you?
+Grandfather [m-jo]: قالت شكرا. وبعد سنة قالت نعم. || She said thank you. And a year later she said yes.
+--
+vocab: الشاب = the young man | الصورة = the picture | عمري = my age | بجانبك = next to you | جدتك = your grandmother | نسيت = forgot | ركضت = I ran
+gist: What does the grandfather tell? | *How he met his wife | How he lost his hair | How he bought a train ticket
+gap: He was [[20|twenty]] years old in the picture.  #2
+mcq: Where did they meet? | *On a train | At school | In a library  #8
+mcq: What did the grandmother forget? | *Her book | Her bag | Her ticket  #8
+tf: His hair is still long and black. | F  #4
+dict: 5, 6, 8
+===
+id: ab26
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: A swimming lesson
+ru: Never too late
+setting: A teacher helps an older student.
+--
+Coach [m-ae]: صباح الخير يا سعاد. هل أنتِ جاهزة؟ || Good morning, Suad. Are you ready?
+Suad [f-jo]: لا! عمري ستون سنة، وأنا أخاف من الماء. || No! I'm sixty years old, and I'm afraid of the water.
+Coach [m-ae]: لا مشكلة. اليوم سنجلس في الماء فقط. || No problem. Today we'll just sit in the water.
+Suad [f-jo]: نجلس فقط؟ هذا سهل. || Just sit? That's easy.
+Coach [m-ae]: والآن ضعي وجهكِ في الماء. || And now put your face in the water.
+Suad [f-jo]: بارد! ولكنه ليس سيئا. || It's cold! But it isn't bad.
+Coach [m-ae]: ممتاز! لماذا تريدين أن تتعلمي السباحة؟ || Excellent! Why do you want to learn to swim?
+Suad [f-jo]: حفيدتي تسبح كل يوم جمعة. أريد أن أسبح معها. || My granddaughter swims every Friday. I want to swim with her.
+Coach [m-ae]: ستسبحين معها بعد شهرين. || You'll swim with her in two months.
+Suad [f-jo]: بعد شهر واحد! أنا امرأة سريعة. || In one month! I'm a fast woman.
+--
+vocab: جاهزة = ready | أخاف = I am afraid | وجهك = your face | سيئا = bad | السباحة = swimming | حفيدتي = my granddaughter | سريعة = fast
+gist: Why is Suad learning to swim? | *To swim with her granddaughter | To win a race | Her doctor told her to
+gap: Suad is [[60|sixty]] years old.  #2
+mcq: What do they do first? | *Sit in the water | Jump into the water | Watch a film  #3
+mcq: When does the granddaughter swim? | *On Fridays | On Mondays | Every day  #8
+tf: Suad wants to learn faster than the coach suggests. | T  #10
+dict: 3, 7, 8
+===
+id: ab27
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: The library card
+ru: Borrowing books
+setting: A boy's mother registers at the library.
+--
+Amal [f-eg]: صباح الخير. أريد بطاقة لابني من فضلك. || Good morning. I'd like a card for my son, please.
+Librarian [m-jo]: أهلا. كم عمر ابنكِ؟ || Hello. How old is your son?
+Amal [f-eg]: عمره تسع سنوات. يحب القصص كثيرا. || He's nine. He loves stories very much.
+Librarian [m-jo]: ما اسمه وأين تسكنون؟ || What's his name and where do you live?
+Amal [f-eg]: اسمه ياسين. نسكن في شارع الورد. || His name is Yasin. We live in Rose Street.
+Librarian [m-jo]: البطاقة مجانية. يستطيع أن يأخذ خمسة كتب كل أسبوعين. || The card is free. He can take five books every two weeks.
+Amal [f-eg]: خمسة كتب فقط؟ هو يقرأ كتابا كل يوم! || Only five books? He reads a book every day!
+Librarian [m-jo]: إذن سأعطيه عشرة، ولكن هذا سر بيننا. || Then I'll give him ten, but that's a secret between us.
+Amal [f-eg]: شكرا لك. وهل هناك أنشطة للأطفال؟ || Thank you. And are there activities for children?
+Librarian [m-jo]: نعم، نقرأ قصة معا كل يوم سبت. || Yes, we read a story together every Saturday.
+--
+vocab: بطاقة = card | القصص = stories | نسكن = we live | مجانية = free | أسبوعين = two weeks | سر = secret | أنشطة = activities
+gist: What does Amal want? | *A library card for her son | A job in the library | A book for herself
+gap: Her son is [[nine|9]] years old.  #3
+gap: In the end he can take [[ten|10]] books.  #8
+mcq: What happens on Saturdays? | *They read a story together | The library is closed | Children draw  #10
+tf: The card costs money. | F  #6
+dict: 3, 5, 10
+===
+id: ab28
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: Too much salt
+ru: Cooking together
+setting: A brother and sister make soup.
+--
+Rana [f-ae]: زياد، هل وضعت الملح في الشوربة؟ || Ziad, did you put salt in the soup?
+Ziad [m-lb]: نعم، وضعت ملعقة كبيرة. || Yes, I put in a big spoonful.
+Rana [f-ae]: وأنا أيضا وضعت ملعقة! || And I put in a spoonful too!
+Ziad [m-lb]: وأمي قالت إنها وضعت الملح قبل أن تخرج! || And Mum said she put the salt in before going out!
+Rana [f-ae]: إذن في الشوربة ثلاث ملاعق من الملح! || So there are three spoonfuls of salt in the soup!
+Ziad [m-lb]: ماذا نفعل؟ الضيوف سيصلون بعد ساعة. || What do we do? The guests will arrive in an hour.
+Rana [f-ae]: ضع بطاطس وماء أكثر. البطاطس تساعد. || Put in potatoes and more water. The potatoes help.
+Ziad [m-lb]: الآن عندنا شوربة لعشرين شخصا! || Now we have soup for twenty people!
+Rana [f-ae]: جيد. سندعو الجيران أيضا. || Good. We'll invite the neighbours too.
+Ziad [m-lb]: ولكن هذه المرة، من فضلكِ، لا تلمسي الملح! || But this time, please, don't touch the salt!
+--
+vocab: الملح = the salt | الشوربة = the soup | ملعقة = spoon, spoonful | الضيوف = the guests | بطاطس = potatoes | سندعو = we will invite | الجيران = the neighbours
+gist: What is the problem? | *There is too much salt in the soup | There is no food | The guests are late
+gap: There are [[three|3]] spoonfuls of salt in the soup.  #5
+mcq: When will the guests arrive? | *In an hour | Tomorrow | In ten minutes  #6
+mcq: What do they add? | *Potatoes and water | Rice and milk | More salt  #7
+mcq: Who will they invite too? | *The neighbours | Their teacher | Their cousins  #9
+dict: 2, 6, 7
+===
+id: ab29
+lang: ar
+level: A2
+area: general
+format: talk
+title: My city in the morning
+ru: A walk before work
+setting: A woman describes her morning walk.
+--
+Mariam [f-jo]: أحب مدينتي في الصباح الباكر. || I love my city early in the morning.
+Mariam [f-jo]: أخرج من البيت في الساعة السادسة، والشوارع هادئة. || I leave the house at six o'clock, and the streets are quiet.
+Mariam [f-jo]: أولا أمر بالمخبز. رائحة الخبز جميلة جدا. || First I pass by the bakery. The smell of the bread is very nice.
+Mariam [f-jo]: ثم أمشي قرب النهر. أرى رجلا عجوزا يصطاد السمك كل يوم. || Then I walk near the river. I see an old man fishing every day.
+Mariam [f-jo]: لم أره يصطاد سمكة واحدة، ولكنه سعيد دائما. || I've never seen him catch a single fish, but he's always happy.
+Mariam [f-jo]: في السابعة تفتح المقاهي، وتبدأ أصوات السيارات. || At seven the cafés open, and the sound of cars begins.
+Mariam [f-jo]: أشرب قهوتي بسرعة وأذهب إلى العمل. || I drink my coffee quickly and go to work.
+Mariam [f-jo]: هذه الساعة الأولى هي لي وحدي. || That first hour is mine alone.
+--
+vocab: الباكر = early | الشوارع = the streets | المخبز = the bakery | رائحة = smell | النهر = the river | يصطاد = he fishes, catches | المقاهي = the cafés | أصوات = sounds
+gist: What does the speaker describe? | *Her walk before work | Her holiday | Her work in a café
+gap: She leaves the house at [[six|6|6:00]] o'clock.  #2
+mcq: What is the old man doing? | *Fishing | Selling bread | Drinking coffee  #4
+mcq: What opens at seven? | *The cafés | The bakery | The bank  #6
+tf: The old man catches many fish. | F  #5
+dict: 2, 4, 7
+===
+id: ab30
+lang: ar
+level: A2
+area: general
+format: talk
+title: A letter from the village
+ru: News from an aunt
+setting: An aunt records a message for her nephew.
+--
+Aunt Khadija [f-eg]: يا حبيبي سامي، كيف حالك في المدينة؟ || Sami, my dear, how are you in the city?
+Aunt Khadija [f-eg]: نحن بخير، والجو في القرية جميل. || We're well, and the weather in the village is lovely.
+Aunt Khadija [f-eg]: أختك نجحت في الامتحان، وأبوك سعيد جدا. || Your sister passed the exam, and your father is very happy.
+Aunt Khadija [f-eg]: اشترينا بقرة جديدة. اسمها قمر، وهي تأكل كل شيء. || We bought a new cow. Her name is Moon, and she eats everything.
+Aunt Khadija [f-eg]: أمس أكلت قبعة عمك! || Yesterday she ate your uncle's hat!
+Aunt Khadija [f-eg]: هل تأكل جيدا؟ أمك تسأل عن ذلك كل يوم. || Are you eating well? Your mother asks about that every day.
+Aunt Khadija [f-eg]: سنرسل لك زيتونا وجبنا مع ابن الجيران. || We'll send you olives and cheese with the neighbours' son.
+Aunt Khadija [f-eg]: تعال في العيد، فالبيت كبير بدونك. || Come for the holiday; the house is big without you.
+--
+vocab: القرية = the village | نجحت = passed, succeeded | بقرة = cow | قبعة = hat | سنرسل = we will send | زيتونا = olives | جبنا = cheese | العيد = the holiday
+gist: What is this message? | *Family news for Sami | A weather report | An invitation to a wedding
+mcq: Why is the father happy? | *His daughter passed an exam | He bought a car | Sami is coming home  #3
+mcq: What did the cow eat? | *The uncle's hat | The bread | The olives  #5
+mcq: What will they send to Sami? | *Olives and cheese | Money | A new hat  #7
+tf: Sami's mother never asks about him. | F  #6
+dict: 2, 3, 7
+===
+id: ab31
+lang: ar
+level: A2
+area: general
+format: talk
+title: Rules of the swimming pool
+ru: An announcement
+setting: A worker explains the rules to visitors.
+--
+Worker [m-sa]: أهلا بكم في المسبح. اسمعوا هذه القواعد من فضلكم. || Welcome to the swimming pool. Please listen to these rules.
+Worker [m-sa]: المسبح مفتوح من التاسعة صباحا إلى الثامنة مساء. || The pool is open from nine in the morning until eight in the evening.
+Worker [m-sa]: استحموا قبل أن تدخلوا الماء. || Shower before you enter the water.
+Worker [m-sa]: لا تركضوا قرب الماء، فالأرض مبللة. || Don't run near the water; the floor is wet.
+Worker [m-sa]: الأطفال تحت عشر سنوات يدخلون مع أحد الوالدين. || Children under ten enter with one of their parents.
+Worker [m-sa]: لا تأكلوا هنا. المقهى خلف الباب الأزرق. || Don't eat here. The café is behind the blue door.
+Worker [m-sa]: ضعوا الأشياء الثمينة في الخزانة. || Put valuable things in the locker.
+Worker [m-sa]: وأخيرا، ابتسموا! السباحة ممتعة. || And finally, smile! Swimming is fun.
+--
+vocab: المسبح = the swimming pool | القواعد = the rules | استحموا = take a shower | مبللة = wet | الوالدين = the parents | الثمينة = valuable | الخزانة = the locker | ممتعة = fun
+gist: What is the speaker doing? | *Explaining the rules of a pool | Teaching swimming | Selling tickets
+gap: The pool opens at [[nine|9|9:00]] in the morning.  #2
+mcq: Why mustn't people run? | *The floor is wet | It's too noisy | The pool is small  #4
+gap: Children under [[ten|10]] must come with a parent.  #5
+mcq: Where is the café? | *Behind the blue door | Next to the lockers | Outside  #6
+dict: 3, 6, 7
+===
+id: ab32
+lang: ar
+level: A2
+area: general
+format: talk
+title: The camel, a clever animal
+ru: A short nature talk
+setting: A guide talks to children about camels.
+--
+Hamad [m-ae]: انظروا إلى هذا الجمل. هو صديق الناس في الصحراء. || Look at this camel. It's people's friend in the desert.
+Hamad [m-ae]: يستطيع الجمل أن يعيش أياما كثيرة بدون ماء. || A camel can live many days without water.
+Hamad [m-ae]: ولكنه يشرب كثيرا جدا عندما يجد الماء. || But it drinks a great deal when it finds water.
+Hamad [m-ae]: يظن بعض الناس أن في السنام ماء. هذا خطأ! || Some people think there's water in the hump. That's wrong!
+Hamad [m-ae]: في السنام دهون، والجمل يستعملها عندما لا يجد الطعام. || In the hump there is fat, and the camel uses it when it can't find food.
+Hamad [m-ae]: رموشه طويلة، وهي تحمي عينيه من الرمل. || Its eyelashes are long, and they protect its eyes from the sand.
+Hamad [m-ae]: وأقدامه واسعة، فيمشي على الرمل بسهولة. || And its feet are wide, so it walks on the sand easily.
+Hamad [m-ae]: والآن، من يريد أن يركب؟ || And now, who wants to ride?
+--
+vocab: الجمل = the camel | الصحراء = the desert | السنام = the hump | دهون = fat | رموشه = its eyelashes | الرمل = the sand | بسهولة = easily | يركب = he rides
+gist: What is the talk about? | *How the camel lives in the desert | How to cook in the desert | How to buy a camel
+mcq: What is in the hump? | *Fat | Water | Milk  #5
+mcq: What protects its eyes? | *Long eyelashes | Its ears | A hat  #6
+mcq: Why does it walk easily on sand? | *Its feet are wide | It is light | It is fast  #7
+tf: A camel must drink every day. | F  #2
+dict: 2, 6, 7
+===
+id: ab33
+lang: ar
+level: A2
+area: general
+format: talk
+title: How I learned to cook
+ru: A student alone
+setting: A young man tells a funny story.
+--
+Basil [m-lb]: عندما انتقلت إلى المدينة، لم أكن أعرف الطبخ. || When I moved to the city, I didn't know how to cook.
+Basil [m-lb]: في الأسبوع الأول أكلت الخبز والجبن كل يوم. || In the first week I ate bread and cheese every day.
+Basil [m-lb]: ثم قررت أن أطبخ الأرز. || Then I decided to cook rice.
+Basil [m-lb]: وضعت كيلو كاملا في القدر، لأنني كنت جائعا. || I put a whole kilo in the pot, because I was hungry.
+Basil [m-lb]: بعد ربع ساعة كان الأرز في كل مكان في المطبخ! || After a quarter of an hour the rice was everywhere in the kitchen!
+Basil [m-lb]: اتصلت بأمي، وضحكت كثيرا. || I called my mother, and she laughed a lot.
+Basil [m-lb]: الآن تعلمني طبقا جديدا كل أسبوع بالهاتف. || Now she teaches me a new dish every week by phone.
+Basil [m-lb]: أصدقائي يقولون إن طعامي لذيذ، ولكنهم يحضرون الخبز معهم دائما. || My friends say my food is tasty, but they always bring bread with them.
+--
+vocab: انتقلت = I moved | الطبخ = cooking | قررت = I decided | القدر = the pot | جائعا = hungry | ضحكت = she laughed | تعلمني = she teaches me
+gist: What is the story about? | *A student learning to cook | A new restaurant | A kitchen for sale
+mcq: What did he eat in the first week? | *Bread and cheese | Rice | Soup  #2
+mcq: Why did he cook a whole kilo? | *He was hungry | He had guests | His mother told him to  #4
+mcq: How does his mother teach him? | *By phone | At her house | With a book  #7
+tf: His mother was angry. | F  #6
+dict: 3, 4, 7
+===
+id: ab34
+lang: ar
+level: A2
+area: general
+format: talk
+title: At the train station
+ru: Announcements
+setting: Two announcements for passengers.
+--
+Announcer [f-sa]: إلى المسافرين إلى مدينة الرباط: القطار سيتأخر عشرين دقيقة. || To passengers travelling to the city of Rabat: the train will be twenty minutes late.
+Announcer [f-sa]: سيصل القطار إلى الرصيف رقم أربعة، وليس الرصيف رقم اثنين. || The train will arrive at platform four, not platform two.
+Announcer [f-sa]: يمكنكم الانتظار في القاعة الكبيرة. || You can wait in the large hall.
+Announcer [f-sa]: الماء والشاي مجانا للجميع بسبب التأخير. || Water and tea are free for everyone because of the delay.
+Announcer [f-sa]: وجدنا حقيبة حمراء صغيرة قرب المقهى. || We found a small red bag near the café.
+Announcer [f-sa]: في الحقيبة مفاتيح ودمية. || In the bag there are keys and a doll.
+Announcer [f-sa]: صاحب الحقيبة يستطيع أن يأتي إلى مكتب المعلومات. || The owner of the bag can come to the information office.
+Announcer [f-sa]: شكرا لكم، ورحلة سعيدة. || Thank you, and have a good journey.
+--
+vocab: المسافرين = the passengers | سيتأخر = will be late | الرصيف = the platform | القاعة = the hall | التأخير = the delay | حقيبة = bag | مفاتيح = keys | دمية = doll
+gist: What are the announcements about? | *A late train and a lost bag | A new café | A cancelled train
+gap: The train is [[20|twenty]] minutes late.  #1
+gap: It will arrive at platform [[four|4]].  #2
+mcq: What is free? | *Water and tea | The ticket | Lunch  #4
+mcq: What is in the bag? | *Keys and a doll | Money | Books  #6
+dict: 3, 5, 6
+===
+id: ab35
+lang: ar
+level: A2
+area: general
+format: talk
+title: Our garden at school
+ru: A pupil's report
+setting: A girl talks about a school project.
+--
+Nour [f-ae]: في مدرستنا حديقة صغيرة، ونحن نعمل فيها كل يوم ثلاثاء. || At our school there's a small garden, and we work in it every Tuesday.
+Nour [f-ae]: زرعنا الطماطم والخيار والنعناع. || We planted tomatoes, cucumbers and mint.
+Nour [f-ae]: في البداية ماتت كل النباتات، لأننا سقيناها كثيرا. || At first all the plants died, because we watered them too much.
+Nour [f-ae]: جاء والد صديقتي، وهو فلاح، وعلمنا كل شيء. || My friend's father, who is a farmer, came and taught us everything.
+Nour [f-ae]: قال لنا إن النبات مثل الطفل: لا يحب الماء الكثير ولا الماء القليل. || He told us that a plant is like a child: it doesn't like too much water or too little.
+Nour [f-ae]: في الربيع أكلنا أول سلطة من حديقتنا. || In the spring we ate the first salad from our garden.
+Nour [f-ae]: كانت صغيرة جدا، ونحن ثلاثون طالبا! || It was very small, and there are thirty of us pupils!
+Nour [f-ae]: ولكنها كانت أطيب سلطة في حياتي. || But it was the tastiest salad of my life.
+--
+vocab: زرعنا = we planted | الخيار = cucumbers | النعناع = mint | النباتات = the plants | سقيناها = we watered them | فلاح = farmer | الربيع = the spring | سلطة = salad
+gist: What is Nour talking about? | *The school garden | Her father's farm | A restaurant
+mcq: When do they work in the garden? | *On Tuesdays | On Thursdays | Every day  #1
+mcq: Why did the first plants die? | *They got too much water | It was too cold | Nobody watered them  #3
+mcq: Who helped them? | *A friend's father | The headmaster | Nour's mother  #4
+gap: There are [[30|thirty]] pupils.  #7
+dict: 2, 6, 8
+===
+id: ab36
+lang: ar
+level: A2
+area: general
+format: talk
+title: A day without electricity
+ru: What a family did
+setting: A father tells what happened last night.
+--
+Faisal [m-sa]: أمس انقطعت الكهرباء في كل الحي. || Yesterday the electricity went off in the whole neighbourhood.
+Faisal [m-sa]: كان ابني يلعب على الحاسوب، وكانت ابنتي تشاهد فيلما. || My son was playing on the computer, and my daughter was watching a film.
+Faisal [m-sa]: في البداية كانا حزينين جدا. || At first they were both very sad.
+Faisal [m-sa]: ثم وجدت زوجتي شمعة كبيرة، وجلسنا حولها. || Then my wife found a big candle, and we sat around it.
+Faisal [m-sa]: حكيت لهم قصة من طفولتي عن حمار جدي. || I told them a story from my childhood about my grandfather's donkey.
+Faisal [m-sa]: ضحكنا حتى منتصف الليل. || We laughed until midnight.
+Faisal [m-sa]: عادت الكهرباء، ولكن ابنتي أطفأت النور. || The electricity came back, but my daughter turned off the light.
+Faisal [m-sa]: قالت: أريد قصة أخرى يا أبي! || She said: I want another story, Dad!
+--
+vocab: انقطعت = was cut off | الكهرباء = the electricity | شمعة = candle | حولها = around it | حكيت = I told | طفولتي = my childhood | حمار = donkey | أطفأت = turned off
+gist: What did the family do without electricity? | *They told stories | They slept early | They went to a restaurant
+mcq: What was the son doing before? | *Playing on the computer | Reading | Watching a film  #2
+mcq: What was the story about? | *A donkey | A candle | A king  #5
+mcq: Why did the daughter turn off the light? | *She wanted another story | She was tired | She was angry  #8
+tf: They laughed until midnight. | T  #6
+dict: 4, 5, 6
+===
+id: ab37
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: Buying a train ticket
+ru: At the ticket office
+setting: A traveller asks about times and prices.
+--
+Hani [m-lb]: مرحبا. أريد تذكرتين إلى حلب من فضلكِ. || Hello. I'd like two tickets to Aleppo, please.
+Employee [f-sa]: متى تريد أن تسافر؟ || When do you want to travel?
+Hani [m-lb]: يوم الأحد صباحا. || On Sunday morning.
+Employee [f-sa]: هناك قطار في السابعة وقطار في العاشرة. || There's a train at seven and a train at ten.
+Hani [m-lb]: العاشرة أفضل. زوجتي لا تحب الاستيقاظ مبكرا. || Ten is better. My wife doesn't like waking up early.
+Employee [f-sa]: ذهاب فقط أم ذهاب وإياب؟ || One way or return?
+Hani [m-lb]: ذهاب وإياب. سنعود يوم الأربعاء. || Return. We'll come back on Wednesday.
+Employee [f-sa]: هل تريدان مقعدين قرب النافذة؟ || Would you two like seats near the window?
+Hani [m-lb]: مقعد واحد فقط. أنا أنام دائما في القطار! || Just one seat. I always sleep on the train!
+Employee [f-sa]: تفضل التذكرتين. رحلة سعيدة! || Here are the two tickets. Have a good trip!
+--
+vocab: تذكرتين = two tickets | الاستيقاظ = waking up | مبكرا = early | ذهاب وإياب = return (there and back) | سنعود = we will come back | مقعدين = two seats
+gist: What is Hani buying? | *Train tickets for two | A plane ticket | A window
+mcq: When do they travel? | *On Sunday | On Wednesday | On Friday  #3
+mcq: Why does he choose the later train? | *His wife doesn't like getting up early | It is cheaper | It is faster  #5
+gap: The train leaves at [[ten|10|10:00]] o'clock.  #5
+tf: Hani wants to look out of the window. | F  #9
+dict: 1, 5, 7
+===
+id: ab38
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: A strange smell
+ru: In the fridge
+setting: Two flatmates clean the kitchen.
+--
+Walid [m-jo]: بلال، ما هذه الرائحة؟ || Bilal, what's that smell?
+Bilal [m-ae]: أي رائحة؟ أنا مريض ولا أشم شيئا. || What smell? I'm ill and can't smell anything.
+Walid [m-jo]: الرائحة من الثلاجة. متى فتحتها آخر مرة؟ || The smell is from the fridge. When did you last open it?
+Bilal [m-ae]: قبل أسبوعين، قبل أن أسافر. || Two weeks ago, before I travelled.
+Walid [m-jo]: هنا حليب قديم... وهذا كان خبزا، أظن. || Here's some old milk... and this was bread, I think.
+Bilal [m-ae]: والشيء الأخضر؟ || And the green thing?
+Walid [m-jo]: كان جبنا أبيض. الآن له لون جديد! || It was white cheese. Now it has a new colour!
+Bilal [m-ae]: آسف جدا. سأنظف الثلاجة اليوم. || I'm very sorry. I'll clean the fridge today.
+Walid [m-jo]: لا، أنت مريض. سأنظفها أنا، وأنت تدفع ثمن البيتزا. || No, you're ill. I'll clean it, and you'll pay for the pizza.
+Bilal [m-ae]: موافق. ولكن افتح النافذة أولا! || Agreed. But open the window first!
+--
+vocab: الرائحة = the smell | مريض = ill | الثلاجة = the fridge | قديم = old | لون = colour | سأنظف = I will clean | موافق = agreed
+gist: What is the problem? | *There is old food in the fridge | The fridge is broken | There is no food
+mcq: Why can't Bilal smell anything? | *He is ill | The window is open | He is far away  #2
+mcq: When did he last open the fridge? | *Two weeks ago | Yesterday | A month ago  #4
+mcq: What was the green thing? | *Cheese | Bread | Mint  #7
+mcq: Who will pay for the pizza? | *Bilal | Walid | Nobody  #9
+dict: 3, 8, 9

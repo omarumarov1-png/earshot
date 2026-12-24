@@ -1,0 +1,518 @@
+id: ib09
+lang: it
+level: B1
+area: general
+format: dialogue
+title: A misunderstanding at work
+ru: An email sent too fast
+setting: Two colleagues talk after a tense morning.
+--
+Valeria [f-it]: Stefano, posso parlarti un minuto? Ho letto la tua email di stamattina. || Stefano, can I talk to you for a minute? I read your email this morning.
+Stefano [m-it]: Quale, quella sul progetto? || Which one, the one about the project?
+Valeria [f-it]: Sì. Hai scritto che il mio lavoro è "da rifare" e hai messo in copia il direttore. || Yes. You wrote that my work "needs redoing" and you copied in the director.
+Stefano [m-it]: Oddio, no! Volevo dire che bisogna rifare la tabella, non il tuo lavoro! || Oh God, no! I meant the table needs redoing, not your work!
+Valeria [f-it]: Sembrava un'accusa. Ci sono rimasta male. || It sounded like an accusation. I was hurt.
+Stefano [m-it]: Hai ragione, l'ho scritta di fretta dal treno. Ti chiedo scusa. || You're right, I wrote it in a hurry on the train. I'm sorry.
+Valeria [f-it]: Accetto le scuse, ma il direttore pensa che io abbia sbagliato tutto. || I accept the apology, but the director thinks I got everything wrong.
+Stefano [m-it]: Gli scrivo subito, e gli spiego che l'idea migliore era la tua. || I'll write to him right away and explain that the best idea was yours.
+Valeria [f-it]: Grazie. La prossima volta, però, chiamami prima. || Thanks. Next time, though, call me first.
+Stefano [m-it]: Promesso. Posso offrirti un caffè di pace? || I promise. Can I buy you a peace-offering coffee?
+--
+vocab: in copia = copied in | tabella = table (of figures) | accusa = accusation | ci sono rimasta male = I was hurt | di fretta = in a hurry | le scuse = the apology | spiego = I explain
+gist: What caused the problem? | *An unclear email | A missed meeting | A lost document
+mcq: What really needs redoing? | *A table | The whole project | A presentation  #4
+mcq: Where did Stefano write the email? | *On the train | At home | In the office  #6
+mcq: What will he do now? | *Write to the director | Redo the project alone | Send flowers  #8
+tf: Valeria asks him to call her first next time. | T  #9
+dict: 5, 8, 9
+===
+id: ib10
+lang: it
+level: B1
+area: general
+format: dialogue
+title: Choosing a course
+ru: Evening classes
+setting: A man asks for information at an adult education centre.
+--
+Segretaria [f-it]: Università popolare, buonasera. || Adult education centre, good evening.
+Fabio [m-it]: Buonasera, vorrei iscrivermi a un corso serale, ma non so quale. || Good evening, I'd like to enrol on an evening course, but I don't know which.
+Segretaria [f-it]: Che cosa le piacerebbe imparare? || What would you like to learn?
+Fabio [m-it]: Qualcosa di manuale. Passo la giornata davanti a uno schermo. || Something manual. I spend my day in front of a screen.
+Segretaria [f-it]: Abbiamo ceramica il martedì e falegnameria il giovedì. || We have pottery on Tuesdays and woodwork on Thursdays.
+Fabio [m-it]: Falegnameria! Bisogna avere esperienza? || Woodwork! Do you need experience?
+Segretaria [f-it]: No, si parte da zero. Alla fine del corso ognuno costruisce una sedia. || No, you start from scratch. By the end of the course everyone builds a chair.
+Fabio [m-it]: Una sedia su cui ci si può sedere davvero? || A chair you can actually sit on?
+Segretaria [f-it]: Quasi sempre! Sono dodici lezioni, e il materiale è compreso nel prezzo. || Almost always! There are twelve lessons, and materials are included in the price.
+Fabio [m-it]: E se perdo una lezione per lavoro? || And if I miss a lesson because of work?
+Segretaria [f-it]: Può recuperarla con l'altro gruppo, il sabato mattina. Però si sbrighi: sono rimasti due posti. || You can make it up with the other group on Saturday mornings. But hurry: there are two places left.
+Fabio [m-it]: Allora mi iscriva subito, prima che cambi idea. || Then enrol me now, before I change my mind.
+--
+vocab: iscrivermi = to enrol | falegnameria = woodwork | da zero = from scratch | compreso = included | recuperarla = to make it up | si sbrighi = hurry up | sono rimasti = there are ... left
+gist: What does Fabio decide? | *To take a woodwork course | To take a pottery course | To think about it for a week
+mcq: Why does he want something manual? | *He works at a screen all day | He needs a new chair | His doctor recommended it  #4
+mcq: On which day is woodwork? | *Thursday | Tuesday | Monday  #5
+gap: The course has [[12|twelve]] lessons.  #9
+gap: There are only [[two|2]] places left.  #11
+tf: Students need previous experience. | F  #7
+dict: 4, 7, 10
+===
+id: ib11
+lang: it
+level: B1
+area: general
+format: dialogue
+title: A parking fine
+ru: At the police office
+setting: A driver tries to explain himself.
+--
+Agente [f-it]: Buongiorno, mi dica. || Good morning, what can I do for you?
+Cesare [m-it]: Ho ricevuto questa multa, ma credo che ci sia un errore. || I've received this fine, but I think there's a mistake.
+Agente [f-it]: Vediamo. Lei ha parcheggiato davanti a un passo carrabile il dieci maggio. || Let's see. You parked in front of a driveway on the tenth of May.
+Cesare [m-it]: Il dieci maggio ero in ospedale! Mi avevano appena operato al ginocchio. || On the tenth of May I was in hospital! They'd just operated on my knee.
+Agente [f-it]: Forse qualcun altro ha usato la sua macchina? || Perhaps someone else used your car?
+Cesare [m-it]: Impossibile. Le chiavi le ha solo mio figlio, ma lui ha diciassette anni e non ha la patente. || Impossible. Only my son has the keys, but he's seventeen and hasn't got a licence.
+Agente [f-it]: Capisco... E dov'era suo figlio, quel giorno? || I see... And where was your son that day?
+Cesare [m-it]: A casa, credo. Un momento. Mi ha detto che era venuto a trovarmi in autobus. || At home, I think. Wait a moment. He told me he'd come to visit me by bus.
+Agente [f-it]: L'indirizzo della multa è proprio di fronte all'ospedale. || The address on the fine is right opposite the hospital.
+Cesare [m-it]: Ho capito tutto. Pago la multa, e poi faccio due chiacchiere con mio figlio. || I understand everything now. I'll pay the fine, and then have a little chat with my son.
+--
+vocab: multa = fine | passo carrabile = driveway | operato = operated on | ginocchio = knee | le chiavi = the keys | patente = driving licence | di fronte = opposite | due chiacchiere = a little chat
+gist: What does Cesare discover? | *His son drove the car without a licence | The police made a mistake | His car has been stolen
+mcq: Where was he on 10 May? | *In hospital | At home | At work  #4
+gap: His son is [[17|seventeen]] years old.  #6
+mcq: What clue does the officer give him? | *The place is opposite the hospital | A witness saw his son | The car was red  #9
+tf: In the end he refuses to pay. | F  #10
+dict: 2, 6, 8
+===
+id: ib12
+lang: it
+level: B1
+area: general
+format: dialogue
+title: Vegetarian for a month
+ru: A bet between friends
+setting: Two friends compare notes at lunch.
+--
+Olga [f-it]: Allora, a che punto sei con la scommessa? Niente carne da quanto? || So, how's the bet going? No meat for how long?
+Rocco [m-it]: Da ventitré giorni. Me ne mancano sette. || Twenty-three days. Seven to go.
+Olga [f-it]: E come ti senti? || And how do you feel?
+Rocco [m-it]: Più leggero, devo ammetterlo. Però sogno le polpette di mia madre. || Lighter, I must admit. But I dream about my mother's meatballs.
+Olga [f-it]: Qual è stata la cosa più difficile? || What's been the hardest thing?
+Rocco [m-it]: Le cene con gli amici. Tutti mi facevano la stessa domanda: e le proteine? || Dinners with friends. Everyone asked me the same question: what about protein?
+Olga [f-it]: E tu che cosa rispondevi? || And what did you answer?
+Rocco [m-it]: Fagioli! Ormai sono un esperto di fagioli. || Beans! By now I'm an expert on beans.
+Olga [f-it]: Quando finisce il mese torni alle vecchie abitudini? || When the month's over, will you go back to your old habits?
+Rocco [m-it]: Non del tutto. Penso di mangiare carne solo la domenica. || Not entirely. I think I'll eat meat only on Sundays.
+Olga [f-it]: Allora ho vinto due volte: la scommessa e il tuo colesterolo! || Then I've won twice: the bet and your cholesterol!
+Rocco [m-it]: Aspetta a festeggiare, mancano ancora sette giorni. || Don't celebrate yet, there are still seven days left.
+--
+vocab: scommessa = bet | leggero = light | polpette = meatballs | proteine = protein | fagioli = beans | abitudini = habits | festeggiare = to celebrate
+gist: What is Rocco doing? | *Not eating meat for a month | Learning to cook | Trying to sleep more
+gap: He has [[seven|7]] days left.  #2
+mcq: What does he miss most? | *His mother's meatballs | Ham | Fish  #4
+mcq: What was hardest? | *Dinners with friends | Shopping | Breakfast  #6
+mcq: What does he plan to do after the month? | *Eat meat only on Sundays | Eat meat every day | Never eat meat again  #10
+dict: 4, 6, 10
+===
+id: ib13
+lang: it
+level: B1
+area: general
+format: dialogue
+title: The school trip
+ru: A parent and a teacher
+setting: A mother talks to her son's teacher.
+--
+Mamma di Elia [f-it]: Professore, vorrei parlarle della gita a Napoli. Elia non vuole venire. || Mr Conti, I'd like to talk to you about the trip to Naples. Elia doesn't want to come.
+Professor Conti [m-it]: Mi stupisce, in classe sembrava entusiasta. || That surprises me, he seemed enthusiastic in class.
+Mamma di Elia [f-it]: All'inizio sì. Poi ha saputo che dormirete tre notti fuori. || At first, yes. Then he found out you'll be away for three nights.
+Professor Conti [m-it]: Ha paura di stare lontano da casa? || Is he afraid of being away from home?
+Mamma di Elia [f-it]: Si vergogna a dirlo, ma cammina nel sonno. Teme che i compagni lo prendano in giro. || He's ashamed to say it, but he sleepwalks. He's afraid his classmates will make fun of him.
+Professor Conti [m-it]: Lo capisco benissimo. Alla sua età lo facevo anch'io. || I understand perfectly. At his age I did it too.
+Mamma di Elia [f-it]: Davvero? Glielo posso dire? || Really? Can I tell him?
+Professor Conti [m-it]: Glielo dico io, se è d'accordo. E possiamo metterlo in camera con Luca, che è un ragazzo discreto. || I'll tell him, if you agree. And we can put him in a room with Luca, who's a discreet boy.
+Mamma di Elia [f-it]: Sarebbe un'ottima soluzione. || That would be an excellent solution.
+Professor Conti [m-it]: Chiuderemo bene la porta, così non arriva fino al Vesuvio! || We'll lock the door well, so he doesn't get as far as Vesuvius!
+--
+vocab: gita = trip | entusiasta = enthusiastic | si vergogna = is ashamed | nel sonno = in one's sleep | lo prendano in giro = make fun of him | discreto = discreet | soluzione = solution
+gist: Why doesn't Elia want to go? | *He sleepwalks and is embarrassed | He dislikes Naples | He is ill
+gap: The class will spend [[three|3]] nights away.  #3
+mcq: What does the teacher reveal? | *He used to sleepwalk too | He has cancelled the trip | He's from Naples  #6
+mcq: Who will share a room with Elia? | *Luca | The teacher | Nobody  #8
+tf: The mother rejects the teacher's idea. | F  #9
+dict: 2, 6, 9
+===
+id: ib14
+lang: it
+level: B1
+area: general
+format: dialogue
+title: Selling the old piano
+ru: An advert and a buyer
+setting: A buyer calls about an online advert.
+--
+Mirko [m-it]: Buongiorno, chiamo per l'annuncio del pianoforte. È ancora in vendita? || Good morning, I'm calling about the piano advert. Is it still for sale?
+Lucia [f-it]: Sì. È del 1960, ma l'abbiamo sempre tenuto bene. || Yes. It's from 1960, but we've always looked after it.
+Mirko [m-it]: Lei lo suona? || Do you play it?
+Lucia [f-it]: Lo suonava mio marito. Da quando non c'è più, è rimasto chiuso. || My husband used to play it. Since he passed away it's stayed closed.
+Mirko [m-it]: Mi dispiace. Io lo cerco per mia figlia, che ha otto anni e studia da due. || I'm sorry. I'm looking for one for my daughter, who's eight and has been studying for two years.
+Lucia [f-it]: Che cosa suona? || What does she play?
+Mirko [m-it]: Per ora canzoncine, ma con molta passione. I vicini lo sanno bene! || Little songs for now, but with great passion. The neighbours know it well!
+Lucia [f-it]: L'annuncio dice ottocento euro, ma per lei facciamo cinquecento. || The advert says eight hundred euros, but for you let's make it five hundred.
+Mirko [m-it]: È molto generosa. Perché? || That's very generous. Why?
+Lucia [f-it]: Perché un pianoforte ha bisogno di mani, non di polvere. A una condizione, però. || Because a piano needs hands, not dust. On one condition, though.
+Mirko [m-it]: Mi dica. || Tell me.
+Lucia [f-it]: Che sua figlia mi inviti al primo concerto. || That your daughter invites me to her first concert.
+--
+vocab: annuncio = advert | in vendita = for sale | canzoncine = little songs | passione = passion | generosa = generous | polvere = dust | condizione = condition
+gist: Why does Lucia lower the price? | *She wants the piano to be played | The piano is broken | She needs money quickly
+mcq: Who used to play the piano? | *Her husband | Lucia | Her daughter  #4
+gap: Mirko's daughter is [[eight|8]] years old.  #5
+gap: Mirko will pay [[500|five hundred]] euros.  #8
+mcq: What is Lucia's condition? | *An invitation to a concert | Payment in cash | Free lessons  #12
+dict: 4, 5, 10
+===
+id: ib15
+lang: it
+level: B1
+area: general
+format: dialogue
+title: An unexpected detour
+ru: Lost in the hills
+setting: A couple argue about directions.
+--
+Gaia [f-it]: Nicola, siamo già passati davanti a questa chiesa. || Nicola, we've already gone past this church.
+Nicola [m-it]: Impossibile, il navigatore dice di andare dritto. || Impossible, the satnav says to go straight on.
+Gaia [f-it]: Il navigatore lo diceva anche venti minuti fa! || The satnav was saying that twenty minutes ago too!
+Nicola [m-it]: Va bene, forse ho sbagliato strada dopo il ponte. || All right, maybe I took the wrong road after the bridge.
+Gaia [f-it]: Chiediamo a quel signore con il trattore. || Let's ask that man with the tractor.
+Nicola [m-it]: Non serve, me la cavo da solo. || No need, I can manage on my own.
+Gaia [f-it]: Il matrimonio comincia tra mezz'ora, e tu sei il testimone! || The wedding starts in half an hour, and you're the best man!
+Nicola [m-it]: E ho anche gli anelli... Scusi! Per il castello di Montalto? || And I've got the rings as well... Excuse me! The way to Montalto castle?
+Gaia [f-it]: Che cosa ha detto? || What did he say?
+Nicola [m-it]: Che è dietro quella collina, a cinque minuti. E che stamattina è già il quarto invitato che si perde. || That it's behind that hill, five minutes away. And that I'm the fourth guest to get lost this morning.
+Gaia [f-it]: Vedi? Bastava chiedere. || See? All you had to do was ask.
+--
+vocab: chiesa = church | navigatore = satnav | ponte = bridge | trattore = tractor | testimone = best man, witness | anelli = rings | collina = hill | invitato = guest
+gist: What is the couple's problem? | *They are lost on the way to a wedding | Their car has broken down | They forgot the rings
+gap: The wedding starts in half an [[hour]].  #7
+mcq: What is Nicola's role at the wedding? | *Best man | Groom | Photographer  #7
+mcq: Who helps them? | *A man with a tractor | A priest | Another guest  #5
+gap: The castle is [[five|5]] minutes away.  #10
+dict: 1, 4, 10
+===
+id: ib16
+lang: it
+level: B1
+area: general
+format: dialogue
+title: Working in the library
+ru: Quiet, please
+setting: A student applies for a part-time job.
+--
+Bibliotecario [m-it]: Dunque, Sara, perché vuole lavorare in biblioteca? || So, Sara, why do you want to work in the library?
+Sara [f-it]: Perché ci passo già tutte le giornate, tanto vale essere pagata! || Because I already spend all my days here, so I might as well be paid!
+Bibliotecario [m-it]: Risposta sincera. Sa che non si tratta solo di leggere? || An honest answer. You do know it isn't only about reading?
+Sara [f-it]: Certo. Bisogna rimettere a posto i libri, rispondere alle domande e chiedere silenzio. || Of course. You have to put books back, answer questions and ask for silence.
+Bibliotecario [m-it]: Che cosa farebbe se un anziano le chiedesse aiuto con il computer? || What would you do if an elderly person asked you for help with the computer?
+Sara [f-it]: Gli mostrerei come si fa, senza farlo al posto suo. Altrimenti il giorno dopo ricominciamo. || I'd show him how it's done, without doing it for him. Otherwise the next day we'd start again.
+Bibliotecario [m-it]: Ottimo. E se due ragazzi parlassero ad alta voce? || Excellent. And if two youngsters were talking loudly?
+Sara [f-it]: Li guarderei come mi guardava la mia professoressa di matematica. Funziona sempre. || I'd look at them the way my maths teacher used to look at me. It always works.
+Bibliotecario [m-it]: Il turno è dalle cinque alle otto, tre sere alla settimana. || The shift is from five to eight, three evenings a week.
+Sara [f-it]: Perfetto, la mattina ho lezione. || Perfect, I have classes in the morning.
+Bibliotecario [m-it]: Allora cominci lunedì. E porti quello sguardo! || Then start on Monday. And bring that look!
+--
+vocab: biblioteca = library | tanto vale = might as well | rimettere a posto = to put back | silenzio = silence | ad alta voce = loudly | turno = shift | sguardo = look
+gist: What is the result of the interview? | *Sara gets the job | Sara must come back next week | The job is already taken
+mcq: How would she help someone with the computer? | *Show them how to do it | Do it for them | Call a technician  #6
+mcq: What would she do about noisy people? | *Give them a serious look | Send them out | Speak to their parents  #8
+gap: She will work [[three|3]] evenings a week.  #9
+tf: She has classes in the evening. | F  #10
+dict: 4, 9, 10
+===
+id: ib17
+lang: it
+level: B1
+area: general
+format: talk
+title: The town that moved
+ru: A true story about a dam
+setting: A guide tells visitors about a lake.
+--
+Guida [m-it]: Sotto questo lago c'è un paese. Quando l'acqua è bassa, si vede ancora il campanile. || Under this lake there's a village. When the water is low, you can still see the bell tower.
+Guida [m-it]: Nel 1950 costruirono una diga per produrre elettricità, e l'acqua coprì le case. || In 1950 they built a dam to produce electricity, and the water covered the houses.
+Guida [m-it]: Gli abitanti avevano ricevuto l'ordine di andarsene in pochi mesi. || The inhabitants had been ordered to leave within a few months.
+Guida [m-it]: Molti non volevano credere che sarebbe successo davvero. || Many refused to believe it would really happen.
+Guida [m-it]: Il paese nuovo fu costruito più in alto, con case tutte uguali. || The new village was built higher up, with houses that were all alike.
+Guida [m-it]: Mia nonna diceva che le mancava soprattutto il rumore della fontana. || My grandmother used to say that what she missed most was the sound of the fountain.
+Guida [m-it]: Alcuni raccontano che nelle notti d'inverno si sentono le campane. || Some say that on winter nights you can hear the bells.
+Guida [m-it]: In realtà le campane furono tolte prima, ma a noi piace ascoltare lo stesso. || In fact the bells were removed beforehand, but we like to listen all the same.
+--
+vocab: campanile = bell tower | diga = dam | coprì = covered | abitanti = inhabitants | fontana = fountain | campane = bells | furono tolte = were removed
+gist: What happened to the village? | *It was flooded to make a lake | It was destroyed by an earthquake | It was sold to tourists
+gap: The dam was built in [[1950]].  #2
+mcq: What can you see when the water is low? | *The bell tower | The fountain | The old bridge  #1
+mcq: What did the guide's grandmother miss? | *The sound of the fountain | Her garden | Her neighbours  #6
+tf: The bells are still under the water. | F  #8
+dict: 3, 5, 6
+===
+id: ib18
+lang: it
+level: B1
+area: general
+format: talk
+title: How to survive a power cut
+ru: Advice from a radio programme
+setting: A presenter gives practical advice.
+--
+Conduttrice [f-it]: Il temporale di ieri ha lasciato al buio diecimila famiglie. Che cosa fare se succede a voi? || Yesterday's storm left ten thousand families in the dark. What should you do if it happens to you?
+Conduttrice [f-it]: Primo: controllate se manca la luce solo da voi o in tutta la via. || First: check whether the power is out only at your place or in the whole street.
+Conduttrice [f-it]: Secondo: staccate gli apparecchi elettrici, perché quando la corrente torna può danneggiarli. || Second: unplug electrical appliances, because when the current returns it can damage them.
+Conduttrice [f-it]: Terzo: tenete chiuso il frigorifero. Il cibo resta freddo per circa quattro ore. || Third: keep the fridge closed. Food stays cold for about four hours.
+Conduttrice [f-it]: Usate una torcia, non le candele, soprattutto se avete bambini o gatti. || Use a torch, not candles, especially if you have children or cats.
+Conduttrice [f-it]: Se siete bloccati in ascensore, non cercate di uscire da soli: premete il pulsante e aspettate. || If you're stuck in a lift, don't try to get out by yourselves: press the button and wait.
+Conduttrice [f-it]: E poi bussate ai vicini, in particolare a quelli più anziani. || And then knock on your neighbours' doors, particularly the older ones.
+Conduttrice [f-it]: Una mia ascoltatrice mi ha scritto che, grazie al buio, ha conosciuto suo marito sulle scale. || One of my listeners wrote to me that, thanks to the dark, she met her husband on the stairs.
+--
+vocab: temporale = storm | al buio = in the dark | staccate = unplug | corrente = electric current | danneggiarli = damage them | torcia = torch | bloccati = stuck | pulsante = button
+gist: What is the topic? | *What to do when the electricity goes off | How to save electricity | How to meet your neighbours
+mcq: What should you do with appliances? | *Unplug them | Turn them on | Cover them  #3
+gap: Food in the fridge stays cold for about [[four|4]] hours.  #4
+mcq: What should you use for light? | *A torch | Candles | Your phone  #5
+mcq: Where did one listener meet her husband? | *On the stairs | In the lift | At the radio station  #8
+dict: 2, 4, 7
+===
+id: ib19
+lang: it
+level: B1
+area: general
+format: talk
+title: My year without social media
+ru: An honest report
+setting: A journalist describes an experiment.
+--
+Ilaria [f-it]: Il primo gennaio dell'anno scorso ho cancellato tutti i miei profili. || On the first of January last year I deleted all my profiles.
+Ilaria [f-it]: Nei primi giorni prendevo il telefono ogni cinque minuti, senza motivo. || In the first few days I picked up my phone every five minutes, for no reason.
+Ilaria [f-it]: Mi sentivo sola, e avevo l'impressione che tutti si divertissero senza di me. || I felt lonely, and had the impression that everyone was having fun without me.
+Ilaria [f-it]: Dopo un mese ho cominciato a telefonare alle persone, invece di guardare le loro foto. || After a month I began to phone people instead of looking at their photos.
+Ilaria [f-it]: Alcune amicizie sono finite: evidentemente erano fatte solo di "mi piace". || Some friendships ended: evidently they were made only of "likes".
+Ilaria [f-it]: Altre sono diventate più forti, perché ci vediamo davvero. || Others became stronger, because we really see each other.
+Ilaria [f-it]: Ho letto trentuno libri e ho perfino imparato a fare la maglia. || I read thirty-one books and even learned to knit.
+Ilaria [f-it]: Sono tornata online a dicembre, ma con una regola: massimo venti minuti al giorno. || I came back online in December, but with one rule: twenty minutes a day at most.
+--
+vocab: profili = profiles | senza motivo = for no reason | sola = lonely | si divertissero = were having fun | amicizie = friendships | fare la maglia = to knit | regola = rule
+gist: What did Ilaria discover? | *Some friendships grew stronger offline | She can't live without social media | Reading is boring
+mcq: How did she feel at the beginning? | *Lonely | Relaxed | Proud  #3
+gap: She read [[31|thirty-one|thirty one]] books.  #7
+mcq: What did she start doing after a month? | *Phoning people | Writing letters | Posting photos  #4
+gap: Now she spends at most [[20|twenty]] minutes a day online.  #8
+dict: 2, 4, 6
+===
+id: ib20
+lang: it
+level: B1
+area: general
+format: talk
+title: Instructions for the escape room
+ru: You have one hour
+setting: A game master explains the rules.
+--
+Maestro del gioco [m-it]: Benvenuti nella stanza del professor Mistero. Avete sessanta minuti per uscire. || Welcome to Professor Mystery's room. You have sixty minutes to get out.
+Maestro del gioco [m-it]: Il professore è scomparso e ha lasciato una serie di indizi. || The professor has disappeared and left a series of clues.
+Maestro del gioco [m-it]: Non serve la forza: se qualcosa non si apre, vuol dire che non è il momento. || You don't need force: if something won't open, it means it isn't the right moment.
+Maestro del gioco [m-it]: Gli oggetti con l'etichetta rossa non fanno parte del gioco, quindi non toccateli. || Objects with a red label aren't part of the game, so don't touch them.
+Maestro del gioco [m-it]: Potete chiedere aiuto tre volte, usando il vecchio telefono sul tavolo. || You can ask for help three times, using the old telephone on the table.
+Maestro del gioco [m-it]: Il consiglio più importante: parlatevi! I gruppi che perdono sono quelli in cui nessuno ascolta. || The most important advice: talk to each other! The groups that lose are the ones where nobody listens.
+Maestro del gioco [m-it]: La porta non è mai chiusa davvero: se qualcuno si sente male, può uscire subito. || The door is never really locked: if anyone feels ill, they can leave at once.
+Maestro del gioco [m-it]: Tutto chiaro? Allora il tempo parte... adesso! || All clear? Then the time starts... now!
+--
+vocab: è scomparso = has disappeared | indizi = clues | forza = force | etichetta = label | fanno parte = are part (of) | consiglio = advice | si sente male = feels ill
+gist: What is the speaker doing? | *Explaining the rules of a game | Reporting a crime | Teaching a science lesson
+gap: The players have [[60|sixty]] minutes.  #1
+mcq: Which objects mustn't be touched? | *Those with a red label | Those on the table | Those that don't open  #4
+gap: They can ask for help [[three|3]] times.  #5
+mcq: Why do some groups lose? | *They don't listen to each other | They work too slowly | They use force  #6
+dict: 2, 4, 6
+===
+id: ib21
+lang: it
+level: B1
+area: general
+format: podcast
+title: Podcast: Night shift in the bakery
+ru: While the city sleeps
+setting: A reporter spends a night with a baker.
+--
+Reporter [f-it]: Sono le due di notte e sono nel forno di Tonino. Ma lei quando dorme? || It's two in the morning and I'm in Tonino's bakery. When do you sleep?
+Tonino [m-it]: Dalle quattro del pomeriggio alle undici di sera. Mia moglie dice che ha sposato un gufo. || From four in the afternoon till eleven at night. My wife says she married an owl.
+Reporter [f-it]: Quanti panini prepara ogni notte? || How many rolls do you make every night?
+Tonino [m-it]: Circa milleduecento, più le focacce. Lunedì di meno, sabato di più. || About twelve hundred, plus the focaccia. Fewer on Mondays, more on Saturdays.
+Reporter [f-it]: Com'è cambiato il mestiere in trent'anni? || How has the trade changed in thirty years?
+Tonino [m-it]: Una volta la gente comprava due tipi di pane. Oggi vogliono quello integrale, quello senza glutine, quello con i semi... || People used to buy two kinds of bread. Today they want wholemeal, gluten-free, bread with seeds...
+Reporter [f-it]: Le dispiace? || Do you mind?
+Tonino [m-it]: No, mi diverto a provare. Quello alle noci l'ho inventato per sbaglio! || No, I enjoy trying things out. I invented the walnut one by mistake!
+Reporter [f-it]: Per sbaglio? || By mistake?
+Tonino [m-it]: Mi è caduto un sacchetto nell'impasto. Adesso è il più venduto. || I dropped a bag into the dough. Now it's the best seller.
+Reporter [f-it]: Qual è il momento più bello della notte? || What's the best moment of the night?
+Tonino [m-it]: Le cinque, quando apro la porta e l'odore arriva in strada. Il primo cliente è sempre un tassista. || Five o'clock, when I open the door and the smell reaches the street. The first customer is always a taxi driver.
+--
+vocab: gufo = owl | panini = rolls | mestiere = trade | integrale = wholemeal | semi = seeds | noci = walnuts | impasto = dough | il più venduto = the best seller
+gist: What is the interview about? | *The life of a night baker | Healthy eating | A taxi driver's routine
+gap: Tonino starts sleeping at [[four|4|4:00]] in the afternoon.  #2
+gap: He makes about [[1200|1,200|twelve hundred|one thousand two hundred]] rolls a night.  #4
+mcq: How was the walnut bread invented? | *By accident | A customer asked for it | From an old recipe  #10
+mcq: Who is always his first customer? | *A taxi driver | A policeman | A nurse  #12
+tf: Customers want fewer kinds of bread than before. | F  #6
+dict: 4, 8, 10
+===
+id: ib22
+lang: it
+level: B1
+area: general
+format: podcast
+title: Podcast: Talking to strangers
+ru: A week-long experiment
+setting: A host interviews a shy student.
+--
+Conduttore [m-it]: Bianca, sei timida, eppure per una settimana hai parlato ogni giorno con uno sconosciuto. Chi te l'ha fatto fare? || Bianca, you're shy, and yet for a week you spoke to a stranger every day. What made you do it?
+Bianca [f-it]: Un esame di psicologia! Dovevamo scegliere una paura e affrontarla. || A psychology exam! We had to choose a fear and face it.
+Conduttore [m-it]: Com'è andato il primo giorno? || How did the first day go?
+Bianca [f-it]: Un disastro. Ho chiesto l'ora a un signore, e avevo l'orologio al polso. || A disaster. I asked a man the time, and I had a watch on my wrist.
+Conduttore [m-it]: E lui? || And him?
+Bianca [f-it]: Ha riso e mi ha detto: "Le piace il mio cane, vero?" Abbiamo parlato mezz'ora. || He laughed and said: "You like my dog, don't you?" We talked for half an hour.
+Conduttore [m-it]: Qualcuno ti ha risposto male? || Did anyone respond rudely?
+Bianca [f-it]: Solo una persona su sette. Me ne aspettavo almeno cinque. || Only one person in seven. I was expecting at least five.
+Conduttore [m-it]: Che cosa hai imparato? || What did you learn?
+Bianca [f-it]: Che quasi tutti aspettano che cominci qualcun altro. || That almost everyone is waiting for someone else to begin.
+Conduttore [m-it]: Hai continuato dopo l'esame? || Did you carry on after the exam?
+Bianca [f-it]: Sì. E il signore con il cane viene alla mia laurea. || Yes. And the man with the dog is coming to my graduation.
+--
+vocab: timida = shy (f) | sconosciuto = stranger | affrontarla = face it | polso = wrist | mezz'ora = half an hour | risposto male = responded rudely | laurea = graduation, degree
+gist: What was Bianca's experiment? | *Speaking to a stranger every day | Living without a watch | Walking dogs
+mcq: Why did she do it? | *For a psychology exam | To find a friend | For a bet  #2
+mcq: What was funny on the first day? | *She asked the time while wearing a watch | She fell over | She forgot her name  #4
+gap: Only [[one|1]] person in seven was rude.  #8
+mcq: What did she learn about people? | *They wait for others to start | They are usually unfriendly | They prefer silence  #10
+dict: 2, 8, 10
+===
+id: ib23
+lang: it
+level: B1
+area: general
+format: podcast
+title: Interview: The lighthouse keeper
+ru: One of the last
+setting: A journalist visits a lighthouse.
+--
+Giornalista [f-it]: Ettore, i fari ormai sono quasi tutti automatici. Che cosa fa un guardiano, oggi? || Ettore, almost all lighthouses are automatic now. What does a keeper do today?
+Ettore [m-it]: Controllo che l'automatico funzioni! E poi pulisco, vernicio, scrivo il registro. || I check that the automatic system works! And then I clean, paint and write the log.
+Giornalista [f-it]: Vive qui da solo? || Do you live here alone?
+Ettore [m-it]: Con due capre e una radio. Le capre sono più simpatiche dei politici che sento alla radio. || With two goats and a radio. The goats are nicer than the politicians I hear on the radio.
+Giornalista [f-it]: Non ha paura delle tempeste? || Aren't you afraid of storms?
+Ettore [m-it]: Paura no, rispetto sì. Nell'inverno del novantanove le onde arrivavano alla finestra della cucina. || Afraid, no; respectful, yes. In the winter of ninety-nine the waves came up to the kitchen window.
+Giornalista [f-it]: Ha mai salvato qualcuno? || Have you ever saved anyone?
+Ettore [m-it]: Una volta due ragazzi in canoa. Avevano finito l'acqua e perso i remi. || Once, two youngsters in a canoe. They'd run out of water and lost their paddles.
+Giornalista [f-it]: E adesso? So che va in pensione. || And now? I know you're retiring.
+Ettore [m-it]: Fra tre mesi. Dopo di me non viene nessuno, viene un computer. || In three months. Nobody comes after me; a computer does.
+Giornalista [f-it]: Che cosa le mancherà di più? || What will you miss most?
+Ettore [m-it]: Il momento in cui si accende la luce. Dopo trentacinque anni mi emoziona ancora. || The moment the light comes on. After thirty-five years it still moves me.
+--
+vocab: fari = lighthouses | guardiano = keeper | vernicio = I paint | capre = goats | tempeste = storms | onde = waves | remi = paddles, oars | in pensione = into retirement
+gist: Who is Ettore? | *A lighthouse keeper about to retire | A sailor | A radio presenter
+mcq: Who lives with him? | *Two goats | His wife | A dog  #4
+mcq: Whom did he save? | *Two youngsters in a canoe | A fisherman | A politician  #8
+gap: He will retire in [[three|3]] months.  #10
+gap: He has worked there for [[35|thirty-five|thirty five]] years.  #12
+tf: A younger keeper will replace him. | F  #10
+dict: 2, 6, 8
+===
+id: ib24
+lang: it
+level: B1
+area: general
+format: podcast
+title: Podcast: The repair café
+ru: Don't throw it away
+setting: A host visits a place where things are mended for free.
+--
+Conduttore [m-it]: Siamo al "Caffè delle riparazioni". Wanda, come funziona? || We're at the "Repair café". Wanda, how does it work?
+Wanda [f-it]: Portate un oggetto rotto, vi sedete con un volontario e lo aggiustate insieme. Il caffè è offerto. || You bring a broken object, sit down with a volunteer and mend it together. The coffee is free.
+Conduttore [m-it]: Insieme? Non lo fate voi? || Together? You don't do it for them?
+Wanda [f-it]: No, altrimenti la gente non impara. Noi prestiamo le mani e gli attrezzi. || No, otherwise people don't learn. We lend our hands and our tools.
+Conduttore [m-it]: Che cosa portano di solito? || What do people usually bring?
+Wanda [f-it]: Lampade, tostapane, giocattoli. Una volta una signora ha portato la gamba finta del marito! || Lamps, toasters, toys. Once a lady brought her husband's artificial leg!
+Conduttore [m-it]: E l'avete aggiustata? || And did you fix it?
+Wanda [f-it]: In dieci minuti. Era solo una vite. || In ten minutes. It was only a screw.
+Conduttore [m-it]: Quanti oggetti riuscite a salvare? || How many objects do you manage to save?
+Wanda [f-it]: Due su tre. E quando non ci riusciamo, almeno abbiamo capito perché. || Two out of three. And when we can't, at least we've understood why.
+Conduttore [m-it]: I negozi non sono contenti, immagino. || The shops aren't happy, I imagine.
+Wanda [f-it]: Al contrario: il ferramenta qui accanto non ha mai venduto tante viti! || On the contrary: the hardware shop next door has never sold so many screws!
+--
+vocab: rotto = broken | volontario = volunteer | aggiustate = you mend | attrezzi = tools | giocattoli = toys | vite = screw | al contrario = on the contrary | ferramenta = hardware shop
+gist: What is special about this café? | *People learn to repair their own things | The coffee is very cheap | It sells used objects
+mcq: Why don't volunteers do the work themselves? | *They want people to learn | They have no time | They have no tools  #4
+mcq: What unusual object was brought in? | *An artificial leg | A piano | A boat  #6
+gap: They save [[two|2]] objects out of three.  #10
+mcq: Who is happy about the café? | *The hardware shop | The supermarket | The council  #12
+dict: 4, 8, 10
+===
+id: ib25
+lang: it
+level: B1
+area: general
+format: podcast
+title: Podcast: The truth about siestas
+ru: Is a nap good for you?
+setting: A radio host asks a sleep doctor.
+--
+Marina [f-it]: Dottor Sala, il riposo pomeridiano è pigrizia o salute? || Dr Sala, is an afternoon rest laziness or health?
+Dottor Sala [m-it]: Dipende dalla durata. Venti minuti fanno bene, due ore di solito no. || It depends on the length. Twenty minutes does you good, two hours usually doesn't.
+Marina [f-it]: Perché due ore no? || Why not two hours?
+Dottor Sala [m-it]: Perché si entra nel sonno profondo, e quando ci si sveglia si è più stanchi di prima. || Because you enter deep sleep, and when you wake up you're more tired than before.
+Marina [f-it]: Mio nonno dormiva sulla sedia con un cucchiaio in mano. Perché, secondo lei? || My grandfather slept on a chair with a spoon in his hand. Why, do you think?
+Dottor Sala [m-it]: Furbo! Quando il cucchiaio cadeva, il rumore lo svegliava al momento giusto. || Clever! When the spoon fell, the noise woke him at the right moment.
+Marina [f-it]: Qual è l'ora ideale? || What's the ideal time?
+Dottor Sala [m-it]: Tra l'una e le tre. Più tardi si rischia di non dormire la notte. || Between one and three. Later, you risk not sleeping at night.
+Marina [f-it]: E chi lavora in ufficio? || And people who work in offices?
+Dottor Sala [m-it]: Può chiudere gli occhi dieci minuti, anche senza dormire. Il cervello ringrazia lo stesso. || They can close their eyes for ten minutes, even without sleeping. The brain is grateful all the same.
+Marina [f-it]: Il mio capo un po' meno! || My boss a bit less so!
+--
+vocab: riposo = rest | pigrizia = laziness | durata = length, duration | sonno profondo = deep sleep | cucchiaio = spoon | si rischia = one risks | cervello = brain | capo = boss
+gist: What does the doctor recommend? | *A short nap early in the afternoon | A long sleep after lunch | Never sleeping in the day
+gap: The best nap lasts [[20|twenty]] minutes.  #2
+mcq: Why is a long nap a problem? | *You wake up more tired | You get hungry | You lose working time  #4
+mcq: What was the spoon for? | *Waking him up | Eating dessert | Calling his wife  #6
+mcq: When is the best time for a nap? | *Between one and three | After five | Before noon  #8
+dict: 2, 6, 8
+===
+id: ib26
+lang: it
+level: B1
+area: general
+format: podcast
+title: Interview: Two passports
+ru: Growing up between cultures
+setting: A young writer talks about her family.
+--
+Giacomo [m-it]: Amina, sei nata a Palermo da genitori tunisini. Dove ti senti a casa? || Amina, you were born in Palermo to Tunisian parents. Where do you feel at home?
+Amina [f-it]: In mezzo al mare, direi. A Palermo sono la tunisina, a Tunisi sono l'italiana. || In the middle of the sea, I'd say. In Palermo I'm the Tunisian, in Tunis I'm the Italian.
+Giacomo [m-it]: Ti pesa? || Is that a burden?
+Amina [f-it]: Da ragazzina sì. Adesso penso di avere due finestre invece di una. || As a girl, yes. Now I think I have two windows instead of one.
+Giacomo [m-it]: Che lingua parlate a tavola? || What language do you speak at the table?
+Amina [f-it]: Un miscuglio. Mia madre mi sgrida in arabo e mi perdona in siciliano. || A mixture. My mother scolds me in Arabic and forgives me in Sicilian.
+Giacomo [m-it]: Il tuo primo libro parla di cucina. Come mai? || Your first book is about cooking. How come?
+Amina [f-it]: Perché il cuscus esiste sia a Trapani sia a Tunisi, e ognuno giura che il suo è l'originale. || Because couscous exists both in Trapani and in Tunis, and each swears theirs is the original.
+Giacomo [m-it]: E qual è l'originale? || And which is the original?
+Amina [f-it]: Quello di mia nonna. Ma non chiedermi in quale città lo cucinava! || My grandmother's. But don't ask me which city she cooked it in!
+Giacomo [m-it]: Hai un consiglio per chi si sente diviso? || Do you have any advice for people who feel divided?
+Amina [f-it]: Non scegliete. Nessuno chiede a un ponte da che parte sta. || Don't choose. Nobody asks a bridge which side it's on.
+--
+vocab: in mezzo al = in the middle of | miscuglio = mixture | sgrida = scolds | perdona = forgives | giura = swears | originale = original | diviso = divided | ponte = bridge
+gist: How does Amina see her two cultures? | *As a richness | As a problem | As something to forget
+mcq: How did she feel about it as a girl? | *It was a burden | She was proud | She didn't notice  #4
+mcq: What is her first book about? | *Cooking | The sea | School  #7
+mcq: In which language does her mother forgive her? | *Sicilian | Arabic | French  #6
+tf: She advises people to choose one side. | F  #12
+gap: She compares a person with two cultures to a [[bridge]].  #12
+dict: 4, 8, 12

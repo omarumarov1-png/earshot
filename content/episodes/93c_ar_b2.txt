@@ -1,0 +1,524 @@
+id: ad13
+lang: ar
+level: B2
+area: general
+format: news
+title: News: Water from the fog
+ru: Nets on a mountain
+setting: A radio report about collecting water.
+--
+Presenter [f-sa]: في قرية جبلية جافة، صار السكان يشربون من الضباب. مراسلنا زار المكان. || In a dry mountain village, the residents now drink from the fog. Our correspondent visited the place.
+Reporter [m-jo]: أقف أمام شبكة كبيرة تشبه شبكة الكرة الطائرة. لا يوجد مطر، ولكن الشبكة مبللة. || I'm standing in front of a large net that looks like a volleyball net. There's no rain, but the net is wet.
+Engineer [f-eg]: عندما يمر الضباب، تلتصق القطرات بالخيوط، ثم تنزل إلى أنبوب، ومنه إلى الخزان. || When the fog passes, the drops stick to the threads, then run down to a pipe, and from there to the tank.
+Reporter [m-jo]: كانت النساء يمشين ثلاث ساعات كل يوم لإحضار الماء. اليوم يصل الماء إلى البيوت. || Women used to walk three hours a day to fetch water. Today the water reaches the houses.
+Engineer [f-eg]: لا نحتاج إلى كهرباء، والشبكة الواحدة تجمع مئات اللترات في اليوم الضبابي. || We don't need electricity, and a single net collects hundreds of litres on a foggy day.
+Reporter [m-jo]: لكن المشروع لا يخلو من الصعوبات، فالرياح القوية مزقت الشبكات الأولى. || But the project isn't free of difficulties: strong winds tore the first nets.
+Engineer [f-eg]: صنعنا شبكات أقوى، ودربنا شباب القرية على إصلاحها. هذا أهم من الشبكة نفسها. || We made stronger nets, and trained the village's young people to repair them. That's more important than the net itself.
+Presenter [f-sa]: وتدرس قرى مجاورة نقل التجربة قبل الشتاء القادم. || And neighbouring villages are considering adopting the experiment before next winter.
+--
+vocab: الضباب = the fog | شبكة = net | القطرات = the drops | أنبوب = pipe | الخزان = the tank | مزقت = tore | إصلاحها = repairing them | التجربة = the experiment
+gist: What is the report about? | *Collecting drinking water from fog | Building a new dam | A volleyball competition
+gap: Women used to walk [[three|3]] hours a day for water.  #4
+mcq: What does the system not need? | *Electricity | Pipes | Fog  #5
+mcq: What destroyed the first nets? | *Strong winds | Animals | Heavy rain  #6
+mcq: What does the engineer consider most important? | *Teaching locals to repair the nets | The size of the tank | The price of water  #7
+dict: 4, 6, 8
+===
+id: ad14
+lang: ar
+level: B2
+area: general
+format: news
+title: News: The city that planted its roofs
+ru: Gardens above the traffic
+setting: A report about rooftop farming.
+--
+Presenter [m-sa]: ارتفعت حرارة المدينة، فصعد سكانها إلى السطوح، لا للنوم كما كان أجدادهم يفعلون، بل للزراعة. || The city's temperature has risen, so its residents have gone up to the roofs, not to sleep as their grandparents did, but to farm.
+Reporter [f-ae]: قبل خمس سنوات كان هذا السطح مليئا بالأثاث القديم. اليوم فيه خمسون نوعا من النباتات. || Five years ago this roof was full of old furniture. Today it has fifty kinds of plants.
+Resident [f-jo]: بدأت بعلبة نعناع واحدة. الآن أبيع الخس لثلاثة مطاعم في الشارع نفسه. || I began with a single box of mint. Now I sell lettuce to three restaurants in the same street.
+Reporter [f-ae]: وتقول دراسة محلية إن الشقق تحت السطوح الخضراء أبرد بثلاث درجات في الصيف. || And a local study says flats beneath green roofs are three degrees cooler in summer.
+Resident [f-jo]: الأهم عندي أن الجيران صاروا يعرفون أسماء بعضهم بعضا. || What matters most to me is that the neighbours now know one another's names.
+Reporter [f-ae]: غير أن بعض المهندسين يحذرون: ليس كل سطح يتحمل وزن التراب والماء. || However, some engineers warn: not every roof can bear the weight of soil and water.
+Reporter [f-ae]: لذلك تقدم البلدية فحصا مجانيا لكل مبنى قبل بداية الزراعة. || That's why the municipality offers a free inspection for every building before planting begins.
+Presenter [m-sa]: ومن المتوقع أن يصل عدد الحدائق إلى ألف قبل نهاية العام. || The number of gardens is expected to reach a thousand before the end of the year.
+--
+vocab: السطوح = the roofs | الأثاث = the furniture | الخس = lettuce | درجات = degrees | يحذرون = warn | يتحمل = bears | التراب = the soil | البلدية = the municipality | مجانيا = free
+gist: What are residents doing? | *Growing plants on their roofs | Sleeping on their roofs | Leaving the city
+gap: There are [[50|fifty]] kinds of plants on the roof.  #2
+mcq: Who buys the resident's lettuce? | *Three restaurants | The school | The municipality  #3
+mcq: How do green roofs help flats? | *They make them cooler | They make them quieter | They make them bigger  #4
+mcq: What do engineers warn about? | *The weight on the roof | Insects | The cost of seeds  #6
+mcq: What does the municipality offer? | *A free building inspection | Free plants | Money  #7
+dict: 3, 5, 7
+===
+id: ad15
+lang: ar
+level: B2
+area: general
+format: news
+title: News: The return of the paper map
+ru: A surprising trend
+setting: A cultural report from a mountain town.
+--
+Presenter [f-eg]: في زمن الهواتف الذكية، تضاعفت مبيعات الخرائط الورقية في عدد من المدن. ما السبب؟ || In the age of smartphones, sales of paper maps have doubled in a number of cities. What's the reason?
+Bookseller [m-sa]: ظننت أن الناس يشترونها للزينة، ثم رأيتهم يعودون بخرائط ممزقة ويطلبون غيرها. || I thought people were buying them for decoration; then I saw them coming back with torn maps and asking for others.
+Reporter [m-lb]: يقول كثير من الزبائن إن الهاتف يخبرهم أين يذهبون، أما الخريطة فتخبرهم أين هم. || Many customers say the phone tells them where to go, while the map tells them where they are.
+Bookseller [m-sa]: جاءتني عائلة ضاعت في الجبل لأن الهاتف فقد الإشارة. الأب اشترى أربع خرائط، واحدة لكل فرد! || A family came to me that had got lost on the mountain because the phone lost its signal. The father bought four maps, one for each of them!
+Reporter [m-lb]: وتنظم بعض المدارس اليوم رحلات بلا هواتف، يتعلم فيها التلاميذ تحديد الاتجاه من الشمس. || And some schools now organise trips without phones, in which pupils learn to find their direction from the sun.
+Reporter [m-lb]: صناعة الخرائط ليست سهلة، فالطرق تتغير كل عام، وتحديثها يكلف كثيرا. || Making maps isn't easy: roads change every year, and updating them costs a lot.
+Bookseller [m-sa]: الخريطة القديمة ليست خاطئة، بل هي صورة لمدينة لم تعد موجودة. || An old map isn't wrong; it's a picture of a city that no longer exists.
+Presenter [f-eg]: وسيقام أول معرض للخرائط النادرة في المكتبة العامة الشهر القادم. || And the first exhibition of rare maps will be held in the public library next month.
+--
+vocab: تضاعفت = doubled | مبيعات = sales | للزينة = for decoration | ممزقة = torn | الإشارة = the signal | الاتجاه = the direction | تحديثها = updating them | معرض = exhibition | النادرة = rare
+gist: What is the trend described? | *People are buying paper maps again | Phones are getting cheaper | Bookshops are closing
+mcq: How did the bookseller know people really used the maps? | *They came back with torn ones | They sent him photos | They asked for lessons  #2
+gap: The father bought [[four|4]] maps.  #4
+mcq: What do pupils learn on the trips? | *To find direction from the sun | To draw maps | To repair phones  #5
+mcq: Why is making maps difficult? | *Roads change every year | Paper is rare | Nobody buys them  #6
+tf: The bookseller thinks old maps are simply wrong. | F  #7
+dict: 3, 6, 7
+===
+id: ad16
+lang: ar
+level: B2
+area: general
+format: news
+title: Science news: What whales tell us
+ru: Listening to the sea
+setting: A science report.
+--
+Presenter [m-ae]: سجل علماء آلاف الساعات من أصوات الحيتان، واكتشفوا أن لكل مجموعة لهجتها الخاصة. || Scientists have recorded thousands of hours of whale sounds, and discovered that each group has its own dialect.
+Reporter [f-jo]: نحن على متن سفينة صغيرة. المحرك متوقف، والميكروفون في الماء على عمق مئة متر. || We're aboard a small ship. The engine is off, and the microphone is in the water at a depth of a hundred metres.
+Scientist [m-sa]: اسمعي هذا النمط. إنه مثل توقيع. عندما نسمعه نعرف العائلة دون أن نراها. || Listen to this pattern. It's like a signature. When we hear it we know the family without seeing it.
+Reporter [f-jo]: وهل تتعلم الصغار هذه الأصوات من أمهاتها؟ || And do the young learn these sounds from their mothers?
+Scientist [m-sa]: نعم، وهي تخطئ في البداية مثل أطفالنا تماما. || Yes, and they make mistakes at first, exactly like our children.
+Reporter [f-jo]: لكن ضجيج السفن يجبر الحيتان على رفع أصواتها، وقد يمنعها من سماع بعضها بعضا. || But the noise of ships forces whales to raise their voices, and may prevent them from hearing one another.
+Scientist [m-sa]: لا أقول إننا نفهم لغتها. نحن مثل من يسمع حديثا خلف باب مغلق. || I'm not saying we understand their language. We're like someone who hears a conversation behind a closed door.
+Presenter [m-ae]: وتطالب المجموعة العلمية السفن بأن تخفض سرعتها في موسم الولادة. || The scientific group is calling on ships to reduce their speed during the birth season.
+--
+vocab: الحيتان = the whales | لهجتها = its dialect | المحرك = the engine | عمق = depth | النمط = the pattern | توقيع = signature | ضجيج = noise | تخفض = reduce | موسم = season
+gist: What have scientists found? | *Whale groups have their own dialects | Whales can speak to people | Whales are silent
+gap: The microphone is [[100|a hundred|one hundred]] metres deep.  #2
+mcq: What does the scientist compare the pattern to? | *A signature | A song | A map  #3
+mcq: How do young whales resemble children? | *They make mistakes when learning | They sleep a lot | They cry at night  #5
+mcq: What problem do ships cause? | *Noise that disturbs whales | Oil in the water | Rubbish  #6
+tf: The scientist claims to understand whale language. | F  #7
+dict: 3, 5, 7
+===
+id: ad17
+lang: ar
+level: B2
+area: general
+format: podcast
+title: Podcast: The price of cheap clothes
+ru: A designer changes direction
+setting: A host talks to a former fashion manager.
+--
+Host [f-ae]: نديم، كنت مديرا في شركة أزياء كبيرة. لماذا تركتها؟ || Nadim, you were a manager in a big fashion company. Why did you leave it?
+Nadim [m-lb]: كنا نصمم قميصا في أسبوع، ويلبسه الناس مرتين، ثم يرمونه. سألت نفسي: ماذا أصنع حقا؟ || We designed a shirt in a week, people wore it twice, then threw it away. I asked myself: what am I really making?
+Host [f-ae]: وهل كان هناك موقف معين؟ || And was there a particular moment?
+Nadim [m-lb]: زرت مصنعا، ورأيت عاملة تخيط مئتي جيب في اليوم. سألتها عن حلمها، فقالت: أن أخيط ثوبا كاملا. || I visited a factory and saw a worker sewing two hundred pockets a day. I asked her about her dream, and she said: to sew a whole garment.
+Host [f-ae]: وماذا فعلت بعد ذلك؟ || And what did you do after that?
+Nadim [m-lb]: فتحت ورشة صغيرة. كل خياطة تصنع القطعة من أولها إلى آخرها، وتكتب اسمها داخلها. || I opened a small workshop. Each seamstress makes the piece from start to finish, and writes her name inside it.
+Host [f-ae]: ولكن ملابسك غالية، أليس كذلك؟ || But your clothes are expensive, aren't they?
+Nadim [m-lb]: القميص عندي بثمن خمسة قمصان رخيصة، ولكنه يعيش عشر سنوات. احسبيها. || A shirt of mine costs as much as five cheap shirts, but it lasts ten years. Do the sums.
+Host [f-ae]: ليس كل الناس قادرين على ذلك. || Not everyone can afford that.
+Nadim [m-lb]: صحيح. لذلك نصلح الملابس القديمة مجانا يوم السبت، أيا كان مصدرها. || True. That's why we repair old clothes for free on Saturdays, wherever they come from.
+Host [f-ae]: وتلك العاملة؟ || And that worker?
+Nadim [m-lb]: هي شريكتي اليوم، وأول ثوب صنعته معلق فوق الباب. || She's my partner today, and the first garment she made hangs above the door.
+--
+vocab: أزياء = fashion | نصمم = we design | يرمونه = they throw it away | مصنعا = a factory | تخيط = sews | ورشة = workshop | خياطة = seamstress | نصلح = we repair | مصدرها = their source | شريكتي = my partner
+gist: What did Nadim do? | *He left fast fashion to open a workshop | He bought a large factory | He became a teacher
+gap: The worker sewed [[200|two hundred]] pockets a day.  #4
+mcq: What was the worker's dream? | *To sew a whole garment | To travel | To earn more  #4
+mcq: What do the seamstresses put inside each piece? | *Their name | A price | A photograph  #6
+mcq: What happens on Saturdays? | *Old clothes are repaired for free | The workshop is closed | There is a sale  #10
+mcq: What became of the worker? | *She is his business partner | She left the country | She returned to the factory  #12
+dict: 6, 8, 10
+===
+id: ad18
+lang: ar
+level: B2
+area: general
+format: podcast
+title: Interview: The woman who counts birds
+ru: Patience as a science
+setting: A host interviews a volunteer bird counter.
+--
+Host [m-jo]: أستاذة ابتسام، تجلسين كل فجر قرب البحيرة وتعدين الطيور. كيف يعد المرء طيورا تتحرك؟ || Ms Ibtisam, you sit by the lake every dawn and count birds. How does one count birds that are moving?
+Ibtisam [f-sa]: لا تعدها واحدا واحدا. تعد عشرة، وتحفظ حجم العشرة في عينك، ثم تقيس بها السرب كله. || You don't count them one by one. You count ten, keep the size of ten in your eye, then measure the whole flock with it.
+Host [m-jo]: ولماذا هذا مهم؟ || And why is this important?
+Ibtisam [f-sa]: لأن الطيور تخبرنا بما يحدث قبل أن نراه. إذا تأخرت أسبوعا، فهناك شيء تغير في مكان بعيد. || Because birds tell us what's happening before we see it. If they're a week late, something has changed somewhere far away.
+Host [m-jo]: ماذا لاحظتِ خلال عشرين سنة؟ || What have you noticed over twenty years?
+Ibtisam [f-sa]: نوع اختفى تماما، ونوع جديد جاء من الجنوب ولم يغادر. || One species has disappeared completely, and a new one came from the south and never left.
+Host [m-jo]: ألا تشعرين بالحزن؟ || Don't you feel sad?
+Ibtisam [f-sa]: أحيانا. لكن الحزن بلا أرقام لا يقنع أحدا. أرقامي أوقفت بناء فندق على الشاطئ الغربي. || Sometimes. But sadness without figures convinces nobody. My figures stopped a hotel being built on the western shore.
+Host [m-jo]: هذا إنجاز كبير! || That's a great achievement!
+Ibtisam [f-sa]: الطيور هي التي أوقفته. أنا كتبت المحضر فقط. || It was the birds that stopped it. I only took the minutes.
+Host [m-jo]: كيف يبدأ من يريد أن يساعد؟ || How can someone who wants to help begin?
+Ibtisam [f-sa]: بنافذة وورقة وعشر دقائق كل صباح. والباقي تعلمه الطيور. || With a window, a sheet of paper and ten minutes every morning. The birds teach the rest.
+--
+vocab: فجر = dawn | السرب = the flock | تأخرت = were late | اختفى = disappeared | يقنع = convinces | الشاطئ = the shore | إنجاز = achievement | المحضر = the minutes, record | الباقي = the rest
+gist: What does Ibtisam do? | *She counts birds to record change | She sells birds | She runs a hotel
+mcq: How does she count a flock? | *By estimating in groups of ten | By taking photographs | One by one  #2
+gap: She has been observing birds for [[20|twenty]] years.  #5
+mcq: What did her figures achieve? | *They stopped the building of a hotel | They won a prize | They brought tourists  #8
+mcq: What does a beginner need? | *A window, paper and ten minutes | An expensive camera | A boat  #12
+tf: She thinks feelings alone are enough to convince people. | F  #8
+dict: 6, 9, 12
+===
+id: ad19
+lang: ar
+level: B2
+area: general
+format: podcast
+title: Podcast: Raising children in two languages
+ru: Myths and dinner tables
+setting: A host asks a language specialist.
+--
+Host [f-eg]: دكتور حاتم، يخاف بعض الآباء أن يتأخر أولادهم في الكلام بسبب لغتين. هل هذا صحيح؟ || Dr Hatim, some parents fear their children will be late to speak because of two languages. Is that true?
+Dr Hatim [m-ae]: لا. قد يخلط الطفل بين اللغتين في جملة واحدة، وهذا ليس ضعفا، بل مهارة. || No. A child may mix the two languages in one sentence, and that isn't weakness but a skill.
+Host [f-eg]: مهارة؟ كيف؟ || A skill? How?
+Dr Hatim [m-ae]: هو يختار الكلمة الأسرع من صندوقين. الكبار يفعلون ذلك أيضا، ولكنهم يخجلون. || They choose the quickest word from two boxes. Adults do it too, but they're embarrassed.
+Host [f-eg]: ما أكبر خطأ يرتكبه الأهل؟ || What's the biggest mistake parents make?
+Dr Hatim [m-ae]: أن يحولوا اللغة إلى امتحان. الطفل يقول شيئا مهما، والأب يصحح القواعد! || Turning the language into an exam. The child says something important, and the father corrects the grammar!
+Host [f-eg]: فماذا يفعل الأب إذن؟ || So what should the father do?
+Dr Hatim [m-ae]: يكرر الجملة صحيحة ويكمل الحديث. هكذا يسمع الطفل الصواب ولا يشعر بالفشل. || Repeat the sentence correctly and carry on the conversation. That way the child hears what's right and doesn't feel they've failed.
+Host [f-eg]: وإذا رفض الطفل لغة البيت؟ || And if the child refuses the home language?
+Dr Hatim [m-ae]: ابحثوا عن سبب للكلام بها: جدة على الهاتف، أغنية، وصفة طعام. لا أحد يتعلم لغة بلا سبب. || Look for a reason to speak it: a grandmother on the phone, a song, a recipe. Nobody learns a language without a reason.
+Host [f-eg]: وفي بيتك أنت؟ || And in your own home?
+Dr Hatim [m-ae]: ابنتي تصحح لي لغتي الثانية، وأنا أدفع لها قطعة شوكولاتة عن كل خطأ. || My daughter corrects my second language, and I pay her a piece of chocolate for every mistake.
+--
+vocab: يخلط = mixes | مهارة = skill | يخجلون = they are embarrassed | يرتكبه = commits it | يصحح = corrects | القواعد = the grammar | الصواب = what is right | الفشل = failure | وصفة = recipe
+gist: What is Dr Hatim's main message? | *Two languages are an advantage if used naturally | Children should learn only one language | Grammar must come first
+mcq: What does he say about mixing languages? | *It is a skill | It is a sign of weakness | It must be punished  #2
+mcq: What mistake do parents make? | *They turn language into an exam | They speak too fast | They use the phone too much  #6
+mcq: How should a parent correct a child? | *By repeating the sentence correctly | By stopping the conversation | By writing it down  #8
+mcq: What does a child need in order to speak the home language? | *A reason | A teacher | A dictionary  #10
+gap: He pays his daughter in [[chocolate]].  #12
+dict: 2, 8, 12
+===
+id: ad20
+lang: ar
+level: B2
+area: general
+format: podcast
+title: Podcast: When the map was wrong
+ru: Mistakes at work
+setting: A host talks to a pilot about error.
+--
+Host [m-lb]: الكابتن جمانة، الطيران من أكثر المهن أمانا. ومع ذلك تقولين إن السر هو الحديث عن الأخطاء. || Captain Jumana, flying is one of the safest professions. And yet you say the secret is talking about mistakes.
+Captain Jumana [f-jo]: نعم. في عملنا من يخفي خطأ صغيرا يصنع خطأ كبيرا. || Yes. In our work, whoever hides a small mistake creates a big one.
+Host [m-lb]: هل أخطأتِ أنتِ؟ || Have you made mistakes?
+Captain Jumana [f-jo]: في سنتي الأولى قرأت رقما بالعكس. لاحظ زميلي ذلك قبل الإقلاع، فكتبت تقريرا عن نفسي. || In my first year I read a number backwards. My colleague noticed before take-off, so I wrote a report on myself.
+Host [m-lb]: تقريرا عن نفسكِ؟ ألم تخافي على عملكِ؟ || A report on yourself? Weren't you afraid for your job?
+Captain Jumana [f-jo]: خفت كثيرا. لكن المدير شكرني، وغيرت الشركة شكل الأرقام على الشاشة. || I was very afraid. But the manager thanked me, and the company changed the way numbers look on the screen.
+Host [m-lb]: كيف تكلمين كابتنا أكبر منكِ إذا أخطأ؟ || How do you speak to a captain older than you if they make a mistake?
+Captain Jumana [f-jo]: هناك جملة نتدرب عليها: أنا قلقة، والسبب كذا، وأقترح كذا. ثلاث خطوات، بلا اتهام. || There's a sentence we practise: I'm worried, the reason is this, and I suggest that. Three steps, without accusation.
+Host [m-lb]: هل تصلح هذه الجملة في البيت؟ || Does that sentence work at home?
+Captain Jumana [f-jo]: جربتها مع زوجي. قال: أنا قلق أيضا، والسبب أنك تتكلمين مثل برج المراقبة! || I tried it with my husband. He said: I'm worried too, and the reason is that you're talking like a control tower!
+Host [m-lb]: وماذا تتمنين لبقية المهن؟ || And what do you wish for other professions?
+Captain Jumana [f-jo]: أن نسأل: ماذا حدث؟ قبل أن نسأل: من السبب؟ || That we ask "what happened?" before we ask "who's to blame?"
+--
+vocab: الطيران = flying, aviation | أمانا = safe (safety) | الإقلاع = take-off | تقريرا = a report | نتدرب = we practise | اتهام = accusation | برج المراقبة = control tower | بقية = the rest of
+gist: What does the pilot recommend? | *Speaking openly about mistakes | Hiding small mistakes | Punishing mistakes strictly
+mcq: What was her mistake in the first year? | *She misread a number | She missed a flight | She lost a map  #4
+mcq: What did the company do after her report? | *It changed the display | It dismissed her | It did nothing  #6
+gap: The practised sentence has [[three|3]] steps.  #8
+mcq: Which question should come first? | *What happened? | Who did it? | How much did it cost?  #12
+tf: Her manager was angry about the report. | F  #6
+dict: 2, 6, 8
+===
+id: ad21
+lang: ar
+level: B2
+area: general
+format: meeting
+title: A new timetable for the clinic
+ru: Patients are waiting too long
+setting: Three people discuss how to shorten waiting times.
+--
+Director [f-sa]: نجتمع اليوم لأن متوسط الانتظار في العيادة وصل إلى ساعتين. هذا غير مقبول. || We're meeting today because the average wait at the clinic has reached two hours. This is unacceptable.
+Dr Kamal [m-jo]: المشكلة أن المرضى يأتون كلهم في التاسعة، مع أن مواعيدهم مختلفة. || The problem is that the patients all come at nine, although their appointments differ.
+Nurse Nada [f-ae]: لأنهم لا يثقون بالمواعيد. من يأتي أولا يدخل أولا، وهم يعرفون ذلك. || Because they don't trust the appointments. Whoever comes first goes in first, and they know it.
+Director [f-sa]: إذن نحن الذين علمناهم ذلك. ماذا تقترحين يا ندى؟ || Then we're the ones who taught them that. What do you suggest, Nada?
+Nurse Nada [f-ae]: أقترح أن نحترم الموعد تماما لمدة شهر، حتى لو غضب بعضهم. || I suggest we respect appointments strictly for a month, even if some people get angry.
+Dr Kamal [m-jo]: والحالات العاجلة؟ لا يمكن أن أترك مريضا يتألم. || And urgent cases? I can't leave a patient in pain.
+Nurse Nada [f-ae]: نترك مكانا فارغا كل ساعة للحالات العاجلة. || We leave an empty slot every hour for urgent cases.
+Director [f-sa]: فكرة عملية. ولكن ذلك يعني عددا أقل من المرضى في اليوم. || A practical idea. But that means fewer patients a day.
+Dr Kamal [m-jo]: ليس بالضرورة. كثيرون يأتون لتجديد الدواء فقط، ويمكن أن يتم ذلك بالهاتف. || Not necessarily. Many come only to renew their medicine, and that can be done by phone.
+Director [f-sa]: ممتاز. من سيشرح النظام الجديد للناس؟ || Excellent. Who will explain the new system to people?
+Nurse Nada [f-ae]: أنا. وسأضع لوحة كبيرة عند الباب، بكلمات بسيطة. || I will. And I'll put a big sign by the door, in simple words.
+Director [f-sa]: نبدأ يوم الأحد، ونراجع الأرقام بعد أربعة أسابيع. || We begin on Sunday, and review the figures after four weeks.
+--
+vocab: متوسط = average | العيادة = the clinic | مواعيدهم = their appointments | يثقون = they trust | العاجلة = urgent | يتألم = is in pain | لتجديد = to renew | النظام = the system | لوحة = sign
+gist: What is the meeting about? | *Reducing waiting time at a clinic | Building a new clinic | Hiring more doctors
+gap: The average wait is [[two|2]] hours.  #1
+mcq: Why do patients all come at nine? | *They don't trust the appointments | The clinic opens only then | The bus arrives at nine  #3
+mcq: What is the plan for urgent cases? | *An empty slot every hour | Another hospital | A special day  #7
+mcq: What could be done by phone? | *Renewing medicine | Examining patients | Paying the bill  #9
+mcq: When will they check the results? | *After four weeks | After a year | On Sunday  #12
+dict: 3, 7, 11
+===
+id: ad22
+lang: ar
+level: B2
+area: general
+format: meeting
+title: The team that never meets
+ru: Problems of an online team
+setting: Three colleagues discuss how they communicate.
+--
+Suhail [m-ae]: طلبت هذا الاجتماع لأننا نرسل مئتي رسالة في اليوم، ولا أحد يعرف ما القرار الأخير. || I asked for this meeting because we send two hundred messages a day, and nobody knows what the final decision is.
+Rima [f-jo]: أنا أبدأ يومي بساعة كاملة من القراءة. وعندما أنتهي تكون هناك خمسون رسالة جديدة! || I start my day with a full hour of reading. And when I finish there are fifty new messages!
+Ghassan [m-lb]: المشكلة ليست في العدد، بل في أن السؤال والمزاح والقرار كلها في مكان واحد. || The problem isn't the number, but that questions, jokes and decisions are all in one place.
+Suhail [m-ae]: ماذا لو فصلناها؟ مكان للقرارات فقط، لا يكتب فيه أحد تعليقا. || What if we separated them? A place for decisions only, where nobody writes a comment.
+Rima [f-jo]: جيد، ولكن من يكتب القرار؟ || Good, but who writes the decision?
+Ghassan [m-lb]: الشخص الذي يدير الموضوع. يكتب ثلاثة أسطر: ما القرار، ولماذا، ومن ينفذه. || The person managing the topic. They write three lines: what the decision is, why, and who carries it out.
+Suhail [m-ae]: وأقترح ألا نرسل شيئا بعد السادسة مساء. || And I suggest we don't send anything after six in the evening.
+Rima [f-jo]: هذا صعب علي. ابنتي تنام في الثامنة، وأنا أعمل أفضل بعد ذلك. || That's hard for me. My daughter goes to sleep at eight, and I work better after that.
+Ghassan [m-lb]: اكتبي متى شئتِ، ولكن اجعلي الرسالة تصل في الصباح. || Write whenever you like, but have the message arrive in the morning.
+Rima [f-jo]: هذا حل يناسبني. || That's a solution that suits me.
+Suhail [m-ae]: وأخيرا، نلتقي وجها لوجه مرة كل ثلاثة أشهر. أنا لا أعرف حتى طول غسان! || And finally, we meet face to face once every three months. I don't even know how tall Ghassan is!
+Ghassan [m-lb]: ستفاجأ. أنا أطول مما يبدو على الشاشة. || You'll be surprised. I'm taller than I look on the screen.
+--
+vocab: الاجتماع = the meeting | المزاح = joking | فصلناها = we separated them | تعليقا = a comment | أسطر = lines | ينفذه = carries it out | يناسبني = suits me | وجها لوجه = face to face
+gist: What problem does the team have? | *Too many messages and unclear decisions | Too few employees | A lost client
+gap: They send [[200|two hundred]] messages a day.  #1
+mcq: What do they decide about decisions? | *They will have their own place | They will be made by phone | Only Suhail makes them  #4
+mcq: Why is stopping at six hard for Rima? | *She works better after her daughter sleeps | She lives in another country | She has a second job  #8
+mcq: How will Rima's evening messages work? | *They will arrive in the morning | She will not write them | They will be deleted  #9
+gap: They will meet in person every [[three|3]] months.  #11
+dict: 3, 6, 9
+===
+id: ad23
+lang: ar
+level: B2
+area: general
+format: meeting
+title: Saving the summer camp
+ru: Rain and a small budget
+setting: Organisers look for a new plan.
+--
+Amer [m-sa]: بقي أسبوعان على المخيم، والمكان الذي حجزناه غرق بالماء بعد الأمطار. || There are two weeks left until the camp, and the site we booked is under water after the rains.
+Hala [f-eg]: أربعون طفلا ينتظرون هذا المخيم منذ الشتاء. الإلغاء ليس خيارا عندي. || Forty children have been waiting for this camp since the winter. Cancelling isn't an option for me.
+Bashir [m-jo]: ولكن الميزانية لا تسمح بمكان جديد. دفعنا نصف المال، ولن يعود. || But the budget doesn't allow for a new place. We paid half the money, and it won't come back.
+Amer [m-sa]: هل نستطيع أن نقيم المخيم في المدرسة؟ || Could we hold the camp at the school?
+Hala [f-eg]: في المدرسة؟ الأطفال يريدون النجوم، لا السبورة! || At the school? The children want stars, not the blackboard!
+Bashir [m-jo]: على سطح المدرسة إذن. من هناك تظهر النجوم، والسور عال وآمن. || On the school roof then. You can see the stars from there, and the wall is high and safe.
+Hala [f-eg]: هذه فكرة مجنونة... وأنا أحبها. || That's a crazy idea... and I love it.
+Amer [m-sa]: نحتاج إلى موافقة المديرة وإلى حارس في الليل. || We need the headmistress's approval and a guard at night.
+Bashir [m-jo]: عمي حارس متقاعد، وهو يعرف أسماء كل النجوم. || My uncle is a retired guard, and he knows the names of all the stars.
+Hala [f-eg]: والنهار؟ نقضيه في الغابة القريبة، ونعود مساء. || And the daytime? We'll spend it in the nearby woods and come back in the evening.
+Amer [m-sa]: وبالمال الذي نوفره نستأجر تلسكوبا. || And with the money we save we'll rent a telescope.
+Bashir [m-jo]: سأكتب إلى الأهل الليلة، قبل أن يسمعوا الخبر من أولادهم. || I'll write to the parents tonight, before they hear the news from their children.
+--
+vocab: المخيم = the camp | غرق = was flooded, sank | الإلغاء = cancelling | الميزانية = the budget | النجوم = the stars | السور = the wall | موافقة = approval | متقاعد = retired | نوفره = we save it
+gist: What solution do they find? | *Camping on the school roof | Cancelling the camp | Moving it to next year
+gap: [[40|Forty]] children are waiting for the camp.  #2
+mcq: What happened to the original site? | *It was flooded | It burned | It was sold  #1
+mcq: Who could be the night guard? | *Bashir's uncle | The headmistress | Amer  #9
+mcq: What will they do with the money saved? | *Rent a telescope | Buy food | Return it to the parents  #11
+tf: All the money already paid will be returned. | F  #3
+dict: 5, 6, 10
+===
+id: ad24
+lang: ar
+level: B2
+area: general
+format: lecture
+title: Lecture: The story of zero
+ru: A circle that changed the world
+setting: A mathematician speaks to a general audience.
+--
+Lecturer [f-ae]: كيف نكتب "لا شيء"؟ احتاج البشر إلى آلاف السنين ليجيبوا عن هذا السؤال. || How do we write "nothing"? It took humans thousands of years to answer this question.
+Lecturer [f-ae]: عرف القدماء العد، ولكن كثيرا منهم لم يعرفوا رقما للفراغ. || The ancients knew how to count, but many of them had no number for emptiness.
+Lecturer [f-ae]: تخيلوا أن تكتبوا مئة وواحدا دون صفر. كيف يعرف القارئ أنها ليست أحد عشر؟ || Imagine writing a hundred and one without a zero. How does the reader know it isn't eleven?
+Lecturer [f-ae]: في الهند صار الصفر رقما حقيقيا، له قواعد في الجمع والطرح. || In India zero became a real number, with rules for addition and subtraction.
+Lecturer [f-ae]: ثم كتب الخوارزمي في بغداد كتابا عن الحساب الهندي، فانتشرت الأرقام الجديدة. || Then al-Khwarizmi in Baghdad wrote a book on Indian arithmetic, and the new numbers spread.
+Lecturer [f-ae]: كلمة صفر العربية تعني الخالي، ومنها جاءت كلمات كثيرة في لغات أوروبا. || The Arabic word "sifr" means "empty", and from it came many words in the languages of Europe.
+Lecturer [f-ae]: لم يرحب الجميع بالصفر. خاف بعض التجار من أن يحول الغشاش الصفر إلى تسعة بخط صغير. || Not everyone welcomed zero. Some merchants feared a cheat could turn a zero into a nine with a small stroke.
+Lecturer [f-ae]: واليوم كل صورة على هواتفكم مكتوبة بالصفر والواحد فقط. || And today every picture on your phones is written with only zero and one.
+Lecturer [f-ae]: أليس جميلا أن نبني عالما كاملا من شيء ولا شيء؟ || Isn't it beautiful that we build a whole world out of something and nothing?
+--
+vocab: البشر = humans | القدماء = the ancients | للفراغ = for emptiness | الجمع = addition | الطرح = subtraction | انتشرت = spread | الخالي = the empty | التجار = the merchants | الغشاش = the cheat
+gist: What is the lecture about? | *The history of the number zero | How to teach children to count | The history of trade
+mcq: Why is zero needed when writing numbers? | *To avoid confusion between numbers | To make them prettier | To write faster  #3
+mcq: Where did zero become a real number? | *In India | In Rome | In China  #4
+mcq: What does the Arabic word originally mean? | *Empty | Circle | Small  #6
+mcq: What did some merchants fear? | *That a zero could be changed into a nine | That numbers would be forgotten | That prices would fall  #7
+tf: All ancient peoples had a sign for zero. | F  #2
+dict: 4, 5, 8
+===
+id: ad25
+lang: ar
+level: B2
+area: general
+format: lecture
+title: Talk: Why we need boredom
+ru: The empty hour
+setting: A psychologist speaks to parents.
+--
+Psychologist [m-lb]: متى كانت آخر مرة شعرتم فيها بالملل؟ فكروا جيدا، فقد يكون ذلك خبرا سيئا. || When was the last time you felt bored? Think carefully, because the answer may be bad news.
+Psychologist [m-lb]: حين ننتظر الحافلة نفتح الهاتف. وحين نقف في المصعد نفتح الهاتف. لم نعد نترك دقيقة واحدة فارغة. || When we wait for the bus we open the phone. When we stand in the lift we open the phone. We no longer leave a single minute empty.
+Psychologist [m-lb]: لكن العقل لا يتوقف عندما نتوقف نحن، بل يبدأ عملا آخر: يرتب الذكريات، ويربط الأفكار. || But the mind doesn't stop when we stop; it begins another job: it arranges memories and connects ideas.
+Psychologist [m-lb]: لهذا تأتينا الحلول أحيانا ونحن نغسل الصحون، لا ونحن أمام الشاشة. || That's why solutions sometimes come to us while we're washing the dishes, not in front of the screen.
+Psychologist [m-lb]: في تجربة طلب الباحثون من مجموعة أن تنسخ أرقاما مملة، ثم أن تجد أفكارا جديدة. || In one experiment researchers asked a group to copy out boring numbers and then to come up with new ideas.
+Psychologist [m-lb]: كانت أفكارها أكثر من أفكار المجموعة التي بدأت مباشرة. || Its ideas were more numerous than those of the group that began straight away.
+Psychologist [m-lb]: أيها الآباء، عندما يقول طفلكم: أنا أشعر بالملل، لا تركضوا لإنقاذه. || Parents, when your child says "I'm bored", don't run to rescue them.
+Psychologist [m-lb]: انتظروا ربع ساعة. ستجدون الكرسي قد صار سفينة، والوسادة جزيرة. || Wait a quarter of an hour. You'll find the chair has become a ship and the pillow an island.
+Psychologist [m-lb]: الملل ليس عدوا. إنه باب لا يفتح إلا من الداخل. || Boredom isn't an enemy. It's a door that opens only from the inside.
+--
+vocab: الملل = boredom | المصعد = the lift | العقل = the mind | الذكريات = memories | تنسخ = copies | مملة = boring | لإنقاذه = to rescue them | الوسادة = the pillow | عدوا = an enemy
+gist: What is the speaker's message? | *Boredom can be useful | Phones should be banned | Children need more toys
+mcq: What does the mind do when we stop? | *It organises memories and links ideas | It switches off | It becomes sad  #3
+mcq: What did the first group have to copy? | *Boring numbers | Poems | Pictures  #5
+mcq: Which group had more ideas? | *The one that had been bored first | The one that began at once | Neither  #6
+mcq: What should parents do with a bored child? | *Wait a little | Give them a phone | Take them out  #8
+dict: 3, 4, 9
+===
+id: ad26
+lang: ar
+level: B2
+area: general
+format: lecture
+title: Talk: The bridge that swayed
+ru: An engineering lesson
+setting: An engineer tells a story of a mistake and its repair.
+--
+Engineer [m-sa]: يوم الافتتاح مشى آلاف الناس على الجسر الجديد، ثم بدأ الجسر يتمايل. || On the opening day thousands of people walked on the new bridge, and then the bridge began to sway.
+Engineer [m-sa]: لم يكن هناك ريح ولا زلزال. فمن الذي حرك الجسر؟ || There was no wind and no earthquake. So who moved the bridge?
+Engineer [m-sa]: السبب هو الناس أنفسهم. عندما تحرك الجسر قليلا، غير كل واحد خطوته ليحفظ توازنه. || The cause was the people themselves. When the bridge moved a little, each person changed their step to keep their balance.
+Engineer [m-sa]: ودون أن يتفقوا صاروا يمشون بإيقاع واحد، فزادت الحركة. || And without agreeing on it they began walking in one rhythm, so the movement grew.
+Engineer [m-sa]: كانت الحسابات كلها صحيحة، ولكنها نسيت شيئا واحدا: أن الناس يستجيبون. || All the calculations were correct, but they had forgotten one thing: that people respond.
+Engineer [m-sa]: أغلق المهندسون الجسر، ولم يخجلوا من القول: لم نتوقع ذلك. || The engineers closed the bridge, and weren't ashamed to say: we didn't expect that.
+Engineer [m-sa]: أضافوا أجهزة تمتص الحركة، تشبه تلك التي في السيارات. || They added devices that absorb movement, similar to those in cars.
+Engineer [m-sa]: ثم طلبوا من ألفي موظف أن يمشوا عليه مرات كثيرة قبل أن يفتحوه للناس. || Then they asked two thousand employees to walk across it many times before opening it to the public.
+Engineer [m-sa]: كلما صممت شيئا، أسأل نفسي: ماذا سيفعل الناس به حين لا أكون هناك؟ || Whenever I design something, I ask myself: what will people do with it when I'm not there?
+--
+vocab: الافتتاح = the opening | يتمايل = sways | زلزال = earthquake | توازنه = their balance | بإيقاع = in a rhythm | الحسابات = the calculations | يستجيبون = they respond | تمتص = absorb | صممت = I designed
+gist: What caused the problem with the bridge? | *The way people walked on it | A strong wind | Bad materials
+mcq: What had the calculations forgotten? | *That people react to movement | The weight of cars | The cost  #5
+mcq: How did the engineers react? | *They openly admitted the surprise | They blamed the public | They destroyed the bridge  #6
+mcq: What did they add? | *Devices that absorb movement | More lights | A second bridge  #7
+gap: [[2000|2,000|Two thousand]] employees tested the bridge.  #8
+tf: The bridge moved because of an earthquake. | F  #2
+dict: 3, 5, 9
+===
+id: ad27
+lang: ar
+level: B2
+area: general
+format: debate
+title: Debate: Homework, yes or no?
+ru: Evenings and exercises
+setting: A headteacher and a father argue.
+--
+Moderator [f-jo]: هل نلغي الواجبات المنزلية؟ معنا الأستاذة سوسن، مديرة مدرسة، ورياض، أب لأربعة أولاد. || Should we abolish homework? With us are Ms Sawsan, a headteacher, and Riad, a father of four.
+Riad [m-ae]: بيتي في المساء مصنع صغير! أصحح الحساب بيد، وأطبخ باليد الأخرى. || My house in the evening is a small factory! I correct arithmetic with one hand and cook with the other.
+Sawsan [f-eg]: أفهمكِ، ولكن الطفل الذي لا يراجع ينسى نصف الدرس قبل الصباح. || I understand you, but a child who doesn't revise forgets half the lesson by morning.
+Riad [m-ae]: يراجع ماذا؟ ينسخ الكلمة نفسها عشرين مرة وهو نصف نائم. || Revise what? They copy the same word twenty times half asleep.
+Sawsan [f-eg]: هنا أنتِ على حق. هذا ليس تعليما، بل عقاب. || There you're right. That isn't teaching; it's punishment.
+Moderator [f-jo]: هل المشكلة إذن في الواجبات أم في نوعها؟ || So is the problem homework, or the kind of homework?
+Sawsan [f-eg]: في نوعها وكميتها. في مدرستي جربنا قاعدة: عشر دقائق لكل سنة دراسية. || Its kind and its quantity. At my school we tried a rule: ten minutes for each school year.
+Riad [m-ae]: عشر دقائق للصف الأول؟ هذا معقول. لكن هناك أطفالا لا يجدون من يساعدهم في البيت. || Ten minutes for first grade? That's reasonable. But there are children who have nobody to help them at home.
+Sawsan [f-eg]: لهذا يبقى باب المدرسة مفتوحا ساعة بعد الدروس، ومعلم يساعد من يحتاج. || That's why the school door stays open for an hour after lessons, with a teacher to help those who need it.
+Riad [m-ae]: لو فعلت مدرسة أولادي ذلك لتركت لكم المطبخ أيضا! || If my children's school did that, I'd leave you the kitchen too!
+Moderator [f-jo]: وما الواجب المثالي عندكما؟ || And what's the ideal homework for you two?
+Riad [m-ae]: أن يسأل الطفل جده سؤالا، ويأتي بالجواب إلى الصف. || For the child to ask their grandfather a question and bring the answer to class.
+Sawsan [f-eg]: سآخذ هذه الفكرة منكِ، وأعطيكِ أفضل درجة. || I'll take that idea from you, and give you top marks.
+--
+vocab: نلغي = we abolish | الواجبات المنزلية = homework | يراجع = revises | ينسخ = copies | عقاب = punishment | كميتها = its quantity | معقول = reasonable | المثالي = ideal | درجة = mark
+gist: On what do they agree? | *Homework should be short and meaningful | Homework should be abolished completely | Children need more homework
+mcq: What does Riad criticise? | *Copying the same word many times | Difficult books | Early lessons  #4
+gap: The rule is [[ten|10]] minutes per school year.  #7
+mcq: How does the school help children after lessons? | *It stays open for an hour | It sends teachers home with them | It gives them computers  #9
+mcq: What is Riad's ideal homework? | *Asking a grandfather a question | Copying words | Reading ten pages  #12
+tf: Riad has four children. | T  #1
+dict: 3, 9, 12
+===
+id: ad28
+lang: ar
+level: B2
+area: general
+format: debate
+title: Debate: Tourists in the old town
+ru: Blessing or burden?
+setting: A guesthouse owner and a resident disagree.
+--
+Moderator [m-jo]: تستقبل المدينة القديمة مليون زائر في السنة. لبنى تملك بيتا للضيوف، ووضاح ولد هنا ويريد أن يرحل. || The old town receives a million visitors a year. Lubna owns a guesthouse, and Waddah was born here and wants to leave.
+Waddah [m-lb]: لا أريد أن أرحل، بل أشعر أنني ضيف في شارعي. لم يبق في الحي خباز ولا نجار. || I don't want to leave; I feel like a guest in my own street. There's no baker or carpenter left in the neighbourhood.
+Lubna [f-sa]: ولكن قبل السياح كانت هذه البيوت تسقط. أنا رممت بيتي حجرا حجرا بمال الضيوف. || But before the tourists these houses were collapsing. I restored my house stone by stone with the guests' money.
+Waddah [m-lb]: وأنا أشكركِ، فبيتكِ جميل. ولكن من يسكن فيه؟ كل ثلاثة أيام وجه جديد. || And I thank you, for your house is beautiful. But who lives in it? Every three days a new face.
+Lubna [f-sa]: هل تفضل أن يبقى فارغا؟ || Would you prefer it to stay empty?
+Waddah [m-lb]: أفضل أن نحدد العدد: بيت للضيوف مقابل ثلاثة بيوت للسكان. || I'd prefer us to set a limit: one guesthouse for every three homes for residents.
+Lubna [f-sa]: قد أقبل ذلك، بشرط أن تساعد البلدية من يرمم بيتا ليسكن فيه. || I might accept that, provided the municipality helps those who restore a house to live in.
+Moderator [m-jo]: وماذا عن الضجيج؟ || And what about the noise?
+Lubna [f-sa]: أوزع على ضيوفي ورقة: هنا ينام الأطفال في التاسعة. معظمهم يحترمها. || I give my guests a note: here children go to sleep at nine. Most respect it.
+Waddah [m-lb]: لاحظت ذلك. ضيوفكِ يسلمون علي، وضيوف الفندق يصورونني! || I've noticed. Your guests greet me; the hotel's guests photograph me!
+Lubna [f-sa]: إذن دعهم يشترون الخبز من هنا، وسيعود الخباز. || Then let them buy their bread here, and the baker will come back.
+Waddah [m-lb]: إذا عاد الخباز، بقيت أنا أيضا. || If the baker comes back, I'll stay too.
+--
+vocab: زائر = visitor | خباز = baker | نجار = carpenter | رممت = I restored | نحدد = we set a limit | للسكان = for the residents | أوزع = I hand out | يحترمها = respects it | يصورونني = they photograph me
+gist: What do the two speakers seek? | *A balance between visitors and residents | More hotels | A ban on all tourists
+gap: The town receives a [[million]] visitors a year.  #1
+mcq: How did Lubna pay for restoring her house? | *With money from guests | With a bank loan | With help from the municipality  #3
+mcq: What limit does Waddah propose? | *One guesthouse for three homes | No guesthouses | Three guests per house  #6
+mcq: What does Lubna give her guests? | *A note about quiet hours | Free bread | A map  #9
+mcq: What would make Waddah stay? | *The return of the baker | A new job | A bigger house  #12
+dict: 4, 9, 11
+===
+id: ad29
+lang: ar
+level: B2
+area: general
+format: news
+title: News: The old cinema opens again
+ru: Tickets for a memory
+setting: A cultural news report.
+--
+Presenter [f-jo]: بعد أن أغلقت أبوابها خمسة وعشرين عاما، عادت سينما النجمة إلى الحياة هذا الأسبوع. || After closing its doors for twenty-five years, the Star Cinema has come back to life this week.
+Reporter [m-ae]: الكراسي حمراء كما كانت، والتذاكر من الورق، ورائحة الطلاء ما زالت في الهواء. || The seats are red as they used to be, the tickets are paper, and the smell of paint is still in the air.
+Volunteer [f-sa]: جاء مئة متطوع، بعضهم لم يدخل سينما في حياته. نظفنا، ودهنا، وضحكنا كثيرا. || A hundred volunteers came, some of whom had never been in a cinema in their lives. We cleaned, painted, and laughed a lot.
+Reporter [m-ae]: وجد المتطوعون تحت المسرح صندوقا فيه أفلام قديمة عن المدينة، لم يشاهدها أحد منذ نصف قرن. || Under the stage the volunteers found a box of old films about the city that nobody had watched for half a century.
+Volunteer [f-sa]: في ليلة الافتتاح عرضنا واحدا منها. صرخت امرأة عجوز: هذا أبي! || On the opening night we showed one of them. An old woman cried out: that's my father!
+Reporter [m-ae]: يعتمد المشروع على اشتراكات الأهالي، وثمن التذكرة أقل من ثمن فنجان قهوة. || The project depends on local people's subscriptions, and a ticket costs less than a cup of coffee.
+Volunteer [f-sa]: لا نريد أن ننافس المنصات. هي تعرض الأفلام، ونحن نعرض المساء كله. || We don't want to compete with the platforms. They show films; we show a whole evening.
+Presenter [f-jo]: أما المرأة العجوز فقد حصلت على مقعد دائم باسمها في الصف الأول. || As for the old woman, she has been given a permanent seat with her name on it in the front row.
+--
+vocab: الطلاء = the paint | متطوع = volunteer | المسرح = the stage | قرن = century | عرضنا = we showed | اشتراكات = subscriptions | ننافس = we compete with | المنصات = the platforms | دائم = permanent
+gist: What is the news? | *An old cinema has reopened | A new film won a prize | A theatre is closing
+gap: The cinema was closed for [[25|twenty-five|twenty five]] years.  #1
+mcq: What was found under the stage? | *Old films about the city | Money | Red chairs  #4
+mcq: What did the old woman see in the film? | *Her father | Her house | Herself  #5
+mcq: How much is a ticket? | *Less than a cup of coffee | As much as a book | It is free  #6
+mcq: What did the woman receive? | *A permanent seat | The film | A medal  #8
+dict: 3, 6, 7
+===
+id: ad30
+lang: ar
+level: B2
+area: general
+format: lecture
+title: Talk: The language of gardens
+ru: Water, shade and order
+setting: A garden historian leads an evening talk.
+--
+Najwa [f-eg]: ادخلوا معي من هذا الباب الصغير. لا ترون الحديقة بعد، ولكنكم تسمعون الماء. || Come in with me through this small door. You can't see the garden yet, but you can hear the water.
+Najwa [f-eg]: لم يكن ذلك صدفة. أراد المهندس أن تصل الحديقة إلى الأذن قبل العين. || That was no accident. The architect wanted the garden to reach the ear before the eye.
+Najwa [f-eg]: قُسمت الحديقة إلى أربعة أجزاء، تفصل بينها قنوات ضيقة. || The garden was divided into four parts, separated by narrow channels.
+Najwa [f-eg]: في بلاد حارة، الظل ليس زينة، بل هو جزء من البناء مثل الجدار والسقف. || In hot countries shade isn't decoration; it's part of the building, like the wall and the roof.
+Najwa [f-eg]: انظروا إلى الأشجار: البرتقال قريب من النوافذ من أجل رائحته، والسرو بعيد من أجل شكله. || Look at the trees: the orange trees are near the windows for their scent, and the cypresses far away for their shape.
+Najwa [f-eg]: حتى الماء القليل يبدو كثيرا، لأنه يعكس السماء. || Even a little water looks like a lot, because it reflects the sky.
+Najwa [f-eg]: كان الزوار يجلسون على الأرض، ولذلك صُممت النوافذ منخفضة. || Visitors used to sit on the floor, and that's why the windows were designed low.
+Najwa [f-eg]: من يقف هنا اليوم ليلتقط صورة، لا يرى ما أراده المهندس. || Anyone who stands here today to take a photograph doesn't see what the architect intended.
+Najwa [f-eg]: لذلك أطلب منكم شيئا غريبا: ضعوا هواتفكم جانبا، واجلسوا على الأرض خمس دقائق. || So I ask something strange of you: put your phones aside and sit on the floor for five minutes.
+--
+vocab: صدفة = an accident, coincidence | أجزاء = parts | قنوات = channels | زينة = decoration | الجدار = the wall | السرو = the cypresses | يعكس = reflects | منخفضة = low | جانبا = aside
+gist: What is the talk about? | *How a traditional garden was designed | How to grow oranges | How to photograph buildings
+mcq: What do visitors notice first? | *The sound of water | The smell of oranges | The view  #1
+gap: The garden has [[four|4]] parts.  #3
+mcq: Why are the orange trees near the windows? | *For their scent | For their shade | For their fruit  #5
+mcq: Why are the windows low? | *Visitors sat on the floor | It was cheaper | Children lived there  #7
+mcq: What does the guide ask people to do? | *Sit on the floor for five minutes | Take photographs | Touch the water  #9
+dict: 2, 6, 7
