@@ -1,0 +1,251 @@
+id: ac01
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: A job interview
+ru: Experience, skills and salary
+setting: A manager interviews a candidate at a travel company.
+--
+Manager [f-ae]: أهلًا بك يا أستاذ سامر. حدّثني عن نفسك من فضلك. || Welcome, Mr Samer. Tell me about yourself, please.
+Samer [m-jo]: شكرًا لكِ. تخرجت من الجامعة قبل خمس سنوات، ودرست إدارة الأعمال. || Thank you. I graduated from university five years ago; I studied business administration.
+Manager [f-ae]: وأين تعمل حاليًا؟ || And where do you work at present?
+Samer [m-jo]: أعمل في شركة سياحة صغيرة، وأنا مسؤول عن خدمة العملاء. || I work at a small tourism company, and I'm responsible for customer service.
+Manager [f-ae]: لماذا تريد أن تترك عملك الحالي؟ || Why do you want to leave your current job?
+Samer [m-jo]: أحب عملي، لكن الشركة صغيرة ولا توجد فيها فرص للتطور. || I like my job, but the company is small and there are no opportunities to develop.
+Manager [f-ae]: ما أكبر مشكلة واجهتها في العمل؟ || What's the biggest problem you've faced at work?
+Samer [m-jo]: في الصيف الماضي أُلغيت رحلة جوية، وكان معنا أربعون مسافرًا. اتصلت بعدة فنادق ووجدت غرفًا للجميع خلال ساعتين. || Last summer a flight was cancelled and we had forty passengers. I called several hotels and found rooms for everyone within two hours.
+Manager [f-ae]: هذا ممتاز. ما اللغات التي تتحدثها؟ || That's excellent. What languages do you speak?
+Samer [m-jo]: أتحدث الإنجليزية بطلاقة، وأتعلم الفرنسية منذ سنة. || I speak English fluently, and I've been learning French for a year.
+Manager [f-ae]: أخيرًا، متى يمكنك أن تبدأ العمل معنا؟ || Finally, when could you start work with us?
+Samer [m-jo]: بعد شهر، لأنني يجب أن أخبر شركتي أولًا. || In a month, because I have to tell my company first.
+Manager [f-ae]: حسنًا، سنتصل بك قبل نهاية الأسبوع. || All right, we'll call you before the end of the week.
+--
+vocab: تخرجت = I graduated | مسؤول عن = responsible for | العملاء = the customers | فرص = opportunities | واجهتها = you faced (it) | بطلاقة = fluently | نهاية = end
+gist: What kind of conversation is this? | *A job interview | A complaint about a trip | A university lesson
+gap: Samer graduated [[five|5]] years ago.  #2
+mcq: Why does he want to leave his job? | *There is no chance to develop | The salary is low | He dislikes his colleagues  #6
+gap: When the flight was cancelled, there were [[40|forty]] passengers.  #8
+mcq: How did he solve the problem? | *He found hotel rooms for everyone | He booked another flight | He gave the money back  #8
+tf: He speaks French fluently. | F  #10
+mcq: When will the company call him? | *Before the end of the week | In a month | Tomorrow morning  #13
+dict: 3, 5, 12
+===
+id: ac02
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: Renting a flat
+ru: Rent, rooms and conditions
+setting: A woman phones the owner of a flat.
+--
+Owner [m-lb]: ألو، نعم؟ || Hello, yes?
+Salma [f-jo]: السلام عليكم. قرأت إعلانك عن الشقة. هل ما زالت متاحة؟ || Hello. I read your advert about the flat. Is it still available?
+Owner [m-lb]: نعم، ما زالت متاحة. الشقة في الطابق الثالث، وفيها غرفتا نوم وصالة واسعة. || Yes, it's still available. The flat is on the third floor, with two bedrooms and a spacious living room.
+Salma [f-jo]: وهل هي مفروشة؟ || And is it furnished?
+Owner [m-lb]: المطبخ مجهز بالكامل، لكن غرف النوم بدون أثاث. || The kitchen is fully equipped, but the bedrooms have no furniture.
+Salma [f-jo]: كم الإيجار في الشهر؟ || How much is the monthly rent?
+Owner [m-lb]: أربعمئة دينار، والماء والكهرباء على المستأجر. || Four hundred dinars, and water and electricity are paid by the tenant.
+Salma [f-jo]: هذا أكثر قليلًا مما أستطيع أن أدفعه. هل السعر قابل للتفاوض؟ || That's a little more than I can pay. Is the price negotiable?
+Owner [m-lb]: إذا وقعتِ عقدًا لمدة سنتين، يمكنني أن أخفضه إلى ثلاثمئة وخمسين. || If you sign a two-year contract, I can lower it to three hundred and fifty.
+Salma [f-jo]: هذا معقول. لكن عندي قطة، فهل هناك مشكلة؟ || That's reasonable. But I have a cat; is that a problem?
+Owner [m-lb]: لا مشكلة، بشرط ألّا يشتكي الجيران. || No problem, on condition that the neighbours don't complain.
+Salma [f-jo]: متى يمكنني أن أرى الشقة؟ || When can I see the flat?
+Owner [m-lb]: غدًا بعد الساعة الخامسة، إذا كان ذلك يناسبكِ. || Tomorrow after five, if that suits you.
+--
+vocab: إعلان = advertisement | الشقة = the flat | متاحة = available | أثاث = furniture | الإيجار = the rent | المستأجر = the tenant | عقد = contract | الجيران = the neighbours
+gist: Why is Salma calling? | *She is interested in renting a flat | She wants to sell her flat | She is complaining about a neighbour
+mcq: Which part of the flat has no furniture? | *The bedrooms | The kitchen | The whole flat  #5
+gap: The advertised rent is [[400|four hundred]] dinars a month.  #7
+mcq: What must she do to get a lower price? | *Sign a two-year contract | Pay in cash | Pay the first year in advance  #9
+gap: The lower rent would be [[350|three hundred and fifty|three hundred fifty]] dinars.  #9
+tf: The owner refuses to accept her cat. | F  #11
+mcq: When will she see the flat? | *Tomorrow after five | Tonight | At the weekend  #13
+dict: 4, 6, 12
+===
+id: ac03
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: The lost suitcase
+ru: At the airport baggage desk
+setting: A passenger's bag hasn't arrived.
+--
+Clerk [f-sa]: أهلًا، كيف أستطيع أن أساعدك؟ || Hello, how can I help you?
+Passenger [m-ae]: وصلت قبل ساعة من إسطنبول، لكن حقيبتي لم تصل. || I arrived an hour ago from Istanbul, but my suitcase didn't.
+Clerk [f-sa]: أنا آسفة. هل معك بطاقة الحقيبة؟ || I'm sorry. Do you have the baggage tag?
+Passenger [m-ae]: نعم، ها هي. || Yes, here it is.
+Clerk [f-sa]: شكرًا. ما لون الحقيبة وما حجمها؟ || Thank you. What colour is the suitcase, and what size?
+Passenger [m-ae]: حقيبة خضراء متوسطة الحجم، وعليها شريط أحمر. || A medium-sized green suitcase with a red ribbon on it.
+Clerk [f-sa]: لحظة، سأبحث في النظام. يبدو أن حقيبتك ما زالت في إسطنبول. || One moment, I'll check the system. It seems your suitcase is still in Istanbul.
+Passenger [m-ae]: يا إلهي! عندي اجتماع مهم صباح الغد، وكل ملابسي في الحقيبة. || Oh no! I have an important meeting tomorrow morning and all my clothes are in it.
+Clerk [f-sa]: ستصل الحقيبة على الرحلة القادمة، الليلة في الساعة الحادية عشرة. || The suitcase will come on the next flight, tonight at eleven.
+Passenger [m-ae]: هل يجب أن أنتظر هنا؟ || Do I have to wait here?
+Clerk [f-sa]: لا، سنرسلها إلى فندقك مجانًا. فقط اكتب العنوان ورقم هاتفك هنا. || No, we'll send it to your hotel for free. Just write the address and your phone number here.
+Passenger [m-ae]: وإذا لم تصل قبل الصباح؟ || And if it doesn't arrive before morning?
+Clerk [f-sa]: في هذه الحالة يمكنك أن تشتري ما تحتاج إليه، والشركة ستدفع الثمن. لا تنس أن تحتفظ بالفاتورة. || In that case you can buy what you need and the airline will pay. Don't forget to keep the receipt.
+--
+vocab: بطاقة = tag, card | حجم = size | شريط = ribbon | النظام = the system | اجتماع = meeting | الرحلة = the flight, trip | العنوان = the address | الفاتورة = the receipt
+gist: What is the man's problem? | *His suitcase hasn't arrived | He has missed his flight | He has lost his passport
+mcq: What does the suitcase look like? | *Green with a red ribbon | Red with a green ribbon | Black and small  #6
+mcq: Why is he worried? | *He has a meeting tomorrow and his clothes are in the bag | His medicine is in the bag | He is flying again tonight  #8
+gap: The suitcase will arrive tonight at [[11|eleven|11:00]] o'clock.  #9
+tf: He has to wait at the airport. | F  #11
+mcq: What should he keep if he buys things? | *The receipt | The baggage tag | His boarding pass  #13
+dict: 2, 3, 10
+===
+id: ac04
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: The internet isn't working
+ru: Calling technical support
+setting: A customer calls the internet company.
+--
+Agent [m-sa]: خدمة العملاء، مساء الخير. معك ماجد. || Customer service, good evening. This is Majid.
+Hanan [f-eg]: مساء الخير. الإنترنت مقطوع في بيتي منذ أمس، وأنا أعمل من البيت. || Good evening. The internet has been down at home since yesterday, and I work from home.
+Agent [m-sa]: أعتذر عن هذا الإزعاج. هل جربتِ إعادة تشغيل الجهاز؟ || I apologise for the inconvenience. Have you tried restarting the device?
+Hanan [f-eg]: نعم، ثلاث مرات، ولم يتغير شيء. || Yes, three times, and nothing changed.
+Agent [m-sa]: ما لون الضوء على الجهاز الآن؟ || What colour is the light on the device now?
+Hanan [f-eg]: الضوء أحمر، وكان أخضر من قبل. || The light is red; it was green before.
+Agent [m-sa]: هذا يعني أن المشكلة في الخط، وليست في الجهاز. || That means the problem is in the line, not in the device.
+Hanan [f-eg]: ومتى ستصلحون الخط؟ || And when will you repair the line?
+Agent [m-sa]: سيزوركِ الفني غدًا بين الساعة التاسعة والساعة الحادية عشرة. || The technician will visit you tomorrow between nine and eleven.
+Hanan [f-eg]: وماذا أفعل اليوم؟ يجب أن أرسل تقريرًا مهمًا الليلة. || And what do I do today? I have to send an important report tonight.
+Agent [m-sa]: سأضيف إلى هاتفكِ عشرين غيغابايت مجانًا، ويمكنكِ أن تستخدمي الهاتف بدلًا من الجهاز. || I'll add twenty gigabytes to your phone for free, and you can use the phone instead of the device.
+Hanan [f-eg]: هذا حل جيد. شكرًا على مساعدتك. || That's a good solution. Thank you for your help.
+--
+vocab: مقطوع = cut off, down | الإزعاج = the inconvenience | الجهاز = the device | الضوء = the light | الخط = the line | الفني = the technician | تقرير = report | حل = solution
+gist: What is the call about? | *A home internet problem | Buying a new phone | A mistake in a bill
+mcq: Since when has the internet been down? | *Since yesterday | Since this morning | For a week  #2
+gap: She restarted the device [[three|3]] times.  #4
+mcq: What does the red light mean? | *The problem is in the line | The device is broken | The bill isn't paid  #7
+gap: The technician will come tomorrow between nine and [[eleven|11|11:00]].  #9
+mcq: How can she send her report tonight? | *By using her phone's internet | From the office | From a neighbour's house  #11
+dict: 5, 7, 8
+===
+id: ac05
+lang: ar
+level: B1
+area: general
+format: talk
+title: How I learned Arabic
+ru: A learner's story
+setting: A man who learned Arabic as an adult shares his experience.
+--
+Daniel [m-ae]: بدأت أتعلم اللغة العربية عندما كان عمري ثلاثين سنة، وكان الجميع يقول لي إنها صعبة جدًا. || I began learning Arabic when I was thirty, and everyone told me it was very hard.
+Daniel [m-ae]: في الشهور الأولى حفظت كلمات كثيرة، لكنني لم أفهم الناس عندما كانوا يتكلمون. || In the first months I memorised many words, but I didn't understand people when they spoke.
+Daniel [m-ae]: كنت أقرأ جيدًا، أما الاستماع فكان مشكلتي الكبرى. || I could read well, but listening was my biggest problem.
+Daniel [m-ae]: ثم نصحني أستاذي بأن أستمع كل يوم إلى تسجيل قصير، حتى لو لم أفهم كل شيء. || Then my teacher advised me to listen to a short recording every day, even if I didn't understand everything.
+Daniel [m-ae]: كنت أسمع التسجيل مرة بدون نص، ثم أقرأ النص، ثم أسمعه مرة أخرى. || I would listen once without the text, then read the text, then listen again.
+Daniel [m-ae]: بعد ستة أشهر لاحظت فرقًا كبيرًا، وأصبحت أفهم نشرة الأخبار. || After six months I noticed a big difference, and I began to understand the news bulletin.
+Daniel [m-ae]: وتعلمت أيضًا ألّا أخاف من الأخطاء، لأن الناس يفرحون عندما تحاول أن تتكلم لغتهم. || I also learned not to be afraid of mistakes, because people are happy when you try to speak their language.
+Daniel [m-ae]: نصيحتي لكم بسيطة: عشرون دقيقة كل يوم أفضل من ثلاث ساعات في يوم واحد. || My advice to you is simple: twenty minutes every day is better than three hours in one day.
+--
+vocab: صعبة = difficult | حفظت = I memorised | الاستماع = listening | نصحني = advised me | تسجيل = recording | فرق = difference | الأخطاء = mistakes | نصيحتي = my advice
+gist: What is Daniel's main message? | *Regular short listening practice works | Arabic is too hard for adults | Reading is more important than listening
+gap: He started learning Arabic at the age of [[30|thirty]].  #1
+mcq: What was his biggest problem? | *Listening | Reading | Writing  #3
+mcq: What did his teacher advise? | *To listen to a short recording every day | To memorise more words | To move to an Arab country  #4
+gap: He noticed a big difference after [[six|6]] months.  #6
+tf: He says people get annoyed when you make mistakes. | F  #7
+gap: He recommends [[20|twenty]] minutes every day.  #8
+dict: 3, 5
+===
+id: ac06
+lang: ar
+level: B1
+area: general
+format: talk
+title: The story of coffee
+ru: From Yemen to the world
+setting: A short radio talk about the history of a drink.
+--
+Presenter [f-jo]: يشرب الناس في العالم أكثر من ملياري فنجان من القهوة كل يوم، فمن أين جاءت هذه العادة؟ || People around the world drink more than two billion cups of coffee every day, so where did this habit come from?
+Presenter [f-jo]: تقول قصة قديمة إن راعيًا في إثيوبيا لاحظ أن أغنامه لا تنام بعد أن أكلت ثمارًا حمراء. || An old story says that a shepherd in Ethiopia noticed that his sheep didn't sleep after eating red berries.
+Presenter [f-jo]: لا نعرف هل هذه القصة صحيحة، لكننا نعرف أن أهل اليمن كانوا يشربون القهوة في القرن الخامس عشر. || We don't know if this story is true, but we know that the people of Yemen were drinking coffee in the fifteenth century.
+Presenter [f-jo]: ومن ميناء المخا في اليمن انتقلت القهوة إلى مكة والقاهرة وإسطنبول. || And from the port of Mocha in Yemen, coffee moved to Mecca, Cairo and Istanbul.
+Presenter [f-jo]: وفي هذه المدن ظهرت المقاهي، وكان الناس يجتمعون فيها ليسمعوا الأخبار ويلعبوا الشطرنج. || In these cities coffee houses appeared, where people gathered to hear the news and play chess.
+Presenter [f-jo]: ثم وصلت القهوة إلى أوروبا عن طريق التجار في القرن السابع عشر. || Then coffee reached Europe through merchants in the seventeenth century.
+Presenter [f-jo]: وكلمة قهوة العربية هي أصل اسم هذا المشروب في لغات كثيرة. || And the Arabic word "qahwa" is the origin of this drink's name in many languages.
+Presenter [f-jo]: وما زالت القهوة حتى اليوم رمزًا للضيافة في البيوت العربية. || And to this day coffee is still a symbol of hospitality in Arab homes.
+--
+vocab: فنجان = (small) cup | العادة = the habit | القرن = the century | ميناء = port | المقاهي = the coffee houses | الشطرنج = chess | التجار = the merchants | رمز = symbol | ضيافة = hospitality
+gist: What is the talk about? | *How coffee spread through the world | How to make good coffee | Why coffee is bad for sleep
+mcq: What did the shepherd notice in the story? | *His sheep didn't sleep after eating red berries | His sheep were ill | He couldn't sleep at night  #2
+gap: People in Yemen drank coffee in the [[15th|fifteenth|15]] century.  #3
+mcq: What did people do in the first coffee houses? | *Hear the news and play chess | Read the newspapers | Sell spices  #5
+mcq: Who brought coffee to Europe? | *Merchants | Soldiers | Doctors  #6
+tf: The speaker says the shepherd story is certainly true. | F  #3
+gap: Coffee is a symbol of [[hospitality]] in Arab homes.  #8
+dict: 6, 7
+===
+id: ac07
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Podcast: Phones and sleep
+ru: An interview with a sleep doctor
+setting: A radio host talks to a doctor about sleeping badly.
+--
+Host [m-jo]: مستمعينا الأعزاء، أهلًا بكم. ضيفتنا اليوم الدكتورة هالة، وهي متخصصة في مشكلات النوم. || Dear listeners, welcome. Our guest today is Dr Hala, a specialist in sleep problems.
+Dr Hala [f-sa]: شكرًا على الدعوة. || Thank you for the invitation.
+Host [m-jo]: دكتورة، لماذا يشتكي كثير من الناس اليوم من قلة النوم؟ || Doctor, why do so many people today complain about lack of sleep?
+Dr Hala [f-sa]: هناك أسباب كثيرة، لكن السبب الذي أراه كل يوم هو الهاتف. || There are many reasons, but the one I see every day is the phone.
+Host [m-jo]: هل المشكلة في ضوء الشاشة؟ || Is the problem the light from the screen?
+Dr Hala [f-sa]: الضوء جزء من المشكلة، لكن الأهم هو ما نقرؤه. الأخبار والرسائل تجعل العقل نشيطًا في وقت يحتاج فيه إلى الهدوء. || The light is part of the problem, but what we read matters more. News and messages keep the mind active at a time when it needs calm.
+Host [m-jo]: أعترف بأنني أضع الهاتف بجانب السرير! || I admit I keep my phone next to the bed!
+Dr Hala [f-sa]: أغلب الناس يفعلون ذلك. أنا أنصح بترك الهاتف في غرفة أخرى قبل النوم بساعة. || Most people do. I advise leaving the phone in another room an hour before sleep.
+Host [m-jo]: لكنني أستخدمه كمنبه. || But I use it as an alarm clock.
+Dr Hala [f-sa]: اشترِ منبهًا عاديًا. ثمنه قليل، وفائدته كبيرة. || Buy an ordinary alarm clock. It costs little and helps a lot.
+Host [m-jo]: وماذا عن النوم في النهار؟ || And what about sleeping during the day?
+Dr Hala [f-sa]: النوم القصير مفيد، بشرط ألّا يزيد على نصف ساعة، وأن يكون قبل العصر. || A short nap is useful, provided it's no longer than half an hour and it's before late afternoon.
+Host [m-jo]: وما النصيحة الأخيرة لمستمعينا؟ || And what's your final piece of advice for our listeners?
+Dr Hala [f-sa]: ناموا واستيقظوا في الوقت نفسه كل يوم، حتى في أيام العطلة. || Go to sleep and wake up at the same time every day, even on days off.
+--
+vocab: متخصصة = specialist (f) | قلة = lack | الشاشة = the screen | العقل = the mind | الهدوء = calm, quiet | السرير = the bed | منبه = alarm clock | مفيد = useful
+gist: What is the main topic? | *How to sleep better | How to choose a phone | How to stay awake at work
+mcq: What does Dr Hala see as the most important problem with phones? | *What we read keeps the mind active | The light from the screen | The noise they make  #6
+gap: She advises leaving the phone in another room [[one|1|an]] hour before sleep.  #8
+mcq: What should the host buy? | *An ordinary alarm clock | A new phone | A better bed  #10
+gap: A nap should not be longer than half an [[hour]].  #12
+tf: She says it's fine to sleep late on days off. | F  #14
+dict: 5, 7, 11
+===
+id: ac08
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Podcast: From engineer to baker
+ru: Changing your career
+setting: An interview with a woman who opened a bakery.
+--
+Host [f-ae]: معنا اليوم السيدة لينا، التي تركت الهندسة وفتحت مخبزًا. أهلًا بكِ يا لينا. || With us today is Lina, who left engineering and opened a bakery. Welcome, Lina.
+Lina [f-jo]: أهلًا بكم. || Hello.
+Host [f-ae]: كيف بدأت القصة؟ || How did the story begin?
+Lina [f-jo]: عملت مهندسة ثماني سنوات، وكنت أخبز في عطلة نهاية الأسبوع لكي أرتاح من ضغط العمل. || I worked as an engineer for eight years, and I used to bake at weekends to relax from the pressure of work.
+Host [f-ae]: ومتى أصبحت الهواية مشروعًا؟ || And when did the hobby become a business?
+Lina [f-jo]: طلبت مني زميلة أن أصنع كعكة لحفل زفافها، وبعد الحفل اتصل بي عشرة أشخاص. || A colleague asked me to make a cake for her wedding, and after the party ten people called me.
+Host [f-ae]: وماذا قالت عائلتكِ عندما تركتِ الوظيفة؟ || And what did your family say when you left your job?
+Lina [f-jo]: كان أبي قلقًا، أما زوجي فشجعني من البداية. || My father was worried, but my husband encouraged me from the start.
+Host [f-ae]: ما أصعب شيء في السنة الأولى؟ || What was the hardest thing in the first year?
+Lina [f-jo]: ليس الاستيقاظ في الرابعة صباحًا كما يظن الناس، بل الحسابات. كنت أبيع كثيرًا وأربح قليلًا. || Not waking up at four in the morning, as people think, but the accounts. I was selling a lot and earning little.
+Host [f-ae]: وكيف حللتِ هذه المشكلة؟ || And how did you solve that problem?
+Lina [f-jo]: استخدمت خبرتي في الهندسة. حسبت تكلفة كل نوع من الخبز، ثم توقفت عن بيع الأنواع التي لا تربح. || I used my engineering experience. I calculated the cost of each kind of bread, then stopped selling the kinds that didn't make a profit.
+Host [f-ae]: هل ندمتِ على قراركِ؟ || Have you regretted your decision?
+Lina [f-jo]: أبدًا. أعمل ساعات أطول، لكنني أرى نتيجة عملي على وجوه الناس كل صباح. || Never. I work longer hours, but I see the result of my work on people's faces every morning.
+--
+vocab: مخبز = bakery | ضغط = pressure | الهواية = the hobby | مشروع = project, business | حفل = party, ceremony | شجعني = encouraged me | الحسابات = the accounts | تكلفة = cost | قرار = decision
+gist: What is Lina's story? | *She left engineering to run a bakery | She lost her job and became a teacher | She builds kitchens for restaurants
+gap: She worked as an engineer for [[eight|8]] years.  #4
+mcq: What turned her hobby into a business? | *A cake for a colleague's wedding | A cooking competition | A loan from the bank  #6
+mcq: Who was worried about her decision? | *Her father | Her husband | Her colleague  #8
+mcq: What was hardest in the first year? | *The accounts | Getting up early | Finding customers  #10
+mcq: How did she solve the problem? | *She stopped selling unprofitable products | She raised all the prices | She hired an accountant  #12
+tf: She regrets leaving engineering. | F  #14
+dict: 3, 5, 8

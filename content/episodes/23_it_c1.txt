@@ -1,0 +1,196 @@
+id: id01
+lang: it
+level: C1
+area: general
+format: podcast
+title: Podcast: The art of saying no
+ru: Why refusing is so hard
+setting: A conversation between a radio host and a philosopher.
+--
+Host [f-it]: Professor Neri, il suo ultimo libro è un elogio del rifiuto. Eppure mi ha detto di sì quando l'ho invitata: devo sentirmi lusingata? || Professor Neri, your latest book is in praise of refusal. And yet you said yes when I invited you: should I feel flattered?
+Neri [m-it]: Dovrebbe, eccome! Un sì ha valore soltanto se chi lo pronuncia sarebbe stato capace di dire di no. || You certainly should! A yes has value only if the person saying it would have been capable of saying no.
+Host [f-it]: Perché ci costa tanto rifiutare, anche quando sappiamo di non farcela? || Why does refusing cost us so much, even when we know we can't manage?
+Neri [m-it]: Perché scambiamo la richiesta per la persona. Dico di no a una cena, e mi pare di dire di no a un'amicizia. || Because we mistake the request for the person. I say no to a dinner, and it seems to me I'm saying no to a friendship.
+Host [f-it]: E così inventiamo scuse: il mal di testa, la suocera, l'idraulico. || And so we invent excuses: the headache, the mother-in-law, the plumber.
+Neri [m-it]: Che è il modo peggiore, perché la scusa lascia la porta socchiusa. L'altro propone subito un'altra data, e siamo daccapo. || Which is the worst way, because an excuse leaves the door ajar. The other person immediately suggests another date, and we're back to square one.
+Host [f-it]: Quindi meglio un no secco? || So a blunt no is better?
+Neri [m-it]: Secco no, chiaro sì. Si può essere gentili nel tono e fermi nella sostanza. Di solito facciamo il contrario: siamo vaghi, e poi risentiti. || Not blunt, but clear. One can be kind in tone and firm in substance. Usually we do the opposite: we're vague, and then resentful.
+Host [f-it]: Mi permetta un'obiezione. Chi ha un contratto precario non può permettersi tanta chiarezza con il capo. || Allow me an objection. Someone on an insecure contract can't afford such clarity with the boss.
+Neri [m-it]: È l'obiezione più seria, e le do ragione: il no è anche un privilegio. Proprio per questo chi può dirlo dovrebbe farlo, anche a nome di chi non può. || It's the most serious objection, and I grant it: no is also a privilege. Precisely for that reason those who can say it should do so, also on behalf of those who can't.
+Host [f-it]: C'è un no che rimpiange? || Is there a no you regret?
+Neri [m-it]: Uno. A mio padre, che voleva insegnarmi a pescare. Avevo sempre troppo da fare. Vede, bisogna imparare a dire di no anche agli impegni sbagliati. || One. To my father, who wanted to teach me to fish. I always had too much to do. You see, we also have to learn to say no to the wrong commitments.
+--
+vocab: elogio = praise | lusingata = flattered (f) | scuse = excuses | socchiusa = ajar | daccapo = back at the start | secco = blunt, dry | risentiti = resentful | precario = insecure, temporary | rimpiange = regrets | impegni = commitments
+gist: What does Professor Neri recommend? | *Refusing clearly but kindly | Always inventing a polite excuse | Saying yes to every invitation
+mcq: Why do we find it hard to refuse, in his view? | *We confuse the request with the person | We are afraid of losing money | We forget what we promised  #4
+mcq: What's wrong with excuses? | *They leave the possibility open | Nobody believes them | They are impolite  #6
+mcq: What objection does the host raise? | *Not everyone can afford to refuse | Refusing is rude | Most people like to say yes  #9
+tf: Neri rejects the host's objection. | F  #10
+mcq: What does he regret? | *Not going fishing with his father | Accepting this interview | Leaving his job  #12
+gap: He says that saying no is also a [[privilege]].  #10
+dict: 3, 6, 10
+===
+id: id02
+lang: it
+level: C1
+area: general
+format: podcast
+title: Interview: Behind the crossword
+ru: The woman who invents puzzles
+setting: A cultural programme interviews a crossword setter.
+--
+Host [m-it]: Ogni settimana migliaia di persone la maledicono con la matita in mano. Come ci si sente? || Every week thousands of people curse you, pencil in hand. How does it feel?
+Ada [f-it]: Benissimo! Se nessuno mi maledice, vuol dire che lo schema era troppo facile. || Wonderful! If nobody curses me, it means the puzzle was too easy.
+Host [m-it]: Da dove si comincia, dalle parole o dalle definizioni? || Where do you start, from the words or the clues?
+Ada [f-it]: Dalle parole. Prima costruisco l'incrocio, che è un lavoro da ingegnere. Poi scrivo le definizioni, che è un lavoro da bugiarda. || From the words. First I build the grid, which is an engineer's job. Then I write the clues, which is a liar's job.
+Host [m-it]: Da bugiarda? || A liar's?
+Ada [f-it]: Una bugiarda onesta, però. La definizione deve portarla fuori strada, ma quando trova la soluzione lei deve dire: era sotto i miei occhi! || An honest liar, though. The clue has to lead you astray, but when you find the solution you should say: it was right under my nose!
+Host [m-it]: Ci fa un esempio? || Can you give us an example?
+Ada [f-it]: "Si apre anche se nessuno bussa". Quasi tutti pensano a una porta. || "It opens even if nobody knocks." Almost everyone thinks of a door.
+Host [m-it]: E invece? || And instead?
+Ada [f-it]: L'ombrello. Un lettore mi ha scritto che ci aveva litigato per tre giorni con la moglie. || The umbrella. A reader wrote to me that he'd argued about it with his wife for three days.
+Host [m-it]: Un programma oggi compone uno schema in un secondo. Perché continuare a mano? || Today a program can compose a grid in a second. Why carry on by hand?
+Ada [f-it]: Perché il programma sa quali parole si incrociano, ma non sa quali parole si divertono a stare vicine. || Because the program knows which words cross, but not which words enjoy being next to each other.
+Host [m-it]: C'è una parola che non ha mai usato? || Is there a word you've never used?
+Ada [f-it]: Ce n'è una che conservo per l'ultimo schema della mia vita. E naturalmente non gliela dico. || There's one I'm saving for the last puzzle of my life. And naturally I'm not telling you.
+--
+vocab: maledicono = curse | schema = grid, puzzle | definizioni = clues | bugiarda = liar (f) | fuori strada = astray | bussa = knocks | aveva litigato = had argued | si incrociano = cross each other | conservo = I'm keeping
+gist: How does Ada describe her work? | *A mix of precise construction and honest deception | A boring technical routine | A way to teach vocabulary to children
+mcq: How does she feel when readers curse her? | *Pleased | Guilty | Offended  #2
+mcq: What does she do first? | *Build the grid | Write the clues | Test it on friends  #4
+mcq: What is the answer to the clue about something that opens? | *An umbrella | A door | A window  #10
+gap: The reader argued with his wife for [[three|3]] days.  #10
+mcq: What can't a program do, according to her? | *Sense which words go well together | Cross words correctly | Work quickly  #12
+tf: She tells the host the word she has never used. | F  #14
+dict: 4, 8, 12
+===
+id: id03
+lang: it
+level: C1
+area: general
+format: lecture
+title: Lecture: The invention of the landscape
+ru: How we learned to love mountains
+setting: A university lecture on cultural history.
+--
+Lecturer [f-it]: Oggi paghiamo volentieri per una camera con vista sulle montagne. Un viaggiatore del Seicento avrebbe chiesto uno sconto. || Today we happily pay for a room with a view of the mountains. A seventeenth-century traveller would have asked for a discount.
+Lecturer [f-it]: Per secoli, infatti, le Alpi sono state considerate un ostacolo, un luogo di pericoli e, al massimo, un errore della natura. || For centuries, in fact, the Alps were considered an obstacle, a place of danger and, at best, a mistake of nature.
+Lecturer [f-it]: C'era chi, attraversandole in carrozza, abbassava le tendine per non vederle. || There were those who, crossing them by carriage, would lower the blinds so as not to see them.
+Lecturer [f-it]: Che cosa è cambiato? Non le montagne, evidentemente, ma lo sguardo. || What changed? Not the mountains, obviously, but the gaze.
+Lecturer [f-it]: Nel corso del Settecento si diffuse il gusto del sublime, cioè il piacere di sentirsi piccoli di fronte a qualcosa di immenso. || During the eighteenth century a taste for the sublime spread: that is, the pleasure of feeling small before something immense.
+Lecturer [f-it]: Attenzione, però: è un piacere che presuppone la sicurezza. Il contadino che rischiava la valanga non trovava nulla di sublime nella neve. || But be careful: it's a pleasure that presupposes safety. The peasant who risked an avalanche found nothing sublime in the snow.
+Lecturer [f-it]: Ai pittori e ai poeti seguirono gli alpinisti, agli alpinisti gli alberghi, agli alberghi le ferrovie. || Painters and poets were followed by climbers, climbers by hotels, hotels by railways.
+Lecturer [f-it]: E così il paesaggio, che era nato come esperienza di solitudine, diventò un prodotto da vendere in cartolina. || And so the landscape, which had been born as an experience of solitude, became a product to be sold on a postcard.
+Lecturer [f-it]: Non lo dico con disprezzo. Senza quelle cartoline, probabilmente, non avremmo mai sentito il bisogno di proteggere ciò che raffiguravano. || I don't say this with contempt. Without those postcards, probably, we'd never have felt the need to protect what they depicted.
+Lecturer [f-it]: La Costituzione italiana, del resto, è tra le poche a nominare esplicitamente il paesaggio fra i beni da tutelare. || The Italian Constitution, moreover, is among the few to name the landscape explicitly among the assets to be protected.
+Lecturer [f-it]: La domanda che vi lascio è questa: quali luoghi che oggi troviamo brutti saranno ammirati dai nostri nipoti? || The question I leave you with is this: which places that we find ugly today will be admired by our grandchildren?
+--
+vocab: sconto = discount | ostacolo = obstacle | tendine = blinds, curtains | sguardo = gaze | contadino = peasant | valanga = avalanche | ferrovie = railways | paesaggio = landscape | disprezzo = contempt | tutelare = to protect | nipoti = grandchildren
+gist: What is the lecture's main idea? | *Our idea of beautiful nature has a history | The Alps are more dangerous than before | Tourism destroyed the mountains
+mcq: What did some travellers do when crossing the Alps? | *They lowered the blinds | They painted them | They sang  #3
+mcq: What does the pleasure of the sublime depend on? | *Being safe | Being alone | Being rich  #6
+mcq: What positive effect does she see in postcards? | *They made us want to protect nature | They made painters famous | They paid for railways  #9
+gap: The Italian [[constitution]] explicitly mentions the landscape.  #10
+tf: The mountains themselves changed in the eighteenth century. | F  #4
+dict: 4, 8, 11
+===
+id: id04
+lang: it
+level: C1
+area: general
+format: meeting
+title: The mistake in the exhibition catalogue
+ru: Crisis at the museum
+setting: Three museum colleagues meet a week before an exhibition opens.
+--
+Direttrice [f-it]: Vi ho convocati d'urgenza perché mancano sette giorni all'inaugurazione e abbiamo tremila cataloghi sbagliati. || I've called you in urgently because the opening is seven days away and we have three thousand incorrect catalogues.
+Renzo [m-it]: Sbagliati è una parola grossa. C'è un'attribuzione da correggere a pagina quarantadue. || Incorrect is a strong word. There's one attribution to be corrected on page forty-two.
+Direttrice [f-it]: Renzo, abbiamo attribuito un disegno al maestro, quando da due mesi sapevamo che è di un'allieva. || Renzo, we've attributed a drawing to the master, when for two months we've known it's by a female pupil.
+Livia [f-it]: E non è un dettaglio qualunque. L'intera mostra parla delle donne dimenticate dalla storia dell'arte! || And it's no ordinary detail. The whole exhibition is about women forgotten by art history!
+Renzo [m-it]: Me ne assumo la responsabilità. La correzione era nella mia posta e mi è sfuggita. || I take responsibility for it. The correction was in my inbox and it escaped me.
+Direttrice [f-it]: Apprezzo la franchezza. Ora però pensiamo ai rimedi. Ristampare quanto costa? || I appreciate your frankness. Now let's think about remedies, though. What does reprinting cost?
+Livia [f-it]: Undicimila euro, e la tipografia non ci garantisce la consegna in tempo. || Eleven thousand euros, and the printer won't guarantee delivery in time.
+Renzo [m-it]: Potremmo inserire un foglietto con la rettifica. Lo fanno tutti. || We could insert a slip with the correction. Everyone does it.
+Livia [f-it]: Un foglietto che cade alla prima pagina girata. Sarebbe come cancellarla una seconda volta. || A slip that falls out as soon as you turn a page. It would be like erasing her a second time.
+Direttrice [f-it]: E se invece di nasconderlo, questo errore lo raccontassimo? || And what if, instead of hiding this mistake, we told its story?
+Renzo [m-it]: In che senso? || In what sense?
+Direttrice [f-it]: Una parete all'ingresso: il catalogo aperto a pagina quarantadue, e accanto la storia di come ci siamo cascati anche noi. || A wall at the entrance: the catalogue open at page forty-two, and beside it the story of how we fell for it too.
+Livia [f-it]: È coraggioso. Trasforma un imbarazzo nell'argomento più forte della mostra. || It's brave. It turns an embarrassment into the strongest argument in the exhibition.
+Renzo [m-it]: Il nostro sponsor non farà salti di gioia. || Our sponsor won't be jumping for joy.
+Direttrice [f-it]: Allo sponsor telefono io, prima che lo venga a sapere dai giornali. Livia, mi servono i testi entro giovedì. || I'll phone the sponsor myself, before they hear about it from the newspapers. Livia, I need the texts by Thursday.
+Livia [f-it]: Li avrà mercoledì. E Renzo potrebbe firmarli con me. || You'll have them on Wednesday. And Renzo could sign them with me.
+Renzo [m-it]: Volentieri. Mi sembra il minimo. || Gladly. It's the least I can do.
+--
+vocab: convocati = called to a meeting | inaugurazione = opening | allieva = pupil (f) | mi è sfuggita = it escaped me | franchezza = frankness | tipografia = printing house | rettifica = correction | ci siamo cascati = we fell for it | parete = wall | imbarazzo = embarrassment
+gist: What do they decide to do about the mistake? | *Show it openly as part of the exhibition | Reprint all the catalogues | Say nothing about it
+gap: There are [[3000|three thousand|3,000|3.000]] catalogues with the error.  #1
+mcq: Who really made the drawing? | *A female pupil | The master | Nobody knows  #3
+mcq: Why did the mistake happen? | *Renzo missed a message | The printer changed the text | The expert lied  #5
+mcq: Why does Livia reject the correction slip? | *It would make the artist disappear again | It costs too much | The sponsor would refuse  #9
+mcq: What will the director do herself? | *Phone the sponsor | Write the texts | Call the newspapers  #15
+gap: Reprinting would cost [[11000|11,000|eleven thousand|11.000]] euros.  #7
+tf: Livia says the texts will be ready on Wednesday. | T  #16
+dict: 5, 10, 13
+===
+id: id05
+lang: it
+level: C1
+area: general
+format: news
+title: Report: Venice behind the barrier
+ru: Living with the tide
+setting: An in-depth radio report about flooding in Venice.
+--
+Reporter [m-it]: Quando la marea supera una certa soglia, settantotto paratoie gialle emergono dal fondo del mare e isolano la laguna di Venezia dall'Adriatico. || When the tide exceeds a certain threshold, seventy-eight yellow gates rise from the seabed and cut the Venetian lagoon off from the Adriatic.
+Reporter [m-it]: Il sistema, chiamato Mose, è entrato in funzione nell'ottobre del 2020, dopo anni di ritardi, polemiche e inchieste giudiziarie. || The system, called Mose, came into operation in October 2020, after years of delays, controversy and judicial investigations.
+Shopkeeper [f-it]: Il primo giorno mi ero infilata gli stivali per abitudine. Sono uscita, e la piazza era asciutta. Mi sono messa a piangere. || On the first day I'd put my boots on out of habit. I went out, and the square was dry. I burst into tears.
+Reporter [m-it]: Chi ha un negozio a pianterreno, qui, ha imparato a tenere la merce sugli scaffali più alti. || Anyone with a ground-floor shop here has learned to keep the goods on the highest shelves.
+Reporter [m-it]: Ma la barriera non è una soluzione definitiva, e sono gli stessi tecnici a ricordarlo. || But the barrier isn't a definitive solution, and it's the engineers themselves who point this out.
+Expert [f-it]: Ogni chiusura ferma le navi e rallenta il ricambio dell'acqua. Finché accade qualche volta all'anno, la laguna lo sopporta. || Every closure stops the ships and slows the renewal of the water. As long as it happens a few times a year, the lagoon can bear it.
+Expert [f-it]: Se però il livello del mare continuerà a salire, dovremo chiudere sempre più spesso, e una laguna sempre chiusa smette di essere una laguna. || But if the sea level goes on rising, we'll have to close more and more often, and a lagoon that's always closed stops being a lagoon.
+Reporter [m-it]: C'è poi una marea di cui si parla meno: quella degli abitanti che se ne vanno. || Then there's a tide that's talked about less: that of the inhabitants who are leaving.
+Reporter [m-it]: Nel centro storico vivevano circa centosettantamila persone a metà del Novecento. Oggi sono meno di cinquantamila. || About a hundred and seventy thousand people lived in the historic centre in the mid-twentieth century. Today there are fewer than fifty thousand.
+Shopkeeper [f-it]: L'acqua la possiamo fermare. Ma se nessuno compra più il pane, a che serve restare all'asciutto? || The water we can stop. But if nobody buys bread any more, what's the use of staying dry?
+--
+vocab: marea = tide | soglia = threshold | paratoie = floodgates | inchieste = investigations | stivali = boots | asciutta = dry (f) | scaffali = shelves | ricambio = renewal, exchange | sopporta = bears, tolerates | a metà del = in the middle of
+gist: What does the report suggest about Venice? | *The barrier helps, but deeper problems remain | The barrier has never worked | The city is no longer at risk
+gap: The system has [[78|seventy-eight|seventy eight]] gates.  #1
+mcq: Why did the shopkeeper cry? | *The square was dry | Her shop was flooded | She lost her boots  #3
+mcq: What is a disadvantage of closing the barrier? | *Ships stop and less fresh water enters | It is too noisy | Tourists can't leave  #6
+mcq: What is the "other tide"? | *Residents leaving the city | Tourists arriving | Rising prices  #8
+gap: Fewer than [[50,000|50000|fifty thousand|50.000]] people live in the historic centre today.  #9
+tf: The engineers consider the barrier a permanent solution. | F  #5
+dict: 5, 8, 10
+===
+id: id06
+lang: it
+level: C1
+area: general
+format: debate
+title: Debate: Should dialects be taught at school?
+ru: Heritage or nostalgia?
+setting: A teacher and a writer debate on the radio.
+--
+Host [m-it]: Il dialetto a scuola: patrimonio da salvare o nostalgia fuori tempo? Con noi la preside Tilde Moro e lo scrittore Ivo Sanna. || Dialect at school: a heritage to be saved or outdated nostalgia? With us are the headteacher Tilde Moro and the writer Ivo Sanna.
+Ivo [m-it]: Mia nonna conosceva una dozzina di parole per dire "pioggia". Io ne ho ereditate tre, mia figlia una sola. Se questa non è una perdita, ditemi voi che cos'è. || My grandmother knew a dozen words for "rain". I inherited three of them, my daughter only one. If that isn't a loss, you tell me what is.
+Tilde [f-it]: È una perdita, non lo nego. Dubito però che un'ora alla settimana, magari con il voto, possa restituirgliele. || It's a loss, I don't deny it. But I doubt that an hour a week, perhaps with a mark, could give them back to her.
+Ivo [m-it]: Allora aboliamo anche la poesia, visto che nessuno diventa poeta in un'ora alla settimana! || Then let's abolish poetry too, since nobody becomes a poet in an hour a week!
+Tilde [f-it]: Non mi faccia dire quello che non ho detto. Il punto è un altro: nella mia scuola un alunno su tre ha genitori nati all'estero. Quale dialetto insegno, e a chi? || Don't put words in my mouth. The point is another: in my school one pupil in three has parents born abroad. Which dialect do I teach, and to whom?
+Ivo [m-it]: A tutti, proprio per questo. Un ragazzo arrivato da lontano che sa scherzare in dialetto col vicino di casa non è più uno straniero. || To everyone, for that very reason. A boy from far away who can joke in dialect with his neighbour is no longer a foreigner.
+Tilde [f-it]: È un'immagine bellissima. Ma il dialetto è stato usato anche per tracciare confini: noi di qua, voi di là. || It's a lovely image. But dialect has also been used to draw borders: us here, you there.
+Host [m-it]: Ivo, c'è questo rischio? || Ivo, is there that risk?
+Ivo [m-it]: C'è, e sarebbe ipocrita negarlo. Una lingua diventa un muro quando la si trasforma in bandiera. || There is, and it would be hypocritical to deny it. A language becomes a wall when it's turned into a flag.
+Tilde [f-it]: Le faccio una controproposta: niente materia nuova. I ragazzi intervistano i nonni, registrano le parole, e chi viene da fuori porta quelle della sua famiglia. || I'll make you a counter-proposal: no new subject. The children interview their grandparents, record the words, and those from elsewhere bring those of their own families.
+Ivo [m-it]: Un archivio di tutte le voci del quartiere... Mi ha tolto le parole di bocca. || An archive of all the voices of the neighbourhood... You've taken the words out of my mouth.
+Tilde [f-it]: E senza voto, mi raccomando. || And no marks, please.
+Ivo [m-it]: Senza voto. Mia nonna, del resto, non ne ha mai preso uno. || No marks. My grandmother, after all, never got one.
+--
+vocab: patrimonio = heritage | preside = headteacher | ereditate = inherited | perdita = loss | voto = mark, grade | aboliamo = let's abolish | all'estero = abroad | scherzare = to joke | confini = borders | bandiera = flag | archivio = archive
+gist: What do they finally agree on? | *A school project collecting everyone's words | A new compulsory subject | Keeping dialect out of school
+mcq: What example does Ivo give of the loss? | *Words for "rain" | Old recipes | Family songs  #2
+gap: In Tilde's school, one pupil in [[three|3]] has parents born abroad.  #5
+mcq: How does Ivo answer her worry about foreign pupils? | *Dialect can help them belong | They can learn it later | They should study Italian only  #6
+mcq: What danger of dialect does Tilde mention? | *It can be used to exclude people | It is hard to spell | It confuses small children  #7
+tf: Ivo completely denies the risk. | F  #9
+mcq: What must not be part of the project? | *Marks | Recordings | Grandparents  #12
+dict: 6, 7, 9

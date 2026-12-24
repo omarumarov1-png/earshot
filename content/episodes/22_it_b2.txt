@@ -1,0 +1,252 @@
+id: ic01
+lang: it
+level: B2
+area: general
+format: news
+title: News: The forest that grew back
+ru: Nature returns to abandoned villages
+setting: A radio news report.
+--
+Anchor [f-it]: Negli ultimi settant'anni la superficie dei boschi italiani è quasi raddoppiata. Una buona notizia? Non per tutti. || Over the past seventy years the area covered by Italian woodland has almost doubled. Good news? Not for everyone.
+Reporter [m-it]: Mi trovo in un paese dell'Appennino dove un tempo vivevano novecento persone. Oggi ne restano quarantadue. || I'm in a village in the Apennines where nine hundred people once lived. Today forty-two remain.
+Reporter [m-it]: Dove c'erano campi coltivati, adesso crescono querce e castagni, e sono tornati i lupi. || Where there were cultivated fields, oaks and chestnuts now grow, and the wolves have come back.
+Farmer [f-it]: Io ai lupi non voglio male, ma in un anno mi hanno ucciso undici pecore. Chi me le ripaga? || I don't wish the wolves any harm, but in one year they've killed eleven of my sheep. Who's going to pay me for them?
+Reporter [m-it]: La regione promette rimborsi, ma secondo gli allevatori arrivano con mesi di ritardo. || The region promises compensation, but according to farmers it arrives months late.
+Reporter [m-it]: Gli esperti ricordano inoltre che un bosco abbandonato non è un bosco sano: senza manutenzione aumenta il rischio di incendi. || Experts also point out that an abandoned wood isn't a healthy wood: without maintenance the risk of fires increases.
+Reporter [m-it]: Per questo una cooperativa di giovani ha proposto di gestire duecento ettari, vendendo il legno e organizzando escursioni. || That's why a cooperative of young people has proposed managing two hundred hectares, selling the timber and organising excursions.
+Farmer [f-it]: All'inizio pensavo che sarebbero scappati al primo inverno. Invece sono ancora qui, e uno di loro ha riaperto il forno. || At first I thought they'd run away at the first winter. Instead they're still here, and one of them has reopened the bakery.
+Anchor [f-it]: Un piccolo segnale di vita, in un paese che molti davano già per morto. || A small sign of life, in a village that many had already given up for dead.
+--
+vocab: boschi = woods | raddoppiata = doubled | querce = oaks | lupi = wolves | pecore = sheep | rimborsi = compensation payments | allevatori = livestock farmers | incendi = fires | forno = bakery, oven
+gist: What does the report show? | *The return of the forest brings both problems and opportunities | Italy is losing its forests | Wolves have disappeared from Italy
+gap: Today [[42|forty-two|forty two]] people live in the village.  #2
+mcq: What is the farmer's complaint? | *Wolves have killed her sheep | Trees block the road | Young people are noisy  #4
+mcq: What is wrong with the compensation? | *It arrives late | It is too small | It has been cancelled  #5
+mcq: Why is an abandoned wood dangerous? | *Fires are more likely | Trees fall on houses | It attracts hunters  #6
+tf: The farmer always believed the young people would stay. | F  #8
+mcq: What has one of the young people done? | *Reopened the bakery | Bought sheep | Built a hotel  #8
+dict: 3, 5, 9
+===
+id: ic02
+lang: it
+level: B2
+area: general
+format: news
+title: News: The four-day week, one year on
+ru: Results from an Italian company
+setting: A business report on the radio.
+--
+Anchor [m-it]: Lavorare quattro giorni ed essere pagati per cinque: un'azienda di Bergamo ci prova da un anno. Vediamo com'è andata. || Working four days and being paid for five: a company in Bergamo has been trying it for a year. Let's see how it went.
+Reporter [f-it]: L'azienda produce macchine per il caffè e ha centoventi dipendenti. Dal gennaio scorso il venerdì è libero per tutti, a turno anche in fabbrica. || The company makes coffee machines and has a hundred and twenty employees. Since last January Friday has been free for everyone, in rotation in the factory too.
+Reporter [f-it]: I risultati hanno sorpreso la stessa direzione: la produzione è rimasta stabile e le assenze per malattia sono diminuite di un terzo. || The results surprised management itself: production has remained stable and sick leave has fallen by a third.
+Director [m-it]: Non abbiamo fatto miracoli. Abbiamo eliminato metà delle riunioni e nessuno ne ha sentito la mancanza. || We haven't worked miracles. We got rid of half the meetings and nobody missed them.
+Reporter [f-it]: Non sono mancate le difficoltà. Nei primi mesi alcuni clienti si sono lamentati perché il venerdì non rispondeva nessuno. || There was no lack of difficulties. In the first months some customers complained because nobody answered on Fridays.
+Reporter [f-it]: L'azienda ha quindi creato un servizio di assistenza a rotazione, che costa meno di quanto si temesse. || So the company set up a rotating support service, which costs less than feared.
+Worker [f-it]: Il venerdì porto mio padre a fare fisioterapia. Prima dovevo chiedere un permesso ogni volta. || On Fridays I take my father to physiotherapy. Before, I had to ask for time off every time.
+Reporter [f-it]: I sindacati applaudono, ma avvertono: il modello non è facile da copiare negli ospedali o nei negozi. || The unions applaud, but warn: the model isn't easy to copy in hospitals or shops.
+Anchor [m-it]: L'esperimento continuerà per altri due anni, e altre sei imprese della zona hanno chiesto di partecipare. || The experiment will continue for another two years, and six other firms in the area have asked to take part.
+--
+vocab: dipendenti = employees | a turno = in turns | direzione = management | assenze = absences | riunioni = meetings | si sono lamentati = complained | permesso = leave, permission | sindacati = trade unions | imprese = firms
+gist: How did the experiment go? | *Well, after some early problems were solved | It failed and was stopped | It raised costs sharply
+gap: The company has [[120|one hundred and twenty|a hundred and twenty]] employees.  #2
+gap: Sick leave has fallen by a [[third|1/3]].  #3
+mcq: What did the company cut? | *Half of its meetings | Salaries | Its staff  #4
+mcq: Why did customers complain? | *Nobody answered on Fridays | Prices went up | Machines arrived late  #5
+mcq: Where would the model be hard to copy? | *In hospitals and shops | In factories | In offices  #8
+gap: [[Six|6]] other firms want to take part.  #9
+dict: 4, 5, 7
+===
+id: ic03
+lang: it
+level: B2
+area: general
+format: podcast
+title: Interview: The man who repairs violins
+ru: A craftsman in Cremona
+setting: A journalist visits a workshop in Cremona.
+--
+Host [f-it]: Siamo a Cremona, nella bottega di Aldo Ferri, liutaio da quarant'anni. Signor Ferri, che cosa rende speciale un violino? || We're in Cremona, in the workshop of Aldo Ferri, a violin maker for forty years. Mr Ferri, what makes a violin special?
+Aldo [m-it]: Tutti si aspettano che io parli della vernice segreta. In realtà conta soprattutto il legno, e la pazienza di aspettare che sia pronto. || Everyone expects me to talk about the secret varnish. In reality what matters most is the wood, and the patience to wait until it's ready.
+Host [f-it]: Quanto bisogna aspettare? || How long do you have to wait?
+Aldo [m-it]: Almeno dieci anni. Quello che uso oggi l'ha comprato mio padre. || At least ten years. What I use today was bought by my father.
+Host [f-it]: Quindi lei compra legno per chi verrà dopo. || So you buy wood for those who come after.
+Aldo [m-it]: Esatto. È un mestiere in cui si lavora sempre per qualcuno che non si conosce. || Exactly. It's a trade in which you always work for someone you don't know.
+Host [f-it]: Qual è stata la riparazione più difficile? || What was the hardest repair?
+Aldo [m-it]: Un violino su cui si era seduto un signore molto robusto. Era in trentadue pezzi. Ci ho messo otto mesi. || A violin that a very stout gentleman had sat on. It was in thirty-two pieces. It took me eight months.
+Host [f-it]: E suonava come prima? || And did it sound as before?
+Aldo [m-it]: Il proprietario diceva di no. Diceva che suonava meglio, ma forse voleva solo consolarmi per il conto! || The owner said it didn't. He said it sounded better, but perhaps he only wanted to console me about the bill!
+Host [f-it]: Oggi si trovano violini a cento euro, fatti a macchina. La preoccupano? || Today you can find machine-made violins for a hundred euros. Do they worry you?
+Aldo [m-it]: Al contrario. Un bambino comincia con quello, e se si innamora della musica, prima o poi arriva da me. || On the contrary. A child starts with one of those, and if they fall in love with music, sooner or later they come to me.
+Host [f-it]: E chi prenderà il suo posto? || And who will take your place?
+Aldo [m-it]: Ho due apprendiste, una viene dalla Corea. All'inizio non parlava italiano, ma ascoltava il legno meglio di me. || I have two apprentices; one comes from Korea. At first she didn't speak Italian, but she listened to the wood better than I do.
+--
+vocab: bottega = workshop | liutaio = violin maker | vernice = varnish | legno = wood | pazienza = patience | mestiere = trade, craft | il conto = the bill | si innamora = falls in love | apprendiste = apprentices (f)
+gist: What does Aldo value most in his work? | *Patience and good wood | Secret recipes | Modern machines
+gap: The wood has to wait at least [[ten|10]] years.  #4
+mcq: Who bought the wood he uses today? | *His father | His apprentice | A customer  #4
+gap: The broken violin was in [[32|thirty-two|thirty two]] pieces.  #8
+mcq: How had it been broken? | *Someone had sat on it | It fell from a stage | It got wet  #8
+mcq: How does he feel about cheap violins? | *They may bring him customers later | They will destroy his trade | They should be banned  #12
+tf: His Korean apprentice spoke perfect Italian from the start. | F  #14
+dict: 4, 6, 12
+===
+id: ic04
+lang: it
+level: B2
+area: general
+format: podcast
+title: Podcast: Do we still know how to be bored?
+ru: Children, screens and empty afternoons
+setting: A host talks to a child psychologist.
+--
+Host [m-it]: Dottoressa Riva, lei sostiene che i bambini dovrebbero annoiarsi di più. Non è una provocazione? || Dr Riva, you maintain that children should be bored more. Isn't that a provocation?
+Riva [f-it]: Un po' sì, lo ammetto. Ma la noia è come la fame: è fastidiosa, eppure ci spinge a cercare qualcosa. || A little, I admit. But boredom is like hunger: it's annoying, yet it pushes us to look for something.
+Host [m-it]: E noi genitori, appena sentiamo "mi annoio", offriamo subito uno schermo. || And we parents, as soon as we hear "I'm bored", immediately offer a screen.
+Riva [f-it]: Che è come dare un biscotto prima di cena. Funziona sul momento, ma toglie l'appetito. || Which is like giving a biscuit before dinner. It works at the time, but it takes away the appetite.
+Host [m-it]: Mettiamoci però nei panni di chi torna a casa stanco alle sette di sera. || But let's put ourselves in the shoes of someone who comes home tired at seven in the evening.
+Riva [f-it]: Ha ragione, e non voglio far sentire in colpa nessuno. Non dico di buttare il tablet, dico di aspettare dieci minuti. || You're right, and I don't want to make anyone feel guilty. I'm not saying throw the tablet away; I'm saying wait ten minutes.
+Host [m-it]: E che cosa succede in quei dieci minuti? || And what happens in those ten minutes?
+Riva [f-it]: Prima protestano, poi girano per casa come fantasmi, e poi, quasi sempre, comincia un gioco che nessun adulto avrebbe inventato. || First they protest, then they wander round the house like ghosts, and then, almost always, a game begins that no adult would have invented.
+Host [m-it]: E se il bambino ha l'agenda piena: calcio, inglese, pianoforte? || And if the child's diary is full: football, English, piano?
+Riva [f-it]: Allora il problema non è il bambino, ma la paura degli adulti che resti indietro. || Then the problem isn't the child, but the adults' fear that they'll be left behind.
+Host [m-it]: Vale anche per noi grandi? || Does it apply to us grown-ups too?
+Riva [f-it]: Soprattutto per noi! Quando è stata l'ultima volta che ha aspettato l'autobus senza guardare il telefono? || Especially to us! When was the last time you waited for the bus without looking at your phone?
+Host [m-it]: Preferisco non rispondere. || I'd rather not answer.
+--
+vocab: annoiarsi = to be bored | noia = boredom | schermo = screen | nei panni di = in the shoes of | in colpa = guilty | fantasmi = ghosts | agenda = diary | resti indietro = is left behind
+gist: What does Dr Riva argue? | *A little boredom helps children become creative | Children should never use screens | Children need more organised activities
+mcq: What does she compare boredom to? | *Hunger | Sleep | Illness  #2
+mcq: What does she say about giving a child a screen? | *It works only for the moment | It helps them learn | It is always harmful  #4
+gap: She suggests waiting [[ten|10]] minutes.  #6
+mcq: What usually happens after the protest? | *Children invent a game | Children fall asleep | Children ask for food  #8
+mcq: Why, in her view, do adults fill children's diaries? | *They are afraid the child will be left behind | They need free time | Schools demand it  #10
+tf: The host says he never looks at his phone at the bus stop. | F  #13
+dict: 4, 10, 13
+===
+id: ic05
+lang: it
+level: B2
+area: general
+format: meeting
+title: Saving the neighbourhood cinema
+ru: Residents look for a plan
+setting: Three members of a residents' association meet.
+--
+Franca [f-it]: Grazie di essere venuti. Sapete già la notizia: il cinema Aurora chiude a fine mese, a meno che non troviamo una soluzione. || Thanks for coming. You already know the news: the Aurora cinema closes at the end of the month, unless we find a solution.
+Bruno [m-it]: Ho parlato con il proprietario. Non vuole vendere a un supermercato, ma ha ricevuto un'offerta e non può aspettare in eterno. || I've spoken to the owner. He doesn't want to sell to a supermarket, but he's had an offer and can't wait for ever.
+Franca [f-it]: Quanto tempo ci dà? || How much time is he giving us?
+Bruno [m-it]: Sei settimane. E chiede novantamila euro all'anno di affitto. || Six weeks. And he's asking for ninety thousand euros a year in rent.
+Silvia [f-it]: Con i soli biglietti non ce la faremo mai. L'anno scorso la sala era piena per un quarto. || We'll never manage with ticket sales alone. Last year the cinema was a quarter full.
+Bruno [m-it]: Perché proiettavano gli stessi film del multisala, ma con le sedie più scomode! || Because they showed the same films as the multiplex, but with more uncomfortable seats!
+Silvia [f-it]: Appunto. Dobbiamo offrire qualcosa di diverso: film in lingua originale, incontri con i registi, proiezioni per le scuole. || Exactly. We have to offer something different: films in the original language, meetings with directors, screenings for schools.
+Franca [f-it]: Bello, ma chi paga intanto l'affitto? || Lovely, but who pays the rent in the meantime?
+Silvia [f-it]: Propongo una cooperativa. Se mille persone versano cinquanta euro a testa, abbiamo già più della metà. || I propose a cooperative. If a thousand people pay in fifty euros each, we already have more than half.
+Bruno [m-it]: Mille persone sono tante. Io sarei più prudente: diciamo seicento. || A thousand people is a lot. I'd be more cautious: let's say six hundred.
+Franca [f-it]: E il Comune? Potrebbe darci un contributo. || And the council? It could give us a grant.
+Bruno [m-it]: Ho chiesto un appuntamento con l'assessore, ma prima vuole vedere un piano scritto. || I've asked for an appointment with the councillor, but first she wants to see a written plan.
+Silvia [f-it]: Lo scrivo io, se qualcuno mi aiuta con i numeri. || I'll write it, if someone helps me with the figures.
+Bruno [m-it]: Ci penso io, ero contabile. || I'll take care of that, I used to be an accountant.
+Franca [f-it]: E io raccolgo le firme al mercato, sabato. Se il quartiere vuole il suo cinema, è ora di dimostrarlo. || And I'll collect signatures at the market on Saturday. If the neighbourhood wants its cinema, it's time to prove it.
+--
+vocab: a meno che = unless | in eterno = for ever | scomode = uncomfortable | registi = film directors | cooperativa = cooperative | prudente = cautious | contributo = grant, contribution | contabile = accountant | firme = signatures
+gist: What is the group trying to do? | *Keep a local cinema open | Build a supermarket | Organise a film competition
+gap: The owner gives them [[six|6]] weeks.  #4
+mcq: Why wasn't the cinema full, according to Bruno? | *It showed the same films as the multiplex | Tickets were too expensive | It was too far away  #6
+mcq: What does Silvia propose? | *A cooperative | A loan from a bank | A supermarket next door  #9
+gap: Each member would pay [[50|fifty]] euros.  #9
+mcq: What does the councillor want first? | *A written plan | A petition | A payment  #12
+mcq: Who will help with the figures? | *Bruno | Franca | The owner  #14
+tf: Bruno thinks a thousand members is realistic. | F  #10
+dict: 5, 8, 12
+===
+id: ic06
+lang: it
+level: B2
+area: general
+format: lecture
+title: Lecture: How coffee changed Italy
+ru: From pharmacy to espresso
+setting: A public talk on food history.
+--
+Lecturer [m-it]: Se vi chiedessi qual è la bevanda più italiana, quasi tutti rispondereste: il caffè. Eppure in Italia non cresce nemmeno una pianta di caffè, se escludiamo qualche esperimento in Sicilia. || If I asked you what the most Italian drink is, almost all of you would answer: coffee. And yet not a single coffee plant grows in Italy, apart from a few experiments in Sicily.
+Lecturer [m-it]: Il caffè arrivò a Venezia verso la fine del Cinquecento, grazie ai commerci con il mondo ottomano. || Coffee arrived in Venice towards the end of the sixteenth century, thanks to trade with the Ottoman world.
+Lecturer [m-it]: All'inizio si vendeva in farmacia, come medicina, e costava moltissimo. || At first it was sold in pharmacies, as medicine, and it cost a great deal.
+Lecturer [m-it]: Nel secolo successivo aprirono le prime botteghe del caffè, dove si leggevano i giornali e si discuteva di politica. || In the following century the first coffee shops opened, where people read newspapers and discussed politics.
+Lecturer [m-it]: Per questo le autorità le guardavano con sospetto: dove la gente parla, può anche protestare. || For this reason the authorities regarded them with suspicion: where people talk, they may also protest.
+Lecturer [m-it]: La vera rivoluzione, però, fu la velocità. Tra Ottocento e Novecento, a Torino e a Milano, nacquero le prime macchine a vapore per il caffè. || The real revolution, however, was speed. Between the nineteenth and twentieth centuries, in Turin and Milan, the first steam coffee machines were born.
+Lecturer [m-it]: L'espresso è figlio della città industriale: si prepara in pochi secondi e si beve in piedi. || Espresso is a child of the industrial city: it's made in a few seconds and drunk standing up.
+Lecturer [m-it]: Nel 1933 Alfonso Bialetti presentò la moka, e il caffè del bar entrò nelle cucine di tutti. || In 1933 Alfonso Bialetti presented the moka pot, and the coffee of the bar entered everyone's kitchen.
+Lecturer [m-it]: A Napoli, infine, nacque un'usanza che amo molto: il caffè sospeso. || And in Naples, finally, a custom was born that I love very much: the suspended coffee.
+Lecturer [m-it]: Chi è di buon umore ne paga due e ne beve uno. Il secondo resta lì, per qualcuno che non può permetterselo. || Someone in a good mood pays for two and drinks one. The second stays there, for someone who can't afford it.
+Lecturer [m-it]: Ecco perché dico che il caffè non è italiano per nascita, ma per adozione. Lo abbiamo trasformato in un modo di stare insieme, anche solo per due minuti. || That's why I say coffee isn't Italian by birth but by adoption. We've turned it into a way of being together, even if only for two minutes.
+--
+vocab: bevanda = drink | commerci = trade | farmacia = pharmacy | sospetto = suspicion | a vapore = steam-powered | in piedi = standing up | usanza = custom | sospeso = suspended | permetterselo = to afford it
+gist: What is the lecturer's main idea? | *Italy adopted coffee and made it a social ritual | Coffee was invented in Italy | Italians drink too much coffee
+mcq: Where was coffee first sold? | *In pharmacies | In churches | In markets  #3
+mcq: Why were the authorities suspicious of coffee shops? | *People discussed politics there | They paid no taxes | They were dirty  #5
+mcq: What was the real revolution? | *Speed | Price | Taste  #6
+gap: The moka pot was presented in [[1933]].  #8
+mcq: What is a "suspended coffee"? | *A coffee paid for in advance for a stranger | A cold coffee | A coffee you drink later  #10
+tf: Most of the coffee drunk in Italy is grown there. | F  #1
+dict: 3, 7, 9
+===
+id: ic07
+lang: it
+level: B2
+area: general
+format: lecture
+title: Talk: What our hands say
+ru: Gestures as a language
+setting: A linguist gives a talk about gestures.
+--
+Speaker [f-it]: Provate a dare indicazioni stradali tenendo le mani in tasca. È quasi impossibile, e non solo per gli italiani. || Try giving someone directions with your hands in your pockets. It's almost impossible, and not only for Italians.
+Speaker [f-it]: Tutti i popoli gesticolano, perfino le persone cieche dalla nascita quando parlano tra loro. || All peoples gesture, even people blind from birth when they talk to one another.
+Speaker [f-it]: Questo ci dice che i gesti non servono solo a chi guarda, ma anche a chi parla: aiutano a pensare. || This tells us that gestures aren't only for the person watching, but also for the person speaking: they help us think.
+Speaker [f-it]: Che cos'hanno allora di speciale gli italiani? Non la quantità, ma il vocabolario. || So what's special about Italians? Not the quantity, but the vocabulary.
+Speaker [f-it]: Alcuni studiosi hanno contato circa duecentocinquanta gesti che hanno un significato preciso, come vere parole. || Some scholars have counted about two hundred and fifty gestures with a precise meaning, like real words.
+Speaker [f-it]: Con la sola mano posso dirvi che ho fame, che qualcuno è furbo, o che di una cosa non mi importa nulla. || With my hand alone I can tell you that I'm hungry, that someone is crafty, or that I couldn't care less about something.
+Speaker [f-it]: Perché proprio da noi? Una teoria dice che nelle città affollate e rumorose bisognava farsi capire da lontano. || Why here of all places? One theory says that in crowded, noisy cities you had to make yourself understood from a distance.
+Speaker [f-it]: Un'altra ricorda che per secoli l'Italia fu piena di stranieri e di dialetti diversi: il gesto superava le barriere. || Another recalls that for centuries Italy was full of foreigners and different dialects: gestures crossed the barriers.
+Speaker [f-it]: Sono ipotesi affascinanti, ma confesso che nessuna è stata dimostrata. || They're fascinating hypotheses, but I confess that none has been proven.
+Speaker [f-it]: Attenzione, infine, quando viaggiate: lo stesso gesto può essere un complimento in un paese e un insulto in un altro. || Finally, be careful when you travel: the same gesture can be a compliment in one country and an insult in another.
+--
+vocab: in tasca = in one's pocket | cieche = blind | gesti = gestures | studiosi = scholars | furbo = crafty, sly | affollate = crowded | stranieri = foreigners | ipotesi = hypothesis | insulto = insult
+gist: What does the speaker say about Italian gestures? | *They form a rich vocabulary with precise meanings | They exist nowhere else | They are only used in the south
+mcq: What does she show with the example of blind people? | *Gestures also help the speaker | Gestures are learned by watching | Gestures are useless  #3
+gap: Scholars have counted about [[250|two hundred and fifty]] gestures.  #5
+mcq: What is the first theory about? | *Noisy, crowded cities | Theatre actors | Fishermen  #7
+tf: Both theories have been proven. | F  #9
+mcq: What warning does she give travellers? | *The same gesture can mean different things | Never use your hands | Learn the local dialect  #10
+dict: 4, 9, 10
+===
+id: ic08
+lang: it
+level: B2
+area: general
+format: debate
+title: Debate: Should tourists pay to enter the city?
+ru: Living in a postcard
+setting: A hotel owner and a resident discuss mass tourism.
+--
+Host [f-it]: Un biglietto per entrare in città, come in un museo: è giusto? Ne parliamo con Sergio, albergatore, e con Marina, che vive nel centro storico. || A ticket to enter the city, like a museum: is it fair? We discuss it with Sergio, a hotel owner, and Marina, who lives in the historic centre.
+Marina [f-it]: Io sono favorevole. D'estate, per uscire di casa e andare dal medico, devo farmi largo tra centinaia di persone. || I'm in favour. In summer, to leave home and go to the doctor's, I have to push my way through hundreds of people.
+Sergio [m-it]: La capisco, ma una città non è un parco divertimenti. Se mettiamo un cancello, confermiamo che lo è diventata. || I understand you, but a city isn't an amusement park. If we put up a gate, we confirm that it's become one.
+Marina [f-it]: Lo è già! Nella mia via c'erano un fruttivendolo, un calzolaio e una merceria. Adesso ci sono tre negozi di souvenir. || It already is! In my street there was a greengrocer, a cobbler and a haberdashery. Now there are three souvenir shops.
+Sergio [m-it]: E lei crede che cinque euro fermeranno qualcuno? Chi ha speso trecento euro per il volo ne paga altri cinque senza battere ciglio. || And do you think five euros will stop anyone? Someone who's spent three hundred euros on a flight will pay another five without batting an eyelid.
+Marina [f-it]: Forse no, ma almeno quei soldi potrebbero servire a tenere aperto l'asilo. || Maybe not, but at least that money could be used to keep the nursery school open.
+Host [f-it]: Sergio, lei ha una proposta alternativa? || Sergio, do you have an alternative proposal?
+Sergio [m-it]: Limitare gli appartamenti affittati ai turisti. Sono quelli che svuotano il centro, non chi viene a passare una giornata. || Limit the flats rented to tourists. They're what empties the centre, not people who come for the day.
+Marina [f-it]: Detto da un albergatore, sembra un modo per eliminare la concorrenza! || Coming from a hotel owner, that sounds like a way to get rid of the competition!
+Sergio [m-it]: Non lo nego, mi conviene. Ma una cosa può convenire a me ed essere giusta lo stesso. || I don't deny it, it suits me. But something can suit me and still be right.
+Marina [f-it]: Su questo le do ragione. Allora facciamo entrambe le cose: il biglietto e il limite agli affitti. || I'll grant you that. Then let's do both: the ticket and the limit on rentals.
+Sergio [m-it]: Se i residenti e chi ci lavora non pagano, possiamo cominciare a parlarne. || If residents and those who work here don't pay, we can start talking about it.
+--
+vocab: albergatore = hotel owner | favorevole = in favour | farmi largo = push my way through | cancello = gate | calzolaio = cobbler | senza battere ciglio = without batting an eyelid | asilo = nursery school | concorrenza = competition | mi conviene = it suits me
+gist: Where do the two speakers end up? | *Close to a compromise combining both ideas | In complete disagreement | Agreeing to ban tourists
+mcq: What is Marina's everyday problem? | *Crowds in the streets in summer | Expensive doctors | Noise at night  #2
+mcq: What replaced the shops in her street? | *Souvenir shops | Restaurants | Hotels  #4
+gap: The ticket would cost [[five|5]] euros.  #5
+mcq: What does Sergio want to limit? | *Flats rented to tourists | Day trips | Flights  #8
+tf: Sergio admits that his proposal would benefit him. | T  #10
+mcq: What is Sergio's condition for discussing the ticket? | *Residents and workers don't pay | Hotels get the money | It only applies in summer  #12
+dict: 6, 9, 10

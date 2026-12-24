@@ -1,0 +1,313 @@
+id: ae01
+lang: ar
+level: C1
+area: general
+format: podcast
+title: Podcast: The tyranny of being busy
+ru: Why we boast about having no time
+setting: A thoughtful conversation between a host and a sociologist.
+--
+Host [f-jo]: حين يسألنا أحد عن أحوالنا، صار جوابنا المعتاد: مشغول جدًا. ضيفي الدكتور أنور يرى أن هذه الكلمة لم تعد شكوى، بل أصبحت نوعًا من التباهي. || When someone asks how we are, our usual answer has become: very busy. My guest Dr Anwar believes this is no longer a complaint, but a kind of boasting.
+Anwar [m-sa]: هذا صحيح إلى حد بعيد. قبل قرن كان الفراغ علامة على الثراء، أما اليوم فقد انقلبت الآية، وصار ازدحام الجدول دليلًا على الأهمية. || That's largely true. A century ago leisure was a sign of wealth; today the tables have turned, and a crowded schedule has become proof of importance.
+Host [f-jo]: لكن أليس في كلامك شيء من المبالغة؟ هناك من يعمل في وظيفتين كي يدفع الإيجار، ولا وقت لديه للتباهي. || But isn't there some exaggeration in what you say? There are people working two jobs to pay the rent, with no time for boasting.
+Anwar [m-sa]: ملاحظة في محلها، وأنا أفرق بين الأمرين. هناك من يسلبه الفقر وقته، وهناك من يتخلى عن وقته طوعًا ثم يشتكي. كلامي عن الفئة الثانية. || A fair point, and I distinguish between the two. There are those whose time is taken by poverty, and those who give it up willingly and then complain. I'm talking about the second group.
+Host [f-jo]: وما الذي يدفع هؤلاء إلى ملء كل دقيقة؟ || And what drives these people to fill every minute?
+Anwar [m-sa]: أظن أنه الخوف من السؤال الذي يظهر حين نتوقف: هل ما أفعله يستحق العناء؟ الانشغال يؤجل هذا السؤال، لكنه لا يجيب عنه. || I think it's fear of the question that appears when we stop: is what I'm doing worth the trouble? Being busy postpones that question, but doesn't answer it.
+Host [f-jo]: ومع ذلك، لا يمكننا أن نطلب من الناس أن يستقيلوا من وظائفهم ويتأملوا الغروب. || Even so, we can't ask people to resign from their jobs and contemplate the sunset.
+Anwar [m-sa]: طبعًا لا. ما أقترحه أكثر تواضعًا: ساعة واحدة في الأسبوع لا غاية منها، ولا نسجلها في أي تطبيق. || Of course not. What I suggest is more modest: one hour a week with no purpose, not recorded in any app.
+Host [f-jo]: ساعة بلا غاية؟ أخشى أن يحولها الناس إلى مشروع جديد لتحسين الذات! || An hour without purpose? I'm afraid people will turn it into a new self-improvement project!
+Anwar [m-sa]: وهذا ما حدث فعلًا! جاءني طالب يسألني عن أفضل طريقة لقياس نجاحه في الراحة. || And that's exactly what happened! A student came to ask me the best way to measure his success at resting.
+Host [f-jo]: وبماذا أجبته؟ || And what did you tell him?
+Anwar [m-sa]: قلت له: إذا كنت تقيسها فأنت ما زلت تعمل. || I told him: if you're measuring it, you're still working.
+--
+vocab: التباهي = boasting | الثراء = wealth | الجدول = the schedule | المبالغة = exaggeration | طوعًا = willingly | يستحق العناء = is worth the trouble | تواضع = modesty | غاية = purpose
+gist: What is Dr Anwar's argument? | *Being busy has become a status symbol that hides deeper questions | People today work less than a century ago | Everyone should have two jobs
+mcq: What was a sign of wealth a century ago? | *Free time | A full schedule | A large house  #2
+mcq: Whom is he criticising? | *People who give up their time willingly and then complain | People who work two jobs | People who refuse to work  #4
+mcq: According to him, what are busy people afraid of? | *Asking whether their work is worthwhile | Losing their salary | Being alone  #6
+gap: He suggests one [[hour]] a week without any purpose.  #8
+tf: The host fully agrees with him from the start. | F  #3
+mcq: What was funny about the student's question? | *He wanted to measure his resting | He had fallen asleep | He wanted to stop studying  #10
+dict: 5, 11, 12
+===
+id: ae02
+lang: ar
+level: C1
+area: general
+format: podcast
+title: Podcast: One language or many?
+ru: Standard Arabic and the dialects
+setting: Two linguists discuss how Arabs really use their language.
+--
+Host [m-ae]: سؤال قديم يعود كل عام: هل تهدد اللهجات العربية الفصحى؟ معي في الأستوديو الدكتورة سمر، أستاذة علم اللغة. || An old question returns every year: do the dialects threaten standard Arabic? With me in the studio is Dr Samar, a professor of linguistics.
+Samar [f-eg]: اسمح لي أن أعترض على السؤال نفسه، فهو يفترض أن بينهما حربًا. والحقيقة أنهما تتقاسمان العمل منذ قرون. || Allow me to object to the question itself, because it assumes there's a war between them. In truth, they have shared the work for centuries.
+Host [m-ae]: ماذا تقصدين بتقاسم العمل؟ || What do you mean by sharing the work?
+Samar [f-eg]: نكتب بالفصحى ونمزح بالعامية. نلقي الخطبة بهذه ونهدئ الطفل بتلك. والمتكلم الماهر ينتقل بينهما في الجملة الواحدة من دون أن يشعر. || We write in the standard language and joke in dialect. We give a speech in one and calm a child in the other. And a skilled speaker moves between them in a single sentence without noticing.
+Host [m-ae]: لكن المعلمين يشتكون من ضعف مستوى الطلاب في الفصحى. || But teachers complain of students' weak standard Arabic.
+Samar [f-eg]: وشكواهم مشروعة، غير أن السبب في رأيي ليس اللهجة، بل قلة ما يُقرأ على الأطفال قبل دخول المدرسة. || And their complaint is legitimate, but the cause in my view isn't dialect; it's how little is read to children before they start school.
+Host [m-ae]: هناك من يقترح أن نكتب باللهجات وننهي المشكلة. || Some suggest that we write in the dialects and end the problem.
+Samar [f-eg]: وبأي لهجة؟ لهجة العاصمة أم لهجة الجنوب؟ سنستبدل بلغة واحدة مشتركة عشرات اللغات التي لا يتفق عليها أحد. || And in which dialect? That of the capital, or that of the south? We'd replace one shared language with dozens that nobody agrees on.
+Host [m-ae]: إذن أنتِ من أنصار الفصحى في نهاية المطاف. || So you're a supporter of standard Arabic in the end.
+Samar [f-eg]: أنا من أنصار الاثنتين. ما أرفضه هو أن يخجل الإنسان من لغة أمه، أو أن يخاف من لغة كتبه. || I'm a supporter of both. What I reject is that people should be ashamed of their mother's language or afraid of the language of their books.
+Host [m-ae]: وما أثر الإنترنت في كل هذا؟ || And what effect has the internet had on all this?
+Samar [f-eg]: أثر مدهش. لأول مرة في التاريخ يكتب الملايين بلهجاتهم كل يوم، وفي الوقت نفسه لم تكن قراءة الفصحى أسهل مما هي الآن. || An astonishing one. For the first time in history millions write in their dialects every day, and at the same time reading standard Arabic has never been easier than now.
+--
+vocab: اللهجات = the dialects | أعترض = I object | تتقاسمان = the two share | الخطبة = the speech | الماهر = skilled | مشروعة = legitimate | مشتركة = shared, common | أنصار = supporters | يخجل = is ashamed
+gist: What is Samar's position? | *Standard Arabic and the dialects complement each other | Dialects should replace standard Arabic | Dialects should be banned in schools
+mcq: Why does she object to the question? | *It assumes there is a conflict | It is too old | It is too difficult  #2
+mcq: What does she say causes weak standard Arabic? | *Children are read to too little before school | Teachers are badly trained | Dialects are used in class  #6
+mcq: What is her argument against writing in dialect? | *Nobody would agree on which one | Dialects have no grammar | Books would be expensive  #8
+tf: She thinks people should be ashamed of using dialect. | F  #10
+gap: On the internet, [[millions]] of people write in their dialects every day.  #12
+dict: 3, 5, 7
+===
+id: ae03
+lang: ar
+level: C1
+area: general
+format: podcast
+title: Interview: The judge who writes novels
+ru: Justice, doubt and fiction
+setting: A cultural programme on the radio.
+--
+Host [m-jo]: عملتِ في القضاء ثلاثة عقود، ثم فاجأتِ الجميع برواية بوليسية. ما الذي وجدته في الأدب ولم تجديه في المحكمة؟ || You worked in the judiciary for three decades, then surprised everyone with a crime novel. What did you find in literature that you didn't find in court?
+Judge [f-ae]: وجدت الحق في أن أشك. القاضي مضطر إلى أن يحسم الأمر، أما الروائي فيستطيع أن يترك الباب مفتوحًا. || I found the right to doubt. A judge is obliged to settle the matter, whereas a novelist can leave the door open.
+Host [m-jo]: هل كانت هناك قضية لم تتركك تنامين؟ || Was there a case that didn't let you sleep?
+Judge [f-ae]: أكثر من واحدة. لكن أصعبها لم تكن القضايا الكبيرة، بل تلك التي كان فيها الطرفان على حق بطريقة ما. || More than one. But the hardest weren't the big cases; they were those in which both sides were right in some way.
+Host [m-jo]: يقال إن الشخصية الرئيسية في روايتكِ تشبهكِ. || It's said that the main character in your novel resembles you.
+Judge [f-ae]: ليتها كانت كذلك! هي أشجع مني بكثير، وتقول ما كنت أفكر فيه ولا أقوله. || If only she were! She's much braver than I am, and says what I used to think and not say.
+Host [m-jo]: وهل خشيتِ أن يتعرف أصحاب القضايا الحقيقية على أنفسهم؟ || And were you worried that people from real cases would recognise themselves?
+Judge [f-ae]: بالتأكيد، ولذلك لم أستعر من الواقع إلا المشاعر. أما الوقائع والأسماء فكلها من خيالي. || Certainly, which is why I borrowed nothing from reality but the feelings. The facts and names all come from my imagination.
+Host [m-jo]: كيف استقبل زملاؤكِ الكتاب؟ || How did your colleagues receive the book?
+Judge [f-ae]: بصمت مهذب في البداية. ثم اعترف لي ثلاثة منهم، واحدًا بعد آخر، بأن لديهم روايات مخبأة في الأدراج! || With polite silence at first. Then three of them confessed to me, one after another, that they had novels hidden in their drawers!
+Host [m-jo]: وهل غيرت الكتابة نظرتكِ إلى أحكامكِ القديمة؟ || And has writing changed how you see your old judgments?
+Judge [f-ae]: جعلتني أكثر تسامحًا مع نفسي. كنت أبحث عن الحقيقة الكاملة، والآن أعرف أننا لا نصل إلا إلى أقرب نقطة منها. || It has made me more forgiving of myself. I used to look for the whole truth; now I know we only ever get to the point nearest to it.
+--
+vocab: القضاء = the judiciary | المحكمة = the court | يحسم = settles, decides | قضية = case | الواقع = reality | المشاعر = the feelings | خيال = imagination | مخبأة = hidden | تسامح = tolerance, forgiveness
+gist: What did writing give the judge? | *The freedom to doubt and leave questions open | A better salary | A way to criticise her colleagues
+gap: She worked as a judge for [[three|3]] decades.  #1
+mcq: Which cases were hardest for her? | *Those where both sides were partly right | The most famous ones | Those with no witnesses  #4
+mcq: How does she compare herself to her main character? | *The character is braver | The character is older | They are exactly alike  #6
+mcq: What did she take from real cases? | *Only the feelings | The names | The facts  #8
+gap: [[Three|3]] colleagues admitted that they also had hidden novels.  #10
+tf: She now believes judges always find the whole truth. | F  #12
+dict: 5, 9, 11
+===
+id: ae04
+lang: ar
+level: C1
+area: general
+format: meeting
+title: Should the newspaper go digital only?
+ru: An editorial board at a crossroads
+setting: Four senior members of a newspaper discuss ending the print edition.
+--
+Editor [f-sa]: أمامنا قرار لا يمكن تأجيله أكثر من ذلك: هل نتوقف عن طباعة الجريدة ونكتفي بالموقع؟ أبدأ بالأرقام. تفضل يا طلال. || We face a decision that can't be put off any longer: do we stop printing the paper and make do with the website? I'll start with the figures. Go ahead, Talal.
+Talal [m-ae]: الصورة ليست مشرقة. تستهلك الطباعة والتوزيع أربعين في المئة من ميزانيتنا، ولا تأتي إلا بخُمس الإيرادات. || The picture isn't bright. Printing and distribution consume forty per cent of our budget and bring in only a fifth of revenue.
+Editor [f-sa]: هذا يبدو حاسمًا. || That sounds decisive.
+Ghada [f-jo]: على الورق فقط، إن سمحتم لي بالتعبير! قراء النسخة المطبوعة هم أكثر الناس ولاءً لنا، وكثير منهم تجاوزوا الستين ولن ينتقلوا إلى الموقع. || Only on paper, if you'll pardon the expression! Readers of the print edition are our most loyal people; many are over sixty and won't move to the website.
+Talal [m-ae]: أحترم ولاءهم، لكن الولاء لا يدفع الرواتب. إن استمر الوضع على حاله فسنضطر إلى تسريح عدد من الصحفيين قبل نهاية العام. || I respect their loyalty, but loyalty doesn't pay salaries. If things go on as they are, we'll have to lay off a number of journalists before the end of the year.
+Basel [m-sa]: ثمة أمر لم يُذكر بعد: عندما ننشر تحقيقًا على الصفحة الأولى، يرد المسؤولون في اليوم نفسه. أما على الموقع فقد لا يرد أحد. || There's something that hasn't been mentioned: when we publish an investigation on the front page, officials respond the same day. On the website, perhaps nobody does.
+Editor [f-sa]: أي أن للورق وزنًا سياسيًا لا يظهر في الجداول. || In other words, paper has a political weight that doesn't show in the spreadsheets.
+Basel [m-sa]: بالضبط. وإذا خسرناه فلن نستعيده بسهولة. || Exactly. And if we lose it, we won't easily get it back.
+Ghada [f-jo]: ما رأيكم في عدد أسبوعي بدلًا من اليومي؟ نقلل التكلفة ونحتفظ بالقراء وبالتأثير معًا. || What about a weekly issue instead of a daily one? We cut costs and keep both the readers and the influence.
+Talal [m-ae]: درست هذا الاحتمال. سنوفر ثلثي تكلفة الطباعة تقريبًا، بشرط أن نرفع سعر النسخة. || I've studied that possibility. We'd save roughly two thirds of the printing costs, provided we raise the cover price.
+Basel [m-sa]: أنا مستعد لدعم هذا الحل، على أن يكون العدد الأسبوعي للتحقيقات الطويلة، لا مجرد ملخص لما نُشر على الموقع. || I'm ready to support this solution, on condition that the weekly issue is for long investigations, not just a digest of what appeared on the website.
+Editor [f-sa]: إذن نحن نقترب من اتفاق. طلال، أحتاج إلى خطة مالية مفصلة. وغادة، أريد استطلاعًا لرأي المشتركين قبل أن نعلن أي شيء. || So we're approaching an agreement. Talal, I need a detailed financial plan. And Ghada, I want a survey of subscribers before we announce anything.
+Ghada [f-jo]: سأحتاج إلى ثلاثة أسابيع. || I'll need three weeks.
+Editor [f-sa]: لكِ أسبوعان. الوقت ليس في صالحنا. || You have two. Time isn't on our side.
+--
+vocab: طباعة = printing | الإيرادات = the revenue | ولاء = loyalty | الرواتب = the salaries | تسريح = laying off | تحقيق = investigation | التأثير = the influence | استطلاع = survey, poll | المشتركين = the subscribers
+gist: What solution are they moving towards? | *A weekly printed edition | Closing the newspaper | Keeping the daily print edition unchanged
+gap: Printing and distribution take [[40|forty]] per cent of the budget.  #2
+mcq: Why does Ghada defend the print edition? | *Its readers are the most loyal | It is cheaper | Young people prefer it  #4
+mcq: What advantage of print does Basel mention? | *Officials take the front page seriously | Paper lasts longer | Adverts look better  #6
+mcq: What must happen for the weekly plan to save money? | *The cover price must rise | Journalists must be laid off | The website must close  #10
+mcq: What is Basel's condition? | *The weekly must contain long investigations | It must be free | He must be its editor  #11
+gap: Ghada gets [[two|2]] weeks for the survey.  #14
+dict: 3, 7, 8
+===
+id: ae05
+lang: ar
+level: C1
+area: general
+format: lecture
+title: Lecture: Ibn Khaldun and the rise and fall of states
+ru: A fourteenth-century thinker
+setting: A university lecture on the history of ideas.
+--
+Lecturer [m-jo]: في عام ألف وثلاثمئة وسبعة وسبعين، اعتزل رجل السياسة وأقام في قلعة نائية ليكتب كتابًا في التاريخ. كان اسمه ابن خلدون. || In the year 1377, a man withdrew from politics and settled in a remote castle to write a book on history. His name was Ibn Khaldun.
+Lecturer [m-jo]: كان قد خدم عدة حكام، وعرف القصور والسجون معًا، فلم يكن يكتب عن السلطة من بعيد. || He had served several rulers and known both palaces and prisons, so he wasn't writing about power from a distance.
+Lecturer [m-jo]: لكن مقدمة كتابه صارت أشهر من الكتاب نفسه، لأنه طرح فيها سؤالًا جديدًا: لا ماذا حدث، بل لماذا يحدث؟ || But the introduction to his book became more famous than the book itself, because in it he asked a new question: not what happened, but why it happens.
+Lecturer [m-jo]: انتقد ابن خلدون المؤرخين الذين ينقلون الأخبار بلا تمحيص، ويصدقون أرقامًا لا يقبلها العقل. || Ibn Khaldun criticised historians who pass on reports without scrutiny and believe figures that reason can't accept.
+Lecturer [m-jo]: فإذا قيل إن جيشًا كان فيه مئات الآلاف، سأل: من أين أكلوا؟ وكيف تحركوا في تلك الأرض الضيقة؟ || If it was said that an army had hundreds of thousands of men, he asked: where did they get their food? And how did they move in that narrow land?
+Lecturer [m-jo]: أما مفهومه الأساسي فهو العصبية، أي الرابطة التي تجعل الجماعة متماسكة ومستعدة للتضحية. || His central concept is asabiyya, that is, the bond that makes a group cohesive and ready for sacrifice.
+Lecturer [m-jo]: يرى أن الجماعات التي تعيش حياة قاسية تكون رابطتها أقوى، فتستولي على الحكم من جماعات أنهكها الترف. || He holds that groups living a harsh life have a stronger bond, and so they seize power from groups worn out by luxury.
+Lecturer [m-jo]: ثم تستقر الجماعة المنتصرة في المدن، ويعتاد أبناؤها الراحة، فتضعف الرابطة جيلًا بعد جيل. || Then the victorious group settles in the cities, its children grow used to comfort, and the bond weakens generation after generation.
+Lecturer [m-jo]: وحين تعجز الدولة عن كسب الولاء، تشتريه بالمال، فترتفع الضرائب ويتراجع العمران. || And when the state can no longer win loyalty, it buys it with money; taxes rise and prosperity declines.
+Lecturer [m-jo]: ومن اللافت أنه لاحظ أن رفع الضرائب إلى حد مبالغ فيه يقلل دخل الدولة، لأن الناس يفقدون الرغبة في العمل. || Strikingly, he noticed that raising taxes excessively reduces the state's income, because people lose the desire to work.
+Lecturer [m-jo]: ينبغي ألّا نبالغ فنجعله عالم اجتماع حديثًا، فقد كان ابن عصره في أمور كثيرة. || We shouldn't exaggerate and make him a modern sociologist; in many matters he was a child of his time.
+Lecturer [m-jo]: غير أن قيمته لا تكمن في صحة كل ما قاله، بل في إصراره على أن للتاريخ منطقًا يمكن أن نفهمه. || But his value doesn't lie in the correctness of everything he said; it lies in his insistence that history has a logic we can understand.
+--
+vocab: حكام = rulers | السلطة = power, authority | تمحيص = scrutiny | الرابطة = the bond | متماسكة = cohesive | تضحية = sacrifice | الترف = luxury | الضرائب = the taxes | جيل = generation | منطق = logic
+gist: Why does the lecturer consider Ibn Khaldun important? | *He looked for the causes behind historical events | He won many battles | He was right about everything
+mcq: Which part of his book became most famous? | *The introduction | The last chapter | The maps  #3
+mcq: How did he test claims about huge armies? | *He asked practical questions about food and space | He interviewed soldiers | He compared Greek sources  #5
+gap: His key concept is the [[bond]] that holds a group together.  #6
+mcq: What weakens a victorious group? | *Comfortable city life | Long wars | Lack of education  #8
+gap: Raising taxes too much reduces the state's [[income|revenue]].  #10
+tf: The lecturer describes him as a completely modern sociologist. | F  #11
+dict: 6, 8, 11
+===
+id: ae06
+lang: ar
+level: C1
+area: general
+format: lecture
+title: Lecture: Can machines be creative?
+ru: Art, imitation and intention
+setting: A public lecture by a philosopher.
+--
+Lecturer [f-eg]: قبل أشهر أرسلت إلي طالبة قصيدتين، وطلبت مني أن أحدد أيتهما كتبها إنسان. وأعترف أمامكم بأنني أخطأت. || Some months ago a student sent me two poems and asked me to say which was written by a human. I confess to you that I got it wrong.
+Lecturer [f-eg]: شعرت بالحرج أولًا، ثم أدركت أن خطئي أهم من الجواب الصحيح. فما الذي كنت أبحث عنه بالضبط؟ || I felt embarrassed at first, then realised that my mistake mattered more than the right answer. What exactly had I been looking for?
+Lecturer [f-eg]: يقول المعترضون إن الآلة لا تبدع، بل تعيد ترتيب ما قرأته. لكن أليس هذا ما يفعله كل شاعر في بداياته؟ || Objectors say that a machine doesn't create, it rearranges what it has read. But isn't that what every poet does at the start?
+Lecturer [f-eg]: لا أحد يكتب من فراغ. الشاعر القديم كان يحفظ آلاف الأبيات، ثم يُطلب منه أن ينساها قبل أن يكتب. || Nobody writes out of nothing. The ancient poet would memorise thousands of verses, then be asked to forget them before writing.
+Lecturer [f-eg]: إذن ليس الفرق في المادة الأولى، وإنما في أمر آخر، وأقترح أن نسميه المخاطرة. || So the difference isn't in the raw material but in something else, and I propose we call it risk.
+Lecturer [f-eg]: حين يكتب إنسان قصيدة عن أبيه الراحل، فهو يعرض شيئًا من نفسه للحكم. قد يُساء فهمه، وقد يندم. || When a person writes a poem about their late father, they expose something of themselves to judgment. They may be misunderstood; they may regret it.
+Lecturer [f-eg]: أما الآلة فلا تخسر شيئًا إذا كانت القصيدة رديئة، ولا تفرح إذا كانت جيدة. || A machine, on the other hand, loses nothing if the poem is poor, and feels no joy if it is good.
+Lecturer [f-eg]: قد يعترض أحدكم قائلًا: وما شأن القارئ بكل هذا؟ إن أثر النص فيه، فلا يهم من كتبه. || One of you may object: what does all that matter to the reader? If the text moves them, it doesn't matter who wrote it.
+Lecturer [f-eg]: هذا اعتراض قوي، ولا أملك ردًا نهائيًا عليه. لكن فكروا في رسالة حب اكتشفتم أن صاحبها لم يكتبها. هل تبقى كما كانت؟ || That's a strong objection, and I have no final answer to it. But think of a love letter that you discovered its sender hadn't written. Does it stay the same?
+Lecturer [f-eg]: نحن لا نقرأ الكلمات وحدها، بل نقرأ من خلالها شخصًا اختار أن يقولها لنا. || We don't read the words alone; through them we read a person who chose to say them to us.
+Lecturer [f-eg]: لهذا لا أخاف على الفن من الآلة، وإنما أخاف أن نعتاد نحن ألّا نسأل: من يتكلم؟ || That's why I don't fear for art because of machines; I fear that we'll get used to not asking: who is speaking?
+--
+vocab: قصيدة = poem | الحرج = embarrassment | تبدع = creates | الأبيات = the verses | المخاطرة = risk-taking | يندم = regrets | رديئة = poor, bad (f) | اعتراض = objection | الفن = art
+gist: What does the lecturer believe separates human art from machine texts? | *A person takes a risk and chooses to speak | Humans know more words | Machines make more mistakes
+tf: She correctly identified the human poem. | F  #1
+mcq: What did ancient poets have to do before writing? | *Memorise verses and then forget them | Travel | Ask permission  #4
+gap: She calls the difference [[risk|risk-taking|risk taking]].  #5
+mcq: What example does she use to answer the objection? | *A love letter | A newspaper article | A legal contract  #9
+mcq: What is she really afraid of? | *That we'll stop asking who is speaking | That artists will lose their jobs | That machines will become conscious  #11
+dict: 5, 7, 10
+===
+id: ae07
+lang: ar
+level: C1
+area: general
+format: lecture
+title: Lecture: The economics of trust
+ru: What trust is worth
+setting: An economist speaks to business students.
+--
+Lecturer [f-sa]: تخيلوا أنكم تركتم محفظة فيها نقود وبطاقة باسمكم في الشارع. ما احتمال أن تعود إليكم؟ || Imagine you left a wallet with cash and a card bearing your name in the street. What's the probability that it comes back to you?
+Lecturer [f-sa]: أجرى باحثون هذه التجربة في عشرات البلدان، ووزعوا آلاف المحافظ على موظفي الفنادق والبنوك والمتاحف. || Researchers ran this experiment in dozens of countries, handing thousands of wallets to staff in hotels, banks and museums.
+Lecturer [f-sa]: وكانت النتيجة مخالفة للتوقعات: أُعيدت المحافظ التي فيها نقود أكثر من المحافظ الفارغة. || The result went against expectations: wallets containing money were returned more often than empty ones.
+Lecturer [f-sa]: والأغرب أن الاقتصاديين أنفسهم توقعوا العكس. لقد كنا أكثر تشاؤمًا مما يستحقه الناس. || Stranger still, economists themselves had predicted the opposite. We were more pessimistic than people deserved.
+Lecturer [f-sa]: فلماذا يهم هذا رجال الأعمال؟ لأن انعدام الثقة له ثمن ندفعه من دون أن نراه. || So why does this matter to business people? Because a lack of trust has a price that we pay without seeing it.
+Lecturer [f-sa]: كل توقيع إضافي، وكل كاميرا، وكل محامٍ يراجع عقدًا بسيطًا، هو ضريبة على الشك. || Every extra signature, every camera, every lawyer reviewing a simple contract is a tax on suspicion.
+Lecturer [f-sa]: أعرف شركة ألغت التوقيع على مصاريف السفر الصغيرة. توقع المدير المالي كارثة، فانخفضت المصاريف. || I know a company that scrapped signatures for small travel expenses. The finance director expected a disaster, and expenses fell.
+Lecturer [f-sa]: لماذا؟ لأن الموظف الذي يُراقَب يسأل: ما الحد المسموح به؟ أما الموظف الذي يوثق به فيسأل: ما الذي يليق؟ || Why? Because an employee who is watched asks: what's the permitted limit? An employee who is trusted asks: what is proper?
+Lecturer [f-sa]: لا أدعوكم إلى السذاجة، فالثقة من دون حدود إهمال. ما أدعو إليه هو أن نبدأ بالثقة، ثم نعدل موقفنا عند الحاجة. || I'm not urging naivety; trust without limits is negligence. What I urge is that we start with trust, then adjust our position when needed.
+Lecturer [f-sa]: فالثقة تُبنى ببطء، وتُهدم في لحظة، وإصلاحها أغلى بكثير من الحفاظ عليها. || For trust is built slowly and destroyed in a moment, and repairing it costs far more than keeping it.
+--
+vocab: محفظة = wallet | احتمال = probability | الفارغة = empty (f) | تشاؤم = pessimism | الثقة = trust | توقيع = signature | الشك = suspicion, doubt | كارثة = disaster | السذاجة = naivety | إهمال = negligence
+gist: What is the lecturer's message to business students? | *Distrust has hidden costs, so begin with trust | Control every expense carefully | Never lend money to strangers
+mcq: Which wallets were returned more often? | *Those with money | The empty ones | Those without a name  #3
+tf: Economists had predicted the result correctly. | F  #4
+mcq: What does she call a tax on suspicion? | *Extra signatures, cameras and lawyers | High bank fees | Government taxes  #6
+mcq: What happened when a company stopped requiring signatures? | *Expenses fell | Expenses doubled | Employees complained  #7
+gap: She says trust without limits is [[negligence]].  #9
+gap: Trust is built slowly and destroyed in a [[moment|second]].  #10
+dict: 4, 5, 10
+===
+id: ae08
+lang: ar
+level: C1
+area: general
+format: news
+title: Report: The village that refused the road
+ru: Development or quiet?
+setting: An in-depth radio report.
+--
+Reporter [m-ae]: على قمة جبل يصل ارتفاعه إلى ألفي متر، تقع قرية لا يزيد عدد سكانها على ثلاثمئة نسمة، وقد أثارت جدلًا في البلاد كلها. || On a mountain top two thousand metres high lies a village of no more than three hundred people, and it has stirred debate across the country.
+Reporter [m-ae]: فقد عرضت الحكومة أن تشق طريقًا حديثًا يربط القرية بالمدينة، فصوّت أغلب السكان ضد المشروع. || The government offered to build a modern road linking the village to the city, and most residents voted against the project.
+Reporter [m-ae]: وللوهلة الأولى يبدو القرار غريبًا، إذ يستغرق الوصول إلى أقرب مستشفى ثلاث ساعات. || At first glance the decision seems strange, since it takes three hours to reach the nearest hospital.
+Elder [m-sa]: رأينا ما حدث للقرية المجاورة. جاء الطريق، فجاءت الفنادق، ثم باع الناس أراضيهم، واليوم لا يستطيع أبناؤهم أن يشتروا بيتًا فيها. || We saw what happened to the neighbouring village. The road came, then the hotels came, then people sold their land, and today their children can't afford a house there.
+Reporter [m-ae]: لكن الإجماع ليس كاملًا. التقيت معلمة شابة صوّتت لصالح الطريق، ولا تخفي غضبها. || But there's no full consensus. I met a young teacher who voted for the road and doesn't hide her anger.
+Teacher [f-jo]: من السهل أن نتغنى بالهدوء ما دمنا أصحاء. توفيت جارتي في الشتاء الماضي لأن الإسعاف لم يصل في الوقت المناسب. || It's easy to sing the praises of quiet as long as we're healthy. My neighbour died last winter because the ambulance didn't arrive in time.
+Reporter [m-ae]: وبين الموقفين اقترح مهندس من أبناء القرية حلًا ثالثًا: طريق ضيق لسيارات الإسعاف والسكان فقط، مع عيادة صغيرة. || Between the two positions, an engineer from the village has proposed a third solution: a narrow road for ambulances and residents only, along with a small clinic.
+Engineer [f-eg]: السؤال ليس هل نريد التنمية، بل من يقرر شكلها. نحن لا نرفض المستقبل، وإنما نرفض أن يصمم لنا في مكتب بعيد. || The question isn't whether we want development, but who decides its shape. We don't reject the future; we reject having it designed for us in a distant office.
+Reporter [m-ae]: وقد وعدت الوزارة بدراسة الاقتراح، على أن يُعرض على تصويت جديد في الربيع. || The ministry has promised to study the proposal, which is to be put to a new vote in the spring.
+--
+vocab: قمة = summit | جدل = controversy, debate | يربط = links, connects | للوهلة الأولى = at first glance | أراضي = lands | الإجماع = consensus | الإسعاف = the ambulance | عيادة = clinic | التنمية = development
+gist: What is the report about? | *A village divided over a new road | A village without water | An accident on a mountain road
+gap: No more than [[300|three hundred]] people live in the village.  #1
+gap: It takes [[three|3]] hours to reach the nearest hospital.  #3
+mcq: Why is the old man against the road? | *In the next village, locals could no longer afford homes | Roads are dangerous for animals | He dislikes noise at night  #4
+mcq: Why did the teacher vote for the road? | *An ambulance once came too late | She wants tourists | She lives in the city  #6
+mcq: What does the engineer propose? | *A narrow road for residents and ambulances | A cable car | A large hospital  #7
+gap: There will be a new vote in the [[spring]].  #9
+dict: 3, 5, 9
+===
+id: ae09
+lang: ar
+level: C1
+area: general
+format: debate
+title: Debate: Should museums return their treasures?
+ru: Who owns the past?
+setting: A televised debate between a museum director and a historian.
+--
+Host [f-ae]: لمن ينتمي الماضي؟ سؤال حلقتنا الليلة عن القطع الأثرية المحفوظة في متاحف بعيدة عن أوطانها. معنا السيد نديم، مدير متحف سابق، والدكتورة عبير، وهي مؤرخة. || To whom does the past belong? Tonight's question concerns antiquities kept in museums far from their homelands. With us are Mr Nadim, a former museum director, and Dr Abeer, a historian.
+Dr Abeer [f-jo]: موقفي أن القطع التي أُخذت بالقوة يجب أن تعود. لا يصبح الشيء ملكًا لك لأنك احتفظت به طويلًا. || My position is that objects taken by force must go back. A thing doesn't become yours because you've kept it for a long time.
+Nadim [m-sa]: من حيث المبدأ أتفق معها. لكن المتاحف الكبرى تتيح لملايين الزوار أن يروا حضارات العالم تحت سقف واحد، وهذه قيمة لا يُستهان بها. || In principle I agree with her. But the great museums let millions of visitors see the world's civilisations under one roof, and that's a value not to be underestimated.
+Dr Abeer [f-jo]: ملايين الزوار ممن يستطيعون الحصول على تأشيرة! أما الطفل الذي صنع أجداده تلك التماثيل، فلا يراها إلا في الصور. || Millions of visitors who can get a visa! As for the child whose ancestors made those statues, they see them only in pictures.
+Nadim [m-sa]: هذه حجة مؤثرة، ولا أنكرها. ومع ذلك علينا أن نسأل: هل كل قطعة سُرقت؟ بعضها بيع أو أُهدي بوثائق رسمية. || That's a moving argument, and I don't deny it. Still, we must ask: was every piece stolen? Some were sold or given with official documents.
+Dr Abeer [f-jo]: وثائق وقعها من؟ حين يكون البلد تحت الاحتلال، تفقد كلمة الهدية معناها. || Documents signed by whom? When a country is under occupation, the word gift loses its meaning.
+Host [f-ae]: سيد نديم، يقال أحيانًا إن القطع أكثر أمانًا في المتاحف الكبرى. هل ما زلت تدافع عن هذا الرأي؟ || Mr Nadim, it's sometimes said that objects are safer in the big museums. Do you still defend that view?
+Nadim [m-sa]: كنت أقوله قبل عشرين عامًا، ولم أعد أقوله. لقد شهدنا سرقات في أشهر المتاحف، وبُنيت في المقابل متاحف ممتازة في بلدان كثيرة. || I used to say it twenty years ago, and I no longer do. We've seen thefts in the most famous museums, and meanwhile excellent museums have been built in many countries.
+Dr Abeer [f-jo]: أقدر هذه الصراحة، فقليل من زملائك يعترف بذلك. || I appreciate that candour; few of your colleagues admit it.
+Nadim [m-sa]: لكنني أقترح طريقًا عمليًا: أن تُنقل الملكية أولًا، ثم تُعار القطع بين البلدان بالتناوب. || But I propose a practical route: ownership is transferred first, then the objects are lent between countries in rotation.
+Dr Abeer [f-jo]: إذا كان صاحب القطعة هو من يعيرها، لا من يستعيرها، فأنا أول الموافقين. || If the owner is the one lending the object, not the one borrowing it, I'm the first to agree.
+Host [f-ae]: ربما لا يكون السؤال إذن أين توجد القطعة، بل من يملك حق القرار. || Perhaps, then, the question isn't where the object is, but who has the right to decide.
+--
+vocab: الأثرية = archaeological, antique | أوطان = homelands | المبدأ = the principle | حضارات = civilisations | تأشيرة = visa | التماثيل = the statues | حجة = argument | وثائق = documents | الملكية = ownership | بالتناوب = in rotation
+gist: Where do the two speakers finally meet? | *Ownership should be transferred, then objects can be lent | Nothing should be returned | All museums should close
+mcq: What is Abeer's first claim? | *Keeping something for long doesn't make it yours | Museums are too expensive | Copies are as good as originals  #2
+mcq: What does Nadim see as valuable in big museums? | *Many civilisations can be seen in one place | They have the best guards | They earn money  #3
+mcq: Why does Abeer mention visas? | *Many people can't travel to see the objects | Museums charge too much | Artists can't travel  #4
+gap: Nadim held a different view about safety [[20|twenty]] years ago.  #8
+tf: Nadim still believes objects are safer in the big museums. | F  #8
+mcq: What is Abeer's condition for lending? | *The owner must be the one who lends | The loans must be short | Visitors must enter free  #11
+dict: 9, 11, 12
+===
+id: ae10
+lang: ar
+level: C1
+area: general
+format: debate
+title: Debate: Is failure overrated?
+ru: The myth of "fail fast"
+setting: An investor and a founder disagree on a business programme.
+--
+Host [m-jo]: لا يكاد يخلو كتاب في ريادة الأعمال من عبارة: افشل بسرعة. فهل أصبحنا نمجد الفشل؟ معنا المستثمر فهد ورائدة الأعمال ميساء. || There's hardly a book on entrepreneurship without the phrase: fail fast. So have we started to glorify failure? With us are the investor Fahd and the entrepreneur Maysa.
+Maysa [f-sa]: نعم، وبصورة مزعجة. من يروي قصة فشله على المسرح هو من نجح بعدها. أما الباقون فلا يدعوهم أحد إلى الكلام. || Yes, and annoyingly so. The person who tells the story of their failure on stage is the one who succeeded afterwards. Nobody invites the rest to speak.
+Fahd [m-ae]: ملاحظة ذكية، لكنني أرى الوجه الآخر. في مجتمعاتنا يُعد الإفلاس عارًا، والخوف منه يقتل أفكارًا جيدة قبل أن تولد. || A clever observation, but I see the other side. In our societies bankruptcy is considered a disgrace, and fear of it kills good ideas before they're born.
+Maysa [f-sa]: لا أختلف معك في ضرورة تخفيف العار. ما أرفضه هو تحويل الفشل إلى شهادة تقدير. فشل شركتي الأولى كلفني بيتي، ولم يكن درسًا ملهمًا. || I don't disagree about the need to lessen the shame. What I reject is turning failure into a certificate of merit. The failure of my first company cost me my home, and it wasn't an inspiring lesson.
+Fahd [m-ae]: يؤسفني ذلك. لكن ألم تصبحي أكثر حذرًا في شركتكِ الثانية؟ || I'm sorry to hear that. But didn't you become more careful in your second company?
+Maysa [f-sa]: بلى، غير أنني تعلمت من نجاحات صغيرة أكثر مما تعلمت من ذلك السقوط الكبير. الفشل يخبرك بما لا ينفع، ولا يخبرك بما ينفع. || I did, but I learned more from small successes than from that great fall. Failure tells you what doesn't work; it doesn't tell you what does.
+Host [m-jo]: وأنت يا فهد، هل تستثمر أموالك فعلًا مع من فشل من قبل؟ || And you, Fahd, do you actually invest your money with people who have failed before?
+Fahd [m-ae]: أستثمر مع من يستطيع أن يشرح سبب فشله من دون أن يلوم الآخرين. وهؤلاء، بصراحة، قلة. || I invest with people who can explain why they failed without blaming others. And they, frankly, are few.
+Maysa [f-sa]: إذن أنت لا تكافئ الفشل، بل تكافئ الصدق. || So you don't reward failure; you reward honesty.
+Fahd [m-ae]: لم أفكر في الأمر بهذه الطريقة، لكنكِ على حق. || I hadn't thought of it that way, but you're right.
+Maysa [f-sa]: فلنغير الشعار إذن: لا تفشل بسرعة، بل اختبر فكرتك بثمن صغير. || Then let's change the slogan: don't fail fast; test your idea at a small cost.
+Host [m-jo]: شعار أقل بريقًا، لكنه ربما ينقذ بيوتًا كثيرة. شكرًا لكما. || A less glittering slogan, but one that might save many homes. Thank you both.
+--
+vocab: ريادة الأعمال = entrepreneurship | نمجد = we glorify | المستثمر = the investor | الإفلاس = bankruptcy | عار = shame, disgrace | حذر = careful | السقوط = the fall | يلوم = blames | الصدق = honesty | الشعار = the slogan
+gist: What conclusion do they reach? | *Test ideas cheaply and value honesty, not failure itself | Failure is always the best teacher | Nobody should start a business
+mcq: What is Maysa's criticism of failure stories? | *Only those who later succeeded get to tell them | They are too long | They are invented  #2
+mcq: What does Fahd say about fear of bankruptcy? | *It kills good ideas early | It makes people work harder | It is disappearing  #3
+gap: Maysa's first failure cost her her [[home|house]].  #4
+mcq: What did she learn more from? | *Small successes | Her big failure | Business books  #6
+mcq: Whom does Fahd invest with? | *People who explain their failure without blaming others | Anyone who has failed twice | Only those who have never failed  #8
+tf: Fahd accepts Maysa's description of what he rewards. | T  #10
+dict: 5, 9, 10

@@ -3,7 +3,7 @@ import { useSyncExternalStore } from "react";
 
 /* ---------- store (localStorage) ---------- */
 const KEY = "earshot-v1";
-const blank = () => ({ eps: {}, drills: {}, days: {}, secs: 0, rate: 1, qtypes: {}, deck: {}, refl: {}, selfr: {}, relisten: {}, noise: 0 });
+const blank = () => ({ eps: {}, drills: {}, days: {}, secs: 0, rate: 1, qtypes: {}, deck: {}, refl: {}, selfr: {}, relisten: {}, noise: 0, lang: "en" });
 let state = (() => { try { return { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch { return blank(); } })();
 const subs = new Set();
 export const getState = () => state;
@@ -110,8 +110,9 @@ function snap() { if (!snapCache || snapCache.t !== cur.t || snapCache.playing !
 
 /* ---------- checking ---------- */
 const ORD = /\b(\d+)(st|nd|rd|th)\b/g;
+const plain = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "");   // è → e, so accents are never marked wrong
 export function norm(s) {
-  return String(s).toLowerCase().replace(/[’`]/g, "'").replace(ORD, "$1")
+  return plain(s).toLowerCase().replace(/[’`]/g, "'").replace(ORD, "$1")
     .replace(/[£$€%]/g, "").replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/(\d),(\d{1,2})\b/g, "$1.$2")
     .replace(/\b(the|of|o'clock)\b/g, " ").replace(/[^a-z0-9@.:'\- ]/g, " ").replace(/\s*-\s*/g, "-")
     .replace(/\.(?=\s|$)/g, "").replace(/\s+/g, " ").trim();
@@ -140,10 +141,10 @@ export function checkAnswer(input, answers) {
 }
 
 // word-level diff for dictation: returns [{w, s: ok|typo|wrong|missing}], plus score 0..1
-const wnorm = (w) => w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9@.'%£$€:-]/g, "").replace(/\.$/, "");
-export function diffWords(typed, target) {
-  const T = target.split(/\s+/).filter(Boolean), U = typed.split(/\s+/).filter(Boolean).map(wnorm).filter(Boolean);
-  const tn = T.map(wnorm);
+const wnorm = (w) => plain(w).toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9@.'%£$€:-]/g, "").replace(/\.$/, "");
+export function diffWords(typed, target, wn = wnorm) {
+  const T = target.split(/\s+/).filter(Boolean), U = typed.split(/\s+/).filter(Boolean).map(wn).filter(Boolean);
+  const tn = T.map(wn);
   // LCS alignment
   const n = tn.length, m = U.length, L = Array.from({ length: n + 1 }, () => Array(m + 1).fill(0));
   const eq = (a, b) => a === b || (a.length > 4 && lev(a, b) <= 1);
@@ -160,8 +161,19 @@ export function diffWords(typed, target) {
   return { words: out, score: n ? Math.max(0, (good - extra * 0.5) / n) : 0 };
 }
 
+/* ---------- Arabic ---------- */
+export const arNorm = (s) => s.replace(/[\u064b-\u0652\u0670\u0640]/g, "").replace(/[^\u0621-\u064a ]/g, " ").replace(/\s+/g, " ").trim();
+const AR_PRE = ["", "و", "ف", "ب", "ل", "ك", "وب", "ول"].flatMap((c) => [c, c + "ال", c + "ل"]);
+const AR_SUF = new Set(["", "ا", "ه", "ها", "ك", "ي", "نا", "هم", "كم"]);
+// does the phrase occur, allowing attached particles, the article and pronoun endings? (same rule as ar_has in content/build.py)
+export function arHas(text, phrase) {
+  const T = arNorm(text).split(" "), W = arNorm(phrase).split(" ");
+  const same = (t, w) => AR_PRE.some((p) => t.startsWith(p + w) && AR_SUF.has(t.slice((p + w).length)));
+  return T.some((_, i) => i + W.length <= T.length && W.every((w, j) => same(T[i + j], w)));
+}
+
 // which words to blank in a long line (gap dictation): content words, spread out
-const STOP = new Set("a an the and or but if so to of in on at by for with from as is are was were be been it its this that these those i you he she we they my your our their me him her us them not do does did have has had will would can could should may might must there here what which who when where how than then just very also about into over up out".split(" "));
+const STOP = new Set("a an the and or but if so to of in on at by for with from as is are was were be been it its this that these those i you he she we they my your our their me him her us them not do does did have has had will would can could should may might must there here what which who when where how than then just very also about into over up out sono della delle degli dello nella nelle alla alle dalla dalle questo questa quello quella anche pero perche quando".split(" "));
 export function gapIndexes(text, k = 5) {
   const w = text.split(/\s+/);
   const cand = w.map((x, i) => ({ i, x: wnorm(x) })).filter((o) => o.x.length > 3 && !STOP.has(o.x) || /\d/.test(o.x));

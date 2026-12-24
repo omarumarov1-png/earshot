@@ -1,0 +1,167 @@
+id: ab09
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: Opening a bank account
+ru: Documents and a card
+setting: A new resident visits a bank.
+--
+Employee [m-sa]: صباح الخير، كيف يمكنني أن أساعدكِ؟ || Good morning, how can I help you?
+Customer [f-ae]: صباح النور. أريد أن أفتح حسابًا جديدًا. || Good morning. I'd like to open a new account.
+Employee [m-sa]: أهلًا بكِ. هل معكِ جواز السفر؟ || You're welcome here. Do you have your passport with you?
+Customer [f-ae]: نعم، ومعي عقد العمل أيضًا. || Yes, and I also have my work contract.
+Employee [m-sa]: ممتاز. اكتبي اسمكِ وعنوانكِ في هذه الورقة من فضلكِ. || Excellent. Please write your name and address on this paper.
+Customer [f-ae]: هل يجب أن أدفع شيئًا لفتح الحساب؟ || Do I have to pay anything to open the account?
+Employee [m-sa]: لا، فتح الحساب مجاني، لكن يجب أن تضعي فيه مئة دينار على الأقل. || No, opening the account is free, but you must put at least a hundred dinars in it.
+Customer [f-ae]: ومتى أحصل على البطاقة؟ || And when do I get the card?
+Employee [m-sa]: سنرسلها إلى بيتكِ بعد أسبوع. || We'll send it to your home in a week.
+Customer [f-ae]: وهل أستطيع أن أستخدم الحساب من الهاتف؟ || And can I use the account from my phone?
+Employee [m-sa]: طبعًا. حمّلي التطبيق، وستصلكِ كلمة السر في رسالة. || Of course. Download the app, and you'll receive the password in a message.
+--
+vocab: حساب = account | جواز السفر = passport | عقد = contract | عنوان = address | على الأقل = at least | البطاقة = the card | التطبيق = the app | كلمة السر = the password
+gist: What does the woman want? | *To open a bank account | To send money abroad | To change her address
+mcq: Which documents does she have? | *Her passport and work contract | Her passport only | A driving licence  #4
+gap: She must put at least [[100|a hundred|one hundred|hundred]] dinars in the account.  #7
+tf: Opening the account costs money. | F  #7
+mcq: How will she get the card? | *It will be sent to her home | She will collect it tomorrow | She gets it now  #9
+mcq: How will she receive the password? | *In a message | By post | From the employee  #11
+dict: 2, 6, 9
+===
+id: ab10
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: A present for Dad
+ru: Comparing gifts
+setting: A brother and sister choose a birthday present.
+--
+Lamia [f-jo]: عيد ميلاد أبي يوم الأحد. ماذا سنشتري له؟ || Dad's birthday is on Sunday. What shall we buy him?
+Anas [m-ae]: ما رأيكِ في ساعة؟ ساعته قديمة جدًا. || What about a watch? His watch is very old.
+Lamia [f-jo]: الساعات غالية، ومعنا خمسون دينارًا فقط. || Watches are expensive, and we only have fifty dinars.
+Anas [m-ae]: إذن نشتري له كتابًا عن التاريخ. || Then let's buy him a book about history.
+Lamia [f-jo]: اشترينا له كتابًا في العام الماضي ولم يقرأه! || We bought him a book last year and he didn't read it!
+Anas [m-ae]: صحيح! هو يحب القهوة أكثر من القراءة. || True! He likes coffee more than reading.
+Lamia [f-jo]: وجدتها! نشتري له آلة قهوة صغيرة. || I've got it! We'll buy him a small coffee machine.
+Anas [m-ae]: كم ثمنها؟ || How much does it cost?
+Lamia [f-jo]: رأيت واحدة أمس بخمسة وأربعين دينارًا. || I saw one yesterday for forty-five dinars.
+Anas [m-ae]: ممتاز، ونصنع نحن الكعكة في البيت. || Excellent, and we'll make the cake at home.
+Lamia [f-jo]: أنت ستصنع الكعكة؟ لا، سأصنعها أنا! || You're going to make the cake? No, I'll make it!
+--
+vocab: عيد ميلاد = birthday | ساعة = watch | غالية = expensive (f) | القراءة = reading | آلة = machine | أمس = yesterday | الكعكة = the cake
+gist: What do they decide to buy? | *A coffee machine | A watch | A book
+gap: They have [[50|fifty]] dinars.  #3
+mcq: Why don't they buy a book? | *He didn't read the last one | Books are too expensive | He has too many books  #5
+gap: The present costs [[45|forty-five|forty five]] dinars.  #9
+mcq: Who will make the cake? | *Lamia | Anas | Their mother  #11
+tf: Their father's watch is new. | F  #2
+dict: 3, 6, 9
+===
+id: ab11
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: The noisy neighbour
+ru: A polite complaint
+setting: A woman knocks on her neighbour's door.
+--
+Suad [f-eg]: مساء الخير. أنا جارتك من الطابق الأول. || Good evening. I'm your neighbour from the first floor.
+Hadi [m-jo]: أهلًا وسهلًا. هل هناك مشكلة؟ || Hello. Is there a problem?
+Suad [f-eg]: نعم، آسفة، لكن صوت الموسيقى عالٍ جدًا. || Yes, sorry, but the music is very loud.
+Hadi [m-jo]: حقًا؟ أعتذر، لم أكن أعرف أنكِ تسمعينها. || Really? I apologise, I didn't know you could hear it.
+Suad [f-eg]: ابني صغير، وهو ينام في الساعة الثامنة. || My son is little and goes to sleep at eight.
+Hadi [m-jo]: أنا أتعلم العزف على العود، وأتدرب بعد العمل. || I'm learning to play the oud, and I practise after work.
+Suad [f-eg]: العود جميل! لكن هل يمكنك أن تتدرب قبل الثامنة؟ || The oud is lovely! But could you practise before eight?
+Hadi [m-jo]: نعم، بالتأكيد. سأغلق النافذة أيضًا. || Yes, certainly. I'll close the window too.
+Suad [f-eg]: شكرًا على تفهمك. || Thank you for understanding.
+Hadi [m-jo]: تعالوا يوم الجمعة إلى بيتي، سأعزف لكم! || Come to my place on Friday, I'll play for you all!
+--
+vocab: جارتك = your neighbour (f) | صوت = sound, voice | الموسيقى = the music | العود = the oud | أتدرب = I practise | النافذة = the window | سأعزف = I will play (music)
+gist: Why does Suad visit Hadi? | *His music is too loud | She wants to learn music | She has a present for him
+gap: Her son goes to sleep at [[eight|8|8:00]] o'clock.  #5
+mcq: What is Hadi learning? | *To play the oud | To sing | To cook  #6
+mcq: What does he promise? | *To practise earlier and close the window | To stop playing | To move to another flat  #8
+tf: Hadi is angry with her. | F  #4
+dict: 1, 5, 8
+===
+id: ab12
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: First day at the gym
+ru: Sport and healthy habits
+setting: A trainer talks to a new member.
+--
+Trainer [f-sa]: أهلًا بك في النادي. هل تمارس الرياضة عادة؟ || Welcome to the gym. Do you usually exercise?
+Member [m-ae]: لا، أجلس أمام الحاسوب طول اليوم، وظهري يؤلمني. || No, I sit in front of a computer all day, and my back hurts.
+Trainer [f-sa]: إذن سنبدأ ببطء. كم مرة تستطيع أن تأتي في الأسبوع؟ || Then we'll start slowly. How many times a week can you come?
+Member [m-ae]: ثلاث مرات، بعد العمل. || Three times, after work.
+Trainer [f-sa]: جيد جدًا. ابدأ بالمشي عشر دقائق، ثم تمارين الظهر. || Very good. Start with ten minutes of walking, then back exercises.
+Member [m-ae]: هل أستطيع أن أركض؟ || Can I run?
+Trainer [f-sa]: ليس في الشهر الأول. المشي أفضل لظهرك الآن. || Not in the first month. Walking is better for your back now.
+Member [m-ae]: وماذا عن الأكل؟ || And what about food?
+Trainer [f-sa]: لا تأكل قبل التمرين بساعتين، وقلل من السكر. || Don't eat in the two hours before training, and cut down on sugar.
+Member [m-ae]: هذا هو الجزء الصعب! أحب الشوكولاتة كثيرًا. || That's the hard part! I love chocolate.
+Trainer [f-sa]: قطعة صغيرة يوم الجمعة فقط! || One small piece, on Friday only!
+--
+vocab: الرياضة = sport | الحاسوب = the computer | ظهري = my back | ببطء = slowly | المشي = walking | أركض = I run | السكر = sugar | قطعة = piece
+gist: What is the conversation about? | *Starting to exercise | Buying a computer | Working in a restaurant
+mcq: What is the man's problem? | *His back hurts | He can't sleep | His leg hurts  #2
+gap: He can come [[three|3]] times a week.  #4
+mcq: What can't he do in the first month? | *Run | Walk | Do back exercises  #7
+gap: He shouldn't eat for [[two|2]] hours before training.  #9
+tf: He finds it hard to give up chocolate. | T  #10
+dict: 2, 7, 9
+===
+id: ab13
+lang: ar
+level: A2
+area: general
+format: talk
+title: Tomorrow's weather
+ru: A short forecast
+setting: A radio weather forecast.
+--
+Presenter [m-sa]: مساء الخير، وهذه حالة الجو ليوم الغد. || Good evening, and this is the weather for tomorrow.
+Presenter [m-sa]: سيكون الجو باردًا في الشمال، وستنزل الأمطار في الصباح. || It will be cold in the north, with rain in the morning.
+Presenter [m-sa]: درجة الحرارة في العاصمة خمس عشرة درجة في النهار، وسبع درجات في الليل. || The temperature in the capital will be fifteen degrees during the day and seven at night.
+Presenter [m-sa]: أما في الجنوب فالجو مشمس ودافئ. || As for the south, it will be sunny and warm.
+Presenter [m-sa]: انتبهوا على الطرق الجبلية، لأن الضباب كثيف. || Take care on mountain roads, because the fog is thick.
+Presenter [m-sa]: ويوم الجمعة سيتحسن الجو في كل البلاد. || And on Friday the weather will improve across the country.
+--
+vocab: الشمال = the north | الأمطار = rain | درجة الحرارة = temperature | العاصمة = the capital | الجنوب = the south | مشمس = sunny | دافئ = warm | الضباب = the fog
+gist: What are you listening to? | *A weather forecast | Traffic news | A travel advert
+mcq: What will the weather be like in the north in the morning? | *Cold and rainy | Sunny and warm | Hot and dry  #2
+gap: In the capital it will be [[15|fifteen]] degrees during the day.  #3
+mcq: Why should drivers be careful in the mountains? | *There is thick fog | There is snow | The roads are closed  #5
+gap: The weather will improve on [[Friday]].  #6
+dict: 2, 4, 5
+===
+id: ab14
+lang: ar
+level: A2
+area: general
+format: talk
+title: How to make mint tea
+ru: A simple recipe
+setting: A cook explains a recipe on video.
+--
+Zahra [f-ae]: اليوم سأعلمكم كيف نصنع الشاي بالنعناع. || Today I'll teach you how we make mint tea.
+Zahra [f-ae]: نحتاج إلى شاي أخضر ونعناع طازج وسكر وماء. || We need green tea, fresh mint, sugar and water.
+Zahra [f-ae]: أولًا نضع ملعقتين من الشاي في الإبريق. || First we put two spoons of tea in the pot.
+Zahra [f-ae]: ثم نصب الماء الساخن وننتظر ثلاث دقائق. || Then we pour in the hot water and wait three minutes.
+Zahra [f-ae]: بعد ذلك نغسل النعناع جيدًا ونضعه في الإبريق مع السكر. || After that we wash the mint well and put it in the pot with the sugar.
+Zahra [f-ae]: لا تضعوا سكرًا كثيرًا إذا كنتم لا تحبون الشاي الحلو. || Don't add much sugar if you don't like sweet tea.
+Zahra [f-ae]: أخيرًا نصب الشاي في أكواب صغيرة ونشربه ساخنًا. || Finally we pour the tea into small glasses and drink it hot.
+--
+vocab: النعناع = mint | أخضر = green | ملعقتين = two spoons | الإبريق = the teapot | نصب = we pour | الساخن = hot | نغسل = we wash | أكواب = glasses, cups
+gist: What is Zahra doing? | *Explaining how to make tea | Selling tea | Ordering in a café
+mcq: What kind of tea does she use? | *Green | Black | White  #2
+gap: She puts [[two|2]] spoons of tea in the pot.  #3
+gap: You have to wait [[three|3]] minutes.  #4
+mcq: What must you do with the mint first? | *Wash it | Cut it | Dry it  #5
+tf: The tea should be drunk cold. | F  #7
+dict: 2, 3, 7

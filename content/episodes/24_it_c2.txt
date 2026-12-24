@@ -1,0 +1,125 @@
+id: ie01
+lang: it
+level: C2
+area: general
+format: lecture
+title: Lecture: In praise of the footnote
+ru: Doubt at the bottom of the page
+setting: A witty lecture by a literary scholar.
+--
+Lecturer [m-it]: Esiste una regione della pagina che quasi nessuno visita, se non per sbaglio: quella in basso, scritta in piccolo. È lì che vorrei portarvi stasera. || There's a region of the page that almost nobody visits, except by mistake: the one at the bottom, in small print. That's where I'd like to take you tonight.
+Lecturer [m-it]: La nota a piè di pagina gode di pessima fama. La si accusa di pedanteria, di interrompere il discorso, di sfoggiare letture che nessuno ha chiesto di vedere. || The footnote has a dreadful reputation. It's accused of pedantry, of interrupting the discourse, of showing off reading that nobody asked to see.
+Lecturer [m-it]: Accuse non del tutto infondate, beninteso. Ho conosciuto colleghi capaci di annotare persino i ringraziamenti. || Accusations not wholly unfounded, of course. I've known colleagues capable of annotating even their acknowledgements.
+Lecturer [m-it]: Eppure la nota è anzitutto un gesto di lealtà. Con essa l'autore dice al lettore: non fidarti di me, vai a controllare. || And yet the footnote is above all a gesture of loyalty. With it the author tells the reader: don't trust me, go and check.
+Lecturer [m-it]: Il testo afferma, la nota esita. Il testo indossa la cravatta, la nota si è già tolta le scarpe. || The text asserts, the footnote hesitates. The text wears a tie; the footnote has already taken off its shoes.
+Lecturer [m-it]: È spesso laggiù, infatti, che gli studiosi confessano ciò che sopra non osavano: un dubbio, un debito, talvolta un rancore coltivato per decenni. || It's often down there, in fact, that scholars confess what they didn't dare to above: a doubt, a debt, sometimes a grudge nursed for decades.
+Lecturer [m-it]: Mi direte che il collegamento ipertestuale l'ha resa superflua. Ne dubito. Il link ci porta altrove e raramente ci riaccompagna; la nota ci trattiene un istante e poi ci restituisce alla frase. || You'll tell me that the hyperlink has made it superfluous. I doubt it. The link takes us elsewhere and rarely brings us back; the footnote detains us a moment and then returns us to the sentence.
+Lecturer [m-it]: Viviamo sommersi da affermazioni senza piedi, che corrono velocissime appunto perché non poggiano su nulla. || We live submerged by statements without feet, which run so very fast precisely because they rest on nothing.
+Lecturer [m-it]: Non vi chiedo di amare le note, sarebbe pretendere troppo. Vi chiedo, davanti a chi non ne mette mai, di insospettirvi. || I'm not asking you to love footnotes; that would be demanding too much. I'm asking you, faced with someone who never uses any, to become suspicious.
+--
+vocab: per sbaglio = by mistake | a piè di pagina = at the foot of the page | pedanteria = pedantry | sfoggiare = to show off | infondate = unfounded | esita = hesitates | rancore = grudge | superflua = superfluous | sommersi = submerged | insospettirvi = to become suspicious
+gist: Why does the lecturer defend footnotes? | *They invite the reader to check and to doubt | They make books look elegant | They save paper
+mcq: What does he admit about the critics? | *They are partly right | They have never read a book | They are all his colleagues  #3
+mcq: What does the image of the tie and the shoes suggest? | *Footnotes are more relaxed and sincere | Footnotes are badly written | Texts are old-fashioned  #5
+mcq: How does a link differ from a footnote? | *It rarely brings us back | It is more reliable | It is slower  #7
+tf: He believes statements spread quickly because they are well founded. | F  #8
+gap: He wants us to be [[suspicious]] of authors who never use footnotes.  #9
+dict: 4, 5, 8
+===
+id: ie02
+lang: it
+level: C2
+area: general
+format: podcast
+title: Interview: The conductor and the silence
+ru: Power, listening and bad moods
+setting: An orchestra conductor talks to a sharp interviewer.
+--
+Host [f-it]: Maestro, lei è l'unico sul palco a non emettere alcun suono, eppure gli applausi se li prende tutti. Non le pare un po' sfacciato? || Maestro, you're the only one on stage who makes no sound, and yet you take all the applause. Doesn't that strike you as a bit brazen?
+Maestro [m-it]: Sfacciatissimo. Mi consolo pensando che mi prendo anche tutti i fischi, che i professori d'orchestra mi cedono con grande generosità. || Utterly brazen. I console myself with the thought that I also take all the booing, which the orchestra players hand over to me with great generosity.
+Host [f-it]: A che cosa serve, in fondo, un direttore? C'è chi sostiene che una buona orchestra suonerebbe benissimo da sola. || What's a conductor for, at bottom? Some maintain that a good orchestra would play perfectly well alone.
+Maestro [m-it]: E ha ragione: suonerebbe insieme. Ma suonare insieme e dire la stessa cosa sono due faccende diverse. || And they're right: it would play together. But playing together and saying the same thing are two different matters.
+Host [f-it]: Dicono che da giovane fosse un tiranno. || They say you were a tyrant when you were young.
+Maestro [m-it]: Magari lo fossi stato: i tiranni almeno hanno le idee chiare. Io urlavo per coprire la paura di non averne. || If only I had been: tyrants at least have clear ideas. I shouted to cover the fear of not having any.
+Host [f-it]: E quando ha smesso? || And when did you stop?
+Maestro [m-it]: Una sera, in prova, rimasi senza voce. Fui costretto ai gesti, e l'orchestra suonò come non aveva mai suonato. Ci rimasi malissimo. || One evening, at rehearsal, I lost my voice. I was forced to use gestures, and the orchestra played as it had never played. I was terribly put out.
+Host [f-it]: Che cosa ascolta un direttore, quando non lavora? || What does a conductor listen to when not working?
+Maestro [m-it]: Niente, se appena mi riesce. Il silenzio, per chi fa il mio mestiere, non è un vuoto: è il foglio su cui si scrive. || Nothing, if I can possibly manage it. Silence, for those in my trade, isn't a void: it's the sheet one writes on.
+Host [f-it]: E se un telefono squilla nel bel mezzo di un adagio? || And if a phone rings right in the middle of an adagio?
+Maestro [m-it]: Un tempo mi sarei voltato a fulminare il colpevole. Ora aspetto. Qualche sera fa ha squillato nella tonalità giusta, e confesso di averne tenuto conto. || Once I'd have turned to glare at the culprit. Now I wait. A few evenings ago one rang in the right key, and I confess I took it into account.
+Host [f-it]: Le resta un rimpianto? || Have you one regret left?
+Maestro [m-it]: Non aver chiesto scusa al secondo oboe di quella prima orchestra. Aveva ragione lui, sul tempo. L'ho capito con vent'anni di ritardo, che per un direttore è un ritardo imperdonabile. || Not having apologised to the second oboe of that first orchestra. He was right about the tempo. I realised it twenty years late, which for a conductor is an unforgivable delay.
+--
+vocab: palco = stage | sfacciato = brazen, cheeky | fischi = booing, whistles | faccende = matters | tiranno = tyrant | prova = rehearsal | vuoto = void | squilla = rings | fulminare = to glare at | tonalità = musical key | imperdonabile = unforgivable
+gist: What changed in the conductor over the years? | *He learned to listen instead of shouting | He gave up conducting | He became stricter with the players
+mcq: How does he reply to the remark about applause? | *He jokes that he also gets the booing | He gets angry | He denies it  #2
+mcq: What does a conductor add, in his view? | *A shared meaning | A steady rhythm | A louder sound  #4
+mcq: Why did he shout when he was young? | *To hide his insecurity | To be heard over the music | Because the players were lazy  #6
+mcq: What happened when he lost his voice? | *The orchestra played better than ever | The rehearsal was cancelled | Another conductor replaced him  #8
+gap: It took him [[20|twenty]] years to realise the oboist was right.  #14
+tf: He listens to music all day in his free time. | F  #10
+dict: 4, 6, 10
+===
+id: ie03
+lang: it
+level: C2
+area: general
+format: debate
+title: Debate: Is there still a right to be forgotten?
+ru: Memory, news and second chances
+setting: A lawyer and a journalist clash over online archives.
+--
+Host [f-it]: Un uomo assolto dieci anni fa chiede che il suo nome sparisca dai motori di ricerca. Diritto sacrosanto o riscrittura della storia? L'avvocata Corsi e il giornalista Pace non la pensano allo stesso modo. || A man acquitted ten years ago asks for his name to disappear from search engines. A sacrosanct right or a rewriting of history? The lawyer Corsi and the journalist Pace don't see eye to eye.
+Corsi [f-it]: Sgombriamo il campo da un equivoco: nessuno vuole bruciare gli archivi. Si chiede soltanto che il passato di una persona non sia la prima cosa che appare digitandone il nome. || Let's clear up a misunderstanding: nobody wants to burn the archives. We ask only that a person's past not be the first thing that appears when you type their name.
+Pace [m-it]: Detta così, chi oserebbe opporsi? Il guaio è che, insieme all'innocente, bussa alla porta il politico che vorrebbe far dimenticare una condanna. || Put like that, who would dare object? The trouble is that, along with the innocent man, the politician who'd like a conviction forgotten comes knocking too.
+Corsi [f-it]: E infatti la legge distingue. Chi ha un ruolo pubblico non può invocare l'oblio come chi è finito in cronaca per sventura. || And indeed the law distinguishes. Someone with a public role can't invoke oblivion as someone can who ended up in the news by misfortune.
+Pace [m-it]: Distingue sulla carta. Nella pratica una piccola testata, che non può permettersi una causa, cancella tutto alla prima lettera dell'avvocato. || It distinguishes on paper. In practice a small news outlet, which can't afford a lawsuit, deletes everything at the first lawyer's letter.
+Corsi [f-it]: Questo è vero, e non mi fa onore ammetterlo per conto della mia categoria. Ma l'abuso di un diritto non ne dimostra l'inutilità. || That's true, and it does me no credit to admit it on behalf of my profession. But the abuse of a right doesn't prove it useless.
+Pace [m-it]: Né l'uso corretto ne cancella i costi. Un tempo i giornali ingiallivano, e il perdono lo amministrava la polvere. Noi abbiamo perso la polvere. || Nor does its proper use cancel its costs. Once, newspapers turned yellow, and forgiveness was administered by dust. We've lost the dust.
+Corsi [f-it]: Bella immagine, e se permette gliela rubo in tribunale: io non chiedo altro che un po' di polvere. || A fine image, and if you'll allow me I'll steal it in court: I ask for nothing but a little dust.
+Host [f-it]: Pace, c'è una soluzione che non sia né la gomma né il marmo? || Pace, is there a solution that's neither the eraser nor the marble?
+Pace [m-it]: Aggiornare. Se scrissi che un uomo era stato arrestato, ho il dovere di aggiungere, con la stessa evidenza, che fu assolto. È più faticoso che cancellare, ed è per questo che non lo facciamo. || Updating. If I wrote that a man had been arrested, I have the duty to add, with equal prominence, that he was acquitted. It's more laborious than deleting, and that's why we don't do it.
+Corsi [f-it]: Se tutti i suoi colleghi la pensassero così, perderei metà dei clienti, e ne sarei felice. || If all your colleagues thought so, I'd lose half my clients, and I'd be glad of it.
+Host [f-it]: Un'avvocata che si augura meno cause: su questo prodigio possiamo chiudere. || A lawyer hoping for fewer lawsuits: on that miracle we can close.
+--
+vocab: assolto = acquitted | equivoco = misunderstanding | digitandone = by typing (its) | condanna = conviction | oblio = oblivion, being forgotten | sventura = misfortune | testata = news outlet | causa = lawsuit | ingiallivano = turned yellow | polvere = dust | gomma = eraser | evidenza = prominence
+gist: What solution do both speakers find convincing? | *Updating old articles with the same prominence | Deleting all old news | Leaving everything exactly as it is
+gap: The man in the example was acquitted [[ten|10]] years ago.  #1
+mcq: What misunderstanding does Corsi want to clear up? | *That anyone wants to destroy the archives | That the man was guilty | That journalists are paid by lawyers  #2
+mcq: What is Pace's first worry? | *Powerful people will abuse the right | Archives cost too much | Readers have short memories  #3
+mcq: Why do small outlets delete articles? | *They can't afford a lawsuit | They need space | Readers ask them to  #5
+mcq: What does "dust" stand for in Pace's image? | *Natural forgetting over time | Dirty offices | Lost money  #7
+tf: Corsi says she would be sorry to lose clients. | F  #11
+dict: 5, 6, 11
+===
+id: ie04
+lang: it
+level: C2
+area: general
+format: debate
+title: Debate: Must art be uncomfortable?
+ru: Beauty, scandal and boredom
+setting: A curator and a restorer argue at a literary festival.
+--
+Host [m-it]: Si dice che l'arte debba disturbare chi è tranquillo e consolare chi è inquieto. Pare però che ultimamente si limiti a disturbare. Ne discutono la curatrice Bianca Valli e il restauratore Tullio Serra. || They say art should disturb the calm and console the troubled. Lately, though, it seems to confine itself to disturbing. The curator Bianca Valli and the restorer Tullio Serra discuss it.
+Tullio [m-it]: Io passo le giornate a togliere fumo di candela da Madonne del Trecento. Nessuna di loro mi ha mai provocato, eppure non mi hanno mai annoiato. || I spend my days removing candle smoke from fourteenth-century Madonnas. None of them has ever provoked me, and yet they've never bored me.
+Bianca [f-it]: Perché lei le guarda con sette secoli di ritardo! Le assicuro che più d'una, appena appesa, fece storcere il naso al parroco. || Because you're looking at them seven centuries late! I assure you that more than one, freshly hung, made the parish priest turn up his nose.
+Tullio [m-it]: Può darsi. Ma lo scandalo era un incidente, non il programma. Oggi certe opere sembrano concepite per il titolo di giornale che ne seguirà. || Maybe. But the scandal was an accident, not the agenda. Today certain works seem conceived for the newspaper headline that will follow.
+Bianca [f-it]: Su alcune non saprei darle torto. C'è una provocazione di maniera, comoda quanto un paesaggio al tramonto sopra il divano. || About some of them I couldn't say you're wrong. There's a mannered kind of provocation, as cosy as a sunset landscape over the sofa.
+Tullio [m-it]: Allora siamo d'accordo, e il pubblico può chiedere il rimborso. || Then we agree, and the audience can ask for a refund.
+Bianca [f-it]: Non così in fretta. Il disagio di cui parlo io non è lo schiaffo, è il sassolino nella scarpa: un'opera che continua a lavorarti dentro quando sei già in tram. || Not so fast. The discomfort I'm talking about isn't the slap, it's the pebble in the shoe: a work that goes on working inside you when you're already on the tram.
+Tullio [m-it]: Ma questo lo fa anche la bellezza. Anzi, a me succede soltanto con quella. || But beauty does that too. Indeed, with me it happens only with beauty.
+Bianca [f-it]: E chi le dice che siano due cose diverse? Forse chiamiamo bello ciò che ci ha turbato abbastanza a lungo da diventarci familiare. || And who says they're two different things? Perhaps we call beautiful what has troubled us long enough to become familiar.
+Host [m-it]: Tullio, tra sette secoli qualcuno restaurerà le installazioni di oggi? || Tullio, in seven centuries will someone restore today's installations?
+Tullio [m-it]: Me lo auguro, e lo compatisco. Io combatto con il fumo delle candele; lui dovrà vedersela con la plastica e con i manuali d'istruzioni. || I hope so, and I pity them. I battle with candle smoke; they'll have to deal with plastic and instruction manuals.
+Bianca [f-it]: E magari dirà, sospirando, che l'arte del suo tempo non vale quella di una volta. || And perhaps they'll say, with a sigh, that the art of their own time isn't worth that of the old days.
+--
+vocab: inquieto = troubled, restless | restauratore = restorer | candela = candle | storcere il naso = to turn up one's nose | parroco = parish priest | concepite = conceived | di maniera = mannered | rimborso = refund | schiaffo = slap | sassolino = pebble | turbato = troubled | lo compatisco = I pity him
+gist: Which idea brings the two speakers closer? | *Beauty and lasting unease may be the same thing | Modern art should be banned | Old art was never controversial
+mcq: What does Tullio do for a living? | *He cleans and restores old paintings | He sells candles | He writes headlines  #2
+mcq: What does Bianca say about old religious paintings? | *Some shocked people when they were new | They were painted by priests | They are boring  #3
+mcq: What does Tullio criticise in some works today? | *They are made to get headlines | They are too expensive | They are badly lit  #4
+mcq: What does the pebble in the shoe represent? | *An effect that stays with you | A cheap trick | A physical injury  #7
+gap: Tullio says future restorers will have to deal with [[plastic]] and instruction manuals.  #11
+tf: Bianca agrees that some provocation is empty. | T  #5
+dict: 6, 8, 12

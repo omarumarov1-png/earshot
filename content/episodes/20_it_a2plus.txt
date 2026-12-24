@@ -1,0 +1,223 @@
+id: ia01
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: Breakfast at the bar
+ru: Ordering at the counter
+setting: A regular customer orders breakfast in a Roman café.
+--
+Barista [m-it]: Buongiorno, signora! Il solito? || Good morning, madam! The usual?
+Customer [f-it]: No, oggi vorrei un cappuccino e un cornetto alla crema. || No, today I'd like a cappuccino and a custard croissant.
+Barista [m-it]: Mi dispiace, i cornetti alla crema sono finiti. Ne ho ancora due alla marmellata. || I'm sorry, the custard croissants are finished. I still have two with jam.
+Customer [f-it]: Va bene, ne prendo uno alla marmellata. || All right, I'll take one with jam.
+Barista [m-it]: Si siede al tavolo o resta al banco? || Are you sitting at a table or staying at the counter?
+Customer [f-it]: Resto al banco, ho fretta. Il mio treno parte fra venti minuti. || I'll stay at the counter, I'm in a hurry. My train leaves in twenty minutes.
+Barista [m-it]: Ecco a lei. Sono tre euro e cinquanta. || Here you are. That's three euros fifty.
+Customer [f-it]: Posso pagare con la carta? || Can I pay by card?
+Barista [m-it]: Certo. Buon viaggio e buona giornata! || Of course. Have a good trip and a good day!
+--
+vocab: il solito = the usual | cornetto = croissant | marmellata = jam | al banco = at the counter | ho fretta = I'm in a hurry | la carta = the card
+gist: What is the woman doing? | *Having a quick breakfast | Buying a train ticket | Booking a table for dinner
+mcq: Why doesn't she get a custard croissant? | *There are none left | It's too expensive | She doesn't like custard  #3
+gap: Her train leaves in [[20|twenty]] minutes.  #6
+mcq: Where does she have breakfast? | *At the counter | At a table outside | On the train  #6
+tf: She pays in cash. | F  #8
+dict: 2, 4, 6
+===
+id: ia02
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: Looking for the right platform
+ru: At the station
+setting: A traveller asks a railway employee for help.
+--
+Traveller [f-it]: Scusi, da quale binario parte il treno per Firenze? || Excuse me, which platform does the train to Florence leave from?
+Employee [m-it]: Di solito parte dal binario otto, ma oggi parte dal tre. || It usually leaves from platform eight, but today it leaves from three.
+Traveller [f-it]: Meno male che ho chiesto! È in orario? || Good thing I asked! Is it on time?
+Employee [m-it]: No, ha un quarto d'ora di ritardo. || No, it's a quarter of an hour late.
+Traveller [f-it]: Allora ho il tempo di comprare un panino. || Then I have time to buy a sandwich.
+Employee [m-it]: Sì, ma prima deve timbrare il biglietto. || Yes, but first you have to stamp your ticket.
+Traveller [f-it]: Davvero? L'ho comprato sul telefono. || Really? I bought it on my phone.
+Employee [m-it]: Ah, in quel caso non serve. Basta mostrarlo al controllore. || Ah, in that case there's no need. Just show it to the inspector.
+Traveller [f-it]: Devo cambiare treno a Bologna? || Do I have to change trains in Bologna?
+Employee [m-it]: No, è un treno diretto. Arriva a Firenze alle undici e dieci. || No, it's a direct train. It arrives in Florence at ten past eleven.
+--
+vocab: binario = platform | in orario = on time | ritardo = delay | timbrare = to stamp | biglietto = ticket | controllore = ticket inspector | diretto = direct
+gist: What does the woman need? | *Information about her train | A refund for her ticket | A taxi to the station
+gap: Today the train leaves from platform [[three|3]].  #2
+mcq: How late is the train? | *Fifteen minutes | Five minutes | Half an hour  #4
+mcq: Why doesn't she need to stamp her ticket? | *It's on her phone | It's a return ticket | The machine is broken  #8
+tf: She has to change trains in Bologna. | F  #10
+gap: The train arrives at [[11:10|11.10|ten past eleven|eleven ten]].  #10
+dict: 1, 4, 5
+===
+id: ia03
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: Dinner at Nonna's
+ru: A family phone call
+setting: A grandmother calls her grandson.
+--
+Nonna [f-it]: Pronto, Luca? Sono la nonna. Vieni a cena domenica? || Hello, Luca? It's Grandma. Are you coming to dinner on Sunday?
+Luca [m-it]: Ciao nonna! Domenica non posso, vado allo stadio con gli amici. || Hi Grandma! I can't on Sunday, I'm going to the stadium with my friends.
+Nonna [f-it]: Peccato! Volevo fare le lasagne. || What a pity! I wanted to make lasagne.
+Luca [m-it]: Le lasagne? Allora possiamo fare sabato sera? || Lasagne? Then can we do Saturday evening?
+Nonna [f-it]: Sabato viene anche tua cugina Marta con il bambino. || On Saturday your cousin Marta is coming too, with the baby.
+Luca [m-it]: Che bello! Non la vedo da Natale. Che cosa porto? || How lovely! I haven't seen her since Christmas. What shall I bring?
+Nonna [f-it]: Porta il pane, il resto lo preparo io. || Bring the bread, I'll prepare the rest.
+Luca [m-it]: A che ora devo arrivare? || What time should I arrive?
+Nonna [f-it]: Alle sette e mezza. E non fare tardi come l'ultima volta! || At half past seven. And don't be late like last time!
+Luca [m-it]: Promesso, nonna. Sarò puntuale. || I promise, Grandma. I'll be on time.
+--
+vocab: cena = dinner | stadio = stadium | peccato = what a pity | cugina = cousin (f) | il resto = the rest | puntuale = punctual
+gist: What do they agree on? | *Dinner on Saturday evening | Lunch on Sunday | A trip to the stadium
+mcq: Why can't Luca come on Sunday? | *He's going to the stadium | He has to work | He's visiting Marta  #2
+mcq: When did Luca last see Marta? | *At Christmas | Last Sunday | In the summer  #6
+gap: Luca has to bring the [[bread]].  #7
+gap: Dinner is at half past [[seven|7]].  #9
+tf: Luca was late last time. | T  #9
+dict: 3, 5, 7
+===
+id: ia04
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: Trying on shoes
+ru: Size, colour and comfort
+setting: A customer in a shoe shop.
+--
+Assistant [f-it]: Buonasera, posso aiutarla? || Good evening, can I help you?
+Customer [m-it]: Sì, cerco un paio di scarpe comode. Cammino molto per lavoro. || Yes, I'm looking for a pair of comfortable shoes. I walk a lot for work.
+Assistant [f-it]: Che numero porta? || What size do you wear?
+Customer [m-it]: Il quarantatré. || Forty-three.
+Assistant [f-it]: Provi queste, sono leggere e molto resistenti. || Try these, they're light and very hard-wearing.
+Customer [m-it]: Sono comode, ma il marrone non mi piace. Le avete nere? || They're comfortable, but I don't like the brown. Do you have them in black?
+Assistant [f-it]: Nere ho solo il quarantaquattro. Vuole provarlo? || In black I only have forty-four. Would you like to try it?
+Customer [m-it]: No, mi sta largo. Può ordinare il mio numero? || No, it's too big for me. Can you order my size?
+Assistant [f-it]: Certo, arriva giovedì. Mi lascia il suo numero di telefono? || Of course, it will arrive on Thursday. Could you leave me your phone number?
+Customer [m-it]: Volentieri. E quanto costano? || Gladly. And how much are they?
+Assistant [f-it]: Ottantacinque euro. Paga quando le ritira. || Eighty-five euros. You pay when you collect them.
+--
+vocab: un paio = a pair | comode = comfortable | numero = size, number | leggere = light | largo = wide, too big | ordinare = to order | ritira = collects
+gist: What happens in the end? | *The shop orders his size in black | He buys brown shoes | He leaves without shoes and won't return
+mcq: Why does he need comfortable shoes? | *He walks a lot for work | He runs every day | He's going on holiday  #2
+mcq: What is wrong with the first pair? | *The colour | The size | The price  #6
+gap: The black shoes are only available in size [[44|forty-four|forty four]].  #7
+mcq: When will his shoes arrive? | *On Thursday | On Tuesday | Tomorrow  #9
+gap: The shoes cost [[85|eighty-five|eighty five]] euros.  #11
+dict: 2, 6, 8
+===
+id: ia05
+lang: it
+level: A2+
+area: general
+format: dialogue
+title: A lost wallet
+ru: At the lost property office
+setting: A young woman has lost something on the bus.
+--
+Clerk [m-it]: Ufficio oggetti smarriti, mi dica. || Lost property office, how can I help?
+Giulia [f-it]: Buongiorno, ieri ho perso il portafoglio sull'autobus sessantaquattro. || Good morning, yesterday I lost my wallet on the number sixty-four bus.
+Clerk [m-it]: A che ora, più o meno? || At what time, more or less?
+Giulia [f-it]: Verso le sei di sera. L'autobus era pienissimo. || Around six in the evening. The bus was packed.
+Clerk [m-it]: Com'è il portafoglio? || What's the wallet like?
+Giulia [f-it]: È piccolo, di pelle rossa. Dentro c'erano i documenti e una foto del mio cane. || It's small, made of red leather. Inside were my documents and a photo of my dog.
+Clerk [m-it]: Aspetti un attimo. Il cane è bianco con un orecchio nero? || Wait a moment. Is the dog white with one black ear?
+Giulia [f-it]: Sì, è lui! L'avete trovato! || Yes, that's him! You've found it!
+Clerk [m-it]: L'ha portato un ragazzo stamattina. I documenti ci sono, ma i soldi no. || A young man brought it in this morning. The documents are here, but the money isn't.
+Giulia [f-it]: Non importa, c'erano solo dieci euro. Grazie mille! || It doesn't matter, there were only ten euros. Thank you so much!
+--
+vocab: oggetti smarriti = lost property | portafoglio = wallet | pienissimo = packed, very full | pelle = leather | orecchio = ear | i soldi = the money
+gist: How does the conversation end? | *Giulia gets her wallet back | Giulia loses her dog | Giulia has to call the police
+gap: She lost it at around [[six|6|6 pm]] in the evening.  #4
+mcq: What does the wallet look like? | *Small and red | Big and black | Small and brown  #6
+mcq: How does the clerk recognise the wallet? | *By the photo of the dog | By her name | By the bus ticket  #7
+tf: The money is still inside. | F  #9
+gap: There were only [[ten|10]] euros in the wallet.  #10
+dict: 4, 6, 9
+===
+id: ia06
+lang: it
+level: A2+
+area: general
+format: talk
+title: Voice message from a flatmate
+ru: House rules and favours
+setting: Chiara leaves a voice message for her flatmate.
+--
+Chiara [f-it]: Ciao Sofia, sono Chiara. Parto adesso per Napoli e torno lunedì sera. || Hi Sofia, it's Chiara. I'm leaving for Naples now and I'll be back on Monday evening.
+Chiara [f-it]: Ti chiedo due favori. || I have two favours to ask you.
+Chiara [f-it]: Il primo: puoi dare l'acqua alle piante sul balcone? Fa molto caldo. || The first: can you water the plants on the balcony? It's very hot.
+Chiara [f-it]: Il secondo: domani mattina arriva un pacco per me, tra le nove e le undici. || The second: tomorrow morning a parcel is arriving for me, between nine and eleven.
+Chiara [f-it]: Se non sei a casa, chiedi al vicino del secondo piano. È molto gentile. || If you're not at home, ask the neighbour on the second floor. He's very kind.
+Chiara [f-it]: In frigorifero ci sono delle fragole: mangiale tu, altrimenti vanno a male. || There are some strawberries in the fridge: you eat them, otherwise they'll go bad.
+Chiara [f-it]: Ah, la lavatrice perde ancora, quindi non usarla. Il tecnico viene martedì. || Oh, the washing machine is still leaking, so don't use it. The repairman is coming on Tuesday.
+Chiara [f-it]: Grazie, ti porto un dolce da Napoli! || Thanks, I'll bring you a cake from Naples!
+--
+vocab: favori = favours | piante = plants | un pacco = a parcel | vicino = neighbour | fragole = strawberries | lavatrice = washing machine | un dolce = a cake, a sweet
+gist: Why is Chiara leaving a message? | *To ask for help while she is away | To invite Sofia to Naples | To complain about the flat
+gap: Chiara will be back on [[Monday]] evening.  #1
+mcq: What is the first favour? | *Water the plants | Clean the balcony | Buy strawberries  #3
+mcq: When does the parcel arrive? | *Tomorrow between nine and eleven | This evening | On Monday morning  #4
+tf: Sofia can use the washing machine. | F  #7
+gap: The repairman is coming on [[Tuesday]].  #7
+mcq: What should Sofia do with the strawberries? | *Eat them | Freeze them | Give them to the neighbour  #6
+dict: 2, 3, 5
+===
+id: ia07
+lang: it
+level: A2+
+area: general
+format: talk
+title: My first apartment
+ru: Living alone for the first time
+setting: A student talks about moving out.
+--
+Matteo [m-it]: Un anno fa ho lasciato la casa dei miei genitori e sono andato a vivere a Torino. || A year ago I left my parents' house and went to live in Turin.
+Matteo [m-it]: Il mio appartamento è piccolissimo: una stanza, un bagno e una cucina senza finestra. || My apartment is tiny: one room, a bathroom and a kitchen with no window.
+Matteo [m-it]: All'inizio non sapevo fare niente. Mangiavo pasta al tonno tutti i giorni. || At first I couldn't do anything. I ate pasta with tuna every day.
+Matteo [m-it]: Una volta ho lavato una maglietta rossa con le camicie bianche, e sono diventate tutte rosa! || Once I washed a red T-shirt with the white shirts, and they all turned pink!
+Matteo [m-it]: Poi ho imparato, piano piano. Adesso cucino bene e invito spesso gli amici. || Then I learned, little by little. Now I cook well and often invite friends.
+Matteo [m-it]: La cosa più difficile non è pulire, ma tornare a casa e trovare silenzio. || The hardest thing isn't cleaning, it's coming home and finding silence.
+Matteo [m-it]: Per questo il mese scorso ho preso un gatto. Si chiama Tonno. || That's why I got a cat last month. His name is Tuna.
+--
+vocab: genitori = parents | finestra = window | tonno = tuna | camicie = shirts | piano piano = little by little | silenzio = silence | gatto = cat
+gist: What is Matteo's story about? | *Learning to live on his own | Working in a restaurant | Moving back to his parents
+gap: He moved to Turin [[one|a|1]] year ago.  #1
+mcq: What is unusual about his kitchen? | *It has no window | It has no table | It's very big  #2
+mcq: What happened to his white shirts? | *They turned pink | They got smaller | He lost them  #4
+mcq: What does he find hardest? | *The silence at home | The cleaning | The cooking  #6
+tf: He got a cat last month. | T  #7
+dict: 3, 5, 6
+===
+id: ia08
+lang: it
+level: A2+
+area: general
+format: talk
+title: Weekend weather
+ru: A radio forecast
+setting: You are listening to the weather on the radio.
+--
+Presenter [f-it]: Buonasera, ecco le previsioni per il fine settimana. || Good evening, here is the forecast for the weekend.
+Presenter [f-it]: Sabato mattina pioverà al nord, soprattutto vicino a Milano. || On Saturday morning it will rain in the north, especially near Milan.
+Presenter [f-it]: Nel pomeriggio la pioggia arriverà anche in Toscana. || In the afternoon the rain will reach Tuscany too.
+Presenter [f-it]: Al sud, invece, ci sarà il sole, con temperature fino a ventotto gradi. || In the south, on the other hand, it will be sunny, with temperatures up to twenty-eight degrees.
+Presenter [f-it]: Attenzione al vento forte in Sardegna: alcuni traghetti potrebbero non partire. || Watch out for strong winds in Sardinia: some ferries may not sail.
+Presenter [f-it]: Domenica il tempo migliorerà in tutto il paese, ma le notti saranno ancora fresche. || On Sunday the weather will improve across the country, but the nights will still be cool.
+Presenter [f-it]: Quindi portate una giacca se cenate all'aperto. Buon fine settimana! || So bring a jacket if you're having dinner outside. Have a good weekend!
+--
+vocab: previsioni = forecast | pioverà = it will rain | pioggia = rain | gradi = degrees | vento = wind | traghetti = ferries | giacca = jacket | all'aperto = outdoors
+gist: What are you listening to? | *A weather forecast | Traffic news | A travel advert
+mcq: Where will it rain on Saturday morning? | *In the north | In the south | In Sardinia  #2
+gap: In the south it will reach [[28|twenty-eight|twenty eight]] degrees.  #4
+mcq: What is the problem in Sardinia? | *Strong wind | Heavy rain | Fog  #5
+tf: The weather will get worse on Sunday. | F  #6
+mcq: What does the presenter advise bringing? | *A jacket | An umbrella | A hat  #7
+dict: 3, 5, 7

@@ -37,3 +37,12 @@ dict: 2, 5
 Files with a letter suffix (03b, 04b, 05b, 05c, 06b) slot in after their number. Then 07 C1 podcasts → 08 C1 meetings →
 09 C1 lectures → 10 C2 debates → 11 C2 lectures. C1/C2 questions test stance, implication and attitude, not just facts.
 TTS pace: A2 -12%, B1 -5%, B2 0, C1 +4%, C2 +8%. tts.py skips finished items unless run with --force. Questions scale: 2 details for ≤6 lines, 4 for ≤14, 6 above.
+
+## Other languages (Arabic, Italian)
+Same files and fields, plus `lang: ar` or `lang: it` in the header. Files: 20–24 Italian, 90–94 Arabic.
+- Every transcript line ends with its English translation: `Khalid [m-sa]: صباح الخير. || Good morning.`
+- `title`, `ru`, `setting`, questions, options and vocab glosses are in English; only lines and vocab words are in the language.
+- Levels also include A1, A1+ and A2+.
+- Voices: Arabic f-/m-sa, f-/m-jo, f-/m-ae, f-eg, m-lb (one voice each, so two speakers need different tags); Italian f-it, m-it (two voices each).
+- Every vocab word must occur in the transcript. Arabic lines contain no Latin letters or digits: write numbers as words.
+- Arabic dictation is "tap the words in order" (dict lines of 2–16 words); Italian is typed, accents are not checked.

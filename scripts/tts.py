@@ -32,8 +32,15 @@ POOLS = {
     "f-za": ["en-ZA-LeahNeural"], "m-za": ["en-ZA-LukeNeural"],
     "f-ca": ["en-CA-ClaraNeural"], "m-ca": ["en-CA-LiamNeural"],
     "f-sg": ["en-SG-LunaNeural"], "m-sg": ["en-SG-WayneNeural"],
+    # Arabic track (MSA/فصحى reading voices, by country code)
+    "f-sa": ["ar-SA-ZariyahNeural"], "m-sa": ["ar-SA-HamedNeural"],
+    "f-eg": ["ar-EG-SalmaNeural"], "m-lb": ["ar-LB-RamiNeural"],   # no m-eg: ar-EG-ShakirNeural mostly returns no audio
+    "f-jo": ["ar-JO-SanaNeural"], "m-jo": ["ar-JO-TaimNeural"],
+    "f-ae": ["ar-AE-FatimaNeural"], "m-ae": ["ar-AE-HamdanNeural"],
+    # Italian track
+    "f-it": ["it-IT-IsabellaNeural", "it-IT-ElsaNeural"], "m-it": ["it-IT-DiegoNeural", "it-IT-GiuseppeNeural"],
 }
-RATE = {"A2": "-12%", "B1": "-5%", "B2": "+0%", "C1": "+4%", "C2": "+8%"}
+RATE = {"A1": "-16%", "A1+": "-14%", "A2": "-12%", "A2+": "-9%", "B1": "-5%", "B2": "+0%", "C1": "+4%", "C2": "+8%"}
 LEAD, TAIL, MAX_INNER_GAP = 0.12, 0.35, 1.5
 NUM = {str(i): w for i, w in enumerate(["oh", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"])}
 
@@ -63,7 +70,7 @@ def speakable(text):
 
 
 def expected_words(t):
-    return re.findall(r"[A-Za-z0-9]+(?:[-'’][A-Za-z0-9]+)*", t)
+    return re.findall(r"[A-Za-zÀ-ÿ0-9]+(?:[-'’][A-Za-zÀ-ÿ0-9]+)*|[ء-ي٠-٩\u064b-\u0652\u0670]+", t)
 
 
 def ff(*a):

@@ -1,0 +1,228 @@
+id: ab01
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: Finding the museum
+ru: Asking for directions
+setting: A tourist stops a woman in the city centre.
+--
+Tourist [m-lb]: عفوًا، هل تعرفين الطريق إلى المتحف الوطني؟ || Excuse me, do you know the way to the National Museum?
+Woman [f-jo]: نعم، المتحف ليس بعيدًا. هل أنت ماشٍ أم معك سيارة؟ || Yes, the museum isn't far. Are you walking or do you have a car?
+Tourist [m-lb]: أنا ماشٍ. || I'm walking.
+Woman [f-jo]: حسنًا. اذهب إلى الأمام حتى إشارة المرور، ثم اتجه إلى اليمين. || OK. Go straight ahead to the traffic light, then turn right.
+Tourist [m-lb]: إلى اليمين عند الإشارة. وبعد ذلك؟ || Right at the light. And after that?
+Woman [f-jo]: ستجد جسرًا صغيرًا. اعبر الجسر، والمتحف أمامك مباشرة. || You'll find a small bridge. Cross the bridge, and the museum is directly in front of you.
+Tourist [m-lb]: كم دقيقة أحتاج؟ || How many minutes do I need?
+Woman [f-jo]: حوالي ربع ساعة. لكن المتحف يغلق اليوم في الساعة الرابعة. || About a quarter of an hour. But the museum closes at four today.
+Tourist [m-lb]: الساعة الآن الثانية، عندي وقت كافٍ. شكرًا جزيلًا! || It's two now, I have enough time. Thank you very much!
+--
+vocab: الطريق = the way, the road | المتحف = the museum | إشارة المرور = the traffic light | اتجه = turn, head (towards) | جسر = bridge | يغلق = closes | وقت كافٍ = enough time
+gist: What does the tourist need? | *Directions to the museum | A taxi to the airport | A ticket for a bus tour
+mcq: What should he do at the traffic light? | *Turn right | Turn left | Cross the bridge  #4
+gap: The walk takes about [[15|fifteen|a quarter of an hour|quarter of an hour]] minutes.  #8
+gap: The museum closes at [[four|4|4:00]] o'clock today.  #8
+tf: The tourist has a car. | F  #3
+mcq: What must he cross to reach the museum? | *A small bridge | A big square | A park  #6
+dict: 3, 5, 7
+===
+id: ab02
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: At the doctor's
+ru: Describing symptoms
+setting: A patient visits a doctor.
+--
+Doctor [f-sa]: تفضل، اجلس. بماذا تشعر؟ || Come in, sit down. How are you feeling?
+Patient [m-jo]: عندي ألم في الحلق وصداع منذ ثلاثة أيام. || I've had a sore throat and a headache for three days.
+Doctor [f-sa]: هل عندك حرارة؟ || Do you have a temperature?
+Patient [m-jo]: نعم، كانت حرارتي مرتفعة أمس في الليل. || Yes, my temperature was high last night.
+Doctor [f-sa]: افتح فمك من فضلك. نعم، الحلق أحمر. هذه إنفلونزا بسيطة. || Open your mouth, please. Yes, your throat is red. It's a mild flu.
+Patient [m-jo]: هل أستطيع أن أذهب إلى العمل؟ || Can I go to work?
+Doctor [f-sa]: لا، يجب أن ترتاح في البيت يومين. واشرب الكثير من الماء. || No, you must rest at home for two days. And drink plenty of water.
+Patient [m-jo]: وهل أحتاج إلى دواء؟ || And do I need medicine?
+Doctor [f-sa]: خذ هذا الدواء مرتين في اليوم، بعد الأكل. || Take this medicine twice a day, after meals.
+Patient [m-jo]: شكرًا يا دكتورة. || Thank you, doctor.
+Doctor [f-sa]: سلامتك. || Get well soon.
+--
+vocab: ألم = pain | الحلق = the throat | صداع = headache | حرارة = temperature, fever | ترتاح = you rest | دواء = medicine | مرتين = twice
+gist: What is wrong with the man? | *He has a mild flu | He has broken his arm | He has a stomach problem
+gap: He has felt ill for [[three|3]] days.  #2
+mcq: When was his temperature high? | *Last night | This morning | Two days ago  #4
+gap: He has to rest at home for [[two|2]] days.  #7
+mcq: How should he take the medicine? | *Twice a day after food | Once a day before food | Three times a day  #9
+tf: The doctor says he can go to work. | F  #7
+dict: 2, 6, 9
+===
+id: ab03
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: Buying a shirt
+ru: Sizes, colours and a discount
+setting: A customer is in a clothes shop.
+--
+Assistant [f-ae]: أهلًا بك. هل تحتاج إلى مساعدة؟ || Welcome. Do you need any help?
+Customer [m-sa]: نعم، أبحث عن قميص أبيض للعمل. || Yes, I'm looking for a white shirt for work.
+Assistant [f-ae]: ما مقاسك؟ || What's your size?
+Customer [m-sa]: مقاسي متوسط. || I'm a medium.
+Assistant [f-ae]: عندنا هذا القميص. هو من القطن. || We have this shirt. It's cotton.
+Customer [m-sa]: جميل. هل يمكنني أن أجربه؟ || Nice. Can I try it on?
+Assistant [f-ae]: طبعًا، غرفة القياس هناك على اليسار. || Of course, the fitting room is over there on the left.
+Customer [m-sa]: القميص ضيق قليلًا. هل عندكم مقاس أكبر؟ || The shirt is a bit tight. Do you have a bigger size?
+Assistant [f-ae]: نعم، لكن المقاس الكبير باللون الأزرق فقط. || Yes, but the large is only in blue.
+Customer [m-sa]: الأزرق جميل أيضًا. كم السعر؟ || Blue is nice too. How much is it?
+Assistant [f-ae]: السعر ثمانون درهمًا، ومع الخصم ستون درهمًا. || The price is eighty dirhams, and with the discount sixty dirhams.
+Customer [m-sa]: ممتاز، سآخذه. || Excellent, I'll take it.
+--
+vocab: قميص = shirt | مقاس = size | القطن = cotton | أجربه = I try it on | ضيق = tight | السعر = the price | الخصم = the discount
+gist: What happens in the end? | *He buys a blue shirt | He buys a white shirt | He leaves without buying anything
+mcq: Why does he need the shirt? | *For work | For a wedding | As a present  #2
+mcq: What is wrong with the first shirt? | *It's a bit tight | It's too long | It's too expensive  #8
+gap: The price before the discount is [[80|eighty]] dirhams.  #11
+gap: He pays [[60|sixty]] dirhams.  #11
+tf: The large size is available in white. | F  #9
+dict: 2, 6, 8
+===
+id: ab04
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: Hotel check-in
+ru: A reservation for three nights
+setting: A guest arrives at a hotel reception.
+--
+Receptionist [m-ae]: مساء الخير يا سيدتي، أهلًا بكِ في فندقنا. || Good evening, madam, welcome to our hotel.
+Guest [f-eg]: مساء النور. عندي حجز باسم منى حسن. || Good evening. I have a reservation under the name Mona Hassan.
+Receptionist [m-ae]: لحظة من فضلكِ. نعم، غرفة لشخصين لمدة ثلاث ليالٍ. || One moment, please. Yes, a room for two for three nights.
+Guest [f-eg]: صحيح. زوجي سيصل غدًا. || That's right. My husband will arrive tomorrow.
+Receptionist [m-ae]: غرفتكِ في الطابق الخامس، وفيها شرفة تطل على البحر. || Your room is on the fifth floor, and it has a balcony overlooking the sea.
+Guest [f-eg]: رائع! هل الفطور مع الغرفة؟ || Wonderful! Is breakfast included?
+Receptionist [m-ae]: نعم، الفطور من الساعة السابعة إلى الساعة العاشرة. || Yes, breakfast is from seven to ten.
+Guest [f-eg]: وهل يوجد إنترنت في الغرفة؟ || And is there internet in the room?
+Receptionist [m-ae]: طبعًا، والإنترنت مجاني. هذا هو المفتاح. || Of course, and it's free. Here is the key.
+Guest [f-eg]: شكرًا. هل يمكن أن يساعدني أحد في حمل الحقائب؟ || Thank you. Could someone help me carry the bags?
+Receptionist [m-ae]: بالتأكيد. إقامة سعيدة! || Certainly. Enjoy your stay!
+--
+vocab: فندق = hotel | حجز = reservation | ليالٍ = nights | الطابق = the floor, storey | شرفة = balcony | مجاني = free of charge | المفتاح = the key | الحقائب = the bags
+gist: What is the woman doing? | *Checking in to a hotel | Cancelling a reservation | Complaining about her room
+gap: The reservation is for [[three|3]] nights.  #3
+mcq: Who will arrive tomorrow? | *Her husband | Her sister | Her friend  #4
+mcq: What can she see from the balcony? | *The sea | The mountains | The city centre  #5
+gap: Breakfast finishes at [[ten|10|10:00]] o'clock.  #7
+tf: Guests pay extra for the internet. | F  #9
+dict: 2, 6, 7
+===
+id: ab05
+lang: ar
+level: A2
+area: general
+format: dialogue
+title: An invitation to dinner
+ru: Making plans with a friend
+setting: Two friends talk on the phone.
+--
+Faisal [m-sa]: ألو، مرحبًا يا نادية. هل أنتِ مشغولة يوم الخميس؟ || Hello, hi Nadia. Are you busy on Thursday?
+Nadia [f-jo]: أهلًا يا فيصل. نعم، يوم الخميس عندي امتحان. لماذا؟ || Hi Faisal. Yes, on Thursday I have an exam. Why?
+Faisal [m-sa]: أريد أن أدعوكِ إلى العشاء مع أصدقائنا. || I want to invite you to dinner with our friends.
+Nadia [f-jo]: فكرة جميلة! ما رأيك في يوم السبت؟ || Lovely idea! How about Saturday?
+Faisal [m-sa]: السبت مناسب. سنلتقي في بيتي في الساعة السابعة. || Saturday works. We'll meet at my place at seven.
+Nadia [f-jo]: هل ستطبخ أنت؟ || Will you be cooking?
+Faisal [m-sa]: نعم، سأطبخ السمك. أختي ستساعدني. || Yes, I'll cook fish. My sister will help me.
+Nadia [f-jo]: وماذا أحضر معي؟ || And what should I bring?
+Faisal [m-sa]: لا شيء! تعالي فقط. || Nothing! Just come.
+Nadia [f-jo]: لا، سأحضر الحلوى. أعرف محلًا ممتازًا قرب بيتي. || No, I'll bring dessert. I know an excellent shop near my house.
+Faisal [m-sa]: حسنًا، إلى اللقاء يوم السبت. وبالتوفيق في الامتحان! || OK, see you on Saturday. And good luck in the exam!
+--
+vocab: مشغولة = busy (f) | امتحان = exam | العشاء = dinner | مناسب = suitable | سأطبخ = I will cook | السمك = fish | الحلوى = dessert, sweets
+gist: Why does Faisal call? | *To invite Nadia to dinner | To ask about the exam | To borrow a book
+mcq: Why can't Nadia come on Thursday? | *She has an exam | She is travelling | She has to work  #2
+gap: They will meet on Saturday at [[seven|7|7:00]] o'clock.  #5
+mcq: Who will help Faisal cook? | *His sister | His mother | Nadia  #7
+gap: Faisal will cook [[fish]].  #7
+tf: Nadia will bring dessert. | T  #10
+dict: 3, 6, 10
+===
+id: ab06
+lang: ar
+level: A2
+area: general
+format: talk
+title: Voice message: change of plan
+ru: A message from a sister
+setting: Reem leaves a voice message for her brother.
+--
+Reem [f-sa]: مرحبًا يا طارق، أنا ريم. اتصلت بك مرتين لكنك لم ترد. || Hi Tariq, it's Reem. I called you twice but you didn't answer.
+Reem [f-sa]: أمي ستصل إلى المطار اليوم، وليس غدًا. || Mum is arriving at the airport today, not tomorrow.
+Reem [f-sa]: طائرتها تصل في الساعة الخامسة مساءً. || Her plane arrives at five in the evening.
+Reem [f-sa]: أنا في العمل حتى الساعة السادسة، ولا أستطيع أن أخرج قبل ذلك. || I'm at work until six and I can't leave before that.
+Reem [f-sa]: هل يمكنك أن تذهب إلى المطار بالسيارة؟ || Can you go to the airport by car?
+Reem [f-sa]: معها حقيبتان كبيرتان، فلا تأخذ السيارة الصغيرة. || She has two big suitcases, so don't take the small car.
+Reem [f-sa]: أنا سأشتري الخبز والفاكهة، وسنأكل معًا في بيتي. || I'll buy bread and fruit, and we'll eat together at my place.
+Reem [f-sa]: أرسل لي رسالة عندما تسمع هذا. شكرًا! || Send me a message when you hear this. Thanks!
+--
+vocab: المطار = the airport | تصل = arrives (f) | طائرتها = her plane | حقيبتان = two suitcases | سأشتري = I will buy | الخبز = bread | الفاكهة = fruit | رسالة = message
+gist: What does Reem want her brother to do? | *Pick up their mother from the airport | Buy food for dinner | Take her to work
+tf: Their mother was expected tomorrow. | T  #2
+gap: The plane arrives at [[five|5|5:00]] o'clock.  #3
+mcq: Why can't Reem go? | *She is at work until six | She has no car | She is ill  #4
+mcq: Why shouldn't he take the small car? | *There are two big suitcases | It is broken | Reem needs it  #6
+gap: Reem will buy fruit and [[bread]].  #7
+dict: 2, 3, 8
+===
+id: ab07
+lang: ar
+level: A2
+area: general
+format: talk
+title: A trip to the sea
+ru: Talking about last weekend
+setting: A man tells how he spent his weekend.
+--
+Ziad [m-jo]: في الأسبوع الماضي سافرت مع أصدقائي إلى مدينة صغيرة على البحر. || Last week I travelled with my friends to a small town by the sea.
+Ziad [m-jo]: خرجنا من البيت في الصباح الباكر، ووصلنا بعد ثلاث ساعات. || We left home early in the morning and arrived three hours later.
+Ziad [m-jo]: كان الجو جميلًا والشمس قوية. || The weather was beautiful and the sun was strong.
+Ziad [m-jo]: سبحنا في البحر، ثم أكلنا السمك في مطعم قديم. || We swam in the sea, then ate fish in an old restaurant.
+Ziad [m-jo]: بعد الظهر نام أصدقائي، وأنا مشيت على الشاطئ والتقطت صورًا كثيرة. || In the afternoon my friends slept, and I walked on the beach and took lots of photos.
+Ziad [m-jo]: في الطريق إلى البيت توقفت السيارة، لأننا نسينا أن نشتري البنزين! || On the way home the car stopped, because we had forgotten to buy petrol!
+Ziad [m-jo]: ساعدنا رجل طيب، ووصلنا إلى البيت في منتصف الليل. || A kind man helped us, and we got home at midnight.
+Ziad [m-jo]: كنت متعبًا، لكنني كنت سعيدًا جدًا. || I was tired, but I was very happy.
+--
+vocab: سافرت = I travelled | الشمس = the sun | سبحنا = we swam | الشاطئ = the beach | صور = photos | البنزين = petrol | منتصف الليل = midnight | متعب = tired
+gist: What is the story about? | *A day at the sea with friends | A business trip | Moving to a new town
+gap: The journey took [[three|3]] hours.  #2
+mcq: Where did they eat? | *In an old restaurant | On the beach | At home  #4
+mcq: What did Ziad do in the afternoon? | *He walked on the beach and took photos | He slept | He went shopping  #5
+mcq: Why did the car stop? | *There was no petrol | The engine broke | There was an accident  #6
+tf: They got home at midnight. | T  #7
+dict: 3, 4, 8
+===
+id: ab08
+lang: ar
+level: A2
+area: general
+format: talk
+title: My city
+ru: A short portrait of a town
+setting: A woman describes the city where she grew up.
+--
+Dina [f-eg]: ولدت في مدينة الإسكندرية، وهي مدينة كبيرة على البحر المتوسط. || I was born in the city of Alexandria, a big city on the Mediterranean Sea.
+Dina [f-eg]: الإسكندرية أقدم من القاهرة، لكنها أصغر منها. || Alexandria is older than Cairo, but smaller.
+Dina [f-eg]: في الصيف تزدحم المدينة لأن الناس يأتون إلى الشاطئ. || In summer the city gets crowded because people come to the beach.
+Dina [f-eg]: أما أنا فأفضّل الشتاء، لأن الشوارع هادئة. || As for me, I prefer winter, because the streets are quiet.
+Dina [f-eg]: أشهر مكان في المدينة هو المكتبة الكبيرة. || The most famous place in the city is the great library.
+Dina [f-eg]: كنت أدرس فيها كل أسبوع عندما كنت طالبة. || I used to study there every week when I was a student.
+Dina [f-eg]: الآن أعمل في القاهرة، وأزور عائلتي مرة في الشهر بالقطار. || Now I work in Cairo, and I visit my family once a month by train.
+--
+vocab: ولدت = I was born | أقدم = older | الصيف = summer | تزدحم = gets crowded | الشتاء = winter | الشوارع = the streets | المكتبة = the library | القطار = the train
+gist: What does Dina talk about? | *The city where she was born | A holiday in Cairo | Her job in a library
+tf: Alexandria is bigger than Cairo. | F  #2
+mcq: Why does she prefer winter? | *The streets are quiet | She likes the rain | The hotels are cheap  #4
+gap: The most famous place in the city is the [[library|great library|big library]].  #5
+gap: She visits her family once a [[month]].  #7
+mcq: How does she travel to her family? | *By train | By bus | By car  #7
+dict: 2, 5, 6

@@ -1,0 +1,263 @@
+id: ap01
+lang: ar
+level: A1+
+area: general
+format: dialogue
+title: At the vegetable market
+ru: Quantities and prices
+setting: A woman buys vegetables at the market.
+--
+Seller [m-sa]: أهلًا يا سيدتي. ماذا تريدين اليوم؟ || Hello, madam. What would you like today?
+Customer [f-jo]: أريد كيلو طماطم ونصف كيلو خيار. || I want a kilo of tomatoes and half a kilo of cucumbers.
+Seller [m-sa]: تفضلي. هل تريدين البصل أيضًا؟ || Here you are. Would you like onions too?
+Customer [f-jo]: لا، عندي بصل في البيت. بكم البطاطس؟ || No, I have onions at home. How much are the potatoes?
+Seller [m-sa]: الكيلو بثلاثة ريالات، وهي طازجة جدًا. || Three riyals a kilo, and they're very fresh.
+Customer [f-jo]: حسنًا، أريد كيلوين من فضلك. || OK, I'd like two kilos, please.
+Seller [m-sa]: الحساب كله خمسة عشر ريالًا. || The total is fifteen riyals.
+Customer [f-jo]: تفضل، هذه عشرون ريالًا. || Here you are, this is twenty riyals.
+Seller [m-sa]: وهذه خمسة ريالات لكِ. شكرًا! || And here are five riyals for you. Thank you!
+--
+vocab: طماطم = tomatoes | خيار = cucumbers | البصل = onions | البطاطس = potatoes | طازجة = fresh | نصف = half
+gist: What is the woman doing? | *Buying vegetables | Cooking a meal | Selling fruit
+mcq: Why doesn't she buy onions? | *She has some at home | They are expensive | They are not fresh  #4
+gap: Potatoes cost [[three|3]] riyals a kilo.  #5
+gap: The total is [[15|fifteen]] riyals.  #7
+tf: She gets five riyals back. | T  #9
+dict: 2, 4, 6
+===
+id: ap02
+lang: ar
+level: A1+
+area: general
+format: dialogue
+title: In a taxi
+ru: Address, time and fare
+setting: A passenger gets into a taxi.
+--
+Driver [m-jo]: مساء الخير. إلى أين تذهبين؟ || Good evening. Where are you going?
+Passenger [f-ae]: إلى فندق النخيل من فضلك، في شارع البحر. || To the Palm Hotel, please, on Sea Street.
+Driver [m-jo]: أعرف هذا الفندق. هل أنتِ سائحة؟ || I know that hotel. Are you a tourist?
+Passenger [f-ae]: نعم، هذه زيارتي الأولى. كم دقيقة إلى الفندق؟ || Yes, this is my first visit. How many minutes to the hotel?
+Driver [m-jo]: عشرون دقيقة. الشوارع مزدحمة الآن. || Twenty minutes. The streets are crowded now.
+Passenger [f-ae]: لا مشكلة. هل يوجد مطعم جيد قريب من الفندق؟ || No problem. Is there a good restaurant near the hotel?
+Driver [m-jo]: نعم، يوجد مطعم سمك أمام الفندق. || Yes, there's a fish restaurant opposite the hotel.
+Passenger [f-ae]: رائع! أنا أحب السمك. || Great! I love fish.
+Driver [m-jo]: وصلنا. الأجرة ستة دنانير. || We've arrived. The fare is six dinars.
+--
+vocab: فندق = hotel | شارع = street | سائحة = tourist (f) | زيارتي = my visit | مزدحمة = crowded | السمك = fish | الأجرة = the fare
+gist: Where is the woman going? | *To her hotel | To the airport | To work
+tf: This is her second visit. | F  #4
+gap: The trip takes [[20|twenty]] minutes.  #5
+mcq: What is opposite the hotel? | *A fish restaurant | A bank | A market  #7
+gap: The fare is [[six|6]] dinars.  #9
+dict: 4, 5, 7
+===
+id: ap03
+lang: ar
+level: A1+
+area: general
+format: dialogue
+title: Is Karim at home?
+ru: A short phone call
+setting: Someone rings a friend's house.
+--
+Mother [f-sa]: ألو، من معي؟ || Hello, who's speaking?
+Adel [m-ae]: مساء الخير يا خالتي. أنا عادل. هل كريم في البيت؟ || Good evening, auntie. It's Adel. Is Karim at home?
+Mother [f-sa]: لا يا عادل، هو في النادي الآن. || No, Adel, he's at the sports club now.
+Adel [m-ae]: متى سيرجع؟ || When will he be back?
+Mother [f-sa]: سيرجع في الساعة الثامنة. هل اتصلت بهاتفه؟ || He'll be back at eight. Did you call his phone?
+Adel [m-ae]: نعم، لكن هاتفه مغلق. || Yes, but his phone is off.
+Mother [f-sa]: هل تريد أن تترك له رسالة؟ || Do you want to leave him a message?
+Adel [m-ae]: نعم. كتابه معي، وعنده امتحان غدًا. || Yes. I have his book, and he has an exam tomorrow.
+Mother [f-sa]: شكرًا يا عادل، سأخبره. || Thank you, Adel. I'll tell him.
+--
+vocab: النادي = the (sports) club | سيرجع = he will return | مغلق = closed, switched off | رسالة = message | امتحان = exam | سأخبره = I will tell him
+gist: Why is Adel calling? | *He wants to speak to Karim | He wants to visit the club | He has lost his phone
+mcq: Where is Karim? | *At the club | At school | At the library  #3
+gap: Karim will be back at [[eight|8|8:00]] o'clock.  #5
+tf: Karim's phone is off. | T  #6
+mcq: What does Adel have? | *Karim's book | Karim's phone | Karim's keys  #8
+dict: 3, 6, 7
+===
+id: ap04
+lang: ar
+level: A1+
+area: general
+format: dialogue
+title: Where are my keys?
+ru: Places in the house
+setting: A husband is in a hurry.
+--
+Husband [m-sa]: أين مفاتيحي؟ أنا متأخر! || Where are my keys? I'm late!
+Wife [f-eg]: هل هي على الطاولة؟ || Are they on the table?
+Husband [m-sa]: لا، على الطاولة كتب فقط. || No, there are only books on the table.
+Wife [f-eg]: ابحث في غرفة النوم، ربما هي تحت السرير. || Look in the bedroom, maybe they're under the bed.
+Husband [m-sa]: لا شيء تحت السرير. || There's nothing under the bed.
+Wife [f-eg]: وهل بحثت في جيب المعطف؟ || And have you looked in your coat pocket?
+Husband [m-sa]: نعم، الجيب فارغ. || Yes, the pocket is empty.
+Wife [f-eg]: انظر! المفاتيح في الباب! || Look! The keys are in the door!
+Husband [m-sa]: الحمد لله! شكرًا يا حبيبتي. || Thank God! Thank you, my dear.
+--
+vocab: مفاتيح = keys | متأخر = late | تحت = under | السرير = the bed | جيب = pocket | فارغ = empty | الباب = the door
+gist: What is the man's problem? | *He can't find his keys | He has lost his coat | The door is broken
+mcq: What is on the table? | *Books | Keys | A coat  #3
+tf: There is nothing under the bed. | T  #5
+gap: The coat pocket is [[empty]].  #7
+mcq: Where are the keys? | *In the door | In the car | In the bedroom  #8
+dict: 1, 3, 4
+===
+id: ap05
+lang: ar
+level: A1+
+area: general
+format: dialogue
+title: Two train tickets
+ru: Times and platforms
+setting: A traveller is at the ticket office.
+--
+Traveller [m-ae]: صباح الخير. أريد تذكرتين إلى فاس من فضلك. || Good morning. I'd like two tickets to Fez, please.
+Clerk [f-sa]: اليوم أم غدًا؟ || Today or tomorrow?
+Traveller [m-ae]: اليوم. متى القطار القادم؟ || Today. When is the next train?
+Clerk [f-sa]: القطار القادم في الساعة العاشرة والربع. || The next train is at a quarter past ten.
+Traveller [m-ae]: ومتى يصل إلى فاس؟ || And when does it arrive in Fez?
+Clerk [f-sa]: يصل في الساعة الواحدة. || It arrives at one o'clock.
+Traveller [m-ae]: ممتاز. من أي رصيف؟ || Excellent. From which platform?
+Clerk [f-sa]: من الرصيف الرابع. الثمن مئتا درهم. || From platform four. The price is two hundred dirhams.
+Traveller [m-ae]: هل أستطيع أن أدفع بالبطاقة؟ || Can I pay by card?
+Clerk [f-sa]: نعم، طبعًا. رحلة سعيدة! || Yes, of course. Have a good trip!
+--
+vocab: تذكرتين = two tickets | القطار = the train | القادم = the next, coming | رصيف = platform | الثمن = the price | أدفع = I pay | البطاقة = the card
+gist: What is the man doing? | *Buying train tickets | Meeting a friend | Changing a hotel booking
+mcq: When does the next train leave? | *At a quarter past ten | At ten | At half past ten  #4
+gap: The train arrives at [[one|1|1:00]] o'clock.  #6
+gap: The train leaves from platform [[four|4]].  #8
+tf: He can only pay in cash. | F  #10
+dict: 1, 4, 9
+===
+id: ap06
+lang: ar
+level: A1+
+area: general
+format: dialogue
+title: What do you do in your free time?
+ru: Hobbies
+setting: Two colleagues talk during a break.
+--
+Iman [f-jo]: ماذا تفعل في وقت الفراغ يا رامي؟ || What do you do in your free time, Rami?
+Rami [m-sa]: أحب الرياضة. أسبح مرتين في الأسبوع. وأنتِ؟ || I like sport. I swim twice a week. And you?
+Iman [f-jo]: أنا أرسم وأقرأ القصص. || I draw and read stories.
+Rami [m-sa]: هل تحبين السينما؟ || Do you like the cinema?
+Iman [f-jo]: نعم، لكنني لا أحب الأفلام الحزينة. || Yes, but I don't like sad films.
+Rami [m-sa]: وأنا أيضًا! أحب الأفلام المضحكة. || Me too! I like funny films.
+Iman [f-jo]: يوجد فيلم مضحك جديد هذا الأسبوع. || There's a new funny film this week.
+Rami [m-sa]: حقًا؟ هيا نذهب مساء الأربعاء. || Really? Let's go on Wednesday evening.
+Iman [f-jo]: فكرة جيدة! سأدعو أختي أيضًا. || Good idea! I'll invite my sister too.
+--
+vocab: وقت الفراغ = free time | الرياضة = sport | أسبح = I swim | أرسم = I draw | القصص = stories | الأفلام = films | مضحك = funny
+gist: What do they decide to do? | *Go to the cinema | Go swimming | Draw a picture
+gap: Rami swims [[twice|two times|2 times]] a week.  #2
+mcq: What does Iman like doing? | *Drawing and reading | Swimming | Cooking  #3
+tf: Iman likes sad films. | F  #5
+mcq: When will they go? | *On Wednesday evening | On Friday morning | On Sunday evening  #8
+dict: 3, 5, 9
+===
+id: ap07
+lang: ar
+level: A1+
+area: general
+format: dialogue
+title: At the pharmacy
+ru: A headache
+setting: A customer asks a pharmacist for help.
+--
+Pharmacist [f-ae]: مرحبًا، كيف أساعدك؟ || Hello, how can I help you?
+Customer [m-jo]: عندي صداع. هل عندكِ دواء؟ || I have a headache. Do you have any medicine?
+Pharmacist [f-ae]: نعم. هل عندك حساسية من أي دواء؟ || Yes. Are you allergic to any medicine?
+Customer [m-jo]: لا، ليست عندي حساسية. || No, I don't have any allergies.
+Pharmacist [f-ae]: خذ حبة واحدة بعد الأكل، ثلاث مرات في اليوم. || Take one tablet after food, three times a day.
+Customer [m-jo]: كم يومًا؟ || For how many days?
+Pharmacist [f-ae]: يومين فقط. واشرب ماء كثيرًا. || Only two days. And drink a lot of water.
+Customer [m-jo]: شكرًا. بكم الدواء؟ || Thank you. How much is the medicine?
+Pharmacist [f-ae]: بأربعة دنانير. سلامتك! || Four dinars. Get well soon!
+--
+vocab: صداع = headache | دواء = medicine | حساسية = allergy | حبة = tablet | مرات = times | ماء = water
+gist: Why is the man at the pharmacy? | *He has a headache | He has a cold | He works there
+tf: He has an allergy. | F  #4
+gap: He must take a tablet [[three|3]] times a day.  #5
+gap: He should take it for [[two|2]] days.  #7
+mcq: How much does it cost? | *Four dinars | Seven dinars | Two dinars  #9
+dict: 2, 5, 7
+===
+id: ap08
+lang: ar
+level: A1+
+area: general
+format: talk
+title: My best friend
+ru: Describing a person
+setting: A young man talks about his friend.
+--
+Bilal [m-ae]: صديقي المفضل اسمه ياسر. || My best friend's name is Yasser.
+Bilal [m-ae]: هو طويل، وشعره أسود وقصير. || He's tall, and his hair is black and short.
+Bilal [m-ae]: ياسر عمره خمس وعشرون سنة، ويعمل في مطعم إيطالي. || Yasser is twenty-five years old and works in an Italian restaurant.
+Bilal [m-ae]: هو طباخ ممتاز، لكنه لا يحب تنظيف المطبخ! || He's an excellent cook, but he doesn't like cleaning the kitchen!
+Bilal [m-ae]: نلتقي كل يوم جمعة ونلعب كرة السلة. || We meet every Friday and play basketball.
+Bilal [m-ae]: ياسر هادئ ويساعد الناس دائمًا. || Yasser is calm and always helps people.
+Bilal [m-ae]: في الصيف سنسافر معًا إلى عُمان. || In the summer we'll travel to Oman together.
+--
+vocab: صديقي = my friend | طويل = tall | شعر = hair | طباخ = cook | نلتقي = we meet | كرة السلة = basketball | هادئ = calm | الصيف = summer
+gist: Who is Bilal talking about? | *His best friend | His brother | His teacher
+gap: Yasser is [[25|twenty-five|twenty five]] years old.  #3
+mcq: What is Yasser's job? | *Cook | Driver | Teacher  #4
+mcq: What do they do on Fridays? | *Play basketball | Cook together | Watch films  #5
+tf: They will travel to Oman in the summer. | T  #7
+dict: 2, 5, 6
+===
+id: ap09
+lang: ar
+level: A1+
+area: general
+format: talk
+title: Attention, shoppers
+ru: An announcement in a shop
+setting: You are in a big supermarket.
+--
+Announcer [f-eg]: زبائننا الكرام، أهلًا بكم في متجرنا. || Dear customers, welcome to our store.
+Announcer [f-eg]: اليوم عندنا خصم كبير على الحليب والجبن. || Today we have a big discount on milk and cheese.
+Announcer [f-eg]: اشتروا علبتين من العصير وخذوا علبة مجانًا. || Buy two cartons of juice and get one free.
+Announcer [f-eg]: ملابس الأطفال في الطابق الثاني، بجانب الألعاب. || Children's clothes are on the second floor, next to the toys.
+Announcer [f-eg]: يغلق المتجر اليوم في الساعة التاسعة مساءً. || The store closes today at nine in the evening.
+Announcer [f-eg]: شكرًا لكم، ونتمنى لكم يومًا سعيدًا. || Thank you, and we wish you a happy day.
+--
+vocab: زبائن = customers | خصم = discount | الحليب = milk | الجبن = cheese | علبة = carton, box | ملابس = clothes | الطابق = the floor | الألعاب = the toys
+gist: What is this? | *An announcement in a store | A weather report | A phone message
+mcq: What is on discount today? | *Milk and cheese | Bread and meat | Toys  #2
+gap: If you buy two cartons of juice, you get [[one|1]] free.  #3
+mcq: What is next to the children's clothes? | *The toys | The juice | The café  #4
+gap: The store closes at [[nine|9|9:00]] o'clock.  #5
+dict: 2, 4, 5
+===
+id: ap10
+lang: ar
+level: A1+
+area: general
+format: talk
+title: My week at the language school
+ru: Days, lessons and homework
+setting: A student describes her week.
+--
+Maya [f-jo]: أدرس في مدرسة لغات صغيرة في وسط المدينة. || I study at a small language school in the city centre.
+Maya [f-jo]: عندنا دروس من الأحد إلى الأربعاء. || We have lessons from Sunday to Wednesday.
+Maya [f-jo]: يوم الأحد نتعلم كلمات جديدة، ويوم الاثنين نستمع ونتكلم. || On Sunday we learn new words, and on Monday we listen and speak.
+Maya [f-jo]: في صفي اثنا عشر طالبًا من بلاد كثيرة. || In my class there are twelve students from many countries.
+Maya [f-jo]: المعلمة لطيفة، لكنها تتكلم بسرعة. || The teacher is kind, but she speaks fast.
+Maya [f-jo]: أكتب الواجب في المكتبة بعد الدرس. || I do my homework in the library after the lesson.
+Maya [f-jo]: يوم الخميس أرتاح وأتصل بعائلتي. || On Thursday I rest and call my family.
+--
+vocab: مدرسة = school | وسط المدينة = the city centre | كلمات = words | صف = class | لطيفة = kind (f) | الواجب = the homework | أرتاح = I rest
+gist: What does Maya describe? | *Her week at a language school | Her job as a teacher | Her holiday
+mcq: On which day do they learn new words? | *Sunday | Monday | Wednesday  #3
+gap: There are [[12|twelve]] students in her class.  #4
+tf: The teacher speaks slowly. | F  #5
+mcq: Where does Maya do her homework? | *In the library | At home | In a café  #6
+dict: 2, 5, 7

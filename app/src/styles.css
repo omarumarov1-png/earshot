@@ -461,3 +461,18 @@ body[data-blocked] .pbtn, body[data-blocked] .linebtn.big, body[data-blocked] .l
 @media (max-width: 380px) { .thumb, .uthumb { width: 52px; height: 42px; } }
 @media (prefers-reduced-motion: reduce) { .thumb img, .uthumb img, .epphoto img { transition: none; animation: none; } }
 .introphoto { margin: 0 0 14px; border-radius: var(--r); height: 170px; } .introphoto::after { background: linear-gradient(180deg, transparent 55%, color-mix(in srgb, var(--bg) 70%, transparent)); }
+
+/* Arabic track: RTL script display */
+.art { direction: rtl; unicode-bidi: isolate; font-family: "Noto Naskh Arabic", var(--serif), serif; }
+.vocab b.art { font-size: 20px; }
+.evline.art, .gapline.art { font-size: 20px; line-height: 2; }
+.script li .t.art { font-size: 20px; line-height: 1.9; }
+.masked.art { letter-spacing: 0; }
+.chips.art .chip, .tileline .chip { font-family: inherit; font-size: 18px; line-height: 1.5; }
+.tileline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 58px; padding: 8px 0; margin: 10px 0; border-bottom: 2px solid var(--navy2); }
+.tiles .chip:disabled { opacity: .25; }
+.diff.art { font-size: 21px; line-height: 2; }
+.tr { display: block; margin: 4px 0 0; color: var(--soft); font-size: 14px; line-height: 1.45; }
+.langs { display: inline-flex; align-self: flex-start; width: max-content; gap: 2px; padding: 3px; margin: 4px 0 12px; border-radius: 12px; background: rgba(12,20,36,.78); }
+.langs button { border: 0; background: none; color: #fff; font: 600 14px/1 var(--sans, "Inter", sans-serif); padding: 0 14px; min-height: 40px; border-radius: 9px; cursor: pointer; }
+.langs button.on { background: #c6f35a; color: #0c1424; }

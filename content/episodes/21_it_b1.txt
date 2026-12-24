@@ -1,0 +1,250 @@
+id: ib01
+lang: it
+level: B1
+area: general
+format: dialogue
+title: Seeing a flat
+ru: Rent, deposit and neighbours
+setting: A couple's friend visits a flat with an estate agent.
+--
+Agent [m-it]: Prego, entri. Questo è il soggiorno: come vede, è molto luminoso. || Please come in. This is the living room: as you can see, it's very bright.
+Elena [f-it]: Bello! Però sento il rumore della strada. || Nice! But I can hear the noise from the street.
+Agent [m-it]: Solo durante il giorno. La camera da letto dà sul cortile ed è silenziosissima. || Only during the day. The bedroom faces the courtyard and is extremely quiet.
+Elena [f-it]: E il riscaldamento? È autonomo o centralizzato? || And the heating? Is it independent or centralised?
+Agent [m-it]: Autonomo, quindi paga solo quello che consuma. || Independent, so you only pay for what you use.
+Elena [f-it]: L'affitto è di settecento euro, giusto? || The rent is seven hundred euros, right?
+Agent [m-it]: Sì, più ottanta euro di spese condominiali. E tre mesi di deposito. || Yes, plus eighty euros in building charges. And three months' deposit.
+Elena [f-it]: Tre mesi? Mi sembra tanto. || Three months? That seems a lot to me.
+Agent [m-it]: Posso parlare con il proprietario. A volte, se il contratto è lungo, ne accetta due. || I can talk to the owner. Sometimes, if the contract is long, he accepts two.
+Elena [f-it]: Sarebbe perfetto. Un'ultima domanda: ho un pianoforte. Dà fastidio ai vicini? || That would be perfect. One last question: I have a piano. Will it bother the neighbours?
+Agent [m-it]: Guardi, la signora di sopra insegna canto. Credo che andrete d'accordo! || Well, the lady upstairs teaches singing. I think you'll get along!
+Elena [f-it]: Allora ci penso e la richiamo entro venerdì. || Then I'll think about it and call you back by Friday.
+--
+vocab: luminoso = bright | rumore = noise | cortile = courtyard | riscaldamento = heating | affitto = rent | spese = costs, charges | proprietario = owner | insegna canto = teaches singing
+gist: What is Elena doing? | *Viewing a flat to rent | Selling her piano | Complaining about a neighbour
+mcq: Which room is quiet? | *The bedroom | The living room | The kitchen  #3
+gap: The rent is [[700|seven hundred]] euros a month.  #6
+gap: The building charges are [[80|eighty]] euros.  #7
+mcq: When might the owner accept a smaller deposit? | *If the contract is long | If she pays in cash | If she moves in at once  #9
+mcq: Why does the agent think the piano is no problem? | *The neighbour teaches singing | The walls are thick | Nobody lives upstairs  #11
+tf: Elena decides to take the flat immediately. | F  #12
+dict: 2, 5, 12
+===
+id: ib02
+lang: it
+level: B1
+area: general
+format: dialogue
+title: The job interview
+ru: From waiter to hotel receptionist
+setting: A hotel manager interviews a candidate.
+--
+Manager [f-it]: Si accomodi, Davide. Ho letto il suo curriculum: ha lavorato soprattutto nei ristoranti. || Have a seat, Davide. I've read your CV: you've worked mostly in restaurants.
+Davide [m-it]: Sì, ho fatto il cameriere per quattro anni, due a Genova e due a Londra. || Yes, I was a waiter for four years, two in Genoa and two in London.
+Manager [f-it]: Perché vuole cambiare settore? || Why do you want to change sector?
+Davide [m-it]: Mi piace il contatto con le persone, ma vorrei avere più responsabilità. || I like contact with people, but I'd like more responsibility.
+Manager [f-it]: Immagini che un cliente arrivi a mezzanotte e la sua camera sia occupata. Che cosa fa? || Imagine a guest arrives at midnight and their room is occupied. What do you do?
+Davide [m-it]: Prima di tutto mi scuso e gli offro qualcosa da bere. Poi cerco una camera in un albergo vicino e pago io il taxi. || First of all I apologise and offer them something to drink. Then I look for a room in a nearby hotel and pay for the taxi.
+Manager [f-it]: Paga lei? || You pay?
+Davide [m-it]: Beh, paga l'albergo! || Well, the hotel pays!
+Manager [f-it]: Buona risposta. Quali lingue parla? || Good answer. What languages do you speak?
+Davide [m-it]: Inglese molto bene, e un po' di spagnolo. Sto studiando il tedesco. || English very well, and a bit of Spanish. I'm studying German.
+Manager [f-it]: È disponibile a lavorare di notte? || Are you available to work nights?
+Davide [m-it]: Sì, purché non sia tutte le settimane. || Yes, provided it's not every week.
+Manager [f-it]: Facciamo una settimana al mese. Le farò sapere entro mercoledì. || We do one week a month. I'll let you know by Wednesday.
+--
+vocab: curriculum = CV | cameriere = waiter | settore = sector | responsabilità = responsibility | mi scuso = I apologise | disponibile = available | purché = provided that
+gist: What job is Davide applying for? | *Hotel receptionist | Waiter | Taxi driver
+gap: He worked as a waiter for [[four|4]] years.  #2
+mcq: Why does he want to change? | *He wants more responsibility | He wants more free time | He dislikes customers  #4
+mcq: What would he do first with the guest at midnight? | *Apologise and offer a drink | Call the manager | Ask them to come back  #6
+mcq: Which language is he studying now? | *German | Spanish | French  #10
+gap: Staff work nights one week a [[month]].  #13
+tf: He refuses to work at night. | F  #12
+dict: 3, 4, 12
+===
+id: ib03
+lang: it
+level: B1
+area: general
+format: dialogue
+title: Car trouble
+ru: At the mechanic's
+setting: A driver takes her old car to a garage.
+--
+Mechanic [m-it]: Allora, che problema ha questa macchina? || So, what's the problem with this car?
+Driver [f-it]: Fa uno strano rumore quando freno, soprattutto in discesa. || It makes a strange noise when I brake, especially downhill.
+Mechanic [m-it]: Da quanto tempo? || For how long?
+Driver [f-it]: Da un paio di settimane. All'inizio alzavo il volume della radio per non sentirlo. || For a couple of weeks. At first I turned the radio up so as not to hear it.
+Mechanic [m-it]: Eh, signora, questa non è una riparazione! Mi faccia vedere. || Well, madam, that's not a repair! Let me have a look.
+Driver [f-it]: È grave? || Is it serious?
+Mechanic [m-it]: I freni sono consumati. Bisogna cambiarli subito, è pericoloso guidare così. || The brakes are worn out. They need changing at once; it's dangerous to drive like this.
+Driver [f-it]: Quanto mi costa? || How much will it cost me?
+Mechanic [m-it]: Circa duecento euro, compresa la manodopera. || About two hundred euros, including labour.
+Driver [f-it]: E quando sarebbe pronta? Domani devo accompagnare mia madre in ospedale. || And when would it be ready? Tomorrow I have to take my mother to hospital.
+Mechanic [m-it]: I pezzi arrivano domani pomeriggio, ma posso prestarle una macchina. || The parts arrive tomorrow afternoon, but I can lend you a car.
+Driver [f-it]: Lei mi salva la vita! || You're saving my life!
+Mechanic [m-it]: No, signora, gliela salvano i freni nuovi. || No, madam, the new brakes are doing that.
+--
+vocab: freno = I brake | in discesa = downhill | riparazione = repair | consumati = worn out | pericoloso = dangerous | manodopera = labour | pezzi = parts | prestarle = lend you
+gist: What is wrong with the car? | *The brakes are worn out | The radio is broken | It won't start
+mcq: What did the driver do at first about the noise? | *She turned up the radio | She stopped driving | She called a friend  #4
+gap: The repair costs about [[200|two hundred]] euros.  #9
+mcq: What does she have to do tomorrow? | *Take her mother to hospital | Go to work early | Leave on holiday  #10
+mcq: How does the mechanic help her? | *He lends her a car | He gives her a discount | He drives her home  #11
+tf: The noise began yesterday. | F  #4
+dict: 2, 7, 11
+===
+id: ib04
+lang: it
+level: B1
+area: general
+format: dialogue
+title: Planning a hike
+ru: Two friends and a mountain
+setting: Friends organise a weekend in the mountains.
+--
+Paolo [m-it]: Allora, sabato andiamo sul Monte Rosa o no? || So, are we going to Monte Rosa on Saturday or not?
+Irene [f-it]: Dipende. Quante ore si cammina? || It depends. How many hours' walking is it?
+Paolo [m-it]: Cinque a salire e tre a scendere, più o meno. || Five going up and three coming down, more or less.
+Irene [f-it]: Otto ore? L'ultima volta mi avevi detto che era una passeggiata, e sono tornata zoppicando! || Eight hours? Last time you told me it was a stroll, and I came back limping!
+Paolo [m-it]: Perché avevi le scarpe da ginnastica! Stavolta mettiti gli scarponi. || Because you were wearing trainers! This time put on hiking boots.
+Irene [f-it]: E se dormissimo al rifugio? Così dividiamo il percorso in due giorni. || And what if we slept at the mountain hut? That way we split the route over two days.
+Paolo [m-it]: Ottima idea, ma bisogna prenotare. In questa stagione è sempre pieno. || Great idea, but we have to book. At this time of year it's always full.
+Irene [f-it]: Chiamo io oggi pomeriggio. Tu controlla il meteo. || I'll call this afternoon. You check the weather.
+Paolo [m-it]: L'ho già controllato: sabato sereno, domenica possibili temporali dopo le quattro. || I've already checked: clear on Saturday, possible storms on Sunday after four.
+Irene [f-it]: Allora domenica dobbiamo partire presto dal rifugio. || Then on Sunday we have to leave the hut early.
+Paolo [m-it]: Alle sei! Così vediamo anche l'alba. || At six! That way we'll see the sunrise too.
+Irene [f-it]: Alle sei... Lo sapevo che c'era un trucco. || At six... I knew there was a catch.
+--
+vocab: salire = to go up | scendere = to go down | zoppicando = limping | scarponi = hiking boots | rifugio = mountain hut | percorso = route | temporali = storms | alba = sunrise
+gist: What do they decide? | *To split the hike over two days | To cancel the trip | To go to the seaside instead
+gap: The whole walk takes about [[eight|8]] hours.  #4
+mcq: Why did Irene have problems last time? | *She wore the wrong shoes | She was ill | She got lost  #5
+mcq: Who will call the mountain hut? | *Irene | Paolo | Nobody  #8
+mcq: What is the forecast for Sunday? | *Possible storms after four | Snow in the morning | Sunny all day  #9
+gap: On Sunday they'll leave at [[six|6|6:00]] o'clock.  #11
+tf: The hut is usually empty in this season. | F  #7
+dict: 5, 7, 10
+===
+id: ib05
+lang: it
+level: B1
+area: general
+format: talk
+title: Guided tour of a Renaissance palace
+ru: Secrets behind the walls
+setting: A tour guide speaks to a group in an old palace.
+--
+Guide [f-it]: Benvenuti a Palazzo Bellini. Questo edificio fu costruito nel Quattrocento da una ricca famiglia di banchieri. || Welcome to Palazzo Bellini. This building was constructed in the fifteenth century by a rich family of bankers.
+Guide [f-it]: La sala in cui ci troviamo era usata per le feste e per ricevere gli ospiti importanti. || The room we're in was used for parties and for receiving important guests.
+Guide [f-it]: Guardate il soffitto: ci sono dodici figure, una per ogni mese dell'anno. || Look at the ceiling: there are twelve figures, one for each month of the year.
+Guide [f-it]: Se osservate bene, noterete che il mese di marzo ha due mani sinistre. Il pittore probabilmente aveva fretta! || If you look carefully, you'll notice that the month of March has two left hands. The painter was probably in a hurry!
+Guide [f-it]: Dietro quel quadro c'è una porta segreta. Serviva al padrone di casa per uscire senza essere visto. || Behind that painting there's a secret door. The master of the house used it to leave without being seen.
+Guide [f-it]: Nel Settecento il palazzo diventò una scuola, e alcuni studenti hanno scritto i loro nomi sui muri. || In the eighteenth century the palace became a school, and some students wrote their names on the walls.
+Guide [f-it]: Durante la guerra i cittadini nascosero qui dentro molte opere d'arte per proteggerle. || During the war, citizens hid many works of art in here to protect them.
+Guide [f-it]: Adesso avete venti minuti per visitare il giardino. Ci rivediamo vicino alla fontana. || Now you have twenty minutes to visit the garden. We'll meet again by the fountain.
+Guide [f-it]: Vi prego di non toccare i mobili. Le fotografie, invece, sono permesse. || Please don't touch the furniture. Photographs, however, are allowed.
+--
+vocab: edificio = building | banchieri = bankers | soffitto = ceiling | quadro = painting | muri = walls | guerra = war | opere d'arte = works of art | mobili = furniture
+gist: What is the speaker doing? | *Guiding visitors round a historic palace | Selling a house | Teaching a painting class
+mcq: Who had the palace built? | *A family of bankers | A king | A painter  #1
+gap: There are [[12|twelve]] figures on the ceiling.  #3
+mcq: What is strange about the figure of March? | *It has two left hands | It has no face | It is upside down  #4
+mcq: What was the secret door for? | *Leaving without being seen | Hiding money | Bringing in food  #5
+gap: Visitors have [[20|twenty]] minutes in the garden.  #8
+tf: Taking photographs is forbidden. | F  #9
+dict: 7, 8, 9
+===
+id: ib06
+lang: it
+level: B1
+area: general
+format: talk
+title: Why I stopped using the car
+ru: A year by bicycle
+setting: A commuter tells a radio programme about his experiment.
+--
+Giorgio [m-it]: L'anno scorso la mia macchina si è rotta e il meccanico mi ha chiesto duemila euro per ripararla. || Last year my car broke down and the mechanic asked me for two thousand euros to repair it.
+Giorgio [m-it]: Non avevo tutti quei soldi, quindi ho preso la vecchia bicicletta di mio fratello. || I didn't have that much money, so I took my brother's old bicycle.
+Giorgio [m-it]: La prima settimana è stata terribile: pioveva sempre e arrivavo in ufficio tutto bagnato. || The first week was terrible: it rained all the time and I'd arrive at the office soaking wet.
+Giorgio [m-it]: I colleghi ridevano di me, e avevo voglia di smettere. || My colleagues laughed at me, and I felt like giving up.
+Giorgio [m-it]: Poi mi sono accorto che in bicicletta ci mettevo venticinque minuti, mentre in macchina ce ne mettevo quaranta. || Then I realised that by bike it took me twenty-five minutes, while by car it took forty.
+Giorgio [m-it]: Dopo tre mesi dormivo meglio e avevo perso cinque chili, senza fare nessuna dieta. || After three months I was sleeping better and had lost five kilos, without going on any diet.
+Giorgio [m-it]: Ma la vera sorpresa è stata un'altra: ho cominciato a conoscere il mio quartiere. || But the real surprise was something else: I began to get to know my neighbourhood.
+Giorgio [m-it]: Adesso saluto il fornaio, la fioraia e perfino il vigile che una volta mi faceva le multe! || Now I say hello to the baker, the florist and even the traffic officer who used to fine me!
+Giorgio [m-it]: Quanto alla macchina, l'ho venduta, e due colleghi che ridevano oggi vengono in bici con me. || As for the car, I sold it, and two of the colleagues who laughed now cycle in with me.
+--
+vocab: si è rotta = broke down | bagnato = wet | smettere = to stop, to give up | mi sono accorto = I realised | quartiere = neighbourhood | fornaio = baker | multe = fines | colleghi = colleagues
+gist: What is Giorgio's story about? | *How cycling changed his daily life | How he repaired his car | How he became a mechanic
+gap: The repair would have cost [[2000|2,000|two thousand|2.000]] euros.  #1
+mcq: How was the first week? | *Terrible because of the rain | Fun and relaxing | Shorter than usual  #3
+gap: By bike the journey takes [[25|twenty-five|twenty five]] minutes.  #5
+mcq: What was the real surprise? | *He got to know his neighbourhood | He lost weight | He saved money  #7
+tf: He still has the car. | F  #9
+mcq: What do two of his colleagues do now? | *They cycle to work with him | They still laugh at him | They bought his car  #9
+dict: 4, 6, 7
+===
+id: ib07
+lang: it
+level: B1
+area: general
+format: podcast
+title: Podcast: The secrets of real pasta
+ru: A chef breaks a few myths
+setting: A radio host talks to a chef.
+--
+Host [f-it]: Oggi parliamo di pasta con lo chef Antonio Greco. Antonio, qual è l'errore più comune? || Today we're talking about pasta with the chef Antonio Greco. Antonio, what's the most common mistake?
+Antonio [m-it]: Usare poca acqua. Ci vuole almeno un litro ogni cento grammi di pasta. || Using too little water. You need at least a litre for every hundred grams of pasta.
+Host [f-it]: E l'olio nell'acqua? Mia zia lo mette sempre. || And oil in the water? My aunt always adds it.
+Antonio [m-it]: Mi scusi, ma sua zia spreca l'olio! Resta in superficie e non serve a niente. || Sorry, but your aunt is wasting oil! It stays on the surface and does nothing.
+Host [f-it]: Non glielo dirò! E il sale, quando si mette? || I won't tell her! And the salt, when does it go in?
+Antonio [m-it]: Quando l'acqua bolle, prima della pasta. E non bisogna averne paura. || When the water boils, before the pasta. And you mustn't be afraid of it.
+Host [f-it]: Qual è il suo trucco segreto? || What's your secret trick?
+Antonio [m-it]: Non buttare mai tutta l'acqua di cottura. Un bicchiere serve per rendere la salsa più cremosa. || Never throw away all the cooking water. One glass is used to make the sauce creamier.
+Host [f-it]: E la pasta va finita in padella? || And should the pasta be finished in the pan?
+Antonio [m-it]: Sempre! La scolo due minuti prima e la finisco insieme al sugo. || Always! I drain it two minutes early and finish it together with the sauce.
+Host [f-it]: Un'ultima domanda, molto delicata: la panna nella carbonara? || One last, very delicate question: cream in carbonara?
+Antonio [m-it]: Signora, io sono una persona tranquilla, ma questa domanda mi fa male al cuore. No! || Madam, I'm a calm person, but that question hurts my heart. No!
+--
+vocab: errore = mistake | spreca = wastes | bolle = boils | trucco = trick | acqua di cottura = cooking water | padella = frying pan | scolo = I drain | la panna = cream
+gist: What is this conversation about? | *How to cook pasta properly | Opening a restaurant | The history of carbonara
+gap: You need a litre of water for every [[100|hundred|one hundred|a hundred]] grams of pasta.  #2
+mcq: What does he say about oil in the water? | *It's useless | It adds flavour | It stops the water boiling over  #4
+mcq: When should you add salt? | *When the water boils | At the very beginning | After draining  #6
+mcq: What should you keep? | *A glass of the cooking water | The leftover oil | Some uncooked pasta  #8
+gap: He drains the pasta [[two|2]] minutes early.  #10
+tf: He recommends cream in carbonara. | F  #12
+dict: 6, 8, 10
+===
+id: ib08
+lang: it
+level: B1
+area: general
+format: podcast
+title: Podcast: The island with eighty people
+ru: Life in a tiny community
+setting: An interview with the teacher of a very small island.
+--
+Host [m-it]: Con noi c'è Teresa, maestra su un'isola dove d'inverno vivono solo ottanta persone. Quanti alunni ha? || With us is Teresa, a teacher on an island where only eighty people live in winter. How many pupils do you have?
+Teresa [f-it]: Quest'anno quattro, tutti di età diversa. La più piccola ha sei anni, il più grande dieci. || Four this year, all different ages. The youngest girl is six, the oldest boy ten.
+Host [m-it]: Come si fa lezione a quattro età diverse? || How do you teach four different ages?
+Teresa [f-it]: I grandi aiutano i piccoli, e così imparano due volte. || The older ones help the little ones, and so they learn twice.
+Host [m-it]: Che cosa succede quando il mare è mosso? || What happens when the sea is rough?
+Teresa [f-it]: Il traghetto non arriva, a volte per una settimana. Niente posta, niente frutta fresca, niente medico. || The ferry doesn't come, sometimes for a week. No post, no fresh fruit, no doctor.
+Host [m-it]: Non le manca la città? || Don't you miss the city?
+Teresa [f-it]: Mi manca il cinema. Però qui non chiudo mai la porta a chiave. || I miss the cinema. But here I never lock my door.
+Host [m-it]: Perché ha deciso di restare? Doveva essere solo un anno, vero? || Why did you decide to stay? It was only meant to be a year, wasn't it?
+Teresa [f-it]: Sì, sono arrivata sette anni fa. Alla fine del primo anno i bambini hanno nascosto la mia valigia! || Yes, I arrived seven years ago. At the end of the first year the children hid my suitcase!
+Host [m-it]: E ha capito il messaggio! || And you got the message!
+Teresa [f-it]: L'ho capito benissimo. Se me ne vado io, la scuola chiude, e senza scuola le famiglie partono. || I understood it perfectly. If I leave, the school closes, and without a school the families go.
+--
+vocab: maestra = primary teacher (f) | alunni = pupils | età = age | mosso = rough (sea) | traghetto = ferry | mi manca = I miss | a chiave = (locked) with a key | valigia = suitcase
+gist: Why does Teresa stay on the island? | *Her school keeps the community alive | She can't find another job | She dislikes the cinema
+gap: She has [[four|4]] pupils this year.  #2
+mcq: What advantage does she see in mixed ages? | *Older children learn by helping younger ones | Lessons are shorter | There is less homework  #4
+mcq: What happens when the sea is rough? | *The ferry doesn't come | The school closes | People go fishing  #6
+mcq: What does she miss? | *The cinema | Fresh fruit | Her family  #8
+gap: She came to the island [[seven|7]] years ago.  #10
+mcq: What did the children do? | *They hid her suitcase | They wrote her a letter | They stopped the ferry  #10
+dict: 4, 8, 12

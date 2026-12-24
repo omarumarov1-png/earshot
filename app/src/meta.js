@@ -25,4 +25,4 @@ export const DRILL_GROUPS = [
   ["Деловой английский", "1000 упражнений: функции, подтекст, договорённости, ответы", ["bfunc", "bmean", "bact", "breply", "bdict"]],
 ];
 export const BUSINESS = ["bfunc", "bmean", "bact", "breply", "bdict"];
-export const QTYPE_RU = { gist: "Общий смысл", mcq: "Выбор ответа", tf: "Верно / неверно", gap: "Детали (вписать)", dict: "Диктант" };
+export const QTYPE_RU = { gist: "Общий смысл", spot: "Узнавание слов", mcq: "Выбор ответа", tf: "Верно / неверно", gap: "Детали (вписать)", dict: "Диктант" };

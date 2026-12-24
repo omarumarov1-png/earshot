@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { Tiles } from "./Tiles";
+import { curLang, deckOf } from "./langs";
 import { audio, update, useStore, markDay, checkAnswer, diffWords, shuffle, deckAdd, deckGrade, deckDue } from "./lib";
 import { DRILL_RU, DRILL_GROUPS, BUSINESS } from "./meta";
 import { IMG, Banner } from "./ui";
@@ -131,18 +133,21 @@ function LineItem({ ep, li, onAnswer }) {
   const play = (slow) => { audio.load(`audio/${ep.id}.mp3`); audio.range(tm.starts[li] - 0.1, tm.ends[li], slow ? 0.75 : undefined); };
   useEffect(() => { setTxt(""); setV(null); const t = setTimeout(() => play(), 300); return () => clearTimeout(t); }, [ep.id, li]);
   const check = () => { const diff = diffWords(txt, l.t); setV(diff); onAnswer(diff.score >= 0.85 ? "ok" : "no"); };
+  const ar = ep.lang === "ar";
   return <section className="card drill">
-    <p className="instr">Фраза из эпизода «{ep.title}». Запишите, что слышите.</p>
+    <p className="instr">Фраза из эпизода «{ep.title}». {ar ? "Соберите её из слов." : "Запишите, что слышите."}</p>
     <div className="row"><button className="linebtn big" onClick={() => play()}>▶ Слушать</button><button className="linebtn" onClick={() => play(true)}>🐢 Медленно</button></div>
-    <textarea className="dictin" rows="2" value={txt} disabled={!!v} onChange={(e) => setTxt(e.target.value)} placeholder="Запишите фразу…" autoCorrect="off" spellCheck="false" />
-    {!v ? <button className="btn primary" disabled={!txt.trim()} onClick={check}>Проверить</button>
+    {ar ? <Tiles key={ep.id + li} ep={ep} li={li} onCheck={(sc) => onAnswer(sc >= 0.85 ? "ok" : "no")} />
+      : <textarea className="dictin" rows="2" value={txt} disabled={!!v} onChange={(e) => setTxt(e.target.value)} placeholder="Запишите фразу…" autoCorrect="off" spellCheck="false" />}
+    {!ar && v && l.en && <p className="tr">{l.en}</p>}
+    {ar ? null : !v ? <button className="btn primary" disabled={!txt.trim()} onClick={check}>Проверить</button>
       : <p className="diff">{v.words.map((w, i) => <span key={i} className={"w " + w.s}>{w.w} </span>)}</p>}
   </section>;
 }
 
 export function Review({ data, go }) {
   const st = useStore();
-  const queue = useMemo(() => shuffle(deckDue(st.deck || {})).slice(0, 15), []);
+  const queue = useMemo(() => shuffle(deckOf(deckDue(st.deck || {}), data.eps, curLang(st))).slice(0, 15), []);
   const [k, setK] = useState(0), [ans, setAns] = useState(null), [right, setRight] = useState(0);
   useEffect(() => setAns(null), [k]);
   useEffect(() => () => audio.stop(), []);

@@ -1,0 +1,125 @@
+id: ad09
+lang: ar
+level: B2
+area: general
+format: podcast
+title: Interview: A career in emergency medicine
+ru: Decisions under pressure
+setting: A radio interview with a hospital doctor.
+--
+Host [f-jo]: ضيفنا الليلة الدكتور مازن، رئيس قسم الطوارئ في أحد أكبر مستشفيات العاصمة. كيف تتخذ قرارًا في ثوانٍ؟ || Our guest tonight is Dr Mazen, head of the emergency department at one of the capital's biggest hospitals. How do you make a decision in seconds?
+Mazen [m-ae]: الناس يظنون أننا نعتمد على الشجاعة، لكننا في الحقيقة نعتمد على القوائم. || People think we rely on courage, but in fact we rely on checklists.
+Host [f-jo]: القوائم؟ هذا يبدو مملًا بعض الشيء! || Checklists? That sounds rather boring!
+Mazen [m-ae]: والملل مفيد جدًا في عملنا. حين يكون الضغط شديدًا، ينسى الإنسان أبسط الأشياء، والقائمة لا تنسى. || And boredom is very useful in our work. When the pressure is intense, people forget the simplest things, and the list doesn't forget.
+Host [f-jo]: هل ارتكبت أخطاء؟ || Have you made mistakes?
+Mazen [m-ae]: بالطبع، ومن يقول غير ذلك لا يقول الحقيقة. المهم أن نتحدث عن الخطأ علنًا في صباح اليوم التالي. || Of course, and anyone who says otherwise isn't telling the truth. The important thing is that we talk about the mistake openly the next morning.
+Host [f-jo]: ألا يخاف الأطباء من العقاب؟ || Aren't doctors afraid of being punished?
+Mazen [m-ae]: كانوا يخافون في الماضي، فكانوا يخفون الأخطاء. وعندما توقفنا عن سؤال من أخطأ، وبدأنا نسأل لماذا حدث الخطأ، انخفض عدد الأخطاء إلى النصف. || They used to be, so they hid their mistakes. When we stopped asking who made the mistake and began asking why it happened, the number of mistakes fell by half.
+Host [f-jo]: وكيف تنسى ما رأيته عندما تعود إلى بيتك؟ || And how do you forget what you've seen when you go home?
+Mazen [m-ae]: لا أنسى، لكنني أمشي نصف ساعة قبل أن أدخل البيت. هذه المسافة تفصل بين الطبيب والأب. || I don't forget, but I walk for half an hour before entering the house. That distance separates the doctor from the father.
+Host [f-jo]: ما نصيحتك لطالب يفكر في هذا التخصص؟ || What's your advice for a student considering this speciality?
+Mazen [m-ae]: أن يقضي ليلة كاملة في قسم الطوارئ قبل أن يقرر. الأفلام تكذب كثيرًا. || To spend a whole night in an emergency department before deciding. Films tell a lot of lies.
+--
+vocab: الطوارئ = emergencies | الشجاعة = courage | القوائم = the checklists | الضغط = the pressure | أخطاء = mistakes | العقاب = punishment | المسافة = the distance | التخصص = the speciality
+gist: What is Dr Mazen's main point about his work? | *Good systems matter more than heroism | Doctors should never admit mistakes | Emergency doctors must be fearless
+mcq: What do doctors in his department rely on? | *Checklists | Courage | Computers  #2
+mcq: When do they discuss mistakes? | *The next morning | Once a year | Only after complaints  #6
+gap: After the change, the number of mistakes fell by [[half|a half|50%|50]].  #8
+gap: He walks for half an [[hour]] before entering his home.  #10
+mcq: What should a student do before choosing this field? | *Spend a night in an emergency department | Watch medical films | Read about famous doctors  #12
+tf: Mazen says he has never made a mistake. | F  #6
+dict: 2, 9, 11
+===
+id: ad10
+lang: ar
+level: B2
+area: general
+format: news
+title: News: The old town reopens its market
+ru: Restoration of a historic bazaar
+setting: A radio news report.
+--
+Anchor [m-sa]: بعد خمس سنوات من أعمال الترميم، أعاد السوق القديم فتح أبوابه أمام الزوار. || After five years of restoration work, the old market has reopened its doors to visitors.
+Reporter [f-eg]: يعود تاريخ السوق إلى القرن السادس عشر، وقد دمر حريق كبير نصف محلاته قبل ست سنوات. || The market dates back to the sixteenth century, and a great fire destroyed half of its shops six years ago.
+Reporter [f-eg]: واستخدم المهندسون الحجارة الأصلية كلما كان ذلك ممكنًا، واستعانوا بصور قديمة قدمها السكان. || Engineers used the original stones wherever possible, and drew on old photographs provided by residents.
+Engineer [m-jo]: وصلتنا أكثر من ثلاثة آلاف صورة. بعضها صور زفاف، لكننا كنا ننظر إلى الجدران لا إلى العروسين! || We received more than three thousand photographs. Some were wedding pictures, but we were looking at the walls, not at the couple!
+Reporter [f-eg]: وعاد إلى السوق نحو مئتي تاجر، من بينهم صانع نحاس ورث محله عن جده. || About two hundred traders have returned to the market, among them a coppersmith who inherited his shop from his grandfather.
+Craftsman [m-ae]: عندما فتحت الباب أول مرة شممت رائحة المكان نفسها، فبكيت. || When I opened the door for the first time I smelled the same smell of the place, and I wept.
+Reporter [f-eg]: غير أن بعض التجار يخشون أن ترتفع الإيجارات مع ازدياد عدد السياح. || However, some traders fear that rents will rise as the number of tourists grows.
+Reporter [f-eg]: وردًا على ذلك، أعلنت البلدية أن الإيجارات ستبقى ثابتة لمدة عشر سنوات. || In response, the municipality announced that rents will stay fixed for ten years.
+Anchor [m-sa]: ويفتح السوق أبوابه يوميًا من الثامنة صباحًا حتى العاشرة مساءً، ما عدا صباح الجمعة. || The market is open daily from eight in the morning until ten in the evening, except on Friday mornings.
+--
+vocab: الترميم = restoration | الزوار = visitors | حريق = fire | الحجارة = the stones | الجدران = the walls | تاجر = trader | ورث = inherited | البلدية = the municipality | ثابتة = fixed
+gist: What is the news? | *A restored historic market has reopened | A market has burned down | A new shopping centre is being built
+gap: The restoration took [[five|5]] years.  #1
+mcq: What did residents provide? | *Old photographs | Money | Stones  #3
+mcq: Why did the engineers study wedding pictures? | *To see the walls of the market | To find the owners | To make an exhibition  #4
+gap: About [[200|two hundred]] traders have returned.  #5
+mcq: What are some traders afraid of? | *Higher rents | Another fire | Fewer tourists  #7
+gap: Rents will stay fixed for [[10|ten]] years.  #8
+dict: 1, 6, 8
+===
+id: ad11
+lang: ar
+level: B2
+area: general
+format: meeting
+title: Launching the app: now or later?
+ru: A product team disagrees
+setting: Three colleagues discuss the release of a language-learning app.
+--
+Hind [f-sa]: لنبدأ. موعد إطلاق التطبيق بعد أسبوعين، وأريد أن أسمع رأيكما بصراحة. || Let's begin. The app launch is in two weeks, and I want to hear your honest opinions.
+Wael [m-jo]: من الناحية التقنية، بقيت ثلاثة أخطاء. اثنان بسيطان، والثالث يغلق التطبيق على الهواتف القديمة. || Technically, three bugs remain. Two are minor, and the third closes the app on older phones.
+Hind [f-sa]: كم من المستخدمين لديهم هواتف قديمة؟ || How many users have older phones?
+Wael [m-jo]: نحو عشرين في المئة. || About twenty per cent.
+Rula [f-eg]: هذا عدد كبير. لو كنت مكانهم وأُغلق التطبيق مرتين، لحذفته فورًا. || That's a large number. If I were in their place and the app closed twice, I'd delete it at once.
+Hind [f-sa]: لكننا أعلنا الموعد، والصحفيون ينتظرون. || But we've announced the date, and journalists are waiting.
+Rula [f-eg]: الصحفيون سينسون التأجيل، أما التقييمات السيئة فتبقى سنوات. || Journalists will forget a delay, but bad reviews stay for years.
+Wael [m-jo]: عندي حل وسط: نطلق التطبيق في الموعد للهواتف الحديثة فقط، ونضيف القديمة بعد شهر. || I have a compromise: we launch on time for newer phones only, and add the older ones a month later.
+Hind [f-sa]: وماذا نقول لأصحاب الهواتف القديمة؟ || And what do we tell people with older phones?
+Rula [f-eg]: نقول الحقيقة، ونسمح لهم بأن يسجلوا أسماءهم، ونعطيهم شهرًا مجانيًا عند الإطلاق. || We tell the truth, let them register their names, and give them a free month at launch.
+Hind [f-sa]: يعجبني هذا. وائل، هل يكفيك شهر لإصلاح الخطأ؟ || I like that. Wael, is a month enough for you to fix the bug?
+Wael [m-jo]: يكفي، إذا لم تضيفوا ميزات جديدة خلال هذه الفترة. || It's enough, if you don't add new features during that time.
+Hind [f-sa]: أعدك بذلك. رولا، اكتبي الإعلان من فضلك وأرسليه إلي قبل يوم الخميس. || I promise. Rula, please write the announcement and send it to me before Thursday.
+Rula [f-eg]: سيكون عندكِ غدًا. || You'll have it tomorrow.
+--
+vocab: إطلاق = launch | التطبيق = the app | المستخدمين = the users | التأجيل = the postponement | التقييمات = the reviews, ratings | حل وسط = compromise | الإعلان = the announcement | ميزات = features
+gist: What do they decide? | *To launch on time for newer phones only | To postpone the whole launch | To stop supporting old phones for ever
+gap: There are [[three|3]] bugs left.  #2
+gap: About [[20|twenty]] per cent of users have older phones.  #4
+mcq: What worries Rula most? | *Bad reviews that last for years | Angry journalists | The cost of the launch  #7
+mcq: What will users with older phones get? | *A free month | A new phone | Their money back  #10
+mcq: What is Wael's condition? | *No new features for a month | More staff | A bigger budget  #12
+tf: Rula must write the announcement. | T  #13
+dict: 6, 7, 12
+===
+id: ad12
+lang: ar
+level: B2
+area: general
+format: lecture
+title: Talk: Water in the desert city
+ru: How ancient engineers moved water
+setting: A museum talk about an ancient irrigation system.
+--
+Speaker [m-jo]: كيف عاش الناس في مدن لا نهر فيها ولا أمطار كافية؟ الجواب تحت الأرض. || How did people live in cities with no river and not enough rain? The answer lies underground.
+Speaker [m-jo]: قبل أكثر من ألفي سنة، حفر المهندسون قنوات طويلة تنقل الماء من الجبال إلى المدن والحقول. || More than two thousand years ago, engineers dug long channels that carried water from the mountains to the cities and fields.
+Speaker [m-jo]: وتُسمى هذه القنوات في عُمان الأفلاج، ولها أسماء أخرى في بلدان مختلفة. || These channels are called aflaj in Oman, and they have other names in different countries.
+Speaker [m-jo]: والفكرة بسيطة وذكية: القناة تنحدر قليلًا جدًا، فيتحرك الماء وحده من دون أي آلة. || The idea is simple and clever: the channel slopes very slightly, so the water moves by itself without any machine.
+Speaker [m-jo]: فإذا كان الانحدار شديدًا، أكل الماء جدران القناة، وإذا كان ضعيفًا، توقف الماء. || If the slope is steep, the water wears away the channel walls; if it's too slight, the water stops.
+Speaker [m-jo]: ولأن القناة تحت الأرض، لا تبخر الشمس إلا القليل من الماء. || And because the channel is underground, the sun evaporates only a little of the water.
+Speaker [m-jo]: لكن ما يدهشني أكثر من الهندسة هو نظام توزيع الماء بين الناس. || But what amazes me more than the engineering is the system for distributing the water among people.
+Speaker [m-jo]: كان لكل عائلة وقت محدد، يقيسونه بحركة الظل في النهار وبالنجوم في الليل. || Each family had a fixed time, which they measured by the movement of shadows by day and by the stars at night.
+Speaker [m-jo]: وكان القوم ينتخبون شخصًا يثقون به ليحل الخلافات. || And people elected a person they trusted to settle disputes.
+Speaker [m-jo]: وما زال كثير من هذه القنوات يعمل حتى اليوم، وبعضها مسجل في قائمة التراث العالمي. || Many of these channels still work today, and some are on the World Heritage list.
+Speaker [m-jo]: والدرس الذي نتعلمه هو أن الماء لا يُدار بالهندسة وحدها، بل بالثقة أيضًا. || The lesson we learn is that water isn't managed by engineering alone, but by trust as well.
+--
+vocab: نهر = river | حفر = dug | قنوات = channels | الحقول = the fields | تنحدر = slopes down | توزيع = distribution | الظل = the shadow | الخلافات = the disputes | التراث = heritage | الثقة = trust
+gist: What does the speaker emphasise? | *Both clever engineering and social trust | The need for modern machines | The failure of ancient cities
+gap: The channels are more than [[2000|2,000|two thousand]] years old.  #2
+mcq: What makes the water move? | *A very slight slope | Animals | Machines  #4
+mcq: Why is little water lost? | *The channels are underground | The nights are cold | The walls are covered with metal  #6
+mcq: How did families measure their time at night? | *By the stars | By the moon | With lamps  #8
+tf: None of these channels works today. | F  #10
+gap: The speaker's lesson is that managing water also needs [[trust]].  #11
+dict: 6, 7, 9

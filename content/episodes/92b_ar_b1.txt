@@ -1,0 +1,192 @@
+id: ac09
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: Returning a laptop
+ru: Guarantee, refund or repair
+setting: A customer brings a laptop back to the shop.
+--
+Assistant [m-ae]: أهلًا بكِ، تفضلي. || Hello, how can I help?
+Customer [f-jo]: اشتريت هذا الحاسوب قبل عشرة أيام، لكنه يتوقف فجأة كل ساعة تقريبًا. || I bought this computer ten days ago, but it suddenly stops about every hour.
+Assistant [m-ae]: هل سقط على الأرض أو دخل فيه ماء؟ || Has it been dropped, or has water got into it?
+Customer [f-jo]: لا، أبدًا. أستخدمه في البيت فقط. || No, never. I only use it at home.
+Assistant [m-ae]: يبدو أن المشكلة في البطارية. يمكننا أن نصلحه خلال أسبوعين. || It seems the problem is the battery. We can repair it within two weeks.
+Customer [f-jo]: أسبوعان وقت طويل. أنا طالبة وعندي بحث يجب أن أقدمه. || Two weeks is a long time. I'm a student and I have a research paper to hand in.
+Assistant [m-ae]: أفهم ذلك. الخيار الثاني هو أن نستبدله بجهاز جديد من النوع نفسه. || I understand. The second option is to replace it with a new one of the same type.
+Customer [f-jo]: وهل أستطيع أن أسترد المبلغ؟ || And can I get my money back?
+Assistant [m-ae]: للأسف، نعيد المبلغ خلال سبعة أيام من الشراء فقط. || Unfortunately, we only give refunds within seven days of purchase.
+Customer [f-jo]: حسنًا، أفضّل جهازًا جديدًا. لكن ملفاتي كلها على هذا الجهاز. || All right, I'd prefer a new one. But all my files are on this one.
+Assistant [m-ae]: لا تقلقي، سننقل الملفات إلى الجهاز الجديد. يحتاج ذلك إلى ساعة تقريبًا. || Don't worry, we'll transfer the files to the new one. That takes about an hour.
+Customer [f-jo]: ممتاز. وهل يبدأ الضمان من جديد؟ || Excellent. And does the guarantee start again?
+Assistant [m-ae]: نعم، سنة كاملة من اليوم. || Yes, a full year from today.
+--
+vocab: فجأة = suddenly | البطارية = the battery | نصلحه = we repair it | نستبدله = we replace it | المبلغ = the amount, the sum | ملفات = files | الضمان = the guarantee
+gist: What happens in the end? | *She gets a new laptop | She gets her money back | She leaves the laptop for repair
+gap: She bought the laptop [[ten|10]] days ago.  #2
+mcq: What seems to be wrong with it? | *The battery | The screen | The keyboard  #5
+mcq: Why doesn't she want to wait? | *She has to hand in a research paper | She is going abroad | She needs it for her job  #6
+gap: Refunds are possible within [[seven|7]] days.  #9
+mcq: What will the shop do with her files? | *Transfer them to the new laptop | Delete them | Send them by email  #11
+tf: The guarantee lasts one year from today. | T  #13
+dict: 5, 9, 11
+===
+id: ac10
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: Moving to another city
+ru: Two friends discuss a big change
+setting: Friends talk over coffee.
+--
+Yara [f-sa]: سمعت أنك ستنتقل إلى دبي! هل هذا صحيح؟ || I heard you're moving to Dubai! Is that true?
+Fadi [m-jo]: نعم، حصلت على وظيفة في شركة هندسية، وسأبدأ في الشهر القادم. || Yes, I got a job at an engineering company, and I start next month.
+Yara [f-sa]: مبروك! وكيف تشعر؟ || Congratulations! And how do you feel?
+Fadi [m-jo]: بصراحة، أنا متحمس وخائف في الوقت نفسه. || Honestly, I'm excited and scared at the same time.
+Yara [f-sa]: ممّ تخاف؟ || What are you afraid of?
+Fadi [m-jo]: لا أعرف أحدًا هناك، ولم أعش بعيدًا عن أهلي من قبل. || I don't know anyone there, and I've never lived away from my family before.
+Yara [f-sa]: عندما انتقلت أنا إلى باريس شعرت بالوحدة في البداية، ثم انضممت إلى فريق للمشي. || When I moved to Paris I felt lonely at first, then I joined a walking group.
+Fadi [m-jo]: وهل ساعدكِ ذلك؟ || And did that help you?
+Yara [f-sa]: جدًا! أعز أصدقائي اليوم تعرفت عليهم هناك. || Very much! I met my dearest friends there.
+Fadi [m-jo]: وماذا عن السكن؟ الإيجارات غالية جدًا. || And what about housing? Rents are very high.
+Yara [f-sa]: أنصحك بأن تسكن مع زملاء في البداية. ستوفر المال ولن تكون وحدك. || I advise you to share with colleagues at first. You'll save money and you won't be alone.
+Fadi [m-jo]: نصيحة ممتازة. سأسأل الشركة عن ذلك. || Excellent advice. I'll ask the company about it.
+Yara [f-sa]: وسأزورك في الشتاء، عندما يكون الجو لطيفًا! || And I'll visit you in winter, when the weather is pleasant!
+--
+vocab: وظيفة = job | متحمس = excited | خائف = scared | الوحدة = loneliness | انضممت = I joined | السكن = housing | زملاء = colleagues | نصيحة = advice
+gist: What do they talk about? | *Starting a new life in another city | A holiday in Paris | Problems with a landlord
+mcq: When does Fadi's job start? | *Next month | Next week | In winter  #2
+mcq: What is he afraid of? | *Being alone and far from his family | The hot weather | His new boss  #6
+mcq: What helped Yara in Paris? | *Joining a walking group | Learning French | Working longer hours  #7
+mcq: What does she advise about housing? | *Sharing with colleagues | Buying a flat | Living in a hotel  #11
+gap: Yara will visit him in [[winter]].  #13
+tf: Fadi has lived away from his family before. | F  #6
+dict: 4, 6, 12
+===
+id: ac11
+lang: ar
+level: B1
+area: general
+format: dialogue
+title: A trip to the desert
+ru: Choosing a tour
+setting: A traveller calls a tour company.
+--
+Agent [f-ae]: شركة الواحة للرحلات، أهلًا وسهلًا. || Oasis Tours, welcome.
+Caller [m-sa]: مرحبًا. أريد أن أسأل عن رحلة الصحراء في نهاية الأسبوع. || Hello. I'd like to ask about the desert trip at the weekend.
+Agent [f-ae]: عندنا رحلتان: واحدة ليوم واحد، والأخرى ليومين مع النوم في خيمة. || We have two trips: one for a day, and the other for two days with a night in a tent.
+Caller [m-sa]: ما الفرق في السعر؟ || What's the difference in price?
+Agent [f-ae]: الأولى بمئة وعشرين دينارًا، والثانية بمئتين، وتشمل العشاء والفطور. || The first is a hundred and twenty dinars and the second two hundred, including dinner and breakfast.
+Caller [m-sa]: معي ولدان، عمرهما ست سنوات وتسع سنوات. هل الرحلة مناسبة لهما؟ || I have two boys, aged six and nine. Is the trip suitable for them?
+Agent [f-ae]: نعم، لكن ركوب الجمال مسموح من سن الثامنة فقط. || Yes, but camel riding is only allowed from the age of eight.
+Caller [m-sa]: سيحزن الصغير! وماذا نحضر معنا؟ || The little one will be sad! And what should we bring?
+Agent [f-ae]: ملابس دافئة، لأن الليل بارد في الصحراء، وقبعة للنهار. || Warm clothes, because nights are cold in the desert, and a hat for the daytime.
+Caller [m-sa]: وإذا أردت أن ألغي الحجز؟ || And if I want to cancel the booking?
+Agent [f-ae]: يمكنك أن تلغيه مجانًا قبل الرحلة بثلاثة أيام. || You can cancel for free up to three days before the trip.
+Caller [m-sa]: حسنًا، أريد رحلة اليومين لثلاثة أشخاص. || All right, I'd like the two-day trip for three people.
+--
+vocab: الصحراء = the desert | خيمة = tent | تشمل = includes | الجمال = camels | مسموح = allowed | دافئة = warm | قبعة = hat | الحجز = the booking
+gist: What does the caller do? | *He books a desert trip | He cancels a trip | He complains about a tour
+gap: The one-day trip costs [[120|one hundred and twenty|a hundred and twenty]] dinars.  #5
+mcq: What does the two-day price include? | *Dinner and breakfast | A guide book | Warm clothes  #5
+mcq: Why can't the younger boy ride a camel? | *He is under eight | He is afraid | It costs too much  #7
+gap: You can cancel for free up to [[three|3]] days before the trip.  #11
+tf: He chooses the one-day trip. | F  #12
+mcq: Why do they need warm clothes? | *The nights are cold | The tent is open | It will rain  #9
+dict: 4, 9, 11
+===
+id: ac12
+lang: ar
+level: B1
+area: general
+format: talk
+title: City museum audio guide
+ru: An old astronomical instrument
+setting: You are listening to an audio guide in a museum.
+--
+Guide [f-eg]: أهلًا بكم في القاعة الثالثة، قاعة العلوم. || Welcome to room three, the science room.
+Guide [f-eg]: أمامكم آلة قديمة من النحاس، اسمها الأسطرلاب. || In front of you is an old brass instrument called an astrolabe.
+Guide [f-eg]: صُنعت هذه الآلة قبل نحو تسعمئة سنة. || This instrument was made about nine hundred years ago.
+Guide [f-eg]: كان الناس يستخدمونها لمعرفة الوقت ومكان النجوم في السماء. || People used it to find the time and the position of the stars in the sky.
+Guide [f-eg]: وكان المسافرون يعرفون بها الاتجاه في البحر والصحراء. || And travellers used it to find their direction at sea and in the desert.
+Guide [f-eg]: انظروا إلى الكتابة الصغيرة على الحافة: هذا اسم الصانع. || Look at the small writing on the edge: this is the maker's name.
+Guide [f-eg]: يمكنكم أن تجربوا نموذجًا من الآلة على الطاولة التي على يساركم. || You can try a model of the instrument on the table to your left.
+Guide [f-eg]: لا تلمسوا الزجاج من فضلكم، والتصوير مسموح بدون ضوء. || Please don't touch the glass; photography is allowed without flash.
+Guide [f-eg]: عندما تنتهون، اضغطوا على الرقم أربعة للانتقال إلى القاعة التالية. || When you finish, press number four to move to the next room.
+--
+vocab: النحاس = brass, copper | النجوم = the stars | الاتجاه = the direction | الحافة = the edge | الصانع = the maker | نموذج = model | الزجاج = the glass | التصوير = photography
+gist: What is this recording for? | *Museum visitors | Science students at an exam | Shop customers
+gap: The instrument is about [[900|nine hundred]] years old.  #3
+mcq: What was it used for? | *Telling the time and finding the stars | Measuring weight | Making music  #4
+mcq: What is written on the edge? | *The maker's name | The date | A poem  #6
+mcq: What can visitors do at the table? | *Try a model | Buy a copy | Leave a comment  #7
+tf: Taking photos is forbidden. | F  #8
+gap: To go to the next room, press number [[four|4]].  #9
+dict: 2, 6, 8
+===
+id: ac13
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Podcast: A month without shopping
+ru: An experiment with money
+setting: A host interviews a listener who tried an experiment.
+--
+Host [m-sa]: معنا اليوم المستمعة رشا، التي قررت ألّا تشتري شيئًا جديدًا لمدة شهر. لماذا يا رشا؟ || With us today is a listener, Rasha, who decided not to buy anything new for a month. Why, Rasha?
+Rasha [f-jo]: فتحت خزانتي يومًا ووجدت خمسة قمصان لم ألبسها أبدًا. فسألت نفسي: لماذا أشتري؟ || One day I opened my wardrobe and found five shirts I had never worn. So I asked myself: why do I buy things?
+Host [m-sa]: وما القواعد التي وضعتِها؟ || And what rules did you set?
+Rasha [f-jo]: الطعام والدواء والمواصلات مسموحة، وكل شيء آخر ممنوع. || Food, medicine and transport were allowed, and everything else was forbidden.
+Host [m-sa]: كيف كان الأسبوع الأول؟ || How was the first week?
+Rasha [f-jo]: صعبًا. اكتشفت أنني أتسوق عندما أكون حزينة أو أشعر بالملل، لا عندما أحتاج إلى شيء. || Hard. I discovered that I shop when I'm sad or bored, not when I need something.
+Host [m-sa]: وماذا فعلتِ بدلًا من التسوق؟ || And what did you do instead of shopping?
+Rasha [f-jo]: كنت أمشي أو أتصل بصديقة. وأصلحت دراجتي القديمة بنفسي! || I'd go for a walk or call a friend. And I repaired my old bicycle myself!
+Host [m-sa]: كم وفرتِ من المال؟ || How much money did you save?
+Rasha [f-jo]: نحو ثلاثمئة دينار. لكن الأهم أنني وفرت الوقت. || About three hundred dinars. But more importantly, I saved time.
+Host [m-sa]: وهل عدتِ إلى عاداتكِ القديمة بعد التجربة؟ || And did you go back to your old habits after the experiment?
+Rasha [f-jo]: لا. الآن أكتب ما أريد أن أشتريه، وأنتظر أسبوعًا. وفي أغلب الأحيان أنسى الأمر! || No. Now I write down what I want to buy and wait a week. And most of the time I forget about it!
+--
+vocab: خزانتي = my wardrobe | قمصان = shirts | القواعد = the rules | ممنوع = forbidden | أتسوق = I shop | دراجتي = my bicycle | التجربة = the experiment | عادات = habits
+gist: What did Rasha learn? | *She often shopped without needing anything | She should earn more money | Cheap clothes are bad quality
+gap: She found [[five|5]] shirts she had never worn.  #2
+mcq: Which of these was allowed? | *Medicine | Clothes | Books  #4
+mcq: When does she usually shop? | *When she is sad or bored | When she gets paid | When there are discounts  #6
+gap: She saved about [[300|three hundred]] dinars.  #10
+mcq: What does she do now before buying? | *She waits a week | She asks a friend | She compares prices  #12
+tf: She paid someone to repair her bicycle. | F  #8
+dict: 5, 7, 10
+===
+id: ac14
+lang: ar
+level: B1
+area: general
+format: podcast
+title: Interview: The beekeeper
+ru: Life with the bees
+setting: A reporter visits a beekeeper.
+--
+Reporter [f-ae]: أنا اليوم في مزرعة العم صالح، الذي يربي النحل منذ أربعين سنة. صباح الخير يا عم صالح. || Today I'm at the farm of Uncle Saleh, who has kept bees for forty years. Good morning, Uncle Saleh.
+Saleh [m-sa]: صباح الخير يا ابنتي. لا تتحركي بسرعة، فالنحل لا يحب ذلك. || Good morning, my girl. Don't move quickly; bees don't like that.
+Reporter [f-ae]: كيف تعلمت هذا العمل؟ || How did you learn this work?
+Saleh [m-sa]: من جدي. كنت طفلًا، وكان يقول لي: اسمع صوت النحل، فهو يخبرك بكل شيء. || From my grandfather. I was a child, and he used to tell me: listen to the sound of the bees, it tells you everything.
+Reporter [f-ae]: وماذا يخبرك صوته الآن؟ || And what is their sound telling you now?
+Saleh [m-sa]: إنه هادئ وسعيد. الزهور كثيرة هذه السنة لأن المطر كان جيدًا. || They're calm and happy. There are many flowers this year because the rain was good.
+Reporter [f-ae]: كم كيلو من العسل تنتج في السنة؟ || How many kilos of honey do you produce a year?
+Saleh [m-sa]: في السنة الجيدة خمسمئة كيلو. أما في العام الماضي فلم أنتج إلا النصف. || In a good year, five hundred kilos. But last year I produced only half.
+Reporter [f-ae]: لماذا؟ || Why?
+Saleh [m-sa]: كان الصيف حارًا جدًا، ومات كثير من النحل. || The summer was very hot and many bees died.
+Reporter [f-ae]: وكيف يعرف الناس العسل الأصلي؟ || And how can people recognise genuine honey?
+Saleh [m-sa]: يسألونني هذا دائمًا! لا توجد طريقة سهلة في البيت. اشتروا من شخص تعرفونه. || They always ask me that! There's no easy way at home. Buy from someone you know.
+Reporter [f-ae]: وهل سيكمل أولادك هذا العمل؟ || And will your children continue this work?
+Saleh [m-sa]: ابنتي الصغرى تحب النحل أكثر مني. المستقبل في يدها. || My youngest daughter loves bees more than I do. The future is in her hands.
+--
+vocab: مزرعة = farm | النحل = bees | جدي = my grandfather | العسل = honey | تنتج = you produce | حار = hot | الأصلي = genuine, original | المستقبل = the future
+gist: Who is being interviewed? | *A man who keeps bees | A honey seller in a city shop | A doctor who uses honey
+gap: Saleh has kept bees for [[40|forty]] years.  #1
+mcq: Who taught him? | *His grandfather | His father | A teacher  #4
+mcq: Why are there many flowers this year? | *There was good rain | The summer was hot | He planted them  #6
+gap: In a good year he produces [[500|five hundred]] kilos of honey.  #8
+mcq: What is his advice about genuine honey? | *Buy from someone you know | Test it with water | Look at the colour  #12
+tf: None of his children is interested in bees. | F  #14
+dict: 6, 10, 14

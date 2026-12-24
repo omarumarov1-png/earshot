@@ -8,14 +8,35 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "public" / "data"
 TIMINGS = ROOT / "content" / "timings.json"
 VOICES = {f"{g}-{a}" for g in "fm" for a in ("uk", "us", "au", "in", "ie", "za", "ca", "sg")} - {"f-ie"}
+VOICES |= {f"{g}-{a}" for g in "fm" for a in ("sa", "jo", "ae", "it")} | {"f-eg", "m-lb"}   # Arabic (MSA-reading) and Italian tracks
 ACCENT = {"uk": "британский", "us": "американский", "au": "австралийский", "in": "индийский", "ie": "ирландский",
-          "za": "южноафриканский", "ca": "канадский", "sg": "сингапурский"}
+          "za": "южноафриканский", "ca": "канадский", "sg": "сингапурский",
+          "sa": "саудовский", "eg": "египетский", "jo": "иорданский", "ae": "эмиратский", "lb": "ливанский",
+          "it": "итальянский"}
 FORMATS = ("micro", "dialogue", "talk", "podcast", "news", "meeting", "lecture", "debate")
 errors = []
 
 
 def err(where, msg):
     errors.append(f"{where}: {msg}")
+
+
+AR_MARKS = re.compile(r"[\u064b-\u0652\u0670\u0640]")
+AR_SUFFIX = ("", "ا", "ه", "ها", "ك", "ي", "نا", "هم", "كم")
+
+
+def ar_words(t):
+    return re.findall(r"[ء-ي]+", AR_MARKS.sub("", t))
+
+
+def ar_has(text, phrase):
+    """Same rule as arHas in app/src/lib.js: a word also counts with an attached و/ف/ب/ل/ك, ال or a pronoun ending."""
+    toks, want = ar_words(text), ar_words(phrase)
+
+    def same(t, w):
+        return any(t[len(p):][len(w):] in AR_SUFFIX for c in ("", "و", "ف", "ب", "ل", "ك", "وب", "ول") for p in (c, c + "ال", c + "ل")
+                   if t.startswith(p + w))
+    return any(all(same(t, w) for t, w in zip(toks[i:], want)) for i in range(len(toks) - len(want) + 1))
 
 
 def parse_episode(block, where):
@@ -31,8 +52,8 @@ def parse_episode(block, where):
         if not ep.get(k):
             err(where, f"missing {k}")
     where = ep.get("id", where)
-    if ep.get("level") not in ("A2", "B1", "B2", "C1", "C2"):
-        err(where, "level must be A2/B1/B2/C1/C2")
+    if ep.get("level") not in ("A1", "A1+", "A2", "A2+", "B1", "B2", "C1", "C2"):
+        err(where, "level must be A1/A1+/A2/A2+/B1/B2/C1/C2")
     if ep.get("format") not in FORMATS:
         err(where, f"format must be one of {FORMATS}")
     if ep.get("area") not in ("business", "general"):
@@ -44,7 +65,8 @@ def parse_episode(block, where):
             err(where, f"bad transcript line: {line[:60]}"); continue
         if m.group(2) not in VOICES:
             err(where, f"unknown voice {m.group(2)}")
-        lines.append({"who": m.group(1), "v": m.group(2), "t": m.group(3)})
+        text, _, tr = (x.strip() for x in m.group(3).partition(" || "))   # "text || translation" (Arabic track)
+        lines.append({"who": m.group(1), "v": m.group(2), "t": text, **({"en": tr} if tr else {})})
     ep["lines"] = lines
     n = len(lines)
     for line in tasks.splitlines():
@@ -102,6 +124,35 @@ def parse_episode(block, where):
     need = 2 if n <= 6 else 4 if n <= 14 else 6
     if len([q for q in ep["q"] if q["k"] != "gist"]) < need:
         err(where, f"needs {need}+ detail questions for {n} lines")
+    if ep.get("lang", "en") != "en":
+        for l in lines:
+            if not l.get("en"):
+                err(where, f"line has no translation: {l['t'][:40]}")
+    if ep.get("lang") == "it":
+        def flat(t):
+            return " " + " ".join(re.findall(r"[a-zà-ÿ0-9]+", t.lower())) + " "
+        whole = flat(" ".join(l["t"] for l in lines))
+        for v in ep["vocab"]:
+            if flat(v["w"]) not in whole:
+                err(where, f"vocab not in transcript: {v['w']}")
+        speakers = {l["who"]: l["v"] for l in lines}
+        for v in ("f-it", "m-it"):
+            if list(speakers.values()).count(v) > 2:
+                err(where, f"only two {v} voices exist")
+    if ep.get("lang") == "ar":
+        whole = " ".join(l["t"] for l in lines)
+        for l in lines:
+            if re.search(r"[A-Za-z0-9]", l["t"]):
+                err(where, f"Latin letters or digits in an Arabic line: {l['t'][:40]}")
+        for v in ep["vocab"]:
+            if not ar_has(whole, v["w"]):
+                err(where, f"vocab not in transcript: {v['w']}")
+        for i in ep["dict"]:
+            if not 2 <= len(ar_words(lines[i]["t"])) <= 16:
+                err(where, f"dict line {i + 1} has {len(ar_words(lines[i]['t']))} words (2-16 for tiles)")
+        speakers = {l["who"]: l["v"] for l in lines}
+        if len(set(speakers.values())) != len(speakers):
+            err(where, "two speakers share one voice")
     if len(ep["dict"]) < (1 if n <= 4 else 2):
         err(where, "needs dictation lines")
     ep["accents"] = sorted({ACCENT[l["v"][2:]] for l in lines})
@@ -211,8 +262,9 @@ def main():
     if errors:
         print("\n".join(errors)); sys.exit(1)
     OUT.mkdir(parents=True, exist_ok=True)
-    for i, e in enumerate(eps):          # file order = learning order (short -> long)
-        e["n"] = i + 1
+    count = {}
+    for e in eps:                        # file order = learning order (short -> long), numbered per language
+        count[e.get("lang", "en")] = e["n"] = count.get(e.get("lang", "en"), 0) + 1
     (OUT / "episodes.json").write_text(json.dumps(eps, ensure_ascii=False, separators=(",", ":")))
     (OUT / "bteach.json").write_text(json.dumps(parse_bteach(drills), ensure_ascii=False, separators=(",", ":")))
     (OUT / "drills.json").write_text(json.dumps(drills, ensure_ascii=False, separators=(",", ":")))

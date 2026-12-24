@@ -1,0 +1,283 @@
+id: aa01
+lang: ar
+level: A1
+area: general
+format: micro
+title: Good morning
+ru: Greetings and "how are you?"
+setting: Two neighbours meet in the morning.
+--
+Khalid [m-sa]: صباح الخير يا سارة. || Good morning, Sara.
+Sara [f-jo]: صباح النور يا خالد. كيف حالك؟ || Good morning, Khalid. How are you?
+Khalid [m-sa]: أنا بخير، الحمد لله. وأنتِ؟ || I'm fine, thank God. And you?
+Sara [f-jo]: بخير، شكرًا. مع السلامة! || Fine, thanks. Goodbye!
+--
+vocab: صباح = morning | بخير = fine, well | شكرًا = thank you | مع السلامة = goodbye
+gist: What are they doing? | *Greeting each other | Buying food | Talking about work
+mcq: What time of day is it? | *Morning | Afternoon | Night  #1
+tf: Khalid is not feeling well. | F  #3
+gap: Sara says "fine, thanks" and then says [[goodbye|good bye|bye]].  #4
+dict: 1, 3
+===
+id: aa02
+lang: ar
+level: A1
+area: general
+format: micro
+title: What's your name?
+ru: Names and countries
+setting: Two people meet at a language school.
+--
+Omar [m-lb]: مرحبًا، ما اسمكِ؟ || Hello, what's your name?
+Layla [f-sa]: اسمي ليلى. وأنت؟ || My name is Layla. And you?
+Omar [m-lb]: اسمي عمر، أنا من مصر. || My name is Omar, I'm from Egypt.
+Layla [f-sa]: أهلًا وسهلًا يا عمر. أنا من المغرب. || Welcome, Omar. I'm from Morocco.
+--
+vocab: اسمي = my name | أنا من = I am from | مصر = Egypt | المغرب = Morocco
+gist: What is happening? | *Two people are introducing themselves | Two friends are saying goodbye | A teacher is giving a test
+gap: Omar is from [[Egypt]].  #3
+mcq: Where is Layla from? | *Morocco | Egypt | Lebanon  #4
+dict: 1, 3
+===
+id: aa03
+lang: ar
+level: A1
+area: general
+format: micro
+title: Tea or coffee?
+ru: Ordering a drink
+setting: A customer orders in a café.
+--
+Waiter [m-jo]: أهلًا وسهلًا. شاي أم قهوة؟ || Welcome. Tea or coffee?
+Customer [f-ae]: قهوة من فضلك، بدون سكر. || Coffee please, without sugar.
+Waiter [m-jo]: هل تريدين ماء أيضًا؟ || Would you like water too?
+Customer [f-ae]: نعم، ماء بارد. شكرًا. || Yes, cold water. Thank you.
+--
+vocab: شاي = tea | قهوة = coffee | سكر = sugar | ماء = water | بارد = cold
+gist: What is the customer doing? | *Ordering drinks | Paying the bill | Asking for directions
+mcq: How does she want her coffee? | *Without sugar | With milk | With a lot of sugar  #2
+tf: She also asks for cold water. | T  #4
+dict: 2, 3
+===
+id: aa04
+lang: ar
+level: A1
+area: general
+format: micro
+title: How much is this?
+ru: Prices at a small shop
+setting: A customer buys fruit.
+--
+Customer [f-eg]: بكم التفاح من فضلك؟ || How much are the apples, please?
+Seller [m-sa]: الكيلو بخمسة ريالات. || Five riyals a kilo.
+Customer [f-eg]: أريد كيلو تفاح وكيلو موز. || I want a kilo of apples and a kilo of bananas.
+Seller [m-sa]: تفضلي. الحساب تسعة ريالات. || Here you are. The total is nine riyals.
+--
+vocab: بكم = how much | التفاح = apples | موز = bananas | أريد = I want | الحساب = the bill, the total
+gist: Where is this conversation? | *At a fruit shop | At a hotel | At a bank
+gap: A kilo of apples costs [[five|5]] riyals.  #2
+gap: Altogether she pays [[nine|9]] riyals.  #4
+mcq: What else does she buy? | *Bananas | Oranges | Bread  #3
+dict: 1, 3
+===
+id: aa05
+lang: ar
+level: A1
+area: general
+format: micro
+title: Where is the station?
+ru: Near, far, left, right
+setting: A visitor asks for help in the street.
+--
+Visitor [m-ae]: عفوًا، أين المحطة؟ || Excuse me, where is the station?
+Woman [f-jo]: المحطة قريبة، أمام البنك. || The station is close, opposite the bank.
+Visitor [m-ae]: هل البنك على اليمين؟ || Is the bank on the right?
+Woman [f-jo]: لا، البنك على اليسار، بجانب المسجد. || No, the bank is on the left, next to the mosque.
+--
+vocab: أين = where | المحطة = the station | قريبة = near, close | اليمين = the right | اليسار = the left | بجانب = next to
+gist: What does the visitor want to find? | *The station | The mosque | A restaurant
+tf: The station is far away. | F  #2
+mcq: Where is the bank? | *On the left, next to the mosque | On the right, next to the school | Behind the station  #4
+dict: 1, 4
+===
+id: aa06
+lang: ar
+level: A1
+area: general
+format: dialogue
+title: A new student
+ru: First day in class
+setting: Two students talk before a lesson.
+--
+Mariam [f-sa]: السلام عليكم. هل أنت طالب جديد؟ || Peace be upon you. Are you a new student?
+Yusuf [m-jo]: وعليكم السلام. نعم، أنا طالب جديد. اسمي يوسف. || And upon you peace. Yes, I'm a new student. My name is Yusuf.
+Mariam [f-sa]: أهلًا يا يوسف. أنا مريم. من أين أنت؟ || Hello, Yusuf. I'm Mariam. Where are you from?
+Yusuf [m-jo]: أنا من تركيا، وأسكن الآن في عمّان. || I'm from Turkey, and I live in Amman now.
+Mariam [f-sa]: ماذا تدرس؟ || What do you study?
+Yusuf [m-jo]: أدرس اللغة العربية والتاريخ. || I study Arabic and history.
+Mariam [f-sa]: جميل! أنا أدرس الطب. || Nice! I study medicine.
+Yusuf [m-jo]: من هو المدرّس اليوم؟ || Who is the teacher today?
+Mariam [f-sa]: الأستاذ أحمد. هو مدرّس ممتاز. || Mr Ahmad. He's an excellent teacher.
+--
+vocab: طالب = student | جديد = new | أسكن = I live | أدرس = I study | التاريخ = history | الطب = medicine | ممتاز = excellent
+gist: What is the conversation about? | *Two students getting to know each other | A student who is late for class | A visit to the doctor
+mcq: Where is Yusuf from? | *Turkey | Jordan | Syria  #4
+gap: Yusuf studies Arabic and [[history]].  #6
+gap: Mariam studies [[medicine]].  #7
+tf: Mariam thinks the teacher is excellent. | T  #9
+dict: 2, 6, 9
+===
+id: aa07
+lang: ar
+level: A1
+area: general
+format: dialogue
+title: A family photo
+ru: Family, ages and jobs
+setting: Huda shows a photo to her friend.
+--
+Salim [m-ae]: من هذا الرجل في الصورة؟ || Who is this man in the photo?
+Huda [f-eg]: هذا أبي. هو مهندس. || This is my father. He's an engineer.
+Salim [m-ae]: وهل هذه أمكِ؟ || And is this your mother?
+Huda [f-eg]: نعم، هذه أمي. هي طبيبة في المستشفى. || Yes, this is my mother. She's a doctor at the hospital.
+Salim [m-ae]: كم أخًا عندكِ؟ || How many brothers do you have?
+Huda [f-eg]: عندي أخ واحد وأختان. || I have one brother and two sisters.
+Salim [m-ae]: وكم عمر أخيكِ؟ || And how old is your brother?
+Huda [f-eg]: عمره عشر سنوات. هو في المدرسة. || He's ten years old. He's at school.
+Salim [m-ae]: ما شاء الله، عائلة جميلة! || What a lovely family!
+--
+vocab: الصورة = the photo | أبي = my father | مهندس = engineer | أمي = my mother | طبيبة = doctor (f) | أختان = two sisters | عائلة = family
+gist: What are they looking at? | *A photo of Huda's family | A photo of a hospital | A film
+mcq: What is Huda's father's job? | *He's an engineer | He's a doctor | He's a teacher  #2
+tf: Huda's mother works at a hospital. | T  #4
+gap: Huda has one brother and [[two|2]] sisters.  #6
+gap: Her brother is [[ten|10]] years old.  #8
+dict: 2, 4, 6
+===
+id: aa08
+lang: ar
+level: A1
+area: general
+format: dialogue
+title: At the restaurant
+ru: Ordering a meal
+setting: A man orders lunch.
+--
+Waitress [f-jo]: مساء الخير. ماذا تريد أن تأكل؟ || Good evening. What would you like to eat?
+Customer [m-sa]: أريد دجاجًا مع الأرز، من فضلك. || I'd like chicken with rice, please.
+Waitress [f-jo]: وهل تريد سلطة؟ || And would you like a salad?
+Customer [m-sa]: نعم، سلطة صغيرة. || Yes, a small salad.
+Waitress [f-jo]: وماذا تريد أن تشرب؟ || And what would you like to drink?
+Customer [m-sa]: عصير برتقال بارد. || Cold orange juice.
+Waitress [f-jo]: حاضر. عشر دقائق من فضلك. || Of course. Ten minutes, please.
+Customer [m-sa]: شكرًا. أنا جائع جدًا! || Thank you. I'm very hungry!
+--
+vocab: دجاج = chicken | الأرز = rice | سلطة = salad | عصير = juice | برتقال = orange | دقائق = minutes | جائع = hungry
+gist: What is the man doing? | *Ordering a meal | Cooking dinner | Complaining about the food
+mcq: What does he want to eat? | *Chicken with rice | Fish with rice | Meat and bread  #2
+tf: He wants a big salad. | F  #4
+mcq: What does he order to drink? | *Orange juice | Apple juice | Tea  #6
+gap: The food will be ready in [[ten|10]] minutes.  #7
+dict: 2, 6, 8
+===
+id: aa09
+lang: ar
+level: A1
+area: general
+format: dialogue
+title: What time is the lesson?
+ru: Days and times
+setting: Two classmates check the timetable.
+--
+Nur [f-sa]: كم الساعة الآن؟ || What time is it now?
+Karim [m-lb]: الساعة الثامنة. || It's eight o'clock.
+Nur [f-sa]: متى درس اللغة الإنجليزية؟ || When is the English lesson?
+Karim [m-lb]: الدرس في الساعة التاسعة والنصف. || The lesson is at half past nine.
+Nur [f-sa]: وهل عندنا درس غدًا؟ || And do we have a lesson tomorrow?
+Karim [m-lb]: لا، غدًا يوم الجمعة. الجمعة عطلة. || No, tomorrow is Friday. Friday is a day off.
+Nur [f-sa]: رائع! ماذا تفعل يوم الجمعة؟ || Great! What do you do on Fridays?
+Karim [m-lb]: ألعب كرة القدم مع أصدقائي. || I play football with my friends.
+--
+vocab: الساعة = the hour, o'clock | متى = when | درس = lesson | غدًا = tomorrow | عطلة = holiday, day off | ألعب = I play | كرة القدم = football
+gist: What do they talk about? | *The lesson time and their day off | A football match on TV | A new teacher
+gap: It is [[eight|8|8:00]] o'clock now.  #2
+mcq: When is the English lesson? | *At half past nine | At nine | At half past ten  #4
+tf: There is a lesson tomorrow. | F  #6
+mcq: What does Karim do on Fridays? | *He plays football | He studies English | He visits his family  #8
+dict: 3, 4, 8
+===
+id: aa10
+lang: ar
+level: A1
+area: general
+format: dialogue
+title: What's the weather like?
+ru: Weather and clothes
+setting: A husband and wife talk before going out.
+--
+Rana [f-eg]: كيف الجو اليوم؟ || What's the weather like today?
+Sami [m-sa]: الجو بارد، والسماء غائمة. || It's cold and the sky is cloudy.
+Rana [f-eg]: هل هناك مطر؟ || Is there any rain?
+Sami [m-sa]: لا، ليس الآن. ربما في المساء. || No, not now. Maybe in the evening.
+Rana [f-eg]: إذن سألبس المعطف الأسود. || Then I'll wear my black coat.
+Sami [m-sa]: وخذي المظلة أيضًا. || And take the umbrella too.
+Rana [f-eg]: أين المظلة؟ || Where is the umbrella?
+Sami [m-sa]: هي خلف الباب. || It's behind the door.
+--
+vocab: الجو = the weather | بارد = cold | السماء = the sky | مطر = rain | المعطف = the coat | المظلة = the umbrella | خلف = behind | الباب = the door
+gist: What are they talking about? | *The weather and what to take | Buying new clothes | A trip to the sea
+mcq: What is the weather like now? | *Cold and cloudy | Hot and sunny | Rainy  #2
+tf: It may rain in the evening. | T  #4
+gap: Rana will wear her [[black]] coat.  #5
+mcq: Where is the umbrella? | *Behind the door | Under the table | In the car  #8
+dict: 2, 5, 8
+===
+id: aa11
+lang: ar
+level: A1
+area: general
+format: talk
+title: My day
+ru: A daily routine
+setting: A young woman talks about an ordinary day.
+--
+Amal [f-ae]: اسمي أمل، وأنا موظفة في بنك. || My name is Amal, and I work in a bank.
+Amal [f-ae]: أستيقظ كل يوم في الساعة السادسة. || I wake up every day at six o'clock.
+Amal [f-ae]: آكل الفطور مع أمي، ثم أذهب إلى العمل بالحافلة. || I have breakfast with my mother, then I go to work by bus.
+Amal [f-ae]: أعمل من الساعة الثامنة إلى الساعة الثالثة. || I work from eight to three.
+Amal [f-ae]: بعد العمل أذهب إلى السوق أو أزور صديقتي. || After work I go to the market or visit my friend.
+Amal [f-ae]: في المساء أقرأ كتابًا أو أشاهد فيلمًا. || In the evening I read a book or watch a film.
+Amal [f-ae]: أنام في الساعة العاشرة. || I go to sleep at ten o'clock.
+--
+vocab: موظفة = employee (f) | أستيقظ = I wake up | الفطور = breakfast | الحافلة = the bus | السوق = the market | المساء = the evening | أنام = I sleep
+gist: What does Amal describe? | *Her daily routine | Her holiday | Her new house
+mcq: Where does Amal work? | *In a bank | In a school | In a market  #1
+gap: She wakes up at [[six|6|6:00]] o'clock.  #2
+mcq: How does she get to work? | *By bus | By car | On foot  #3
+gap: She finishes work at [[three|3|3:00]] o'clock.  #4
+tf: In the evening she reads or watches a film. | T  #6
+dict: 2, 6, 7
+===
+id: aa12
+lang: ar
+level: A1
+area: general
+format: talk
+title: My house
+ru: Rooms and furniture
+setting: A man describes where he lives.
+--
+Hassan [m-jo]: أسكن مع عائلتي في بيت صغير. || I live with my family in a small house.
+Hassan [m-jo]: في البيت ثلاث غرف ومطبخ وحمّام. || In the house there are three rooms, a kitchen and a bathroom.
+Hassan [m-jo]: المطبخ كبير، وفيه طاولة وستة كراسي. || The kitchen is big, and there's a table and six chairs in it.
+Hassan [m-jo]: غرفتي صغيرة، لكنها جميلة وهادئة. || My room is small, but it's pretty and quiet.
+Hassan [m-jo]: أمام البيت حديقة، وفيها أشجار وزهور. || In front of the house there is a garden, with trees and flowers.
+Hassan [m-jo]: أحب بيتي كثيرًا. || I love my house very much.
+--
+vocab: بيت = house | غرف = rooms | مطبخ = kitchen | طاولة = table | كراسي = chairs | هادئة = quiet | حديقة = garden | أشجار = trees
+gist: What is Hassan describing? | *His home | A hotel | His school
+gap: The house has [[three|3]] rooms.  #2
+mcq: How many chairs are in the kitchen? | *Six | Four | Three  #3
+tf: Hassan's room is big. | F  #4
+mcq: What is in front of the house? | *A garden | A street market | A car park  #5
+dict: 1, 4, 5

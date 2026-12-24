@@ -1,0 +1,256 @@
+id: ad01
+lang: ar
+level: B2
+area: general
+format: news
+title: News: The sun over the desert
+ru: A new solar power station
+setting: A television news report.
+--
+Anchor [f-sa]: أهلًا بكم في نشرة الأخبار. افتتحت الحكومة صباح اليوم محطة جديدة للطاقة الشمسية في جنوب البلاد. || Welcome to the news. This morning the government opened a new solar power station in the south of the country.
+Reporter [m-jo]: تقع المحطة على بعد ستين كيلومترًا من أقرب مدينة، وتضم أكثر من مليون لوح شمسي. || The station lies sixty kilometres from the nearest town and has more than a million solar panels.
+Reporter [m-jo]: ووفقًا لوزارة الطاقة، ستوفر المحطة الكهرباء لنحو مئتي ألف منزل، وستخفض استهلاك الغاز بشكل ملحوظ. || According to the Ministry of Energy, the station will supply electricity to about two hundred thousand homes and will noticeably reduce gas consumption.
+Reporter [m-jo]: واستغرق بناء المشروع ثلاث سنوات، أي سنة أكثر مما كان متوقعًا، بسبب ارتفاع أسعار المواد. || Building the project took three years, a year longer than expected, because of the rise in the price of materials.
+Engineer [f-eg]: أكبر تحدٍّ يواجهنا هنا ليس الحرارة، بل الغبار، لأنه يقلل إنتاج الألواح إلى حد كبير. || The greatest challenge we face here isn't the heat but the dust, because it greatly reduces the panels' output.
+Engineer [f-eg]: ولهذا السبب نستخدم روبوتات تنظف الألواح كل ليلة من دون استخدام الماء. || For this reason we use robots that clean the panels every night without using water.
+Reporter [m-jo]: أما سكان القرى المجاورة فقد رحبوا بالمشروع، لكن بعضهم يقول إن عدد الوظائف الدائمة أقل مما وعدت به الشركة. || As for the residents of nearby villages, they have welcomed the project, but some say there are fewer permanent jobs than the company promised.
+Resident [m-sa]: عمل ابني في البناء سنتين، واليوم يبحث عن عمل من جديد. نريد أن نستفيد نحن أيضًا من هذه الشمس. || My son worked on the construction for two years, and today he's looking for work again. We too want to benefit from this sun.
+Reporter [m-jo]: وقد وعدت الشركة بفتح مركز تدريب لأبناء المنطقة قبل نهاية العام المقبل. || The company has promised to open a training centre for local people before the end of next year.
+--
+vocab: طاقة شمسية = solar energy | الحكومة = the government | استهلاك = consumption | ارتفاع = rise, increase | الغبار = the dust | الألواح = the panels | الوظائف = the jobs | الدائمة = permanent | تدريب = training
+gist: What does the report say about the project? | *It will bring clean power, but locals hoped for more jobs | It has been cancelled because of its cost | It is unpopular because it uses too much water
+gap: The nearest town is [[60|sixty]] kilometres away.  #2
+gap: The station will supply about [[200,000|200000|two hundred thousand|200 thousand]] homes.  #3
+mcq: Why did construction take longer than expected? | *Materials became more expensive | There were not enough workers | The weather was too hot  #4
+mcq: What does the engineer call the biggest challenge? | *Dust | Heat | Lack of water  #5
+tf: The panels are cleaned with water every night. | F  #6
+mcq: What has the company promised? | *To open a training centre | To lower electricity prices | To build new homes  #9
+dict: 6, 9
+===
+id: ad02
+lang: ar
+level: B2
+area: general
+format: news
+title: News: A library on wheels
+ru: Books for mountain villages
+setting: A radio report about an unusual project.
+--
+Reporter [f-jo]: في قرى جبلية لا توجد فيها مكتبات، ينتظر الأطفال كل يوم ثلاثاء صوت سيارة قديمة مليئة بالكتب. || In mountain villages where there are no libraries, children wait every Tuesday for the sound of an old van full of books.
+Reporter [f-jo]: بدأ الفكرة معلم متقاعد يُدعى يونس، حين اكتشف أن كثيرًا من تلاميذه لم يقرؤوا كتابًا واحدًا خارج المدرسة. || The idea was started by a retired teacher named Younes, when he discovered that many of his pupils had not read a single book outside school.
+Younes [m-lb]: اشتريت السيارة من مدخراتي، وبدأت بمئة كتاب فقط. واليوم لدينا أكثر من أربعة آلاف كتاب. || I bought the van with my savings and started with only a hundred books. Today we have more than four thousand.
+Reporter [f-jo]: ويزور يونس اثنتي عشرة قرية كل أسبوع، ويساعده في ذلك متطوعون من طلاب الجامعة. || Younes visits twelve villages every week, helped by volunteers who are university students.
+Younes [m-lb]: لا نطلب من الأطفال مالًا، بل نطلب منهم أن يحكوا لنا قصة الكتاب الذي قرؤوه. || We don't ask the children for money; we ask them to tell us the story of the book they read.
+Reporter [f-jo]: وتقول مديرة إحدى المدارس إن مستوى القراءة تحسن بوضوح منذ وصول المكتبة المتنقلة. || The head of one of the schools says the level of reading has clearly improved since the mobile library arrived.
+Headteacher [f-ae]: لاحظنا أيضًا أمرًا لم نتوقعه: بدأت الأمهات يستعرن الكتب لأنفسهن. || We also noticed something we hadn't expected: mothers began borrowing books for themselves.
+Reporter [f-jo]: لكن المشروع يواجه صعوبات، فالطرق سيئة في الشتاء، والسيارة تحتاج إلى إصلاح مستمر. || But the project faces difficulties: the roads are bad in winter and the van needs constant repairs.
+Younes [m-lb]: ما دام هناك طفل ينتظرنا على الطريق، فلن نتوقف. || As long as there's a child waiting for us on the road, we won't stop.
+--
+vocab: متقاعد = retired | تلاميذ = pupils | مدخراتي = my savings | متطوعون = volunteers | المتنقلة = mobile | لم نتوقعه = we did not expect it | إصلاح = repair | صعوبات = difficulties
+gist: What is the report about? | *A retired teacher who takes books to remote villages | A new school in the mountains | A bookshop that is closing
+mcq: Why did Younes start the project? | *His pupils didn't read outside school | He had too many books at home | The government asked him to  #2
+gap: He began with only [[100|a hundred|one hundred|hundred]] books.  #3
+gap: He visits [[12|twelve]] villages every week.  #4
+mcq: What do children give in return? | *They tell the story of the book | A small payment | Another book  #5
+mcq: What surprised the headteacher? | *Mothers started borrowing books | Children stopped using phones | Teachers bought a second van  #7
+tf: The van often needs repairs. | T  #8
+dict: 5, 9
+===
+id: ad03
+lang: ar
+level: B2
+area: general
+format: podcast
+title: Podcast: The food we throw away
+ru: Household food waste
+setting: A host talks to a researcher.
+--
+Host [m-ae]: تشير التقديرات إلى أن نحو خُمس الطعام في العالم ينتهي في القمامة. معنا الباحثة سلوى لنتحدث عن هذه الظاهرة. || Estimates suggest that about a fifth of the world's food ends up in the bin. With us is the researcher Salwa to talk about this phenomenon.
+Salwa [f-eg]: أهلًا بكم. والمفاجئ أن الجزء الأكبر من هذا الطعام يأتي من بيوتنا، لا من المطاعم. || Hello. And the surprising thing is that the largest part of this food comes from our homes, not from restaurants.
+Host [m-ae]: حقًا؟ كنت أظن أن المطاعم هي المسؤول الأول. || Really? I thought restaurants were mainly to blame.
+Salwa [f-eg]: هذا ما يعتقده معظم الناس. نحن نشتري أكثر مما نحتاج، خصوصًا عندما نرى العروض، ثم ننسى ما في الثلاجة. || That's what most people believe. We buy more than we need, especially when we see special offers, and then forget what's in the fridge.
+Host [m-ae]: لكن أليس الكرم جزءًا من ثقافتنا؟ لا أحد يريد أن يقدم لضيوفه طعامًا قليلًا. || But isn't generosity part of our culture? Nobody wants to serve their guests too little food.
+Salwa [f-eg]: صحيح، وأنا لا أدعو إلى البخل. لكن الكرم في رأيي هو أن يأخذ الضيف معه ما تبقى، بدلًا من أن نرميه. || True, and I'm not calling for stinginess. But generosity, in my opinion, is letting the guest take what's left with them rather than throwing it away.
+Host [m-ae]: وما الخطوة الأولى التي تنصحين بها؟ || And what first step do you recommend?
+Salwa [f-eg]: اكتبوا لمدة أسبوع كل ما ترمونه. عندما فعلت ذلك مع خمسين عائلة، انخفضت الكمية بمقدار الثلث من دون أي نصيحة أخرى. || For a week, write down everything you throw away. When I did this with fifty families, the amount fell by a third without any other advice.
+Host [m-ae]: بالكتابة فقط؟ هذا مدهش. || Just by writing it down? That's amazing.
+Salwa [f-eg]: نعم، لأن المشكلة ليست في النية، بل في أننا لا نلاحظ ما نفعله. || Yes, because the problem isn't our intentions; it's that we don't notice what we do.
+Host [m-ae]: وهل تكفي جهود الأفراد، أم نحتاج إلى قوانين أيضًا؟ || And are individual efforts enough, or do we need laws too?
+Salwa [f-eg]: نحتاج إلى الاثنين. بعض الدول تمنع المتاجر الكبرى من رمي الطعام الصالح للأكل، لكن القانون وحده لا يغير ما يحدث في المطبخ. || We need both. Some countries forbid big stores from throwing away edible food, but the law alone doesn't change what happens in the kitchen.
+--
+vocab: القمامة = the rubbish | الباحثة = the researcher (f) | الظاهرة = the phenomenon | العروض = the special offers | الثلاجة = the fridge | الكرم = generosity | البخل = stinginess | الكمية = the amount | قوانين = laws
+gist: What is Salwa's main point? | *We waste food at home without noticing it | Restaurants should be punished for waste | People should stop inviting guests
+mcq: Where does most wasted food come from? | *Homes | Restaurants | Supermarkets  #2
+mcq: What does Salwa say about generosity? | *Guests should take the leftovers home | Hosts should cook less | It is an old-fashioned idea  #6
+gap: She studied [[50|fifty]] families.  #8
+gap: After a week of writing it down, waste fell by a [[third|1/3]].  #8
+tf: Salwa thinks laws alone are enough. | F  #12
+mcq: According to her, what is the real problem? | *We don't notice what we do | We don't care | Food is too cheap  #10
+dict: 3, 7, 10
+===
+id: ad04
+lang: ar
+level: B2
+area: general
+format: podcast
+title: Interview: The translator's choice
+ru: Translating novels into Arabic
+setting: A literary programme on the radio.
+--
+Host [f-ae]: ضيفنا اليوم المترجم رائد، الذي نقل إلى العربية أكثر من عشرين رواية. أستاذ رائد، هل الترجمة خيانة كما يقال؟ || Our guest today is the translator Raed, who has brought more than twenty novels into Arabic. Mr Raed, is translation a betrayal, as they say?
+Raed [m-sa]: أفضّل أن أقول إنها عزف. الكاتب يكتب اللحن، والمترجم يعزفه على آلة أخرى. || I prefer to say it's a performance. The writer writes the melody, and the translator plays it on another instrument.
+Host [f-ae]: تشبيه جميل. وما أصعب ما تواجهه عادة؟ || A lovely comparison. And what's usually the hardest thing you face?
+Raed [m-sa]: الفكاهة بلا شك. قد تكون النكتة مضحكة جدًا في لغتها، ثم تموت عندما نشرحها. || Humour, without a doubt. A joke may be very funny in its own language, then it dies when we explain it.
+Host [f-ae]: فماذا تفعل في هذه الحالة؟ || So what do you do in that case?
+Raed [m-sa]: أبحث عن نكتة أخرى تترك الأثر نفسه، حتى لو اختلفت الكلمات. ما يهمني هو أن يضحك القارئ في المكان نفسه. || I look for another joke that leaves the same effect, even if the words differ. What matters to me is that the reader laughs at the same point.
+Host [f-ae]: والحوار؟ هل تكتبه بالفصحى أم بالعامية؟ || And dialogue? Do you write it in standard Arabic or in dialect?
+Raed [m-sa]: بالفصحى، لكنها فصحى بسيطة وقريبة من الكلام اليومي. لو اخترت لهجة معينة لشعر قراء البلدان الأخرى بأن الرواية ليست لهم. || In standard Arabic, but a simple kind, close to everyday speech. If I chose a particular dialect, readers in other countries would feel the novel wasn't for them.
+Host [f-ae]: هل سبق أن تواصلت مع المؤلفين أنفسهم؟ || Have you ever been in touch with the authors themselves?
+Raed [m-sa]: نعم، كثيرًا. سألت إحدى الكاتبات مرة عن جملة غامضة، فأجابت بأنها هي أيضًا لا تعرف معناها بالضبط! || Yes, often. I once asked a writer about an obscure sentence, and she answered that she didn't know exactly what it meant either!
+Host [f-ae]: وماذا فعلت بالجملة؟ || And what did you do with the sentence?
+Raed [m-sa]: تركتها غامضة. ليس من حق المترجم أن يشرح ما أراد الكاتب أن يخفيه. || I left it obscure. A translator has no right to explain what the writer wanted to hide.
+--
+vocab: رواية = novel | خيانة = betrayal | اللحن = the melody | الفكاهة = humour | النكتة = the joke | القارئ = the reader | لهجة = dialect | غامضة = obscure, unclear | المؤلفين = the authors
+gist: What does the interview explore? | *How a translator makes difficult choices | How to publish a first novel | Why people read less today
+gap: Raed has translated more than [[20|twenty]] novels.  #1
+mcq: What does he compare translation to? | *Playing a melody on another instrument | Building a bridge | Betraying a friend  #2
+mcq: What does he do with jokes that don't work? | *He finds another joke with the same effect | He explains them in a note | He removes them  #6
+mcq: Why doesn't he use a dialect? | *Readers in other countries would feel excluded | Publishers forbid it | He doesn't speak one well  #8
+tf: The writer explained the obscure sentence to him. | F  #10
+mcq: What did he do with the sentence? | *He left it unclear | He rewrote it | He cut it  #12
+dict: 2, 5, 9
+===
+id: ad05
+lang: ar
+level: B2
+area: general
+format: meeting
+title: Saving the school festival
+ru: A committee with too small a budget
+setting: Three members of a school committee discuss a festival.
+--
+Nabil [m-jo]: شكرًا على حضوركم. كما تعلمون، يفصلنا شهر واحد عن المهرجان، والميزانية أصغر مما توقعنا. || Thank you for coming. As you know, the festival is a month away, and the budget is smaller than we expected.
+Abeer [f-sa]: كم ينقصنا بالضبط؟ || How much are we short exactly?
+Nabil [m-jo]: ينقصنا ألفا دينار، لأن أحد الرعاة انسحب الأسبوع الماضي. || We're two thousand dinars short, because one of the sponsors withdrew last week.
+Mahmoud [m-lb]: أقترح أن نؤجل المهرجان إلى الربيع. سيكون لدينا وقت للبحث عن راعٍ جديد. || I suggest we postpone the festival until spring. We'll have time to look for a new sponsor.
+Abeer [f-sa]: أنا لا أتفق معك. التلاميذ يتدربون منذ شهرين، والتأجيل سيحبطهم. || I don't agree with you. The pupils have been rehearsing for two months, and a postponement would discourage them.
+Mahmoud [m-lb]: أفهم ذلك، لكن مهرجانًا ضعيفًا قد يضر بسمعة المدرسة. || I understand that, but a weak festival could harm the school's reputation.
+Nabil [m-jo]: دعونا ننظر إلى المصاريف. ما أكبر بند فيها؟ || Let's look at the expenses. What's the biggest item?
+Abeer [f-sa]: استئجار القاعة والمسرح. يكلفنا وحده ألفًا وخمسمئة دينار. || Renting the hall and the stage. That alone costs us fifteen hundred dinars.
+Mahmoud [m-lb]: ولماذا لا نقيم المهرجان في ساحة المدرسة؟ || And why don't we hold the festival in the school yard?
+Abeer [f-sa]: فكرة ممتازة، بشرط ألّا ينزل المطر. || Excellent idea, provided it doesn't rain.
+Nabil [m-jo]: يمكننا أن نستخدم القاعة الرياضية إذا ساء الجو. بقي خمسمئة دينار. || We can use the sports hall if the weather turns bad. That leaves five hundred dinars.
+Abeer [f-sa]: يستطيع أولياء الأمور أن يعدوا الطعام ويبيعوه. في العام الماضي جمعنا بهذه الطريقة ستمئة دينار. || Parents can prepare food and sell it. Last year we raised six hundred dinars that way.
+Mahmoud [m-lb]: في هذه الحالة أسحب اقتراحي. لكن من سينسق مع أولياء الأمور؟ || In that case I withdraw my suggestion. But who will coordinate with the parents?
+Abeer [f-sa]: أنا سأتولى ذلك، وسأرسل إليهم رسالة اليوم. || I'll take care of that, and I'll send them a message today.
+Nabil [m-jo]: وأنا سألغي حجز القاعة غدًا صباحًا، قبل أن ندفع أي رسوم. || And I'll cancel the hall booking tomorrow morning, before we pay any fees.
+Mahmoud [m-lb]: وسأفحص أنا الأجهزة الصوتية في القاعة الرياضية. || And I'll check the sound equipment in the sports hall.
+Nabil [m-jo]: اتفقنا إذن. نجتمع مرة أخرى يوم الأحد. || Then we're agreed. We'll meet again on Sunday.
+--
+vocab: المهرجان = the festival | الميزانية = the budget | نؤجل = we postpone | راعٍ = sponsor | سمعة = reputation | المصاريف = the expenses | القاعة = the hall | ساحة = yard, square | أولياء الأمور = parents, guardians
+gist: What does the committee decide? | *To hold the festival at school and sell food | To postpone the festival until spring | To cancel the festival
+gap: They are short of [[2000|two thousand|2,000]] dinars.  #3
+mcq: Why is there less money than expected? | *A sponsor withdrew | Ticket sales were poor | The hall raised its price  #3
+mcq: Why is Abeer against postponing? | *The pupils would be discouraged | Spring is too rainy | The hall can't be changed  #5
+gap: Renting the hall and stage costs [[1500|1,500|fifteen hundred|one thousand five hundred]] dinars.  #8
+mcq: What will they do if it rains? | *Use the sports hall | Use the rented hall | Change the date  #11
+tf: Selling food brought in 600 dinars last year. | T  #12
+mcq: What will Mahmoud do? | *Check the sound equipment | Write to the parents | Cancel the hall  #16
+dict: 2, 7, 17
+===
+id: ad06
+lang: ar
+level: B2
+area: general
+format: lecture
+title: Lecture: The House of Wisdom
+ru: Baghdad and the age of translation
+setting: The opening of a university history lecture.
+--
+Lecturer [m-ae]: موضوع محاضرتنا اليوم هو حركة الترجمة في بغداد، وهي من أهم الأحداث في تاريخ العلم. || The subject of our lecture today is the translation movement in Baghdad, one of the most important events in the history of science.
+Lecturer [m-ae]: تأسست بغداد في القرن الثامن الميلادي، وسرعان ما أصبحت من أكبر مدن العالم. || Baghdad was founded in the eighth century CE, and quickly became one of the biggest cities in the world.
+Lecturer [m-ae]: وكان الخلفاء والأغنياء يدفعون أموالًا كثيرة مقابل ترجمة الكتب اليونانية والفارسية والهندية. || The caliphs and the wealthy paid large sums for the translation of Greek, Persian and Indian books.
+Lecturer [m-ae]: ويرتبط هذا النشاط عادة باسم بيت الحكمة، وإن كان المؤرخون يختلفون في طبيعة هذه المؤسسة. || This activity is usually linked to the name of the House of Wisdom, although historians disagree about the nature of that institution.
+Lecturer [m-ae]: فبعضهم يصفها بأنها أكاديمية كبيرة، وبعضهم يرى أنها كانت مكتبة في قصر الخليفة لا أكثر. || Some describe it as a great academy, while others think it was no more than a library in the caliph's palace.
+Lecturer [m-ae]: ومن أشهر المترجمين حنين بن إسحاق، وكان طبيبًا يتقن اليونانية والسريانية والعربية. || One of the most famous translators was Hunayn ibn Ishaq, a physician who had mastered Greek, Syriac and Arabic.
+Lecturer [m-ae]: لم يكن حنين يترجم كلمة بكلمة، بل كان يقرأ الجملة كاملة، ثم يعبر عن معناها بلغة واضحة. || Hunayn didn't translate word for word; he read the whole sentence, then expressed its meaning in clear language.
+Lecturer [m-ae]: وكان يقارن بين عدة نسخ من الكتاب الواحد حتى يصل إلى النص الصحيح، وهي طريقة ما زلنا نستخدمها اليوم. || He would compare several copies of the same book until he reached the correct text, a method we still use today.
+Lecturer [m-ae]: لكن العلماء لم يكتفوا بالترجمة، بل ناقشوا هذه الكتب وصححوا أخطاءها وأضافوا إليها. || But scholars weren't content with translating; they discussed these books, corrected their mistakes and added to them.
+Lecturer [m-ae]: فالخوارزمي مثلًا كتب كتابًا في الجبر، ومن عنوانه أخذت اللغات الأوروبية اسم هذا العلم. || Al-Khwarizmi, for example, wrote a book on algebra, and from its title European languages took the name of this science.
+Lecturer [m-ae]: وفي القرن الثاني عشر تُرجمت كتب عربية كثيرة إلى اللاتينية، خصوصًا في مدينة طليطلة. || In the twelfth century many Arabic books were translated into Latin, especially in the city of Toledo.
+Lecturer [m-ae]: الخلاصة أن العلم لا ينتمي إلى شعب واحد، بل ينتقل من لغة إلى لغة، وينمو في كل رحلة. || The conclusion is that science doesn't belong to one people; it travels from language to language and grows with every journey.
+--
+vocab: محاضرتنا = our lecture | حركة = movement | الخلفاء = the caliphs | المؤرخون = the historians | مؤسسة = institution | يتقن = masters (a skill) | نسخ = copies | الجبر = algebra | الخلاصة = the conclusion
+gist: What is the lecturer's main idea? | *Knowledge grows as it passes between languages | Translation always loses the meaning | Baghdad's scholars worked in isolation
+gap: Baghdad was founded in the [[8th|eighth|8]] century.  #2
+mcq: What do historians disagree about? | *What kind of institution the House of Wisdom was | When Baghdad was founded | Who wrote the Greek books  #4
+mcq: What was Hunayn ibn Ishaq's profession? | *Physician | Judge | Merchant  #6
+mcq: How did Hunayn translate? | *He expressed the meaning of the whole sentence | He translated word for word | He only made summaries  #7
+tf: Scholars translated the books without changing or criticising them. | F  #9
+gap: Many Arabic books were translated into Latin in the city of [[Toledo]].  #11
+dict: 2, 9
+===
+id: ad07
+lang: ar
+level: B2
+area: general
+format: lecture
+title: Talk: Why we forget
+ru: Memory and how to use it
+setting: A psychologist gives a public talk.
+--
+Speaker [f-eg]: دعوني أبدأ بسؤال: ماذا أكلتم على الغداء يوم الثلاثاء الماضي؟ أغلبكم لا يتذكر، وهذا أمر طبيعي تمامًا. || Let me begin with a question: what did you have for lunch last Tuesday? Most of you don't remember, and that's perfectly normal.
+Speaker [f-eg]: نحن نظن أن النسيان عيب في الذاكرة، لكنه في الحقيقة جزء من عملها. || We think forgetting is a flaw in memory, but in fact it's part of how memory works.
+Speaker [f-eg]: فلو تذكرنا كل التفاصيل، لصعب علينا أن نميز بين المهم وغير المهم. || If we remembered every detail, it would be hard for us to tell the important from the unimportant.
+Speaker [f-eg]: في نهاية القرن التاسع عشر أجرى عالم ألماني اسمه إبنغهاوس تجارب على نفسه. || At the end of the nineteenth century, a German scientist called Ebbinghaus carried out experiments on himself.
+Speaker [f-eg]: كان يحفظ مقاطع بلا معنى، ثم يختبر نفسه بعد ساعة، وبعد يوم، وبعد أسبوع. || He would memorise meaningless syllables, then test himself after an hour, a day and a week.
+Speaker [f-eg]: ووجد أننا ننسى بسرعة كبيرة في البداية، ثم يصبح النسيان أبطأ مع مرور الوقت. || He found that we forget very quickly at first, and then forgetting slows down as time passes.
+Speaker [f-eg]: والخبر الجيد أن كل مراجعة تجعل النسيان أبطأ من المرة السابقة. || The good news is that each review makes forgetting slower than the time before.
+Speaker [f-eg]: لذلك من الأفضل أن نراجع الدرس أربع مرات في أسبوعين، لا أربع مرات في ليلة واحدة. || That's why it's better to review a lesson four times over two weeks than four times in one night.
+Speaker [f-eg]: وهناك نصيحة ثانية: لا تكتفوا بإعادة القراءة، بل أغلقوا الكتاب وحاولوا أن تتذكروا. || And there's a second piece of advice: don't just reread; close the book and try to remember.
+Speaker [f-eg]: هذه المحاولة، حتى لو كانت صعبة، هي التي تقوّي الذاكرة. || It is this effort, even if it's difficult, that strengthens memory.
+Speaker [f-eg]: وأخيرًا، لا تضحوا بالنوم قبل الامتحان، فالدماغ يرتب ما تعلمناه ونحن نائمون. || And finally, don't sacrifice sleep before an exam, for the brain organises what we've learned while we're asleep.
+--
+vocab: النسيان = forgetting | الذاكرة = memory | التفاصيل = the details | تجارب = experiments | مراجعة = review | المحاولة = the attempt | تقوّي = strengthens | الدماغ = the brain
+gist: What is the speaker's message? | *Forgetting is normal, and spaced practice beats it | Good memory is something you are born with | We should try to remember every detail
+mcq: Why is it useful to forget? | *It helps us separate what matters from what doesn't | It lets us sleep better | It makes us happier  #3
+mcq: On whom did Ebbinghaus do his experiments? | *On himself | On his students | On children  #4
+tf: We forget slowly at first and faster later. | F  #6
+gap: She recommends reviewing a lesson four times in two [[weeks]].  #8
+mcq: What should you do instead of rereading? | *Close the book and try to remember | Copy the text by hand | Read it aloud  #9
+gap: Before an exam, you should not sacrifice your [[sleep]].  #11
+dict: 2, 7, 10
+===
+id: ad08
+lang: ar
+level: B2
+area: general
+format: debate
+title: Debate: Should we work from home?
+ru: Freedom or isolation?
+setting: Two guests debate remote work on a radio programme.
+--
+Host [f-sa]: موضوع نقاشنا الليلة: هل العمل من المنزل أفضل للموظف والشركة؟ معنا السيد وليد، وهو مدير شركة برمجيات، والدكتورة نجلاء، وهي أستاذة في علم الاجتماع. || Tonight's topic: is working from home better for employees and companies? With us are Mr Walid, who runs a software company, and Dr Najla, a professor of sociology.
+Walid [m-jo]: رأيي واضح: نعم. منذ أن انتقلنا إلى العمل عن بعد، ارتفع إنتاجنا، وانخفض عدد الموظفين الذين يتركون الشركة. || My view is clear: yes. Since we moved to remote work, our output has risen and fewer employees leave the company.
+Dr Najla [f-ae]: لا أشك في أرقامك، لكنها تصف شركة برمجيات واحدة. ماذا عن الممرض والمعلم وعامل المصنع؟ || I don't doubt your figures, but they describe one software company. What about the nurse, the teacher and the factory worker?
+Walid [m-jo]: هذا صحيح، لا يناسب كل المهن. لكن لماذا نحرم منه من يستطيع؟ يوفر موظفونا ساعة ونصفًا من المواصلات كل يوم. || That's true, it doesn't suit every profession. But why deny it to those who can? Our employees save an hour and a half of commuting every day.
+Dr Najla [f-ae]: وأين تذهب هذه الساعة؟ تبين دراسات كثيرة أن الناس يقضونها في العمل، لا مع عائلاتهم. || And where does that time go? Many studies show that people spend it working, not with their families.
+Host [f-sa]: سيد وليد، هل تختفي الحدود بين العمل والبيت؟ || Mr Walid, do the boundaries between work and home disappear?
+Walid [m-jo]: هذا خطر حقيقي، ولذلك منعنا إرسال الرسائل بعد الساعة السادسة مساءً. || That's a real danger, and so we've banned sending messages after six in the evening.
+Dr Najla [f-ae]: خطوة أحترمها، لكن ما يقلقني أكثر هو الموظف الجديد. كيف يتعلم المهنة وهو يجلس وحده أمام الشاشة؟ || A step I respect, but what worries me more is the new employee. How do they learn the job while sitting alone in front of a screen?
+Walid [m-jo]: أعترف بأن هذه نقطة ضعف. لهذا يحضر الموظفون الجدد إلى المكتب ثلاثة أيام في الأسبوع خلال السنة الأولى. || I admit that's a weak point. That's why new employees come to the office three days a week during their first year.
+Dr Najla [f-ae]: إذن فأنت لا تدافع عن العمل من المنزل، بل عن نظام مختلط! || So you're not defending working from home, but a mixed system!
+Walid [m-jo]: ربما. المهم عندي هو أن يختار الموظف، لا أن يفرض عليه المدير مكانًا واحدًا. || Perhaps. What matters to me is that the employee chooses, not that the manager imposes one place.
+Dr Najla [f-ae]: هنا نتفق، بشرط ألّا يخسر من يختار البيت فرصته في الترقية. || Here we agree, provided that whoever chooses home doesn't lose their chance of promotion.
+Host [f-sa]: يبدو أننا وصلنا إلى نقطة مشتركة. شكرًا لضيفينا، وإلى اللقاء. || It seems we've reached common ground. Thank you to our two guests, and goodbye.
+--
+vocab: إنتاج = output, productivity | المهن = the professions | المواصلات = commuting, transport | الحدود = the boundaries | خطر = danger | نقطة ضعف = weak point | نظام مختلط = mixed system | الترقية = promotion
+gist: How does the debate end? | *Both agree on choice and a mixed system | Walid admits remote work has failed | Najla refuses any kind of remote work
+mcq: What is Najla's first objection? | *One software company isn't representative | The figures are false | Remote work is expensive  #3
+gap: Employees save an hour and a [[half]] of commuting a day.  #4
+mcq: According to studies, how do people use the saved time? | *They work more | They spend it with family | They sleep longer  #5
+gap: Messages are banned after [[six|6|6:00|6 pm]] in the evening.  #7
+mcq: What worries Najla most? | *How new employees learn the job | The cost of equipment | Internet security  #8
+gap: In the first year, new employees come to the office [[three|3]] days a week.  #9
+tf: Walid believes the manager should decide where people work. | F  #11
+dict: 6, 7, 10
